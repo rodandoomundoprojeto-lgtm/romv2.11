@@ -686,8 +686,31 @@ h3,
   text-transform: uppercase;
 }
 
+.tooltip-hot-news span {
+  color: var(--text);
+}
+
+.tooltip-hot-cta {
+  color: #34D399;
+  border-top-color: rgba(16, 185, 129, 0.32);
+}
+
+[data-theme='light'] .tooltip-hot-news {
+  background: rgba(5, 150, 105, 0.08);
+  border-color: rgba(5, 150, 105, 0.35);
+}
+
 [data-theme='light'] .tooltip-hot-news strong {
   color: #047857;
+}
+
+[data-theme='light'] .tooltip-hot-news span {
+  color: var(--text);
+}
+
+[data-theme='light'] .tooltip-hot-cta {
+  color: #047857;
+  border-top-color: rgba(5, 150, 105, 0.28);
 }
 
 /* Faixa "Pulsando Agora" estilo Painel HUD Inferior dos Shorts */
@@ -818,7 +841,16 @@ h3,
 [data-theme='light'] .resumo-card,
 [data-theme='light'] .news-card,
 [data-theme='light'] .outlet-card,
-[data-theme='light'] .compare-card {
+[data-theme='light'] .compare-card,
+[data-theme='light'] .cad-step-card,
+[data-theme='light'] .cad-reqs-card,
+[data-theme='light'] .cad-form-card,
+[data-theme='light'] .met-pillar-card,
+[data-theme='light'] .met-spectrum-card,
+[data-theme='light'] .parceria-metric-card,
+[data-theme='light'] .parceria-format-card,
+[data-theme='light'] .clube-plan-card,
+[data-theme='light'] .hall-member-card {
   background: var(--surface);
   border-color: var(--border);
   box-shadow: var(--shadow-sm);
