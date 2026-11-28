@@ -2,115 +2,253 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-28T21:59:25Z",
-  "batch_id": "20261128-2159",
+  "updatedAt": "2026-11-28T22:38:56Z",
+  "batch_id": "20261128-2238",
   "temas_ativos": [
     {
-      "slug": "chips-ia-blackwell-nvidia-data-center-china-sancoes-washington",
-      "titulo_tema": "Aparecimento de chips Blackwell da Nvidia na China desafia restrições de Washington",
+      "slug": "palmeiras-conquista-tetra-libertadores",
+      "titulo_tema": "Palmeiras vence o Estudiantes e conquista o tetracampeonato da Copa Libertadores",
+      "titulo_curto": "Palmeiras vence o Estudiantes e conquista o tetracampeonato da Copa Libertadores",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Cultura",
+      "categoria": "Sociedade_Cultura",
       "categorias_cruzadas": [
         "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 87,
+      "urgencia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-11-29T10:38:56Z",
+      "palavras_chave_busca": [
+        "palmeiras",
+        "copa libertadores",
+        "estudiantes",
+        "futebol"
+      ],
+      "palavras_chave": [
+        "palmeiras",
+        "copa libertadores",
+        "estudiantes",
+        "futebol"
+      ],
+      "gatilho_vitrine": "Segundo cobertura do InfoMoney e do Poder360, o Palmeiras bateu o Estudiantes e assegurou o título da Copa Libertadores, garantindo premiação superior a R$ 198 milhões. A conquista marca o desempate continental e eleva o total de títulos da competição para os clubes brasileiros.",
+      "resumo_pulso": "Segundo cobertura do InfoMoney e do Poder360, o Palmeiras bateu o Estudiantes e assegurou o título da Copa Libertadores, garantindo premiação superior a R$ 198 milhões. A conquista marca o desempate continental e eleva o total de títulos da competição para os clubes brasileiros.",
+      "sintese_nerd": "Movimenta cifras expressivas no cenário esportivo e amplia o destaque do futebol nacional no continente.",
+      "impacto_pratico": "Movimenta cifras expressivas no cenário esportivo e amplia o destaque do futebol nacional no continente.",
+      "paises_envolvidos": [
+        "BR",
+        "AR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/",
+        "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-libertadores-e-fatura-r-1988-milhoes-em-premiacoes/"
+      ],
+      "data_publicacao": "2026-11-28T22:35:11Z",
+      "updated_at": "2026-11-28T22:38:56Z"
+    },
+    {
+      "slug": "transicao-ministerio-fazenda-trabuco-durigan-febraban",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-11-30T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Transição no Ministério da Fazenda e Expectativas de Mercado",
+      "sintese_nerd": "A primeira reunião entre o futuro ministro da Fazenda, Luiz Carlos Trabuco, e o atual chefe da pasta, Dario Durigan, sinaliza os primeiros passos na definição da política fiscal e na condução da equipe de transição. O alinhamento entre a gestão econômica e o setor financeiro é crucial para calibrar as expectativas dos mercados quanto à inflação e à trajetória da taxa Selic.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Destaque na Vitrine IA o impacto das primeiras reuniões da equipe econômica na estabilidade fiscal e nos rumos do câmbio e dos juros.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "luiz carlos trabuco",
+        "dario durigan",
+        "ministério da fazenda",
+        "febraban",
+        "transição econômica",
+        "governo lula"
+      ]
+    },
+    {
+      "slug": "crise-institucional-onu-direitos-mulheres-oriente-medio",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-01T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "O Silêncio da ONU e do Feminismo Global Frente à Crise no Irã e Afeganistão",
+      "sintese_nerd": "A eleição de regimes repressores para comitês estratégicos da ONU, combinada com o recrudescimento da violência institucional contra mulheres no Irã e no Afeganistão, evidencia uma falha estrutural dos organismos multilaterais na defesa dos direitos humanos fundamentais. Esse abismo diplomático corrói a credibilidade das sanções internacionais e a eficácia das resoluções globais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Posicione este tema no topo do Radar Geopolítico para expor as contradições da diplomacia multilateral e os impactos humanitários na Ásia Central.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
         "Cultura"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-01T21:59:25Z",
       "palavras_chave_busca": [
-        "nvidia",
-        "blackwell",
-        "china",
-        "semicondutores",
-        "inteligência artificial",
-        "eua",
-        "xangai"
-      ],
-      "gatilho_vitrine": "Destaque a disputa tecnológica global por semicondutores de IA e seus impactos nos mercados globais e na cadeia de suprimentos.",
-      "sintese_nerd": "O avanço de chips de inteligência artificial de última geração em data centers chineses expõe falhas nas sanções rigorosas impostas pelos Estados Unidos à exportação de tecnologia avançada. Essa brecha na cadeia de semicondutores intensifica a guerra tecnológica fria entre Washington e Pequim, com reflexos diretos no mercado global de tecnologia e nos custos de infraestrutura digital.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
+        "onu",
+        "direitos das mulheres",
+        "irã",
+        "afeganistão",
+        "crise geopolítica",
+        "diplomacia internacional"
+      ]
     },
     {
-      "slug": "conversa-lula-valdemar-anistia-articulacao-politica-brasil",
-      "titulo_tema": "Valdemar Costa Neto anuncia conversa com Lula sobre anistia com aval de Bolsonaro",
+      "slug": "diferenca-petroleo-brent-wti-riscos-oriente-medio",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
       "ttl_horas": 48,
-      "expires_at": "2026-11-30T21:59:25Z",
-      "palavras_chave_busca": [
-        "valdemar costa neto",
-        "lula",
-        "jair bolsonaro",
-        "anistia",
-        "congresso",
-        "pl",
-        "política nacional"
+      "expires_at": "2026-11-30T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Divergência entre Preços do Petróleo Brent e WTI e Riscos Geopolíticos",
+      "sintese_nerd": "A abertura do spread entre os preços do petróleo Brent e do WTI é impulsionada por restrições severas na oferta de óleo transportado por via marítima, agravadas por conflitos e instabilidades no Oriente Médio. Essa dinâmica internacional pressiona os custos logísticos globais e repercute diretamente na inflação de combustíveis e derivados nos países importadores.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Vincule o artigo à editoria de Economia para explicar ao leitor como os gargalos logísticos e os conflitos no Oriente Médio encarecem o transporte marítimo e afetam os preços internos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "gatilho_vitrine": "Mapeie os movimentos de bastidor no Congresso Nacional e a realinhagem de forças entre o governo e a oposição parlamentar.",
-      "sintese_nerd": "A sinalização de aproximação entre líderes da oposição e o Palácio do Planalto em torno do tema da anistia evidencia uma tentativa de barganha institucional no Congresso. Esse rearranjo político redefine as prioridades legislativas e o tom da relação entre Executivo e o PL para o restante do mandato.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
+      "palavras_chave_busca": [
+        "petróleo brent",
+        "petróleo wti",
+        "oriente médio",
+        "oferta global",
+        "preço dos combustíveis",
+        "mercado de energia"
+      ]
     },
     {
-      "slug": "argentina-perde-disputa-judicial-petroleo-malvinas-reino-unido",
-      "titulo_tema": "Argentina sofre derrota judicial em disputa com o Reino Unido por petróleo nas Malvinas",
+      "slug": "ciberataque-reino-unido-seguranca-dados-trabalho-pensoes",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-11-30T10:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Ciberataque Crítico Afeta Serviços do Departamento de Trabalho no Reino Unido",
+      "sintese_nerd": "O ataque cibernético confirmado contra o Departamento de Trabalho e Pensões do Reino Unido forçou a suspensão preventiva de serviços essenciais, escancarando a fragilidade digital de governos centrais. O incidente gera perdas operacionais imediatas e eleva o alerta global para a proteção de dados sensíveis e infraestruturas críticas.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Utilize como alerta de segurança cibernética na vitrine, destacando a vulnerabilidade de infraestruturas estatais essenciais a ataques digitais.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T21:59:25Z",
       "palavras_chave_busca": [
-        "argentina",
-        "ilhas malvinas",
+        "ciberataque",
         "reino unido",
-        "petróleo",
-        "disputa territorial",
-        "geopolítica"
-      ],
-      "gatilho_vitrine": "Analise o impacto de decisões judiciais internacionais em disputas territoriais de longo prazo e na exploração de recursos energéticos estratégicos.",
-      "sintese_nerd": "A derrota da Argentina em tribunal internacional sobre a exploração de reservas petrolíferas nas Ilhas Malvinas consolida o controle econômico e britânico sobre a região em litígio. O revés jurídico complica as pretensões soberanas de Buenos Aires e atrai investimentos estrangeiros para a exploração de hidrocarbonetos na área.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
+        "segurança cibernética",
+        "serviços públicos",
+        "economia global",
+        "tecnologia"
+      ]
     },
     {
-      "slug": "espiao-russo-sergei-cherkasov-troca-atleta-brasileira",
-      "titulo_tema": "Negociação para troca de espião russo condenado no Brasil por atleta brasileira",
+      "slug": "trabuco-e-durigan-reuniao-transicao-fazenda",
+      "titulo_tema": "Futuro ministro da Fazenda Luiz Carlos Trabuco e Dario Durigan se reúnem na próxima terça-feira",
+      "titulo_curto": "Futuro ministro da Fazenda Luiz Carlos Trabuco e Dario Durigan se reúnem na próxima terça-feira",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Geopolitica_Radar"
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 82,
-      "ttl_horas": 36,
-      "expires_at": "2026-11-30T09:59:25Z",
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "urgencia_score": 91,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T22:38:56Z",
       "palavras_chave_busca": [
-        "sergei cherkasov",
-        "espião russo",
-        "rússia",
-        "brasil",
-        "diplomacia",
-        "segurança internacional"
+        "ministério da fazenda",
+        "luiz carlos trabuco",
+        "dario durigan",
+        "transição"
       ],
-      "gatilho_vitrine": "Explore os bastidores da diplomacia internacional e acordos de troca de prisioneiros envolvendo o Brasil no tabuleiro geopolítico global.",
-      "sintese_nerd": "O avanço nas tratativas para a extradição e troca de um agente secreto russo preso em solo brasileiro evidencia o papel do Brasil em negociações de espionagem internacional de alta complexidade. O episódio ilustra como a diplomacia de inteligência cruza fronteiras e coloca cidadãos brasileiros no centro de disputas entre potências.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
+      "palavras_chave": [
+        "ministério da fazenda",
+        "luiz carlos trabuco",
+        "dario durigan",
+        "transição"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Política, o novo ministro da Fazenda, Luiz Carlos Trabuco, e o atual chefe da pasta, Dario Durigan, realizarão o primeiro encontro oficial de transição na próxima terça-feira (1º), durante evento da Febraban em São Paulo. Trabuco ainda avalia a composição da equipe técnica que o acompanhará na gestão.",
+      "resumo_pulso": "Conforme apuração do G1 Política, o novo ministro da Fazenda, Luiz Carlos Trabuco, e o atual chefe da pasta, Dario Durigan, realizarão o primeiro encontro oficial de transição na próxima terça-feira (1º), durante evento da Febraban em São Paulo. Trabuco ainda avalia a composição da equipe técnica que o acompanhará na gestão.",
+      "sintese_nerd": "Sinaliza os próximos passos na articulação econômica e na continuidade das diretrizes fiscais do governo.",
+      "impacto_pratico": "Sinaliza os próximos passos na articulação econômica e na continuidade das diretrizes fiscais do governo.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml"
+      ],
+      "data_publicacao": "2026-11-28T22:05:17Z",
+      "updated_at": "2026-11-28T22:38:56Z"
+    },
+    {
+      "slug": "medicos-sem-fronteiras-condena-ataque-gaza",
+      "titulo_tema": "Médicos Sem Fronteiras condena ataque de drone que matou dois funcionários em Gaza",
+      "titulo_curto": "Médicos Sem Fronteiras condena ataque de drone que matou dois funcionários em Gaza",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T22:38:56Z",
+      "palavras_chave_busca": [
+        "médicos sem fronteiras",
+        "gaza",
+        "ataque",
+        "ajuda humanitária"
+      ],
+      "palavras_chave": [
+        "médicos sem fronteiras",
+        "gaza",
+        "ataque",
+        "ajuda humanitária"
+      ],
+      "gatilho_vitrine": "Segundo comunicado da Agência Brasil, a organização Médicos Sem Fronteiras (MSF) expressou forte indignação após um ataque com drone resultar na morte de dois colaboradores que atuavam como guardas em uma clínica em Gaza. A entidade reforçou que a instalação estava devidamente identificada e com coordenadas previamente comunicadas às forças israelenses.",
+      "resumo_pulso": "Segundo comunicado da Agência Brasil, a organização Médicos Sem Fronteiras (MSF) expressou forte indignação após um ataque com drone resultar na morte de dois colaboradores que atuavam como guardas em uma clínica em Gaza. A entidade reforçou que a instalação estava devidamente identificada e com coordenadas previamente comunicadas às forças israelenses.",
+      "sintese_nerd": "Aprofunda a crise de segurança para missões humanitárias em zonas de conflito e restringe o socorro médico de emergência.",
+      "impacto_pratico": "Aprofunda a crise de segurança para missões humanitárias em zonas de conflito e restringe o socorro médico de emergência.",
+      "paises_envolvidos": [
+        "IL",
+        "PS"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza"
+      ],
+      "data_publicacao": "2026-11-28T19:02:00Z",
+      "updated_at": "2026-11-28T22:38:56Z"
     },
     {
       "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
@@ -715,260 +853,112 @@
         "espanha",
         "naufrágio"
       ]
-    },
-    {
-      "slug": "fundacao-fhc-lamenta-declaracao-lula-morto-vivo",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T11:18:34Z",
-      "updated_at": "2026-11-28T17:40:05Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso"
-      ],
-      "titulo_tema": "Presidente Lula apresenta desculpas públicas após declaração sobre o estado de saúde de FHC",
-      "resumo_pulso": "Segundo comunicado da Agência Brasil, o presidente Luiz Inácio Lula da Silva pediu desculpas formais à família do ex-presidente Fernando Henrique Cardoso. A retratação ocorreu após repercussão negativa de comentários feitos por Lula durante transmissão ao vivo acerca da condição de saúde de FHC.",
-      "sintese_nerd": "O episódio mobilizou reações no espectro político nacional e gerou debates sobre respeito institucional e a privacidade de figuras públicas idosas.",
-      "titulo_curto": "Presidente Lula apresenta desculpas públicas após declaração sobre o estado de saúde de FHC",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "lula",
-        "fernando henrique cardoso",
-        "retratação",
-        "política no brasil"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-11-28T11:08:48Z",
-      "gatilho_vitrine": "Segundo comunicado da Agência Brasil, o presidente Luiz Inácio Lula da Silva pediu desculpas formais à família do ex-presidente Fernando Henrique Cardoso. A retratação ocorreu após repercussão negativa de comentários feitos por Lula durante transmissão ao vivo acerca da condição de saúde de FHC.",
-      "impacto_pratico": "O episódio mobilizou reações no espectro político nacional e gerou debates sobre respeito institucional e a privacidade de figuras públicas idosas.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "fernando henrique cardoso",
-        "retratação",
-        "política no brasil"
-      ]
-    },
-    {
-      "slug": "interdicao-fraudulenta-idoso-perda-heranca",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T11:18:34Z",
-      "updated_at": "2026-11-28T11:18:34Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca"
-      ],
-      "titulo_tema": "Projeto aprovado na Câmara estabelece perda de herança em casos de curatela abusiva de idosos",
-      "resumo_pulso": "Conforme divulgado pela Agência Gov, a Comissão de Constituição e Justiça da Câmara dos Deputados aprovou projeto de lei que proíbe o recebimento de herança por quem promover, de maneira fraudulenta, processos de incapacidade civil contra pessoas idosas, prática conhecida como curatela abusiva. O texto segue para análise em plenário.",
-      "sintese_nerd": "Aprimoramento das salvaguardas jurídicas para proteger o patrimônio e a dignidade de idosos contra litígios de má-fé.",
-      "titulo_curto": "Projeto aprovado na Câmara estabelece perda de herança em casos de curatela abusiva de idosos",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "idosos",
-        "curatela",
-        "herança",
-        "congresso",
-        "justiça"
-      ],
-      "urgencia_score": 83,
-      "data_publicacao": "2026-11-28T11:07:00Z",
-      "gatilho_vitrine": "Conforme divulgado pela Agência Gov, a Comissão de Constituição e Justiça da Câmara dos Deputados aprovou projeto de lei que proíbe o recebimento de herança por quem promover, de maneira fraudulenta, processos de incapacidade civil contra pessoas idosas, prática conhecida como curatela abusiva. O texto segue para análise em plenário.",
-      "impacto_pratico": "Aprimoramento das salvaguardas jurídicas para proteger o patrimônio e a dignidade de idosos contra litígios de má-fé.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)"
-      ],
-      "relevancia_score": 85,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "idosos",
-        "curatela",
-        "herança",
-        "congresso",
-        "justiça"
-      ]
-    },
-    {
-      "slug": "copa-libertadores-palmeiras-estudiantes-montevideu",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-28T23:18:34Z",
-      "updated_at": "2026-11-28T11:18:34Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-palmeiras-e-estudiantes-de-la-plata"
-      ],
-      "titulo_tema": "Rádio Nacional transmite final da Copa Libertadores 2026 entre Palmeiras e Estudiantes em Montevidéu",
-      "resumo_pulso": "Segundo informações da Agência Brasil, a grande final da Copa Libertadores 2026 entre Palmeiras e Estudiantes de La Plata é disputada neste sábado (28), às 17h, no Estádio Centenário, em Montevidéu, Uruguai. O confronto vale o tetracampeonato para o clube brasileiro ou o quinto título continental para a equipe argentina, reeditando a histórica decisão de 1968.",
-      "sintese_nerd": "Alterações no trânsito de Montevidéu e grande fluxo de torcedores brasileiros e argentinos na fronteira e aeroportos.",
-      "titulo_curto": "Rádio Nacional transmite final da Copa Libertadores 2026 entre Palmeiras e Estudiantes em Montevidéu",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "libertadores",
-        "palmeiras",
-        "estudiantes",
-        "futebol",
-        "montevidéu"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-11-28T10:28:00Z",
-      "gatilho_vitrine": "Segundo informações da Agência Brasil, a grande final da Copa Libertadores 2026 entre Palmeiras e Estudiantes de La Plata é disputada neste sábado (28), às 17h, no Estádio Centenário, em Montevidéu, Uruguai. O confronto vale o tetracampeonato para o clube brasileiro ou o quinto título continental para a equipe argentina, reeditando a histórica decisão de 1968.",
-      "impacto_pratico": "Alterações no trânsito de Montevidéu e grande fluxo de torcedores brasileiros e argentinos na fronteira e aeroportos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR",
-        "AR",
-        "UY"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "libertadores",
-        "palmeiras",
-        "estudiantes",
-        "futebol",
-        "montevidéu"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "chips-ia-blackwell-nvidia-data-center-china-sancoes-washington",
-      "titulo_tema": "Aparecimento de chips Blackwell da Nvidia na China desafia restrições de Washington",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-01T21:59:25Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "blackwell",
-        "china",
-        "semicondutores",
-        "inteligência artificial",
-        "eua",
-        "xangai"
-      ],
-      "gatilho_vitrine": "Destaque a disputa tecnológica global por semicondutores de IA e seus impactos nos mercados globais e na cadeia de suprimentos.",
-      "sintese_nerd": "O avanço de chips de inteligência artificial de última geração em data centers chineses expõe falhas nas sanções rigorosas impostas pelos Estados Unidos à exportação de tecnologia avançada. Essa brecha na cadeia de semicondutores intensifica a guerra tecnológica fria entre Washington e Pequim, com reflexos diretos no mercado global de tecnologia e nos custos de infraestrutura digital.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
-    },
-    {
-      "slug": "conversa-lula-valdemar-anistia-articulacao-politica-brasil",
-      "titulo_tema": "Valdemar Costa Neto anuncia conversa com Lula sobre anistia com aval de Bolsonaro",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T21:59:25Z",
-      "palavras_chave_busca": [
-        "valdemar costa neto",
-        "lula",
-        "jair bolsonaro",
-        "anistia",
-        "congresso",
-        "pl",
-        "política nacional"
-      ],
-      "gatilho_vitrine": "Mapeie os movimentos de bastidor no Congresso Nacional e a realinhagem de forças entre o governo e a oposição parlamentar.",
-      "sintese_nerd": "A sinalização de aproximação entre líderes da oposição e o Palácio do Planalto em torno do tema da anistia evidencia uma tentativa de barganha institucional no Congresso. Esse rearranjo político redefine as prioridades legislativas e o tom da relação entre Executivo e o PL para o restante do mandato.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
-    },
-    {
-      "slug": "argentina-perde-disputa-judicial-petroleo-malvinas-reino-unido",
-      "titulo_tema": "Argentina sofre derrota judicial em disputa com o Reino Unido por petróleo nas Malvinas",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T21:59:25Z",
-      "palavras_chave_busca": [
-        "argentina",
-        "ilhas malvinas",
-        "reino unido",
-        "petróleo",
-        "disputa territorial",
-        "geopolítica"
-      ],
-      "gatilho_vitrine": "Analise o impacto de decisões judiciais internacionais em disputas territoriais de longo prazo e na exploração de recursos energéticos estratégicos.",
-      "sintese_nerd": "A derrota da Argentina em tribunal internacional sobre a exploração de reservas petrolíferas nas Ilhas Malvinas consolida o controle econômico e britânico sobre a região em litígio. O revés jurídico complica as pretensões soberanas de Buenos Aires e atrai investimentos estrangeiros para a exploração de hidrocarbonetos na área.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
-    },
-    {
-      "slug": "espiao-russo-sergei-cherkasov-troca-atleta-brasileira",
-      "titulo_tema": "Negociação para troca de espião russo condenado no Brasil por atleta brasileira",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 82,
-      "ttl_horas": 36,
-      "expires_at": "2026-11-30T09:59:25Z",
-      "palavras_chave_busca": [
-        "sergei cherkasov",
-        "espião russo",
-        "rússia",
-        "brasil",
-        "diplomacia",
-        "segurança internacional"
-      ],
-      "gatilho_vitrine": "Explore os bastidores da diplomacia internacional e acordos de troca de prisioneiros envolvendo o Brasil no tabuleiro geopolítico global.",
-      "sintese_nerd": "O avanço nas tratativas para a extradição e troca de um agente secreto russo preso em solo brasileiro evidencia o papel do Brasil em negociações de espionagem internacional de alta complexidade. O episódio ilustra como a diplomacia de inteligência cruza fronteiras e coloca cidadãos brasileiros no centro de disputas entre potências.",
-      "data_publicacao": "2026-11-28T21:59:25Z",
-      "updated_at": "2026-11-28T21:59:25Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "palmeiras-conquista-tetra-libertadores",
+      "titulo_curto": "Palmeiras vence o Estudiantes e conquista o tetracampeonato da Copa Libertadores",
+      "resumo_pulso": "Segundo cobertura do InfoMoney e do Poder360, o Palmeiras bateu o Estudiantes e assegurou o título da Copa Libertadores, garantindo premiação superior a R$ 198 milhões. A conquista marca o desempate continental e eleva o total de títulos da competição para os clubes brasileiros.",
+      "impacto_pratico": "Movimenta cifras expressivas no cenário esportivo e amplia o destaque do futebol nacional no continente.",
+      "categoria": "Sociedade_Cultura",
+      "paises_envolvidos": [
+        "BR",
+        "AR"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 87,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/",
+        "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-libertadores-e-fatura-r-1988-milhoes-em-premiacoes/"
+      ],
+      "palavras_chave": [
+        "Palmeiras",
+        "Copa Libertadores",
+        "Estudiantes",
+        "Futebol"
+      ],
+      "data_publicacao": "2026-11-28T22:35:11Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-11-29T10:38:56Z",
+      "updated_at": "2026-11-28T22:38:56Z"
+    },
+    {
+      "slug": "trabuco-e-durigan-reuniao-transicao-fazenda",
+      "titulo_curto": "Futuro ministro da Fazenda Luiz Carlos Trabuco e Dario Durigan se reúnem na próxima terça-feira",
+      "resumo_pulso": "Conforme apuração do G1 Política, o novo ministro da Fazenda, Luiz Carlos Trabuco, e o atual chefe da pasta, Dario Durigan, realizarão o primeiro encontro oficial de transição na próxima terça-feira (1º), durante evento da Febraban em São Paulo. Trabuco ainda avalia a composição da equipe técnica que o acompanhará na gestão.",
+      "impacto_pratico": "Sinaliza os próximos passos na articulação econômica e na continuidade das diretrizes fiscais do governo.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 91,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml"
+      ],
+      "palavras_chave": [
+        "Ministério da Fazenda",
+        "Luiz Carlos Trabuco",
+        "Dario Durigan",
+        "Transição"
+      ],
+      "data_publicacao": "2026-11-28T22:05:17Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza as expectativas do mercado e da equipe econômica em torno da transição na Fazenda."
+        }
+      ],
+      "expires_at": "2026-11-29T22:38:56Z",
+      "updated_at": "2026-11-28T22:38:56Z"
+    },
+    {
+      "slug": "medicos-sem-fronteiras-condena-ataque-gaza",
+      "titulo_curto": "Médicos Sem Fronteiras condena ataque de drone que matou dois funcionários em Gaza",
+      "resumo_pulso": "Segundo comunicado da Agência Brasil, a organização Médicos Sem Fronteiras (MSF) expressou forte indignação após um ataque com drone resultar na morte de dois colaboradores que atuavam como guardas em uma clínica em Gaza. A entidade reforçou que a instalação estava devidamente identificada e com coordenadas previamente comunicadas às forças israelenses.",
+      "impacto_pratico": "Aprofunda a crise de segurança para missões humanitárias em zonas de conflito e restringe o socorro médico de emergência.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "IL",
+        "PS"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza"
+      ],
+      "palavras_chave": [
+        "Médicos Sem Fronteiras",
+        "Gaza",
+        "Ataque",
+        "Ajuda Humanitária"
+      ],
+      "data_publicacao": "2026-11-28T19:02:00Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-11-29T22:38:56Z",
+      "updated_at": "2026-11-28T22:38:56Z"
+    },
     {
       "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
       "categoria": "Geopolitica_Relacoes",
@@ -1580,89 +1570,113 @@
           "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "eleicoes-gerais-antecipadas-espanha-crises",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T10:22:16Z",
-      "updated_at": "2026-11-28T13:36:03Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-internacional/campanha-termina-com-direita-favorita-para-governar-a-espanha/"
+      "slug": "transicao-ministerio-fazenda-trabuco-durigan-febraban",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-11-30T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Transição no Ministério da Fazenda e Expectativas de Mercado",
+      "sintese_nerd": "A primeira reunião entre o futuro ministro da Fazenda, Luiz Carlos Trabuco, e o atual chefe da pasta, Dario Durigan, sinaliza os primeiros passos na definição da política fiscal e na condução da equipe de transição. O alinhamento entre a gestão econômica e o setor financeiro é crucial para calibrar as expectativas dos mercados quanto à inflação e à trajetória da taxa Selic.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Destaque na Vitrine IA o impacto das primeiras reuniões da equipe econômica na estabilidade fiscal e nos rumos do câmbio e dos juros.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo e da Al Jazeera, a Espanha realiza eleições gerais antecipadas neste domingo (29) em meio a um cenário de instabilidade impulsionado por protestos contra o custo de moradia, falhas ferroviárias e pressões migratórias em Ceuta. Paralelamente, autoridades policiais espanholas descobriram um bunker subterrâneo com mais de 2 mil pés de maconha camuflado sob um parque infantil na Andaluzia.",
-      "titulo_curto": "Espanha vai às urnas neste domingo em eleições gerais marcadas por protestos e crises",
-      "palavras_chave": [
-        "Espanha",
-        "Eleicoes",
-        "Pedro Sanchez",
-        "PP",
-        "Vox"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-11-28T09:00:01Z",
-      "impacto_pratico": "Atenção viajantes e residentes na Espanha: o pleito pode gerar mobilizações e alterações temporárias no transporte e segurança urbana.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360",
-        "G1 Mundo"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 24,
-      "paises_envolvidos": [
-        "ES"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Compreenda como disputas eleitorais impactam o cenário político e econômico internacional.",
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
-        }
+      "palavras_chave_busca": [
+        "luiz carlos trabuco",
+        "dario durigan",
+        "ministério da fazenda",
+        "febraban",
+        "transição econômica",
+        "governo lula"
       ]
     },
     {
-      "slug": "analistas-avaliam-desafios-fiscais-novo-ministro-fazenda",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T09:22:08Z",
-      "updated_at": "2026-11-28T09:22:08Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/11/28/os-3-principais-problemas-que-trabuco-tera-que-enfrentar-na-fazenda-no-quarto-mandato-de-lula.ghtml",
-        "https://www.infomoney.com.br/mercados/lula-i-ou-dilma-ii-mercado-ve-ecos-dos-dois-momentos-na-chegada-de-trabuco-a-fazenda/"
+      "slug": "crise-institucional-onu-direitos-mulheres-oriente-medio",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-01T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "O Silêncio da ONU e do Feminismo Global Frente à Crise no Irã e Afeganistão",
+      "sintese_nerd": "A eleição de regimes repressores para comitês estratégicos da ONU, combinada com o recrudescimento da violência institucional contra mulheres no Irã e no Afeganistão, evidencia uma falha estrutural dos organismos multilaterais na defesa dos direitos humanos fundamentais. Esse abismo diplomático corrói a credibilidade das sanções internacionais e a eficácia das resoluções globais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Posicione este tema no topo do Radar Geopolítico para expor as contradições da diplomacia multilateral e os impactos humanitários na Ásia Central.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
       ],
-      "resumo_pulso": "Conforme análises veiculadas pelo G1 Economia e InfoMoney Mercados, analistas financeiros avaliam a movimentação das curvas de juros futuros e do câmbio após a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda. O foco do setor produtivo volta-se para a capacidade de articulação em torno de cortes sustentáveis de gastos e regulamentação da reforma tributária.",
-      "titulo_curto": "Mercado analisa desafios fiscais e metas de juros com novo comando na Fazenda",
-      "palavras_chave": [
-        "Ministério da Fazenda",
-        "Trabuco",
-        "ajuste fiscal",
-        "juros futuros",
-        "mercado financeiro"
+      "palavras_chave_busca": [
+        "onu",
+        "direitos das mulheres",
+        "irã",
+        "afeganistão",
+        "crise geopolítica",
+        "diplomacia internacional"
+      ]
+    },
+    {
+      "slug": "diferenca-petroleo-brent-wti-riscos-oriente-medio",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-11-30T22:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Divergência entre Preços do Petróleo Brent e WTI e Riscos Geopolíticos",
+      "sintese_nerd": "A abertura do spread entre os preços do petróleo Brent e do WTI é impulsionada por restrições severas na oferta de óleo transportado por via marítima, agravadas por conflitos e instabilidades no Oriente Médio. Essa dinâmica internacional pressiona os custos logísticos globais e repercute diretamente na inflação de combustíveis e derivados nos países importadores.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Vincule o artigo à editoria de Economia para explicar ao leitor como os gargalos logísticos e os conflitos no Oriente Médio encarecem o transporte marítimo e afetam os preços internos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-11-28T09:00:00Z",
-      "impacto_pratico": "A percepção sobre o risco fiscal influi nas cotações do dólar e na projeção da taxa Selic, afetando juros de crédito ao consumidor e investimentos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia",
-        "InfoMoney Mercados"
+      "palavras_chave_busca": [
+        "petróleo brent",
+        "petróleo wti",
+        "oriente médio",
+        "oferta global",
+        "preço dos combustíveis",
+        "mercado de energia"
+      ]
+    },
+    {
+      "slug": "ciberataque-reino-unido-seguranca-dados-trabalho-pensoes",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-11-30T10:26:06Z",
+      "updated_at": "2026-11-28T22:26:06Z",
+      "titulo_tema": "Ciberataque Crítico Afeta Serviços do Departamento de Trabalho no Reino Unido",
+      "sintese_nerd": "O ataque cibernético confirmado contra o Departamento de Trabalho e Pensões do Reino Unido forçou a suspensão preventiva de serviços essenciais, escancarando a fragilidade digital de governos centrais. O incidente gera perdas operacionais imediatas e eleva o alerta global para a proteção de dados sensíveis e infraestruturas críticas.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T22:26:06Z",
+      "gatilho_vitrine": "Utilize como alerta de segurança cibernética na vitrine, destacando a vulnerabilidade de infraestruturas estatais essenciais a ataques digitais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Reúne análises complementares sobre câmbio, juros e equilíbrio das contas públicas brasileiras.",
-          "titulo_existente": "Economia no Brasil"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Explica o funcionamento do planejamento orçamentário e as amarras fiscais enfrentadas pela equipe econômica.",
-          "titulo_existente": "O que é o Orçamento?"
-        }
+      "palavras_chave_busca": [
+        "ciberataque",
+        "reino unido",
+        "segurança cibernética",
+        "serviços públicos",
+        "economia global",
+        "tecnologia"
       ]
     }
   ]
