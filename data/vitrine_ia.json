@@ -2,185 +2,258 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-28T19:09:27Z",
-  "batch_id": "20261128-1909",
+  "updatedAt": "2026-11-28T19:47:35Z",
+  "batch_id": "20261128-1947",
   "temas_ativos": [
     {
-      "slug": "escalada-guerra-russia-ucrania-ataques-infraestrutura-energetica",
-      "titulo_tema": "Escalada de ataques à infraestrutura energética na guerra entre Rússia e Ucrânia",
+      "slug": "corte-internacional-rejeita-pedido-argentino-petroleo-malvinas",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-11-30T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Corte internacional rejeita pedido argentino para barrar petróleo nas Malvinas",
+      "sintese_nerd": "A recusa do tribunal internacional em bloquear a exploração de petróleo nas Ilhas Malvinas representa um revés estratégico para a política externa de Javier Milei. O episódio intensifica as disputas de soberania na região e repercute diretamente nas relações diplomáticas do Cone Sur com o Reino Unido.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Destacar atritos diplomáticos na América do Sul e o impacto da decisão no governo Milei e no mercado energético global.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "ilhas malvinas",
+        "javier milei",
+        "petróleo",
+        "corte internacional",
+        "reino unido",
+        "diplomacia",
+        "geopolítica"
+      ]
+    },
+    {
+      "slug": "encontro-valdemar-lula-articulacao-politica-brasilia",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-11-30T07:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Presidente do PL, Valdemar Costa Neto, agenda reunião com o presidente Lula",
+      "sintese_nerd": "O pedido de reunião feito pelo dirigente do PL ao governo federal sinaliza uma tentativa de pragmatismo institucional em meio às negociações de pautas econômicas e estruturais no Congresso. O diálogo aberto entre oposições e o Planalto redefine o tabuleiro de forças políticas para o próximo ciclo legislativo.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Monitorar as movimentações de bastidor entre o Palácio do Planalto e a oposição para votações estratégicas no Congresso.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "valdemar costa neto",
+        "lula",
+        "partido liberal",
+        "congresso nacional",
+        "articulação política",
+        "governo federal"
+      ]
+    },
+    {
+      "slug": "ataque-ucraniano-base-drone-rubicon-zaporizhzhia",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Ucrânia atinge base de elite de drones russa em Zaporizhzhia",
+      "sintese_nerd": "A destruição da liderança e base da unidade russa 'Rubicon' pelas forças ucranianas demonstra a contínua escalada assimétrica do conflito às vésperas de mais um inverno rigoroso. Os ataques cruzados a centros de comando e redes energéticas mantêm a instabilidade nos mercados globais de commodities.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Atualizar os desdobramentos militares no Leste Europeu com foco no uso intensivo de tecnologia de drones e ataques a infraestruturas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zaporizhzhia",
+        "guerra na ucrânia",
+        "drones",
+        "infraestrutura energética",
+        "conflito global"
+      ]
+    },
+    {
+      "slug": "terremoto-magnitude-5-los-angeles-california",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Terremoto de magnitude 5 atinge a região metropolitana de Los Angeles",
+      "sintese_nerd": "O tremor de terra registrado na Califórnia mobilizou autoridades locais e serviços de emergência, embora sem registro inicial de danos catastróficos. O evento reabre debates sobre resiliência urbana em regiões de alta atividade sísmica.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Acompanhar alertas de sismos e impactos na infraestrutura urbana na costa oeste dos Estados Unidos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "los angeles",
+        "califórnia",
+        "terremoto",
+        "estados unidos",
+        "defesa civil",
+        "sismo"
+      ]
+    },
+    {
+      "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
+      "titulo_tema": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
+      "titulo_curto": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
       "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T19:09:27Z",
-      "palavras_chave_busca": [
-        "russia",
-        "ucrania",
-        "infraestrutura energetica",
-        "refinarias",
-        "guerra",
-        "zaporizhzhia",
-        "geopolitica"
-      ],
-      "gatilho_vitrine": "Destacar a intensificação dos ataques cruzados entre Moscou e Kiev em refinarias e bases militares, evidenciando o risco prolongado para o mercado global de energia.",
-      "sintese_nerd": "A intensificação dos ataques cirúrgicos da Ucrânia contra refinarias russas e bases de drones, somada à resposta de Moscou contra a infraestrutura energética, mantém a volatilidade crônica nas commodities globais. Para o Brasil, o impacto se manifesta na formação de preços de combustíveis e na pressão inflacionária internacional importada.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
-    },
-    {
-      "slug": "milei-convoca-congresso-argentino-orcamento-reforma-eleitoral",
-      "titulo_tema": "Javier Milei convoca sessões extraordinárias do Congresso argentino para orçamento e reformas",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-01T19:09:27Z",
-      "palavras_chave_busca": [
-        "javier milei",
-        "argentina",
-        "congresso",
-        "orcamento",
-        "reforma eleitoral",
-        "mercosul"
-      ],
-      "gatilho_vitrine": "Exibir os desdobramentos da articulação política do governo argentino em dezembro, abordando os impactos fiscais e institucionais na relação comercial com o Brasil.",
-      "sintese_nerd": "A convocação de sessões extraordinárias pelo presidente Javier Milei para aprovar o orçamento e a reforma eleitoral busca blindar a agenda liberal do governo no Parlamento. O cenário político na Argentina repercute diretamente na estabilidade do Mercosul e nas diretrizes de comércio bilateral com o Brasil.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
-    },
-    {
-      "slug": "crise-politica-israel-netanyahu-eisenkot-governo-unidade",
-      "titulo_tema": "Proposta de governo de unidade e conversas políticas entre Netanyahu e Eisenkot em Israel",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T19:09:27Z",
-      "palavras_chave_busca": [
-        "israel",
-        "netanyahu",
-        "gadi eisenkot",
-        "governo de unidade",
-        "oriente medio",
-        "politica externa"
-      ],
-      "gatilho_vitrine": "Atualizar a dinâmica do poder em Israel com a proposta de rotação no cargo de primeiro-ministro e a pressão por um governo de unidade nacional.",
-      "sintese_nerd": "As negociações entre Benjamin Netanyahu e Gadi Eisenkot para um arranjo de governo de unidade e alternância de poder refletem as profundas fraturas internas do establishment israelense em meio aos conflitos regionais prolongados. Essa reconfiguração institucional altera o compasso diplomático do país frente aos parceiros ocidentais e atores do Oriente Médio.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
-    },
-    {
-      "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
+      "urgencia_score": 95,
       "ttl_horas": 12,
       "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4189633-defence-forces-confirm-neutralisation-of-russian-rubicon-group-leadership-in-berdiansk.html",
-        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zaporizhzhia",
+        "rubicon",
+        "drones"
       ],
-      "titulo_tema": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em de baixas expressivas entre as tropas russas.",
-      "sintese_nerd": "A operação bem-sucedida altera temporariamente a capacidade de reconhecimento e ataque aéreo russo nas frentes do sul ucraniano.",
-      "titulo_curto": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "ucrânia",
         "rússia",
         "zaporizhzhia",
-        "guerra"
+        "rubicon",
+        "drones"
       ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-11-28T18:30:00Z",
-      "gatilho_vitrine": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em de baixas expressivas entre as tropas russas.",
-      "impacto_pratico": "A operação bem-sucedida altera temporariamente a capacidade de reconhecimento e ataque aéreo russo nas frentes do sul ucraniano.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 90,
+      "gatilho_vitrine": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em baixas expressivas entre as tropas russas.",
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em baixas expressivas entre as tropas russas.",
+      "sintese_nerd": "Intensificação do conflito leste-europeu com impactos diretos sobre cadeias logísticas e segurança energética regional.",
+      "impacto_pratico": "Intensificação do conflito leste-europeu com impactos diretos sobre cadeias logísticas e segurança energética regional.",
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+      ],
+      "data_publicacao": "2026-11-28T18:30:00Z",
+      "updated_at": "2026-11-28T19:47:35Z"
+    },
+    {
+      "slug": "protestos-violentos-albania-revolucao-dos-flamingos",
+      "titulo_tema": "Protestos na Albânia contra projeto imobiliário exigem renúncia do primeiro-ministro",
+      "titulo_curto": "Protestos na Albânia contra projeto imobiliário exigem renúncia do primeiro-ministro",
+      "status": "novo",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "zaporizhzhia",
-        "guerra"
-      ]
-    },
-    {
-      "slug": "protestos-violentos-albania-revolucao-dos-flamingos",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 90,
       "ttl_horas": 24,
       "expires_at": "2026-11-29T18:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+      "palavras_chave_busca": [
+        "albânia",
+        "protestos",
+        "edi rama",
+        "revolução dos flamingos"
       ],
-      "titulo_tema": "Protestos na Albânia contra projeto imobiliário exigem renúncia do primeiro-ministro",
-      "resumo_pulso": "Conforme relatórios da Al Jazeera e cobertura internacional, a Albânia enfrenta uma onda de protestos violentos contra o governo de Edi Rama. A mobilização, apelidada de 'Revolução dos Flamingos', ganhou força com denúncias de corrupção e oposição a um empreendimento ligado à família Trump.",
-      "sintese_nerd": "A escalada de protestos nas ruas de Tirana gera instabilidade política e interrupções no trânsito urbano, exigindo atenção de viajantes e diplomatas.",
-      "titulo_curto": "Protestos na Albânia contra projeto imobiliário exigem renúncia do primeiro-ministro",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "albânia",
         "protestos",
         "edi rama",
-        "geopolítica"
+        "revolução dos flamingos"
       ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-11-28T18:28:06Z",
       "gatilho_vitrine": "Conforme relatórios da Al Jazeera e cobertura internacional, a Albânia enfrenta uma onda de protestos violentos contra o governo de Edi Rama. A mobilização, apelidada de 'Revolução dos Flamingos', ganhou força com denúncias de corrupção e oposição a um empreendimento ligado à família Trump.",
-      "impacto_pratico": "A escalada de protestos nas ruas de Tirana gera instabilidade política e interrupções no trânsito urbano, exigindo atenção de viajantes e diplomatas.",
-      "origem_pipeline": "pulso",
+      "resumo_pulso": "Conforme relatórios da Al Jazeera e cobertura internacional, a Albânia enfrenta uma onda de protestos violentos contra o governo de Edi Rama. A mobilização, apelidada de 'Revolução dos Flamingos', ganhou força com denúncias de corrupção e oposição a um empreendimento ligado à família Trump.",
+      "sintese_nerd": "Possíveis interrupções em rotas de trânsito local e instabilidade política no leste europeu.",
+      "impacto_pratico": "Possíveis interrupções em rotas de trânsito local e instabilidade política no leste europeu.",
+      "paises_envolvidos": [
+        "AL"
+      ],
       "veiculos_origem": [
         "Al Jazeera English",
         "Parabólica"
       ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "AL",
-        "US"
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
       ],
+      "data_publicacao": "2026-11-28T18:28:06Z",
+      "updated_at": "2026-11-28T19:47:35Z"
+    },
+    {
+      "slug": "grecia-encontra-migrantes-mortos-e-resgata-41",
+      "titulo_tema": "Guarda costeira da Grécia resgata migrantes e localiza corpos perto de Creta",
+      "titulo_curto": "Guarda costeira da Grécia resgata migrantes e localiza corpos perto de Creta",
+      "status": "novo",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "urgencia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T19:47:35Z",
       "palavras_chave_busca": [
-        "albânia",
-        "protestos",
-        "edi rama",
-        "geopolítica"
-      ]
+        "grécia",
+        "migrantes",
+        "mediterrâneo",
+        "creta",
+        "gavdos"
+      ],
+      "palavras_chave": [
+        "grécia",
+        "migrantes",
+        "mediterrâneo",
+        "creta",
+        "gavdos"
+      ],
+      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil e da Guarda Costeira grega, pelo menos dois migrantes foram encontrados mortos e 41 foram resgatados na ilha de Gavdos. As operações integradas na região do Mediterrâneo envolveram o transporte de cerca de mil pessoas em meio a sucessivas tentativas de travessia.",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil e da Guarda Costeira grega, pelo menos dois migrantes foram encontrados mortos e 41 foram resgatados na ilha de Gavdos. As operações integradas na região do Mediterrâneo envolveram o transporte de cerca de mil pessoas em meio a sucessivas tentativas de travessia.",
+      "sintese_nerd": "Atenção redobrada em rotas de migração no Mediterrâneo e possíveis atrasos em trâmites fronteiriços regionais.",
+      "impacto_pratico": "Atenção redobrada em rotas de migração no Mediterrâneo e possíveis atrasos em trâmites fronteiriços regionais.",
+      "paises_envolvidos": [
+        "GR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta"
+      ],
+      "data_publicacao": "2026-11-28T18:14:00Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "terremoto-magnitude-5-atinge-litoral-california",
@@ -229,51 +302,51 @@
     },
     {
       "slug": "sancoes-eua-queda-rial-iraniano-minima-historica",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T18:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
-      ],
       "titulo_tema": "Moeda do Irã atinge mínima histórica e se aproxima de 3 milhões de riais por dólar",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde neste sábado, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento do mercado paralelo, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas e do bloqueio imposto pelos Estados Unidos.",
-      "sintese_nerd": "A forte desvalorização do rial encarece as importações essenciais no Irã, agrava a crise do custo de vida e intensifica as pressões inflacionárias sobre a população local.",
       "titulo_curto": "Moeda do Irã atinge mínima histórica e se aproxima de 3 milhões de riais por dólar",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "irã",
-        "dólar",
-        "sanções",
-        "economia",
-        "eua"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-11-28T17:46:23Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde neste sábado, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento do mercado paralelo, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas e do bloqueio imposto pelos Estados Unidos.",
-      "impacto_pratico": "A forte desvalorização do rial encarece as importações essenciais no Irã, agrava a crise do custo de vida e intensifica as pressões inflacionárias sobre a população local.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "IR",
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 91,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T18:42:31Z",
       "palavras_chave_busca": [
         "irã",
+        "rial",
         "dólar",
         "sanções",
-        "economia",
         "eua"
-      ]
+      ],
+      "palavras_chave": [
+        "irã",
+        "rial",
+        "dólar",
+        "sanções",
+        "eua"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas impostas pelos Estados Unidos.",
+      "resumo_pulso": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas impostas pelos Estados Unidos.",
+      "sintese_nerd": "Aumento da pressão econômica sobre o mercado iraniano e impacto indireto sobre rotas comerciais no Oriente Médio.",
+      "impacto_pratico": "Aumento da pressão econômica sobre o mercado iraniano e impacto indireto sobre rotas comerciais no Oriente Médio.",
+      "paises_envolvidos": [
+        "IR",
+        "US"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
+      ],
+      "data_publicacao": "2026-11-28T17:46:23Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "ataque-hacker-servicos-governo-britanico",
@@ -369,52 +442,48 @@
     },
     {
       "slug": "lula-anuncia-trabuco-fazenda-pe-de-meia-universitario",
+      "titulo_tema": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e reitera compromisso fiscal",
+      "titulo_curto": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e reitera compromisso fiscal",
       "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T15:41:16Z",
-      "updated_at": "2026-11-28T17:40:05Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml"
-      ],
-      "titulo_tema": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e MEC detalha cronograma do Pé-de-Meia",
-      "resumo_pulso": "Segundo apuração do G1 Política e Canal Gov, o presidente Luiz Inácio Lula da Silva destacou em transmissão ao vivo a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. Paralelamente, o Ministério da Educação confirmou que o programa Pé-de-Meia Universitário terá início em março para estudantes de baixa renda cadastrados no CadÚnico.",
-      "sintese_nerd": "A definição do novo comando na Fazenda e de programas sociais direcionados à educação impacta expectativas do mercado financeiro e o planejamento de famílias de baixa renda.",
-      "titulo_curto": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e MEC detalha cronograma do Pé-de-Meia",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "pé-de-meia universitário",
-        "lula",
-        "cadúnico"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-11-28T15:39:56Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política e Canal Gov, o presidente Luiz Inácio Lula da Silva destacou em transmissão ao vivo a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. Paralelamente, o Ministério da Educação confirmou que o programa Pé-de-Meia Universitário terá início em março para estudantes de baixa renda cadastrados no CadÚnico.",
-      "impacto_pratico": "A definição do novo comando na Fazenda e de programas sociais direcionados à educação impacta expectativas do mercado financeiro e o planejamento de famílias de baixa renda.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política",
-        "Canal Gov / Planalto - YouTube",
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 96,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 92,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T15:41:16Z",
       "palavras_chave_busca": [
+        "lula",
         "luiz carlos trabuco",
         "ministério da fazenda",
-        "pé-de-meia universitário",
+        "economia"
+      ],
+      "palavras_chave": [
         "lula",
-        "cadúnico"
-      ]
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "economia"
+      ],
+      "gatilho_vitrine": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva destacou em transmissão a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. O chefe do Executivo ressaltou que a escolha visa consolidar políticas de responsabilidade fiscal alinhadas ao desenvolvimento social.",
+      "resumo_pulso": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva destacou em transmissão a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. O chefe do Executivo ressaltou que a escolha visa consolidar políticas de responsabilidade fiscal alinhadas ao desenvolvimento social.",
+      "sintese_nerd": "Expectativa de estabilidade no câmbio e nos mercados financeiros domésticos.",
+      "impacto_pratico": "Expectativa de estabilidade no câmbio e nos mercados financeiros domésticos.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-delas-diz-lula-sobre-trabuco"
+      ],
+      "data_publicacao": "2026-11-28T15:39:56Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "stf-marca-11-dezembro-sumula-pautas-bomba",
@@ -786,255 +855,112 @@
         "futebol",
         "montevidéu"
       ]
-    },
-    {
-      "slug": "comissao-aprova-regras-enfrentamento-bullying-brasil",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T10:22:16Z",
-      "updated_at": "2026-11-28T10:22:16Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/?p=2651521"
-      ],
-      "titulo_tema": "Comissão do Congresso aprova novas diretrizes para o enfrentamento ao bullying nas escolas",
-      "resumo_pulso": "Segundo informações do portal Poder360, uma comissão do Congresso brasileiro aprovou projeto de lei que estabelece regras direcionadas ao combate ao bullying no ambiente escolar. O texto normativo autoriza a adoção de medidas pedagógicas e não punitivas para os autores da violência, visando a reeducação e a proteção dos estudantes.",
-      "sintese_nerd": "Modificações na rotina disciplinar de instituições de ensino públicas e privadas em todo o território nacional.",
-      "titulo_curto": "Comissão do Congresso aprova novas diretrizes para o enfrentamento ao bullying nas escolas",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "bullying",
-        "educação",
-        "congresso",
-        "escolas",
-        "segurança"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-11-28T10:20:54Z",
-      "gatilho_vitrine": "Segundo informações do portal Poder360, uma comissão do Congresso brasileiro aprovou projeto de lei que estabelece regras direcionadas ao combate ao bullying no ambiente escolar. O texto normativo autoriza a adoção de medidas pedagógicas e não punitivas para os autores da violência, visando a reeducação e a proteção dos estudantes.",
-      "impacto_pratico": "Modificações na rotina disciplinar de instituições de ensino públicas e privadas em todo o território nacional.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "bullying",
-        "educação",
-        "congresso",
-        "escolas",
-        "segurança"
-      ]
-    },
-    {
-      "slug": "russia-intensifica-ataques-aereos-regioes-ucrania",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-28T21:22:08Z",
-      "updated_at": "2026-11-28T17:40:05Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4189620-russian-strike-on-kyiv-kills-woman-injures-several-in-solomianskyi-district.html"
-      ],
-      "titulo_tema": "Novos ataques russos atingem áreas residenciais de Kiev e Conselho de Defesa restringe divulgação",
-      "resumo_pulso": "Segundo relatórios da Ukrinform e The Kyiv Independent, bombardeios russos no distrito de Solomianskyi em Kiev deixaram vítimas fatais e feridos. Em resposta, o Conselho de Segurança e Defesa Nacional da Ucrânia aprovou medidas restritivas para mitigar a cobertura de danos à infraestrutura crítica durante o inverno.",
-      "sintese_nerd": "A escalada de ataques aéreos na Ucrânia eleva os riscos de instabilidade energética e humanitária no Leste Europeu.",
-      "titulo_curto": "Novos ataques russos atingem áreas residenciais de Kiev e Conselho de Defesa restringe divulgação",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "ucrânia",
-        "rússia",
-        "kiev",
-        "ataques aéreos",
-        "infraestrutura crítica"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-11-28T09:01:46Z",
-      "gatilho_vitrine": "Segundo relatórios da Ukrinform e The Kyiv Independent, bombardeios russos no distrito de Solomianskyi em Kiev deixaram vítimas fatais e feridos. Em resposta, o Conselho de Segurança e Defesa Nacional da Ucrânia aprovou medidas restritivas para mitigar a cobertura de danos à infraestrutura crítica durante o inverno.",
-      "impacto_pratico": "A escalada de ataques aéreos na Ucrânia eleva os riscos de instabilidade energética e humanitária no Leste Europeu.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "kiev",
-        "ataques aéreos",
-        "infraestrutura crítica"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "escalada-guerra-russia-ucrania-ataques-infraestrutura-energetica",
-      "titulo_tema": "Escalada de ataques à infraestrutura energética na guerra entre Rússia e Ucrânia",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T19:09:27Z",
-      "palavras_chave_busca": [
-        "russia",
-        "ucrania",
-        "infraestrutura energetica",
-        "refinarias",
-        "guerra",
-        "zaporizhzhia",
-        "geopolitica"
-      ],
-      "gatilho_vitrine": "Destacar a intensificação dos ataques cruzados entre Moscou e Kiev em refinarias e bases militares, evidenciando o risco prolongado para o mercado global de energia.",
-      "sintese_nerd": "A intensificação dos ataques cirúrgicos da Ucrânia contra refinarias russas e bases de drones, somada à resposta de Moscou contra a infraestrutura energética, mantém a volatilidade crônica nas commodities globais. Para o Brasil, o impacto se manifesta na formação de preços de combustíveis e na pressão inflacionária internacional importada.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
-    },
-    {
-      "slug": "milei-convoca-congresso-argentino-orcamento-reforma-eleitoral",
-      "titulo_tema": "Javier Milei convoca sessões extraordinárias do Congresso argentino para orçamento e reformas",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-01T19:09:27Z",
-      "palavras_chave_busca": [
-        "javier milei",
-        "argentina",
-        "congresso",
-        "orcamento",
-        "reforma eleitoral",
-        "mercosul"
-      ],
-      "gatilho_vitrine": "Exibir os desdobramentos da articulação política do governo argentino em dezembro, abordando os impactos fiscais e institucionais na relação comercial com o Brasil.",
-      "sintese_nerd": "A convocação de sessões extraordinárias pelo presidente Javier Milei para aprovar o orçamento e a reforma eleitoral busca blindar a agenda liberal do governo no Parlamento. O cenário político na Argentina repercute diretamente na estabilidade do Mercosul e nas diretrizes de comércio bilateral com o Brasil.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
-    },
-    {
-      "slug": "crise-politica-israel-netanyahu-eisenkot-governo-unidade",
-      "titulo_tema": "Proposta de governo de unidade e conversas políticas entre Netanyahu e Eisenkot em Israel",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-11-30T19:09:27Z",
-      "palavras_chave_busca": [
-        "israel",
-        "netanyahu",
-        "gadi eisenkot",
-        "governo de unidade",
-        "oriente medio",
-        "politica externa"
-      ],
-      "gatilho_vitrine": "Atualizar a dinâmica do poder em Israel com a proposta de rotação no cargo de primeiro-ministro e a pressão por um governo de unidade nacional.",
-      "sintese_nerd": "As negociações entre Benjamin Netanyahu e Gadi Eisenkot para um arranjo de governo de unidade e alternância de poder refletem as profundas fraturas internas do establishment israelense em meio aos conflitos regionais prolongados. Essa reconfiguração institucional altera o compasso diplomático do país frente aos parceiros ocidentais e atores do Oriente Médio.",
-      "data_publicacao": "2026-11-28T19:09:27Z",
-      "updated_at": "2026-11-28T19:09:27Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4189633-defence-forces-confirm-neutralisation-of-russian-rubicon-group-leadership-in-berdiansk.html",
-        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
-      ],
-      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em de baixas expressivas entre as tropas russas.",
       "titulo_curto": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "palavras_chave": [
-        "Ucrânia",
-        "Rússia",
-        "Zaporizhzhia",
-        "Guerra"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-11-28T18:30:00Z",
-      "impacto_pratico": "A operação bem-sucedida altera temporariamente a capacidade de reconhecimento e ataque aéreo russo nas frentes do sul ucraniano.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 8,
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, forças militares da Ucrânia confirmaram a neutralização da liderança e de combatentes da unidade de elite de drones russa 'Rubicon' em Berdiansk. O ataque de precisão atingiu uma base de treinamento e armazéns, resultando em baixas expressivas entre as tropas russas.",
+      "impacto_pratico": "Intensificação do conflito leste-europeu com impactos diretos sobre cadeias logísticas e segurança energética regional.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
-      "links_internos_relacionados": []
+      "urgencia_score": 95,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Zaporizhzhia",
+        "Rubicon",
+        "drones"
+      ],
+      "data_publicacao": "2026-11-28T18:30:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextualiza a repercussão internacional de conflitos globais e tensões geopolíticas."
+        }
+      ],
+      "expires_at": "2026-11-29T06:42:31Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "protestos-violentos-albania-revolucao-dos-flamingos",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T18:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
-      ],
-      "resumo_pulso": "Conforme relatórios da Al Jazeera e cobertura internacional, a Albânia enfrenta uma onda de protestos violentos contra o governo de Edi Rama. A mobilização, apelidada de 'Revolução dos Flamingos', ganhou força com denúncias de corrupção e oposição a um empreendimento ligado à família Trump.",
       "titulo_curto": "Protestos na Albânia contra projeto imobiliário exigem renúncia do primeiro-ministro",
-      "palavras_chave": [
-        "Albânia",
-        "Protestos",
-        "Edi Rama",
-        "Geopolítica"
+      "resumo_pulso": "Conforme relatórios da Al Jazeera e cobertura internacional, a Albânia enfrenta uma onda de protestos violentos contra o governo de Edi Rama. A mobilização, apelidada de 'Revolução dos Flamingos', ganhou força com denúncias de corrupção e oposição a um empreendimento ligado à família Trump.",
+      "impacto_pratico": "Possíveis interrupções em rotas de trânsito local e instabilidade política no leste europeu.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "AL"
       ],
       "urgencia_score": 90,
-      "data_publicacao": "2026-11-28T18:28:06Z",
-      "impacto_pratico": "A escalada de protestos nas ruas de Tirana gera instabilidade política e interrupções no trânsito urbano, exigindo atenção de viajantes e diplomatas.",
+      "relevancia_score": 88,
       "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
       "veiculos_origem": [
         "Al Jazeera English",
         "Parabólica"
       ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "AL",
-        "US"
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
       ],
-      "links_internos_relacionados": []
+      "palavras_chave": [
+        "Albânia",
+        "Protestos",
+        "Edi Rama",
+        "Revolução dos Flamingos"
+      ],
+      "data_publicacao": "2026-11-28T18:28:06Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-11-29T18:42:31Z",
+      "updated_at": "2026-11-28T19:47:35Z"
+    },
+    {
+      "slug": "grecia-encontra-migrantes-mortos-e-resgata-41",
+      "titulo_curto": "Guarda costeira da Grécia resgata migrantes e localiza corpos perto de Creta",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil e da Guarda Costeira grega, pelo menos dois migrantes foram encontrados mortos e 41 foram resgatados na ilha de Gavdos. As operações integradas na região do Mediterrâneo envolveram o transporte de cerca de mil pessoas em meio a sucessivas tentativas de travessia.",
+      "impacto_pratico": "Atenção redobrada em rotas de migração no Mediterrâneo e possíveis atrasos em trâmites fronteiriços regionais.",
+      "categoria": "Mobilidade_Fronteiras",
+      "paises_envolvidos": [
+        "GR"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 86,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta"
+      ],
+      "palavras_chave": [
+        "Grécia",
+        "Migrantes",
+        "Mediterrâneo",
+        "Creta",
+        "Gavdos"
+      ],
+      "data_publicacao": "2026-11-28T18:14:00Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-11-29T19:47:35Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "terremoto-magnitude-5-atinge-litoral-california",
@@ -1069,42 +995,42 @@
     },
     {
       "slug": "sancoes-eua-queda-rial-iraniano-minima-historica",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T18:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde neste sábado, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento do mercado paralelo, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas e do bloqueio imposto pelos Estados Unidos.",
       "titulo_curto": "Moeda do Irã atinge mínima histórica e se aproxima de 3 milhões de riais por dólar",
-      "palavras_chave": [
-        "Irã",
-        "Dólar",
-        "Sanções",
-        "Economia",
-        "EUA"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-11-28T17:46:23Z",
-      "impacto_pratico": "A forte desvalorização do rial encarece as importações essenciais no Irã, agrava a crise do custo de vida e intensifica as pressões inflacionárias sobre a população local.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
+      "resumo_pulso": "Segundo apuração do G1 Mundo, a moeda do Irã atingiu uma mínima recorde, aproximando-se da marca de 3 milhões de riais por dólar. Conforme dados de monitoramento, a desvalorização reflete o avanço da inflação e o endurecimento das sanções econômicas impostas pelos Estados Unidos.",
+      "impacto_pratico": "Aumento da pressão econômica sobre o mercado iraniano e impacto indireto sobre rotas comerciais no Oriente Médio.",
+      "categoria": "Economia_Comercio",
       "paises_envolvidos": [
         "IR",
         "US"
       ],
+      "urgencia_score": 93,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
+      ],
+      "palavras_chave": [
+        "Irã",
+        "Rial",
+        "Dólar",
+        "Sanções",
+        "EUA"
+      ],
+      "data_publicacao": "2026-11-28T17:46:23Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o impacto de restrições financeiras e comerciais usadas como instrumentos de pressão geopolítica.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Explica o funcionamento das restrições financeiras e comerciais utilizadas como instrumento de pressão geopolítica."
         }
-      ]
+      ],
+      "expires_at": "2026-11-29T18:42:31Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "ataque-hacker-servicos-governo-britanico",
@@ -1177,43 +1103,40 @@
     },
     {
       "slug": "lula-anuncia-trabuco-fazenda-pe-de-meia-universitario",
+      "titulo_curto": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e reitera compromisso fiscal",
+      "resumo_pulso": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva destacou em transmissão a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. O chefe do Executivo ressaltou que a escolha visa consolidar políticas de responsabilidade fiscal alinhadas ao desenvolvimento social.",
+      "impacto_pratico": "Expectativa de estabilidade no câmbio e nos mercados financeiros domésticos.",
       "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-29T15:41:16Z",
-      "updated_at": "2026-11-28T17:40:05Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Política e Canal Gov, o presidente Luiz Inácio Lula da Silva destacou em transmissão ao vivo a credibilidade de Luiz Carlos Trabuco para o Ministério da Fazenda. Paralelamente, o Ministério da Educação confirmou que o programa Pé-de-Meia Universitário terá início em março para estudantes de baixa renda cadastrados no CadÚnico.",
-      "titulo_curto": "Lula reforça escolha de Luiz Carlos Trabuco para a Fazenda e MEC detalha cronograma do Pé-de-Meia",
-      "palavras_chave": [
-        "Luiz Carlos Trabuco",
-        "Ministério da Fazenda",
-        "Pé-de-Meia Universitário",
-        "Lula",
-        "CadÚnico"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-11-28T15:39:56Z",
-      "impacto_pratico": "A definição do novo comando na Fazenda e de programas sociais direcionados à educação impacta expectativas do mercado financeiro e o planejamento de famílias de baixa renda.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política",
-        "Canal Gov / Planalto - YouTube",
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 96,
-      "horas_em_destaque": 24,
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 92,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 20,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-delas-diz-lula-sobre-trabuco"
+      ],
+      "palavras_chave": [
+        "Lula",
+        "Luiz Carlos Trabuco",
+        "Ministério da Fazenda",
+        "Economia"
+      ],
+      "data_publicacao": "2026-11-28T15:39:56Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza os reflexos da equipe econômica no cenário produtivo e financeiro brasileiro.",
-          "titulo_existente": "Economia no Brasil"
+          "motivo_conexao": "Acompanha os desdobramentos da equipe econômica e os impactos na inflação e nas contas públicas."
         }
-      ]
+      ],
+      "expires_at": "2026-11-29T15:41:16Z",
+      "updated_at": "2026-11-28T19:47:35Z"
     },
     {
       "slug": "stf-marca-11-dezembro-sumula-pautas-bomba",
@@ -1662,45 +1585,115 @@
           "titulo_existente": "O que é o Orçamento?"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "corte-internacional-rejeita-pedido-argentino-petroleo-malvinas",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-11-30T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Corte internacional rejeita pedido argentino para barrar petróleo nas Malvinas",
+      "sintese_nerd": "A recusa do tribunal internacional em bloquear a exploração de petróleo nas Ilhas Malvinas representa um revés estratégico para a política externa de Javier Milei. O episódio intensifica as disputas de soberania na região e repercute diretamente nas relações diplomáticas do Cone Sur com o Reino Unido.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Destacar atritos diplomáticos na América do Sul e o impacto da decisão no governo Milei e no mercado energético global.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "ilhas malvinas",
+        "javier milei",
+        "petróleo",
+        "corte internacional",
+        "reino unido",
+        "diplomacia",
+        "geopolítica"
+      ]
     },
     {
-      "slug": "relatora-onu-liberada-costa-rica-tribunal",
-      "categoria": "Geopolitica_Relacoes",
+      "slug": "encontro-valdemar-lula-articulacao-politica-brasilia",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-11-30T07:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Presidente do PL, Valdemar Costa Neto, agenda reunião com o presidente Lula",
+      "sintese_nerd": "O pedido de reunião feito pelo dirigente do PL ao governo federal sinaliza uma tentativa de pragmatismo institucional em meio às negociações de pautas econômicas e estruturais no Congresso. O diálogo aberto entre oposições e o Planalto redefine o tabuleiro de forças políticas para o próximo ciclo legislativo.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Monitorar as movimentações de bastidor entre o Palácio do Planalto e a oposição para votações estratégicas no Congresso.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "valdemar costa neto",
+        "lula",
+        "partido liberal",
+        "congresso nacional",
+        "articulação política",
+        "governo federal"
+      ]
+    },
+    {
+      "slug": "ataque-ucraniano-base-drone-rubicon-zaporizhzhia",
+      "status": "novo",
       "ttl_horas": 24,
-      "expires_at": "2026-11-29T08:18:41Z",
-      "updated_at": "2026-11-28T17:40:05Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/28/relatora-da-onu-que-denunciou-genocidio-em-gaza-e-proibida-de-entrar-na-costa-rica.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo e da Al Jazeera, a relatora especial da ONU para os Territórios Palestinos, Francesca Albanese, deixou a Costa Rica com destino ao México após permanecer retida por dois dias. A barreira inicial ocorreu por determinação do governo local baseada em um alerta internacional, posteriormente flexibilizada.",
-      "titulo_curto": "Relatora especial da ONU deixa a Costa Rica após ter entrada inicialmente barrada no aeroporto",
-      "palavras_chave": [
-        "Francesca Albanese",
-        "ONU",
-        "Costa Rica",
-        "Direitos Humanos",
-        "Imigração"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-11-28T08:05:18Z",
-      "impacto_pratico": "O episódio gera debates diplomáticos e jurídicos sobre prerrogativas de relatores de direitos humanos da ONU e controles migratórios.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-11-29T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Ucrânia atinge base de elite de drones russa em Zaporizhzhia",
+      "sintese_nerd": "A destruição da liderança e base da unidade russa 'Rubicon' pelas forças ucranianas demonstra a contínua escalada assimétrica do conflito às vésperas de mais um inverno rigoroso. Os ataques cruzados a centros de comando e redes energéticas mantêm a instabilidade nos mercados globais de commodities.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Atualizar os desdobramentos militares no Leste Europeu com foco no uso intensivo de tecnologia de drones e ataques a infraestruturas.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 87,
-      "horas_em_destaque": 18,
-      "paises_envolvidos": [
-        "CR",
-        "MX"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Demonstra como decisões governamentais repercutem na arquitetura diplomática global.",
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
-        }
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zaporizhzhia",
+        "guerra na ucrânia",
+        "drones",
+        "infraestrutura energética",
+        "conflito global"
+      ]
+    },
+    {
+      "slug": "terremoto-magnitude-5-los-angeles-california",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-11-29T19:35:39Z",
+      "updated_at": "2026-11-28T19:35:39Z",
+      "titulo_tema": "Terremoto de magnitude 5 atinge a região metropolitana de Los Angeles",
+      "sintese_nerd": "O tremor de terra registrado na Califórnia mobilizou autoridades locais e serviços de emergência, embora sem registro inicial de danos catastróficos. O evento reabre debates sobre resiliência urbana em regiões de alta atividade sísmica.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-28T19:35:39Z",
+      "gatilho_vitrine": "Acompanhar alertas de sismos e impactos na infraestrutura urbana na costa oeste dos Estados Unidos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "los angeles",
+        "califórnia",
+        "terremoto",
+        "estados unidos",
+        "defesa civil",
+        "sismo"
       ]
     }
   ]
