@@ -93,29 +93,61 @@ async function buscarEdicao(edicao, apiKey, isRefresh = false) {
   }
 }
 
+async function carregarArtigosFallback(request, env) {
+  try {
+    const baseReqUrl = request && request.url ? request.url : 'https://www.rodandoomundo.com.br/';
+    const assetUrl = new URL('/data/feed_output.json', baseReqUrl);
+    let items = null;
+    if (env && env.ASSETS && typeof env.ASSETS.fetch === 'function') {
+      const res = await env.ASSETS.fetch(new Request(assetUrl, { method: 'GET' }));
+      if (res && res.ok) items = await res.json();
+    }
+    if (!items) {
+      const res = await fetch(assetUrl.toString(), { cache: 'no-store' });
+      if (res && res.ok) items = await res.json();
+    }
+    if (Array.isArray(items) && items.length > 0) {
+      return items.slice(0, 32).map((it) => ({
+        titulo: texto(it.titulo, 260),
+        fonte: texto(it.fonte_nome || it.canal || 'RoM Radar', 60),
+        url: urlHttps(it.url || it.fonte_url) || '#',
+        imagem: urlHttps(it.imagem_url || it.thumbnail) || '',
+        publicadoEm: dataValida(it.data_publicacao) || new Date().toISOString(),
+        pais: 'Brasil',
+        codigoPais: 'br',
+      })).filter((artigo) => artigo.titulo && artigo.fonte);
+    }
+  } catch {
+    // Falha silenciosa no fallback
+  }
+  return [];
+}
+
 export async function onRequestGet(context) {
   const isRefresh = isRefreshRequest(context.request);
   const apiKey = context.env && context.env.CURRENTS_API_KEY;
   if (!apiKey) {
+    const artigosFallback = await carregarArtigosFallback(context.request, context.env);
     return json({
-      erro: 'configuracao',
-      mensagem: 'A fonte de notícias ainda não foi configurada (CURRENTS_API_KEY ausente).',
+      artigos: artigosFallback,
       fallback: true,
-      artigos: [],
-    }, 503, SEM_CACHE);
+      atualizadoEm: new Date().toISOString(),
+      edicoes: 0,
+      aviso: 'CURRENTS_API_KEY ausente no Cloudflare Pages; exibindo manchetes do acervo editorial RoM.',
+    }, 200, SEM_CACHE);
   }
 
   const resultados = await Promise.all(EDICOES.map((edicao) => buscarEdicao(edicao, apiKey, isRefresh)));
   const respostasValidas = resultados.filter((resultado) => resultado.ok);
   if (!respostasValidas.length) {
+    const artigosFallback = await carregarArtigosFallback(context.request, context.env);
     return json({
-      erro: 'fonte_indisponivel',
-      mensagem: 'Não foi possível atualizar as notícias agora.',
+      artigos: artigosFallback,
       fallback: true,
-      artigos: [],
       atualizadoEm: new Date().toISOString(),
       edicoes: 0,
-    }, isRefresh ? 200 : 502, SEM_CACHE);
+      aviso: 'Fontes externas da Currents indisponíveis no momento; exibindo manchetes do acervo editorial RoM.',
+    }, 200, SEM_CACHE);
   }
 
   const unicos = new Map();

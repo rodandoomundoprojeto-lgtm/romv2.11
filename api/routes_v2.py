@@ -5841,7 +5841,8 @@ def obter_sugestoes_contextuais(
 @router.get("/v2/artigos-por-assunto")
 def listar_artigos_por_assunto(
     response: Response,
-    termo: str = Query(..., min_length=1, description="Termo/tag selecionado no chip"),
+    termo: Optional[str] = Query(None, description="Termo/tag selecionado no chip"),
+    q: Optional[str] = Query(None, description="Alias para termo (compatibilidade com busca/monitor)"),
     pais: Optional[str] = Query(None, description="Código ISO-2 do país (opcional)"),
     escopo: Literal["direto", "indireto", "global"] = Query("direto", description="Mesmo escopo validado na sugestão"),
     categoria: Optional[str] = Query(None, description="Filtrar por categoria do Atlas"),
@@ -5852,11 +5853,12 @@ def listar_artigos_por_assunto(
 ) -> Dict[str, Any]:
     """Lista matérias ativas aplicando exatamente o mesmo critério de filtro de `/v2/sugestoes-contextuais`."""
     aplicar_no_cache_headers(response)
+    termo_efetivo = (termo or q or "").strip()
     pais_norm = pais.strip().upper() if pais and pais.strip() else None
     escopo_efetivo = escopo if pais_norm else "global"
 
-    if conn is None:
-        return {"ok": True, "termo": termo, "pais": pais_norm, "escopo": escopo_efetivo, "total": 0, "artigos": []}
+    if conn is None or not termo_efetivo:
+        return {"ok": True, "termo": termo_efetivo, "pais": pais_norm, "escopo": escopo_efetivo, "total": 0, "artigos": []}
 
     def _montar_query_artigos(where_clause: str) -> str:
         return f"""
@@ -5874,13 +5876,13 @@ def listar_artigos_por_assunto(
     try:
         with _obter_cursor(conn) as cur:
             where_sql, params = _construir_where_artigos_assunto(
-                termo, pais_norm, escopo_efetivo, categoria, somente_ativos=True
+                termo_efetivo, pais_norm, escopo_efetivo, categoria, somente_ativos=True
             )
             cur.execute(_montar_query_artigos(where_sql), tuple(params + [limit]))
             rows = cur.fetchall()
             if not rows:
                 where_fb, params_fb = _construir_where_artigos_assunto(
-                    termo, pais_norm, escopo_efetivo, categoria, somente_ativos=False
+                    termo_efetivo, pais_norm, escopo_efetivo, categoria, somente_ativos=False
                 )
                 cur.execute(_montar_query_artigos(where_fb), tuple(params_fb + [limit]))
                 rows = cur.fetchall()
@@ -5911,7 +5913,7 @@ def listar_artigos_por_assunto(
 
     return {
         "ok": True,
-        "termo": termo,
+        "termo": termo_efetivo,
         "pais": pais_norm,
         "escopo": escopo_efetivo,
         "total": len(artigos),

@@ -15,6 +15,7 @@ import * as apiTraduzir from './functions/api/traduzir.js';
 import * as apiUltimasNoticias from './functions/api/ultimas-noticias.js';
 import * as apiVitrineEmAlta from './functions/api/vitrine-em-alta.js';
 import * as apiPatrocinadores from './functions/api/patrocinadores.js';
+import * as apiPilulasShorts from './functions/api/pilulas-shorts.js';
 import {
   garantirCardsEmPortuguesRadar,
   parecePortuguesRadar,
@@ -40,6 +41,7 @@ const API_FUNCTION_ROUTES = {
   '/api/ultimas-noticias': apiUltimasNoticias,
   '/api/vitrine-em-alta': apiVitrineEmAlta,
   '/api/patrocinadores': apiPatrocinadores,
+  '/api/pilulas-shorts': apiPilulasShorts,
 };
 
 function escapeHtml(str) {

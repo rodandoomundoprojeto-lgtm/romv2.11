@@ -137,6 +137,83 @@ function montar(dados, fontes, termoOriginal, modeloUsado = 'perplexity/sonar-pr
   };
 }
 
+async function pesquisaFallbackAcervo(q, lang, request, env, motivo = 'sem_gateway') {
+  try {
+    const baseReqUrl = request && request.url ? request.url : 'https://www.rodandoomundo.com.br/';
+    const assetUrl = new URL('/data/feed_output.json', baseReqUrl);
+    let items = null;
+    if (env && env.ASSETS && typeof env.ASSETS.fetch === 'function') {
+      const res = await env.ASSETS.fetch(new Request(assetUrl, { method: 'GET' }));
+      if (res && res.ok) items = await res.json();
+    }
+    if (!items) {
+      const res = await fetch(assetUrl.toString(), { cache: 'no-store' });
+      if (res && res.ok) items = await res.json();
+    }
+    if (Array.isArray(items) && items.length > 0) {
+      const tokens = q.toLowerCase().split(/\s+/).filter((t) => t.length > 2);
+      const filtrados = items.filter((it) => {
+        const text = `${it.titulo || ''} ${it.resumo || ''} ${it.analise || ''} ${it.categoria || ''}`.toLowerCase();
+        return tokens.some((t) => text.includes(t));
+      });
+      const listaFinal = filtrados.length > 0 ? filtrados : items;
+      const noticias = listaFinal.slice(0, 10).map((it) => ({
+        titulo: texto(it.titulo, 260),
+        veiculo: texto(it.fonte_nome || it.canal || 'Radar RoM', 60),
+        topico: (it.categoria || 'mundo').toLowerCase(),
+        pais: Array.isArray(it.paises_envolvidos) && it.paises_envolvidos[0] ? it.paises_envolvidos[0] : 'BR',
+        data: dataISO(it.data_publicacao) || hojeISO(),
+        url: it.url || it.fonte_url || '#',
+      }));
+      const fontes = noticias.map((n) => ({
+        url: n.url,
+        titulo: n.titulo,
+        dominio: dominio(n.url),
+      }));
+      return {
+        termo: q,
+        tipo_entidade: 'tema',
+        termo_corrigido: q,
+        encontrado: true,
+        resumo: `Resultados factuais do acervo editorial RoM para "${q}". O resumo via IA generativa externa entrará em ação assim que a chave do AI Gateway for adicionada no Cloudflare.`,
+        sugestoes: ['Geopolítica', 'Economia Global', 'América Latina', 'Conflitos Internacionais', 'Guerra na Ucrânia'],
+        pessoa: null,
+        noticias,
+        citacoes: [],
+        fontes,
+        gerado_em: new Date().toISOString(),
+        modelo: 'rom-acervo-fallback',
+        lang,
+        period: 'all',
+        fallback: true,
+        aviso: motivo === 'sem_gateway'
+          ? 'AI Gateway não configurado no Cloudflare Pages (OPENROUTER_API_KEY ausente); exibindo resultados factuais do acervo RoM.'
+          : 'Consulta de IA externa temporariamente indisponível; exibindo acervo RoM.',
+      };
+    }
+  } catch {
+    // Falha silenciosa no fallback
+  }
+  return {
+    termo: q,
+    tipo_entidade: 'tema',
+    termo_corrigido: q,
+    encontrado: false,
+    resumo: '',
+    sugestoes: ['Geopolítica', 'Economia', 'Relações Internacionais'],
+    pessoa: null,
+    noticias: [],
+    citacoes: [],
+    fontes: [],
+    gerado_em: new Date().toISOString(),
+    modelo: 'rom-acervo-fallback',
+    lang,
+    period: 'all',
+    fallback: true,
+    aviso: 'AI Gateway não configurado (OPENROUTER_API_KEY ausente).',
+  };
+}
+
 export async function onRequestGet(context) { const req = context.request; const env = context.env || {}; const MODELO = env.MODELO_PESQUISA || 'perplexity/sonar-pro';
   if (req.method !== 'GET') return json({ erro: 'metodo', mensagem: 'Use GET.' }, 405, SEM_CACHE);
   const isRefresh = isRefreshRequest(req);
@@ -169,9 +246,8 @@ export async function onRequestGet(context) { const req = context.request; const
   } catch (err) {
     console.error('[pesquisa]', err && err.code, err && err.message);
     if (err.code === 'limite') return json({ erro: 'limite', mensagem: 'Muitas pesquisas em pouco tempo.' }, 429, SEM_CACHE);
-    if (err.code === 'tempo') return json({ erro: 'tempo', mensagem: 'A pesquisa demorou demais.' }, 504, SEM_CACHE);
-    if (err.code === 'sem_gateway') return json({ erro: 'sem_gateway', mensagem: 'AI Gateway não configurado.' }, 503, SEM_CACHE);
-    return json({ erro: 'falha', mensagem: 'Não foi possível concluir a pesquisa.' }, 502, SEM_CACHE);
+    const fb = await pesquisaFallbackAcervo(q, lang, req, env, err && err.code);
+    return json(fb, 200, SEM_CACHE);
   }
 };
 
