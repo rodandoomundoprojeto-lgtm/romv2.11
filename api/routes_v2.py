@@ -4330,7 +4330,53 @@ def admin_listar_radar_feed(
     todos_candidatos = sorted(itens_youtube + itens_ddg + itens_v2 + cards_feed, key=_timestamp_publicacao, reverse=True)
     titulos_vistos = set()
     combinados: List[Dict[str, Any]] = []
-    contadores = {"total": 0, "manuais": 0, "rss": 0, "pulso_v2": 0, "ddg_news": 0, "video": 0}
+    contadores = {"total": 0, "manuais": 0, "rss": 0, "pulso_v2": 0, "ddg_news": 0, "video": 0, "pilulas_shorts": 0}
+
+    # Integração de Pílulas & Shorts no Radar Editorial
+    itens_pilulas_shorts: List[Dict[str, Any]] = []
+    try:
+        ps_data = _carregar_pilulas_shorts_estado(conn=conn)
+        shorts_lista = ps_data.get("shorts") or []
+        shorts_ativos = [s for s in shorts_lista if isinstance(s, dict) and s.get("ativo", True)]
+        contadores["pilulas_shorts"] = len(shorts_ativos)
+        for idx_ps, s in enumerate(shorts_lista, start=1):
+            if not isinstance(s, dict):
+                continue
+            vid_ps = str(s.get("video_id") or "").strip()
+            id_ps = str(s.get("id") or f"ps-{idx_ps}").strip()
+            tit_ps = str(s.get("titulo") or "").strip()
+            if not tit_ps:
+                continue
+            canal_ps = str(s.get("canal") or "Canal RoM").strip()
+            cat_ps = str(s.get("categoria") or "GEOPOLÍTICA").strip().lower()
+            url_ps = str(s.get("url") or (f"https://www.youtube.com/shorts/{vid_ps}" if vid_ps else "/radar")).strip()
+            thumb_ps = str(s.get("thumbnail") or (f"https://i.ytimg.com/vi/{vid_ps}/hqdefault.jpg" if vid_ps else "")).strip()
+            itens_pilulas_shorts.append({
+                "id": id_ps,
+                "slug": id_ps,
+                "video_id": vid_ps,
+                "titulo": tit_ps,
+                "resumo": f"Pílula & Short #{s.get('ordem', idx_ps)} · {canal_ps} ({s.get('categoria', 'GEOPOLÍTICA')})",
+                "analise": f"Short da vitrine Pílulas & Shorts Geopolíticos ({'Ativo' if s.get('ativo', True) else 'Inativo'})",
+                "categoria": cat_ps,
+                "fonte_nome": f"{canal_ps} · Pílulas & Shorts",
+                "fonte_url": url_ps,
+                "thumbnail": thumb_ps,
+                "formato": "video",
+                "data_publicacao": str(s.get("criado_em") or ps_data.get("atualizado_em") or ""),
+                "urgencia_score": 92 if s.get("destaque") else 84,
+                "fixado": bool(s.get("destaque")),
+                "ativo": bool(s.get("ativo", True)),
+                "ordem": int(s.get("ordem") or idx_ps),
+                "paises_envolvidos": ["BR"],
+                "palavras_chave": [canal_ps, "short", "pilula"],
+                "origem": "pilulas_shorts",
+                "origem_video": True,
+                "origem_manual": True,
+                "origem_v2": False,
+            })
+    except Exception:
+        pass
 
     for item in todos_candidatos:
         tit_norm = normalizar_fonte_key(item.get("titulo"))
@@ -4373,7 +4419,12 @@ def admin_listar_radar_feed(
 
     if origem_str and origem_str.lower() not in ("todos", "all"):
         orig_alvo = origem_str.lower().strip()
-        if orig_alvo in ("video", "videos", "youtube"):
+        if orig_alvo in ("pilulas_shorts", "pilulas", "shorts"):
+            resultado = sorted(
+                itens_pilulas_shorts,
+                key=lambda x: (not bool(x.get("fixado")), int(x.get("ordem") or 999)),
+            )
+        elif orig_alvo in ("video", "videos", "youtube"):
             resultado = [
                 c for c in resultado
                 if c.get("origem") == "video" or str(c.get("formato") or "").lower() == "video" or c.get("origem_video")
@@ -6670,5 +6721,557 @@ def salvar_patrocinadores(
         "atualizado_em": now_iso,
         "cotas": dados["cotas"],
     }
+
+
+# ============================================================================
+# 11. PÍLULAS & SHORTS GEOPOLÍTICOS (FEAT-ADMIN-PILULAS-SHORTS)
+# ============================================================================
+
+_YOUTUBE_ID_DIRECT_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+_YOUTUBE_URL_PATTERNS = (
+    re.compile(r"(?:youtube\.com/shorts/|youtu\.be/|youtube\.com/embed/|youtube\.com/v/)([A-Za-z0-9_-]{11})"),
+    re.compile(r"[?&]v=([A-Za-z0-9_-]{11})"),
+)
+
+_ROTAS_INTERNAS_PILULAS_VALIDAS = {
+    "/",
+    "/guerra-ucrania",
+    "/economia",
+    "/radar",
+    "/dossies",
+    "/politica",
+    "/politica/brasil",
+    "/geopolitica",
+    "/clima",
+    "/tecnologia",
+    "/eleicoes",
+    "/cultura",
+    "/saude",
+    "/esportes",
+    "/ultimas-noticias",
+    "/resumo-do-dia",
+    "/entenda",
+    "/comparar",
+    "/sobre",
+    "/clube",
+    "/parcerias",
+    "/curadoria",
+    "/tarifas-eua",
+    "/crise-oriente-medio",
+}
+
+
+def extrair_youtube_video_id(valor: Optional[str]) -> str:
+    """Extrai o video_id (11 caracteres) de qualquer URL de YouTube/Shorts ou ID direto."""
+    bruto = str(valor or "").strip()
+    if not bruto:
+        return ""
+    if _YOUTUBE_ID_DIRECT_RE.match(bruto):
+        return bruto
+    for pat in _YOUTUBE_URL_PATTERNS:
+        m = pat.search(bruto)
+        if m:
+            return m.group(1)
+    return ""
+
+
+def _obter_rotas_internas_validas(conn: Any = None) -> set[str]:
+    """Reúne todas as rotas internas válidas do site (Regra 11 do GEMINI.md)."""
+    rotas = set(_ROTAS_INTERNAS_PILULAS_VALIDAS)
+    raiz = Path(__file__).resolve().parent.parent
+
+    # 1. Dossiês estáticos (data/dossies.json)
+    dossies_path = raiz / "data" / "dossies.json"
+    if dossies_path.is_file():
+        try:
+            raw_d = json.loads(dossies_path.read_text(encoding="utf-8"))
+            for d in (raw_d.get("dossies") or []):
+                if not isinstance(d, dict):
+                    continue
+                rota_d = str(d.get("rota") or "").strip()
+                slug_d = str(d.get("slug") or "").strip()
+                if rota_d.startswith("/"):
+                    rotas.add(rota_d.rstrip("/") or "/")
+                if slug_d:
+                    rotas.add(f"/{slug_d.lstrip('/')}")
+                    rotas.add(f"/dossies/{slug_d.lstrip('/')}")
+                    rotas.add(f"/entenda/{slug_d.lstrip('/')}")
+        except Exception:
+            pass
+
+    # 2. Sitemap oficial (sitemap.xml)
+    sitemap_path = raiz / "sitemap.xml"
+    if sitemap_path.is_file():
+        try:
+            sm_txt = sitemap_path.read_text(encoding="utf-8", errors="ignore")
+            for m in re.finditer(r"<loc>\s*https?://[^/<]+(/[^<]*)\s*</loc>", sm_txt):
+                caminho = (m.group(1) or "/").strip()
+                if caminho.startswith("/"):
+                    rotas.add(caminho.rstrip("/") or "/")
+        except Exception:
+            pass
+
+    # 3. Slugs publicados no banco ai_eventos (se disponível)
+    if conn is not None and hasattr(conn, "cursor"):
+        try:
+            with conn.cursor() as cur:
+                cur.execute("SELECT slug FROM ai_eventos WHERE status = 'publicado' LIMIT 500;")
+                for r in cur.fetchall():
+                    slug_ev = str((r.get("slug") if isinstance(r, dict) else r[0]) or "").strip()
+                    if slug_ev:
+                        rotas.add(f"/entenda/{slug_ev}")
+                        rotas.add(f"/{slug_ev}")
+        except Exception:
+            try:
+                conn.rollback()
+            except Exception:
+                pass
+
+    return rotas
+
+
+def validar_href_pilula_faixa(href: str, conn: Any = None) -> str:
+    """Valida estritamente URLs internas (Regra 11 do GEMINI.md) ou links externos https."""
+    v = str(href or "").strip()
+    if not v:
+        return "/radar"
+    if v.startswith(("https://", "http://")):
+        return v
+    if not v.startswith("/"):
+        v = "/" + v
+    sem_query = v.split("?", 1)[0].split("#", 1)[0].rstrip("/") or "/"
+    rotas_validas = _obter_rotas_internas_validas(conn=conn)
+    if sem_query in rotas_validas:
+        return v
+    # Permite prefixos dinâmicos conhecidos (/entenda/<slug>, /dossies/<slug>, /pais/<iso>)
+    if any(sem_query.startswith(pref) and len(sem_query) > len(pref) for pref in ("/entenda/", "/dossies/", "/pais/")):
+        return v
+    raise ValueError(
+        f"Rota interna inválida '{v}' (Regra 11 GEMINI.md). Use uma rota oficial válida como /guerra-ucrania, /economia, /radar, /dossies, /politica, /clima ou /ultimas-noticias."
+    )
+
+
+class PilulasShortsConfig(BaseModel):
+    vitrine_ativa: bool = True
+    faixa_pulso_ativa: bool = True
+    usar_fallback_youtube: bool = True
+    titulo_vitrine: str = Field(default="Pílulas & Shorts Geopolíticos", max_length=140)
+    subtitulo_vitrine: str = Field(default="Análises de 60s do canal oficial RoM", max_length=200)
+    label_faixa_pulso: str = Field(default="PULSO DOS SHORTS RoM:", max_length=80)
+
+
+class ShortVitrineItem(BaseModel):
+    id: str = Field(default="", max_length=80)
+    video_id: str = Field(default="", max_length=32)
+    titulo: str = Field(..., min_length=2, max_length=240)
+    canal: str = Field(default="Canal RoM", max_length=120)
+    categoria: str = Field(default="GEOPOLÍTICA", max_length=60)
+    url: str = Field(default="", max_length=500)
+    thumbnail: str = Field(default="", max_length=500)
+    ordem: int = Field(default=1, ge=1, le=999)
+    destaque: bool = False
+    ativo: bool = True
+    criado_em: Optional[str] = None
+
+    @model_validator(mode="after")
+    def normalizar_short(self) -> "ShortVitrineItem":
+        vid = extrair_youtube_video_id(self.video_id) or extrair_youtube_video_id(self.url)
+        if not vid:
+            raise ValueError("Informe um link válido do YouTube (Shorts/Watch/youtu.be) ou video_id de 11 caracteres.")
+        self.video_id = vid
+        if not self.url or not self.url.strip():
+            self.url = f"https://www.youtube.com/shorts/{vid}"
+        else:
+            self.url = self.url.strip()
+        if not self.thumbnail or not self.thumbnail.strip():
+            self.thumbnail = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+        else:
+            self.thumbnail = self.thumbnail.strip()
+        if not self.id or not self.id.strip():
+            self.id = f"ps-{vid}"
+        self.categoria = (self.categoria or "GEOPOLÍTICA").strip().upper()
+        self.canal = (self.canal or "Canal RoM").strip()
+        self.titulo = self.titulo.strip()
+        if not self.criado_em:
+            self.criado_em = datetime.now(timezone.utc).isoformat()
+        return self
+
+
+class PilulaFaixaItem(BaseModel):
+    id: str = Field(default="", max_length=64)
+    texto: str = Field(..., min_length=2, max_length=180)
+    href: str = Field(default="/radar", max_length=300)
+    estilo: Literal["default", "emerald", "cyan"] = "default"
+    icone: str = Field(default="", max_length=300)
+    ordem: int = Field(default=1, ge=1, le=999)
+    ativo: bool = True
+
+    @field_validator("estilo", mode="before")
+    @classmethod
+    def normalizar_estilo(cls, v: Any) -> str:
+        s = str(v or "default").strip().lower()
+        return s if s in ("default", "emerald", "cyan") else "default"
+
+    @model_validator(mode="after")
+    def validar_pilula(self) -> "PilulaFaixaItem":
+        self.texto = self.texto.strip()
+        self.href = validar_href_pilula_faixa(self.href)
+        if not self.id or not self.id.strip():
+            slug_base = re.sub(r"[^a-z0-9]+", "-", self.texto.lower()).strip("-")[:16] or "item"
+            self.id = f"pf-{slug_base}"
+        return self
+
+
+class PilulasShortsPayload(BaseModel):
+    atualizado_em: Optional[str] = None
+    config: PilulasShortsConfig = Field(default_factory=PilulasShortsConfig)
+    shorts: List[ShortVitrineItem] = Field(default_factory=list)
+    pilulas_faixa: List[PilulaFaixaItem] = Field(default_factory=list)
+
+
+class ShortVitrineUpsertRequest(BaseModel):
+    id: Optional[str] = Field(default="", max_length=80)
+    video_id: Optional[str] = Field(default="", max_length=32)
+    url: Optional[str] = Field(default="", max_length=500)
+    titulo: str = Field(..., min_length=2, max_length=240)
+    canal: str = Field(default="Canal RoM", max_length=120)
+    categoria: str = Field(default="GEOPOLÍTICA", max_length=60)
+    thumbnail: Optional[str] = Field(default="", max_length=500)
+    ordem: int = Field(default=1, ge=1, le=999)
+    destaque: bool = False
+    ativo: bool = True
+
+
+def _pilulas_faixa_padrao() -> List[Dict[str, Any]]:
+    return [
+        {
+            "id": "pf-1",
+            "texto": "🇺🇦 GUERRA NA UCRÂNIA • DOSSIÊ PERMANENTE ⚠️",
+            "href": "/guerra-ucrania",
+            "estilo": "default",
+            "icone": "",
+            "ordem": 1,
+            "ativo": True,
+        },
+        {
+            "id": "pf-2",
+            "texto": "🇧🇷 ECONOMIA & SUPERÁVIT • PULSO DE MERCADO 📈",
+            "href": "/economia",
+            "estilo": "emerald",
+            "icone": "",
+            "ordem": 2,
+            "ativo": True,
+        },
+        {
+            "id": "pf-3",
+            "texto": "31+ VEÍCULOS • COMPARE VIÉS E / I / D",
+            "href": "/radar",
+            "estilo": "cyan",
+            "icone": "/rodando-o-mundo-icones-512px/dossier.png",
+            "ordem": 3,
+            "ativo": True,
+        },
+    ]
+
+
+def _carregar_sugestoes_youtube(limit: int = 20) -> List[Dict[str, Any]]:
+    """Lê os vídeos recentes de data/noticias_youtube.json para importação rápida ou fallback."""
+    arq = Path(__file__).resolve().parent.parent / "data" / "noticias_youtube.json"
+    if not arq.is_file():
+        return []
+    try:
+        raw = json.loads(arq.read_text(encoding="utf-8"))
+        items = raw.get("items") if isinstance(raw, dict) else []
+        if not isinstance(items, list):
+            return []
+        sugestoes: List[Dict[str, Any]] = []
+        vistos = set()
+        for idx, it in enumerate(items, start=1):
+            if not isinstance(it, dict):
+                continue
+            vid = extrair_youtube_video_id(it.get("video_id")) or extrair_youtube_video_id(it.get("url") or it.get("fonte_url"))
+            titulo = str(it.get("titulo") or "").strip()
+            if not vid or not titulo or vid in vistos:
+                continue
+            vistos.add(vid)
+            canal = str(it.get("canal") or it.get("fonte_nome") or "Canal RoM").strip()
+            cat = str(it.get("categoria") or "GEOPOLÍTICA").strip().upper()
+            url = str(it.get("url") or it.get("fonte_url") or f"https://www.youtube.com/watch?v={vid}").strip()
+            thumb = str(it.get("thumbnail") or it.get("imagem_url") or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg").strip()
+            sugestoes.append({
+                "id": f"ps-{vid}",
+                "video_id": vid,
+                "titulo": titulo,
+                "canal": canal,
+                "categoria": cat,
+                "url": url,
+                "thumbnail": thumb,
+                "ordem": idx,
+                "destaque": idx <= 2,
+                "ativo": True,
+                "data_publicacao": str(it.get("data_publicacao") or it.get("published_at") or ""),
+            })
+            if len(sugestoes) >= limit:
+                break
+        return sugestoes
+    except Exception:
+        return []
+
+
+def _ler_pilulas_shorts_arquivo() -> Optional[Dict[str, Any]]:
+    arq = Path(__file__).resolve().parent.parent / "data" / "pilulas_shorts.json"
+    if not arq.is_file():
+        return None
+    try:
+        dados = json.loads(arq.read_text(encoding="utf-8"))
+        return dados if isinstance(dados, dict) else None
+    except Exception:
+        return None
+
+
+def _gravar_pilulas_shorts_arquivo(dados: Dict[str, Any]) -> None:
+    arq = Path(__file__).resolve().parent.parent / "data" / "pilulas_shorts.json"
+    payload = {
+        "ok": True,
+        "atualizado_em": dados.get("atualizado_em") or datetime.now(timezone.utc).isoformat(),
+        "config": dados.get("config") or PilulasShortsConfig().model_dump(),
+        "shorts": dados.get("shorts") or [],
+        "pilulas_faixa": dados.get("pilulas_faixa") or _pilulas_faixa_padrao(),
+    }
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    arq.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def _carregar_pilulas_shorts_estado(conn: Any = None) -> Dict[str, Any]:
+    """Carrega Pílulas & Shorts do arquivo data/pilulas_shorts.json ou banco estado_pipeline."""
+    arq_data = _ler_pilulas_shorts_arquivo()
+    db_data: Optional[Dict[str, Any]] = None
+
+    if conn is not None:
+        try:
+            from src.estado_db import ler_estado
+            raw = ler_estado("pilulas_shorts", conn=conn)
+            if isinstance(raw, dict) and ("shorts" in raw or "pilulas_faixa" in raw):
+                db_data = raw
+        except Exception:
+            db_data = None
+
+    # Prioriza o mais recente entre arquivo e banco (ou arquivo como fonte primária local)
+    escolhido = arq_data or db_data
+    if arq_data and db_data:
+        ts_arq = str(arq_data.get("atualizado_em") or "")
+        ts_db = str(db_data.get("atualizado_em") or "")
+        escolhido = db_data if ts_db > ts_arq else arq_data
+
+    if not isinstance(escolhido, dict):
+        escolhido = {
+            "atualizado_em": datetime.now(timezone.utc).isoformat(),
+            "config": PilulasShortsConfig().model_dump(),
+            "shorts": _carregar_sugestoes_youtube(limit=6),
+            "pilulas_faixa": _pilulas_faixa_padrao(),
+        }
+
+    try:
+        validado = PilulasShortsPayload.model_validate(escolhido)
+        dumped = validado.model_dump()
+    except Exception:
+        dumped = {
+            "atualizado_em": escolhido.get("atualizado_em") or datetime.now(timezone.utc).isoformat(),
+            "config": PilulasShortsConfig().model_dump(),
+            "shorts": escolhido.get("shorts") if isinstance(escolhido.get("shorts"), list) else [],
+            "pilulas_faixa": escolhido.get("pilulas_faixa") if isinstance(escolhido.get("pilulas_faixa"), list) else _pilulas_faixa_padrao(),
+        }
+
+    if not dumped.get("pilulas_faixa"):
+        dumped["pilulas_faixa"] = _pilulas_faixa_padrao()
+
+    return dumped
+
+
+def _persistir_pilulas_shorts_estado(dados: Dict[str, Any], conn: Any = None) -> Dict[str, Any]:
+    now_iso = datetime.now(timezone.utc).isoformat()
+    dados["atualizado_em"] = now_iso
+    _gravar_pilulas_shorts_arquivo(dados)
+    if conn is not None:
+        try:
+            from src.estado_db import gravar_estado
+            gravar_estado("pilulas_shorts", dados, conn=conn)
+        except Exception:
+            pass
+    return dados
+
+
+@router.get("/v2/pilulas-shorts")
+def obter_pilulas_shorts_publico(
+    response: Response,
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Endpoint público para a vitrine Pílulas & Shorts Geopolíticos e faixa Pulso dos Shorts RoM."""
+    aplicar_no_cache_headers(response)
+    dados = _carregar_pilulas_shorts_estado(conn=conn)
+    config = dados.get("config") or {}
+    shorts = list(dados.get("shorts") or [])
+
+    shorts_ativos = [s for s in shorts if isinstance(s, dict) and s.get("ativo", True)]
+    if not shorts_ativos and config.get("usar_fallback_youtube", True):
+        shorts = _carregar_sugestoes_youtube(limit=8)
+
+    shorts.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
+    pilulas_faixa = list(dados.get("pilulas_faixa") or [])
+    pilulas_faixa.sort(key=lambda p: int(p.get("ordem") or 999))
+
+    return {
+        "ok": True,
+        "atualizado_em": dados.get("atualizado_em") or datetime.now(timezone.utc).isoformat(),
+        "config": config,
+        "shorts": shorts,
+        "pilulas_faixa": pilulas_faixa,
+    }
+
+
+@router.get("/v2/admin/pilulas-shorts", dependencies=[Depends(verificar_admin_token)])
+def admin_obter_pilulas_shorts(
+    response: Response,
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Retorna a configuração completa de Pílulas & Shorts para o Admin + sugestões do YouTube."""
+    aplicar_no_cache_headers(response)
+    dados = _carregar_pilulas_shorts_estado(conn=conn)
+    shorts = list(dados.get("shorts") or [])
+    shorts.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
+    pilulas_faixa = list(dados.get("pilulas_faixa") or [])
+    pilulas_faixa.sort(key=lambda p: int(p.get("ordem") or 999))
+
+    return {
+        "ok": True,
+        "atualizado_em": dados.get("atualizado_em") or datetime.now(timezone.utc).isoformat(),
+        "config": dados.get("config") or PilulasShortsConfig().model_dump(),
+        "shorts": shorts,
+        "pilulas_faixa": pilulas_faixa,
+        "sugestoes_youtube": _carregar_sugestoes_youtube(limit=20),
+    }
+
+
+@router.put("/v2/admin/pilulas-shorts", dependencies=[Depends(verificar_admin_token)])
+def admin_salvar_pilulas_shorts(
+    body: PilulasShortsPayload,
+    response: Response,
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Valida e salva a configuração completa de Pílulas & Shorts e da faixa Pulso dos Shorts RoM."""
+    aplicar_no_cache_headers(response)
+    # Valida rotas internas com acesso ao banco se disponível (Regra 11 GEMINI.md)
+    for idx_p, pilula in enumerate(body.pilulas_faixa, start=1):
+        try:
+            pilula.href = validar_href_pilula_faixa(pilula.href, conn=conn)
+        except ValueError as exc:
+            raise HTTPException(status_code=422, detail=str(exc)) from exc
+        if not pilula.ordem:
+            pilula.ordem = idx_p
+
+    dados = body.model_dump()
+    dados = _persistir_pilulas_shorts_estado(dados, conn=conn)
+    return {
+        "ok": True,
+        "atualizado_em": dados["atualizado_em"],
+        "config": dados["config"],
+        "shorts": dados["shorts"],
+        "pilulas_faixa": dados["pilulas_faixa"],
+    }
+
+
+@router.post("/v2/admin/pilulas-shorts/short", dependencies=[Depends(verificar_admin_token)])
+def admin_upsert_short_vitrine(
+    body: ShortVitrineUpsertRequest,
+    response: Response,
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Adiciona ou atualiza rapidamente um Short na vitrine Pílulas & Shorts."""
+    aplicar_no_cache_headers(response)
+    try:
+        novo_item = ShortVitrineItem(
+            id=body.id or "",
+            video_id=body.video_id or "",
+            url=body.url or "",
+            titulo=body.titulo,
+            canal=body.canal,
+            categoria=body.categoria,
+            thumbnail=body.thumbnail or "",
+            ordem=body.ordem,
+            destaque=body.destaque,
+            ativo=body.ativo,
+        )
+    except Exception as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+    dados = _carregar_pilulas_shorts_estado(conn=conn)
+    shorts: List[Dict[str, Any]] = list(dados.get("shorts") or [])
+    novo_dict = novo_item.model_dump()
+
+    atualizado = False
+    for idx, existente in enumerate(shorts):
+        if not isinstance(existente, dict):
+            continue
+        if (
+            existente.get("id") == novo_dict["id"]
+            or existente.get("video_id") == novo_dict["video_id"]
+        ):
+            novo_dict["criado_em"] = existente.get("criado_em") or novo_dict["criado_em"]
+            shorts[idx] = novo_dict
+            atualizado = True
+            break
+
+    if not atualizado:
+        shorts.append(novo_dict)
+
+    shorts.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
+    dados["shorts"] = shorts
+    dados = _persistir_pilulas_shorts_estado(dados, conn=conn)
+
+    return {
+        "ok": True,
+        "acao": "atualizado" if atualizado else "adicionado",
+        "short": novo_dict,
+        "atualizado_em": dados["atualizado_em"],
+        "config": dados["config"],
+        "shorts": dados["shorts"],
+        "pilulas_faixa": dados["pilulas_faixa"],
+    }
+
+
+@router.delete("/v2/admin/pilulas-shorts/short/{short_id}", dependencies=[Depends(verificar_admin_token)])
+def admin_excluir_short_vitrine(
+    short_id: str,
+    response: Response,
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Remove um Short da vitrine por id ou video_id."""
+    aplicar_no_cache_headers(response)
+    alvo = (short_id or "").strip()
+    if not alvo:
+        raise HTTPException(status_code=422, detail="Informe o ID do Short para exclusão.")
+
+    dados = _carregar_pilulas_shorts_estado(conn=conn)
+    shorts: List[Dict[str, Any]] = list(dados.get("shorts") or [])
+    filtrados = [
+        s for s in shorts
+        if isinstance(s, dict)
+        and str(s.get("id") or "").strip() != alvo
+        and str(s.get("video_id") or "").strip() != alvo
+    ]
+    if len(filtrados) == len(shorts):
+        raise HTTPException(status_code=404, detail=f"Short '{alvo}' não encontrado na vitrine.")
+
+    dados["shorts"] = filtrados
+    dados = _persistir_pilulas_shorts_estado(dados, conn=conn)
+    return {
+        "ok": True,
+        "removido": alvo,
+        "atualizado_em": dados["atualizado_em"],
+        "config": dados["config"],
+        "shorts": dados["shorts"],
+        "pilulas_faixa": dados["pilulas_faixa"],
+    }
+
 
 

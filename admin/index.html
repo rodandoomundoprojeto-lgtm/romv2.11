@@ -1935,6 +1935,9 @@
           <a class="admin-nav-link" href="#admin-section-entenda" data-nav-target="admin-section-entenda">
             <span>Entenda o assunto</span>
           </a>
+          <a class="admin-nav-link" href="#admin-section-pilulas-shorts" data-nav-target="admin-section-pilulas-shorts">
+            <span>Pílulas &amp; Shorts</span><span class="admin-nav-count" id="nav-count-pilulas-shorts" title="Shorts e pílulas ativos">0</span>
+          </a>
           <div class="admin-nav-group">Operação</div>
           <a class="admin-nav-link" href="#admin-section-controle-rapido" data-nav-target="admin-section-controle-rapido">
             <span>Controle Rápido</span><span class="admin-nav-count" id="nav-count-controle" title="Status da última execução">—</span>
@@ -2468,6 +2471,9 @@
               <button class="admin-tab" type="button" role="tab" aria-selected="false" data-radar-tab="video">
                 🎬 Vídeos <span id="radar-count-tab-video">0</span>
               </button>
+              <button class="admin-tab" type="button" role="tab" aria-selected="false" data-radar-tab="pilulas_shorts">
+                ⚡ Pílulas &amp; Shorts <span id="radar-count-tab-pilulas-shorts">0</span>
+              </button>
             </div>
 
             <!-- CURADORIA MANUAL DE VÍDEOS POR CANAL CADASTRADO (YOUTUBE RSS EM TEMPO REAL) -->
@@ -2519,6 +2525,58 @@
               <div id="radar-video-lookup-results" style="margin-top: var(--space-3); display: none;">
                 <!-- Cards renderizados com status e botão de aprovação -->
               </div>
+            </div>
+
+            <!-- PAINEL RÁPIDO DE PÍLULAS & SHORTS NO RADAR EDITORIAL -->
+            <div id="radar-pilulas-shorts-box" class="admin-video-lookup-container" style="display: none; margin-bottom: var(--space-3); padding: var(--space-3); border-radius: 8px; border: 1px solid var(--border-color, #333); background: var(--bg-card-subtle, #1e1e24);">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-2); flex-wrap: wrap; gap: 8px;">
+                <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                  <span style="font-size: 1.15rem;">⚡</span>
+                  <strong style="font-size: 0.95rem; color: var(--text-bright, #fff);">Vitrine de Pílulas &amp; Shorts Geopolíticos (60s)</strong>
+                  <span class="badge badge-video" style="font-size: 0.75rem;">Vitrine: <strong id="radar-ps-count-shorts">0</strong> Shorts</span>
+                  <span class="badge badge-pinned" style="font-size: 0.75rem;">Faixa Tática: <strong id="radar-ps-count-faixa">0</strong> Pílulas</span>
+                </div>
+                <button id="btn-radar-abrir-gerenciador-ps" class="admin-btn admin-btn-sm" type="button" style="height: 34px; font-weight: 600;">
+                  ⚙️ Abrir Gerenciador Completo de Pílulas &amp; Shorts
+                </button>
+              </div>
+              <p class="admin-sub" style="font-size: 0.8rem; margin-bottom: var(--space-2);">
+                Adicione rapidamente um Short/Vídeo do YouTube à vitrine <strong>Pílulas &amp; Shorts Geopolíticos</strong> (<code>#rom-shorts-section</code>) ou clique em <strong>⚡ Enviar p/ Shorts</strong> em qualquer vídeo listado abaixo no feed.
+              </p>
+
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-end;">
+                <div class="admin-field" style="flex: 1 1 220px; min-width: 200px;">
+                  <label for="radar-ps-quick-url" style="font-size: 0.78rem; font-weight: 600;">Link do YouTube Short / Vídeo *</label>
+                  <input id="radar-ps-quick-url" class="admin-input" type="text" placeholder="https://www.youtube.com/shorts/... ou watch?v=..." autocomplete="off" />
+                </div>
+                <div class="admin-field" style="flex: 1 1 220px; min-width: 200px;">
+                  <label for="radar-ps-quick-titulo" style="font-size: 0.78rem; font-weight: 600;">Título da Pílula / Short *</label>
+                  <input id="radar-ps-quick-titulo" class="admin-input" type="text" maxlength="160" placeholder="Título curto de impacto..." autocomplete="off" />
+                </div>
+                <div class="admin-field" style="width: 145px;">
+                  <label for="radar-ps-quick-categoria" style="font-size: 0.78rem; font-weight: 600;">Tag / Categoria</label>
+                  <select id="radar-ps-quick-categoria" class="admin-select">
+                    <option value="GEOPOLÍTICA" selected>GEOPOLÍTICA</option>
+                    <option value="ANÁLISE">ANÁLISE</option>
+                    <option value="ECONOMIA">ECONOMIA</option>
+                    <option value="POLÍTICA">POLÍTICA</option>
+                    <option value="DEFESA">DEFESA</option>
+                    <option value="CLIMA">CLIMA</option>
+                    <option value="TECNOLOGIA">TECNOLOGIA</option>
+                    <option value="URGENTE">URGENTE</option>
+                  </select>
+                </div>
+                <div class="admin-field" style="width: 150px;">
+                  <label for="radar-ps-quick-canal" style="font-size: 0.78rem; font-weight: 600;">Canal</label>
+                  <input id="radar-ps-quick-canal" class="admin-input" type="text" value="Canal RoM" maxlength="90" placeholder="Canal RoM" />
+                </div>
+                <div style="display: flex; gap: 6px;">
+                  <button id="btn-radar-ps-quick-add" class="admin-btn admin-btn-primary admin-btn-sm" type="button" style="height: 44px; padding: 0 14px; font-weight: 600;">
+                    + Fixar na Vitrine de Pílulas &amp; Shorts
+                  </button>
+                </div>
+              </div>
+              <div id="radar-ps-quick-preview" style="margin-top: var(--space-2); display: none;"></div>
             </div>
 
             <!-- COLETA RÁPIDA DUCKDUCKGO NEWS (DDGS EM TEMPO REAL) -->
@@ -2815,6 +2873,295 @@
                 </div>
               </div>
             </details>
+          </section>
+
+          <!-- CONTEÚDO 3: PÍLULAS & SHORTS GEOPOLÍTICOS -->
+          <section class="admin-card" id="admin-section-pilulas-shorts" data-admin-section="pilulas-shorts" data-default-collapsed="1" aria-labelledby="admin-section-pilulas-shorts_title">
+            <div class="admin-card-head">
+              <div>
+                <h2 id="admin-section-pilulas-shorts_title" class="admin-card-title">Pílulas &amp; Shorts Geopolíticos</h2>
+                <p class="admin-sub">Gerenciamento da vitrine de vídeos curtos de 60s (<code>#rom-shorts-section</code>) e da faixa tática <strong>Pulso dos Shorts RoM</strong> (<code>#v22-shorts-showcase</code>).</p>
+                <div class="dossie-badges-row">
+                  <span class="badge badge-video">🎬 Shorts ativos: <strong id="ps-badge-count-shorts">0</strong></span>
+                  <span class="badge badge-pinned">💊 Pílulas na faixa: <strong id="ps-badge-count-faixa">0</strong></span>
+                  <span class="badge badge-ok" id="ps-badge-status-vitrine">Vitrine: Ativa</span>
+                </div>
+              </div>
+              <div class="admin-head-actions">
+                <button id="btn-ps-recarregar" class="admin-btn admin-btn-sm" type="button">Atualizar</button>
+                <button id="btn-ps-salvar-topo" class="admin-btn admin-btn-primary admin-btn-sm" type="button">💾 Salvar e Publicar</button>
+                <button class="admin-collapse-btn" type="button" aria-label="Minimizar seção Pílulas &amp; Shorts" aria-expanded="true">−</button>
+              </div>
+            </div>
+
+            <div id="pilulas-shorts-banner" class="admin-banner"></div>
+
+            <!-- Sub-abas de Pílulas & Shorts -->
+            <div class="admin-tabs" id="ps-subtabs" role="tablist" aria-label="Sub-abas de Pílulas e Shorts" style="margin: var(--space-3) 0; border-bottom: 2px solid var(--border); padding-bottom: 4px;">
+              <button class="admin-tab active" type="button" role="tab" id="tab-ps-shorts" data-ps-tab="shorts" aria-selected="true">
+                🎬 Vitrine de Shorts (60s) <span class="badge" id="ps-tab-count-shorts">0</span>
+              </button>
+              <button class="admin-tab" type="button" role="tab" id="tab-ps-faixa" data-ps-tab="faixa" aria-selected="false">
+                💊 Faixa "Pulso dos Shorts RoM" <span class="badge" id="ps-tab-count-faixa">0</span>
+              </button>
+              <button class="admin-tab" type="button" role="tab" id="tab-ps-config" data-ps-tab="config" aria-selected="false">
+                ⚙️ Configurações da Vitrine
+              </button>
+            </div>
+
+            <!-- SUB-ABA 1: VITRINE DE SHORTS (60S) -->
+            <div id="ps-pane-shorts" class="ps-pane">
+              <div style="background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); margin-bottom: var(--space-3);">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: var(--space-3);">
+                  <div>
+                    <strong id="ps-form-short-heading" style="font-size: 0.95rem;">+ Cadastrar / Editar Short ou Pílula em Vídeo</strong>
+                    <p class="admin-sub">Cole qualquer link de YouTube Short (<code>youtube.com/shorts/...</code>), vídeo normal ou ID de 11 caracteres para extrair a miniatura automaticamente.</p>
+                  </div>
+                  <div id="ps-short-thumb-preview" style="display: none; align-items: center; gap: 10px; background: var(--surface); padding: 6px 10px; border-radius: var(--radius-sm); border: 1px solid var(--border);">
+                    <img id="ps-short-thumb-img" src="" alt="Preview" style="width: 72px; height: 44px; object-fit: cover; border-radius: 4px; background: #000;" />
+                    <div style="font-size: 0.75rem;">
+                      <div>ID: <code id="ps-short-video-id-label">—</code></div>
+                      <span class="badge badge-ok" style="font-size: 0.68rem;">Thumbnail pronta</span>
+                    </div>
+                  </div>
+                </div>
+
+                <form id="form-ps-short" class="admin-form-grid" style="margin-bottom: 0;">
+                  <input type="hidden" id="ps-short-id" value="" />
+                  <div class="admin-field" style="grid-column: span 2;">
+                    <label for="ps-short-url">Link do YouTube Short ou Vídeo *</label>
+                    <input id="ps-short-url" class="admin-input" type="text" placeholder="https://www.youtube.com/shorts/Nxt_bW957tc ou https://youtu.be/..." autocomplete="off" />
+                  </div>
+                  <div class="admin-field" style="grid-column: span 2;">
+                    <label for="ps-short-titulo">Título da Pílula / Short * (máx. 160 caracteres)</label>
+                    <input id="ps-short-titulo" class="admin-input" type="text" maxlength="160" placeholder="Ex: TENSÃO NO ESTREITO DE ORMUZ E IMPACTO NO PETRÓLEO" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-short-categoria">Tag / Categoria</label>
+                    <select id="ps-short-categoria" class="admin-select">
+                      <option value="GEOPOLÍTICA" selected>GEOPOLÍTICA</option>
+                      <option value="ANÁLISE">ANÁLISE</option>
+                      <option value="ECONOMIA">ECONOMIA</option>
+                      <option value="POLÍTICA">POLÍTICA</option>
+                      <option value="DEFESA">DEFESA</option>
+                      <option value="CLIMA">CLIMA</option>
+                      <option value="TECNOLOGIA">TECNOLOGIA</option>
+                      <option value="URGENTE">URGENTE</option>
+                    </select>
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-short-canal">Canal</label>
+                    <input id="ps-short-canal" class="admin-input" type="text" value="Canal RoM" maxlength="100" placeholder="Canal RoM" />
+                  </div>
+                  <div class="admin-field" style="grid-column: span 2;">
+                    <label for="ps-short-thumb">Thumbnail URL (automática ou customizada)</label>
+                    <input id="ps-short-thumb" class="admin-input" type="text" placeholder="https://i.ytimg.com/vi/<ID>/hqdefault.jpg (gerada automaticamente)" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-short-ordem">Ordem de Exibição</label>
+                    <input id="ps-short-ordem" class="admin-input" type="number" min="1" max="999" value="1" />
+                  </div>
+                  <div class="admin-checkbox-row">
+                    <div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+                      <label class="admin-check-label" for="ps-short-destaque">
+                        <input id="ps-short-destaque" type="checkbox" />
+                        <span><strong>⭐ Destaque no início</strong> (prioridade máxima na vitrine)</span>
+                      </label>
+                      <label class="admin-check-label" for="ps-short-ativo">
+                        <input id="ps-short-ativo" type="checkbox" checked />
+                        <span><strong>Ativo na vitrine</strong></span>
+                      </label>
+                    </div>
+                    <div class="admin-actions">
+                      <button type="button" id="btn-ps-short-limpar" class="admin-btn admin-btn-sm">Limpar formulário</button>
+                      <button type="submit" id="btn-ps-short-submit" class="admin-btn admin-btn-primary admin-btn-sm">+ Adicionar / Atualizar Short na Lista</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Barra rápida: Importar com 1 clique do Feed do YouTube -->
+              <div style="background: var(--surface-2); border: 1px dashed var(--border); border-radius: var(--radius-md); padding: var(--space-3); margin-bottom: var(--space-3); display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap;">
+                <div class="admin-field" style="flex: 1 1 320px;">
+                  <label for="ps-importar-youtube-select">🎬 Importar com 1 clique do Feed do YouTube (<code>data/noticias_youtube.json</code>)</label>
+                  <select id="ps-importar-youtube-select" class="admin-select">
+                    <option value="">Selecione um vídeo já coletado pelos canais analíticos...</option>
+                  </select>
+                </div>
+                <div class="admin-actions">
+                  <button type="button" id="btn-ps-preencher-youtube" class="admin-btn admin-btn-sm" title="Carrega os dados do vídeo no formulário acima para revisão antes de adicionar">Carregar no Formulário</button>
+                  <button type="button" id="btn-ps-importar-youtube" class="admin-btn admin-btn-primary admin-btn-sm">⚡ Importar p/ Vitrine</button>
+                </div>
+              </div>
+
+              <div class="admin-table-wrap">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 100px;">Miniatura</th>
+                      <th>Título &amp; Link</th>
+                      <th>Tag / Categoria</th>
+                      <th>Canal</th>
+                      <th>Ordem</th>
+                      <th>Status</th>
+                      <th>Ações</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-ps-shorts">
+                    <tr>
+                      <td colspan="7" class="admin-sub">Nenhum Short cadastrado manualmente.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- SUB-ABA 2: FAIXA "PULSO DOS SHORTS RoM" -->
+            <div id="ps-pane-faixa" class="ps-pane hidden">
+              <div style="background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); margin-bottom: var(--space-3);">
+                <div style="margin-bottom: var(--space-3);">
+                  <strong id="ps-form-faixa-heading" style="font-size: 0.95rem;">+ Adicionar / Editar Pílula Tática da Faixa ("Pulso dos Shorts RoM")</strong>
+                  <p class="admin-sub">Estes chips aparecem na faixa horizontal <code>#v22-shorts-showcase</code> acima dos Dossiês em Foco. Links internos são validados conforme a Regra 11.</p>
+                </div>
+
+                <form id="form-ps-faixa" class="admin-form-grid" style="margin-bottom: 0;">
+                  <input type="hidden" id="ps-faixa-id" value="" />
+                  <div class="admin-field" style="grid-column: span 2;">
+                    <label for="ps-faixa-texto">Texto da Pílula *</label>
+                    <input id="ps-faixa-texto" class="admin-input" type="text" maxlength="140" placeholder="Ex: 🇺🇦 GUERRA NA UCRÂNIA • DOSSIÊ PERMANENTE ⚠️" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-faixa-href">Rota / Link de Destino *</label>
+                    <input id="ps-faixa-href" class="admin-input" type="text" list="ps-rotas-internas-list" placeholder="/guerra-ucrania ou /radar" />
+                    <datalist id="ps-rotas-internas-list">
+                      <option value="/guerra-ucrania">Dossiê: Guerra na Ucrânia</option>
+                      <option value="/economia">Hub: Economia Global</option>
+                      <option value="/radar">Radar Editorial em Tempo Real</option>
+                      <option value="/dossies">Todos os Dossiês Permanentes</option>
+                      <option value="/politica">Hub: Política</option>
+                      <option value="/clima">Hub: Clima &amp; Meio Ambiente</option>
+                      <option value="/tecnologia">Hub: Tecnologia &amp; IA</option>
+                      <option value="/eleicoes">Hub: Eleições</option>
+                      <option value="/cultura">Hub: Cultura</option>
+                      <option value="/saude">Hub: Saúde</option>
+                      <option value="/esportes">Hub: Esportes</option>
+                      <option value="/ultimas-noticias">Últimas Notícias</option>
+                      <option value="/resumo-do-dia">Resumo do Dia</option>
+                      <option value="/entenda">Entenda o Assunto</option>
+                      <option value="/comparar">Comparar Cobertura E/I/D</option>
+                      <option value="/sobre">Sobre o Rodando o Mundo</option>
+                      <option value="/clube">Clube / Apoie</option>
+                      <option value="/parcerias">Parcerias Comerciais</option>
+                    </datalist>
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-faixa-estilo">Cor / Estilo Visual</label>
+                    <select id="ps-faixa-estilo" class="admin-select">
+                      <option value="default" selected>Âmbar / Alerta (Padrão)</option>
+                      <option value="emerald">Verde Mercado (Emerald)</option>
+                      <option value="cyan">Ciano Radar (Cyan)</option>
+                    </select>
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-faixa-icone">Ícone Opcional (URL / Caminho)</label>
+                    <input id="ps-faixa-icone" class="admin-input" type="text" placeholder="Opcional: /rodando-o-mundo-icones-512px/dossier.png" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-faixa-ordem">Ordem</label>
+                    <input id="ps-faixa-ordem" class="admin-input" type="number" min="1" max="99" value="1" />
+                  </div>
+                  <div class="admin-checkbox-row">
+                    <label class="admin-check-label" for="ps-faixa-ativo">
+                      <input id="ps-faixa-ativo" type="checkbox" checked />
+                      <span><strong>Ativo na faixa</strong></span>
+                    </label>
+                    <div class="admin-actions">
+                      <button type="button" id="btn-ps-faixa-limpar" class="admin-btn admin-btn-sm">Limpar</button>
+                      <button type="submit" id="btn-ps-faixa-submit" class="admin-btn admin-btn-primary admin-btn-sm">+ Adicionar / Atualizar Pílula da Faixa</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Preview ao vivo da faixa -->
+              <div style="background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-3); margin-bottom: var(--space-3);">
+                <div class="admin-sub" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px;">Pré-visualização ao vivo da faixa (#v22-shorts-showcase)</div>
+                <div id="ps-faixa-live-preview" style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 12px; border-radius: 8px; background: #0b1120; border: 1px solid rgba(255,255,255,0.08);">
+                  <!-- Renderizado via JS -->
+                </div>
+              </div>
+
+              <div class="admin-table-wrap">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Texto da Pílula</th>
+                      <th>Rota / Destino</th>
+                      <th>Estilo</th>
+                      <th>Ordem</th>
+                      <th>Status</th>
+                      <th>Ações</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-ps-faixa">
+                    <tr>
+                      <td colspan="6" class="admin-sub">Nenhuma pílula cadastrada na faixa.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- SUB-ABA 3: CONFIGURAÇÕES DA VITRINE -->
+            <div id="ps-pane-config" class="ps-pane hidden">
+              <div style="background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-4);">
+                <div style="display: flex; flex-direction: column; gap: var(--space-3);">
+                  <label class="switch-wrap" for="ps-cfg-vitrine-ativa">
+                    <input id="ps-cfg-vitrine-ativa" class="switch-input" type="checkbox" checked />
+                    <span>
+                      <strong>Exibir vitrine "Pílulas &amp; Shorts Geopolíticos" no site (<code>#rom-shorts-section</code>)</strong>
+                      <span class="admin-sub" style="display: block;">Quando ativo, exibe o carrossel de vídeos curtos de 60s no Radar Editorial.</span>
+                    </span>
+                  </label>
+
+                  <label class="switch-wrap" for="ps-cfg-faixa-ativa">
+                    <input id="ps-cfg-faixa-ativa" class="switch-input" type="checkbox" checked />
+                    <span>
+                      <strong>Exibir faixa tática "Pulso dos Shorts RoM" (<code>#v22-shorts-showcase</code>)</strong>
+                      <span class="admin-sub" style="display: block;">Quando ativo, exibe os chips de atalho tático no topo da seção Dossiês em Foco.</span>
+                    </span>
+                  </label>
+
+                  <label class="switch-wrap" for="ps-cfg-fallback-yt">
+                    <input id="ps-cfg-fallback-yt" class="switch-input" type="checkbox" checked />
+                    <span>
+                      <strong>Usar fallback automático de <code>data/noticias_youtube.json</code> caso não haja shorts manuais ativos</strong>
+                      <span class="admin-sub" style="display: block;">Garante que a vitrine nunca fique vazia mesmo se todos os shorts manuais forem desativados.</span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="admin-form-grid" style="margin-bottom: 0;">
+                  <div class="admin-field">
+                    <label for="ps-cfg-titulo">Título da Vitrine de Shorts</label>
+                    <input id="ps-cfg-titulo" class="admin-input" type="text" maxlength="100" value="Pílulas &amp; Shorts Geopolíticos" placeholder="Pílulas &amp; Shorts Geopolíticos" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-cfg-subtitulo">Subtítulo da Vitrine</label>
+                    <input id="ps-cfg-subtitulo" class="admin-input" type="text" maxlength="140" value="Análises de 60s do canal oficial RoM" placeholder="Análises de 60s do canal oficial RoM" />
+                  </div>
+                  <div class="admin-field">
+                    <label for="ps-cfg-label-faixa">Rótulo da Faixa Tática</label>
+                    <input id="ps-cfg-label-faixa" class="admin-input" type="text" maxlength="60" value="PULSO DOS SHORTS RoM:" placeholder="PULSO DOS SHORTS RoM:" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--border);">
+              <span class="admin-sub" id="ps-last-updated-label">Última atualização: —</span>
+              <button id="btn-ps-salvar-bottom" class="admin-btn admin-btn-primary" type="button">💾 Salvar e Publicar Pílulas &amp; Shorts</button>
+            </div>
           </section>
           </div>
           <div class="admin-group" id="admin-group-operacao" data-admin-group="operacao">
@@ -5829,11 +6176,11 @@
 
         let lista = state.radar;
 
-        // Filtro da aba de origem (todos, manual, rss, pulso_v2, ddg_news, video)
+        // Filtro da aba de origem (todos, manual, rss, pulso_v2, ddg_news, video, pilulas_shorts)
         if (tab !== 'all') {
           lista = lista.filter((c) => {
             const ehVid = isCardVideoRadar(c);
-            if (tab === 'video') return ehVid;
+            if (tab === 'video' || tab === 'pilulas_shorts') return ehVid;
             if (ehVid) return false;
             const o = c.origem || (c.origem_manual ? 'manual' : (c.origem_v2 ? 'pulso_v2' : (c.origem_ddg_news ? 'ddg_news' : 'rss')));
             return o === tab;
@@ -5917,6 +6264,7 @@
               <td>${renderBadgeDataEntrada(c.data_publicacao || c.created_at)}</td>
               <td>
                 <div class="admin-actions">
+                  ${ehVid ? `<button class="admin-btn admin-btn-sm" type="button" data-send-short-radar="${escapeHtml(c.slug)}" title="Enviar este vídeo para a vitrine de Pílulas &amp; Shorts Geopolíticos">⚡ Enviar p/ Shorts</button>` : ''}
                   <button class="admin-btn admin-btn-sm" type="button" data-pin-radar="${escapeHtml(c.slug)}" data-is-pinned="${isFixed ? '1' : '0'}" title="${isFixed ? 'Desafixar notícia' : 'Fixar no topo do Radar'}">
                     ${isFixed ? 'Desafixar' : '📌 Fixar'}
                   </button>
@@ -6388,16 +6736,26 @@
           tabBtn.setAttribute('aria-selected', 'true');
           state.radarTab = tabBtn.getAttribute('data-radar-tab') || 'all';
           const ddgBox = $('radar-ddg-lookup-box');
+          const psBox = $('radar-pilulas-shorts-box');
           if (state.radarTab === 'video') {
             toggleRadarVideoLookupBox(true);
             if (ddgBox) ddgBox.style.display = 'none';
+            if (psBox) psBox.style.display = 'none';
+          } else if (state.radarTab === 'pilulas_shorts') {
+            if (psBox) psBox.style.display = 'block';
+            if (ddgBox) ddgBox.style.display = 'none';
+            if (!state.videoLookupAbertoManualmente) {
+              toggleRadarVideoLookupBox(false);
+            }
           } else if (state.radarTab === 'ddg_news') {
             if (ddgBox) ddgBox.style.display = 'block';
+            if (psBox) psBox.style.display = 'none';
             if (!state.videoLookupAbertoManualmente) {
               toggleRadarVideoLookupBox(false);
             }
           } else {
             if (ddgBox) ddgBox.style.display = 'none';
+            if (psBox) psBox.style.display = 'none';
             if (!state.videoLookupAbertoManualmente) {
               toggleRadarVideoLookupBox(false);
             }
@@ -6407,10 +6765,20 @@
       }
 
       $('tbody-radar').addEventListener('click', async (e) => {
+        const shortBtn = e.target.closest('button[data-send-short-radar]');
         const pinBtn = e.target.closest('button[data-pin-radar]');
         const editBtn = e.target.closest('button[data-edit-radar]');
         const delBtn = e.target.closest('button[data-del-radar]');
-        if (!pinBtn && !editBtn && !delBtn) return;
+        if (!shortBtn && !pinBtn && !editBtn && !delBtn) return;
+
+        if (shortBtn) {
+          const slug = shortBtn.getAttribute('data-send-short-radar');
+          const card = (state.radar || []).find((c) => c.slug === slug);
+          if (card && typeof enviarVideoRadarParaShorts === 'function') {
+            await enviarVideoRadarParaShorts(card, shortBtn);
+          }
+          return;
+        }
 
         if (pinBtn) {
           const slug = pinBtn.getAttribute('data-pin-radar');
@@ -8376,6 +8744,7 @@
           carregarStatusBotYouTube(),
           carregarPatrocinadores(),
           carregarCanaisYoutubeParaDatalist(),
+          carregarPilulasShorts(),
         ]);
       }
 
@@ -9584,6 +9953,1049 @@
       if ($('btn-patrocinios-salvar')) $('btn-patrocinios-salvar').addEventListener('click', () => salvarPatrocinadores({ irParaAtivos: true }));
       if ($('btn-patrocinios-salvar-bottom')) $('btn-patrocinios-salvar-bottom').addEventListener('click', () => salvarPatrocinadores({ irParaAtivos: true }));
       if ($('btn-patrocinios-recarregar')) $('btn-patrocinios-recarregar').addEventListener('click', carregarPatrocinadores);
+
+      // ============================ PÍLULAS & SHORTS GEOPOLÍTICOS ============================
+      const ROTAS_INTERNAS_VALIDAS_PS = new Set([
+        '/',
+        '/guerra-ucrania',
+        '/economia',
+        '/radar',
+        '/dossies',
+        '/politica',
+        '/clima',
+        '/tecnologia',
+        '/eleicoes',
+        '/cultura',
+        '/saude',
+        '/esportes',
+        '/ultimas-noticias',
+        '/resumo-do-dia',
+        '/entenda',
+        '/comparar',
+        '/sobre',
+        '/clube',
+        '/parcerias',
+        '/curadoria',
+        '/metodologia',
+        '/privacidade',
+        '/termos',
+        '/cadastrar-veiculo'
+      ]);
+
+      const pilulasShortsState = {
+        activeTab: 'shorts',
+        atualizado_em: null,
+        config: {
+          vitrine_ativa: true,
+          faixa_pulso_ativa: true,
+          usar_fallback_youtube: true,
+          titulo_vitrine: 'Pílulas & Shorts Geopolíticos',
+          subtitulo_vitrine: 'Análises de 60s do canal oficial RoM',
+          label_faixa_pulso: 'PULSO DOS SHORTS RoM:'
+        },
+        shorts: [],
+        pilulas_faixa: [
+          {
+            id: 'pf-1',
+            texto: '🇺🇦 GUERRA NA UCRÂNIA • DOSSIÊ PERMANENTE ⚠️',
+            href: '/guerra-ucrania',
+            estilo: 'default',
+            icone: '',
+            ordem: 1,
+            ativo: true
+          },
+          {
+            id: 'pf-2',
+            texto: '🇧🇷 ECONOMIA & SUPERÁVIT • PULSO DE MERCADO 📈',
+            href: '/economia',
+            estilo: 'emerald',
+            icone: '',
+            ordem: 2,
+            ativo: true
+          },
+          {
+            id: 'pf-3',
+            texto: '31+ VEÍCULOS • COMPARE VIÉS E / I / D',
+            href: '/radar',
+            estilo: 'cyan',
+            icone: '/rodando-o-mundo-icones-512px/dossier.png',
+            ordem: 3,
+            ativo: true
+          }
+        ],
+        sugestoes_youtube: []
+      };
+
+      function extrairYoutubeVideoId(rawInput) {
+        const s = String(rawInput || '').trim();
+        if (!s) return '';
+        if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+        const mShorts = s.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]{11})/i);
+        if (mShorts) return mShorts[1];
+        const mWatch = s.match(/[?&]v=([a-zA-Z0-9_-]{11})/i);
+        if (mWatch) return mWatch[1];
+        const mShortUrl = s.match(/youtu\.be\/([a-zA-Z0-9_-]{11})/i);
+        if (mShortUrl) return mShortUrl[1];
+        const mEmbed = s.match(/youtube\.com\/embed\/([a-zA-Z0-9_-]{11})/i);
+        if (mEmbed) return mEmbed[1];
+        return '';
+      }
+
+      function normalizarUrlYoutubeShort(rawUrl, vid) {
+        const id = vid || extrairYoutubeVideoId(rawUrl);
+        const s = String(rawUrl || '').trim();
+        if (id && !/^https?:\/\//i.test(s)) {
+          return `https://www.youtube.com/shorts/${id}`;
+        }
+        if (s) return s;
+        return id ? `https://www.youtube.com/shorts/${id}` : '';
+      }
+
+      function validarRotaInternaPilula(hrefRaw) {
+        const h = String(hrefRaw || '').trim();
+        if (!h) return { ok: false, msg: 'Informe uma rota interna (ex: /guerra-ucrania) ou URL externa (https://...).' };
+        if (/^https?:\/\//i.test(h)) return { ok: true, href: h };
+        if (!h.startsWith('/')) {
+          return { ok: false, msg: 'Rotas internas devem começar com "/" (ex: /radar, /economia, /guerra-ucrania).' };
+        }
+        const cleanPath = h.split('?')[0].split('#')[0].replace(/\/+$/, '') || '/';
+        if (ROTAS_INTERNAS_VALIDAS_PS.has(cleanPath)) {
+          return { ok: true, href: h };
+        }
+        const dossiesSlugs = new Set((state.dossies || []).map((d) => String(d.slug || '').trim()).filter(Boolean));
+        const semBarra = cleanPath.replace(/^\/+/, '').replace(/^dossies\//, '');
+        if (dossiesSlugs.has(semBarra)) {
+          return { ok: true, href: h };
+        }
+        return {
+          ok: false,
+          msg: `A rota interna "${cleanPath}" não consta no catálogo de rotas válidas do site (Regra 11 — Prevenção de 404). Escolha uma rota válida da lista.`
+        };
+      }
+
+      function sinalizarInvalidacaoPilulasShortsPublico(payload) {
+        try {
+          localStorage.setItem('rom_pilulas_shorts_invalidate_ts', String(Date.now()));
+          if (payload) {
+            localStorage.setItem('rom_pilulas_shorts_cache', JSON.stringify(payload));
+          } else {
+            localStorage.removeItem('rom_pilulas_shorts_cache');
+          }
+        } catch (_) {}
+      }
+
+      function setPilulasShortsTab(tabKey) {
+        pilulasShortsState.activeTab = tabKey || 'shorts';
+        ['shorts', 'faixa', 'config'].forEach((k) => {
+          const btn = $(`tab-ps-${k}`);
+          const pane = $(`ps-pane-${k}`);
+          const isAct = k === pilulasShortsState.activeTab;
+          if (btn) {
+            btn.classList.toggle('active', isAct);
+            btn.setAttribute('aria-selected', isAct ? 'true' : 'false');
+          }
+          if (pane) {
+            pane.classList.toggle('hidden', !isAct);
+          }
+        });
+      }
+
+      function atualizarContadoresPilulasShorts() {
+        const shortsList = Array.isArray(pilulasShortsState.shorts) ? pilulasShortsState.shorts : [];
+        const faixaList = Array.isArray(pilulasShortsState.pilulas_faixa) ? pilulasShortsState.pilulas_faixa : [];
+        const cfg = pilulasShortsState.config || {};
+
+        const shortsAtivos = shortsList.filter((s) => s && s.ativo !== false).length;
+        const faixaAtivas = faixaList.filter((p) => p && p.ativo !== false).length;
+        const totalAtivos = shortsAtivos + faixaAtivas;
+
+        if ($('nav-count-pilulas-shorts')) {
+          $('nav-count-pilulas-shorts').textContent = String(shortsAtivos);
+          $('nav-count-pilulas-shorts').classList.toggle('is-ok', shortsAtivos > 0);
+        }
+        if ($('radar-count-tab-pilulas-shorts')) {
+          $('radar-count-tab-pilulas-shorts').textContent = String(shortsAtivos);
+        }
+        if ($('radar-ps-count-shorts')) $('radar-ps-count-shorts').textContent = String(shortsAtivos);
+        if ($('radar-ps-count-faixa')) $('radar-ps-count-faixa').textContent = String(faixaAtivas);
+        if ($('ps-badge-count-shorts')) $('ps-badge-count-shorts').textContent = `${shortsAtivos} / ${shortsList.length}`;
+        if ($('ps-badge-count-faixa')) $('ps-badge-count-faixa').textContent = `${faixaAtivas} / ${faixaList.length}`;
+        if ($('ps-tab-count-shorts')) $('ps-tab-count-shorts').textContent = String(shortsList.length);
+        if ($('ps-tab-count-faixa')) $('ps-tab-count-faixa').textContent = String(faixaList.length);
+
+        const stBadge = $('ps-badge-status-vitrine');
+        if (stBadge) {
+          const vitAtiva = cfg.vitrine_ativa !== false;
+          stBadge.textContent = vitAtiva ? 'Vitrine: Ativa' : 'Vitrine: Oculta';
+          stBadge.className = 'badge ' + (vitAtiva ? 'badge-ok' : 'badge-warn');
+        }
+
+        const updEl = $('ps-last-updated-label');
+        if (updEl) {
+          updEl.textContent = pilulasShortsState.atualizado_em
+            ? `Última atualização: ${formatarRelativo(pilulasShortsState.atualizado_em)} (${formatarDataHora(pilulasShortsState.atualizado_em)})`
+            : `Itens ativos: ${totalAtivos}`;
+        }
+      }
+
+      function syncConfigInputsPilulasShorts() {
+        const cfg = pilulasShortsState.config || {};
+        if ($('ps-cfg-vitrine-ativa')) $('ps-cfg-vitrine-ativa').checked = cfg.vitrine_ativa !== false;
+        if ($('ps-cfg-faixa-ativa')) $('ps-cfg-faixa-ativa').checked = cfg.faixa_pulso_ativa !== false;
+        if ($('ps-cfg-fallback-yt')) $('ps-cfg-fallback-yt').checked = cfg.usar_fallback_youtube !== false;
+        if ($('ps-cfg-titulo')) $('ps-cfg-titulo').value = cfg.titulo_vitrine || 'Pílulas & Shorts Geopolíticos';
+        if ($('ps-cfg-subtitulo')) $('ps-cfg-subtitulo').value = cfg.subtitulo_vitrine || 'Análises de 60s do canal oficial RoM';
+        if ($('ps-cfg-label-faixa')) $('ps-cfg-label-faixa').value = cfg.label_faixa_pulso || 'PULSO DOS SHORTS RoM:';
+      }
+
+      function lerConfigInputsPilulasShorts() {
+        pilulasShortsState.config = {
+          vitrine_ativa: $('ps-cfg-vitrine-ativa') ? Boolean($('ps-cfg-vitrine-ativa').checked) : true,
+          faixa_pulso_ativa: $('ps-cfg-faixa-ativa') ? Boolean($('ps-cfg-faixa-ativa').checked) : true,
+          usar_fallback_youtube: $('ps-cfg-fallback-yt') ? Boolean($('ps-cfg-fallback-yt').checked) : true,
+          titulo_vitrine: ($('ps-cfg-titulo') ? $('ps-cfg-titulo').value.trim() : '') || 'Pílulas & Shorts Geopolíticos',
+          subtitulo_vitrine: ($('ps-cfg-subtitulo') ? $('ps-cfg-subtitulo').value.trim() : '') || 'Análises de 60s do canal oficial RoM',
+          label_faixa_pulso: ($('ps-cfg-label-faixa') ? $('ps-cfg-label-faixa').value.trim() : '') || 'PULSO DOS SHORTS RoM:'
+        };
+      }
+
+      function renderSelectSugestoesYoutubePs() {
+        const sel = $('ps-importar-youtube-select');
+        if (!sel) return;
+        const lista = Array.isArray(pilulasShortsState.sugestoes_youtube) ? pilulasShortsState.sugestoes_youtube : [];
+        const jaCadastrados = new Set((pilulasShortsState.shorts || []).map((s) => String(s.video_id || '').trim()).filter(Boolean));
+        if (!lista.length) {
+          sel.innerHTML = '<option value="">Nenhum vídeo disponível em data/noticias_youtube.json no momento...</option>';
+          return;
+        }
+        sel.innerHTML = '<option value="">Selecione um vídeo do feed do YouTube para importar (' + lista.length + ' disponíveis)...</option>' +
+          lista.map((v, idx) => {
+            const vid = v.video_id || extrairYoutubeVideoId(v.url || '');
+            const ja = vid && jaCadastrados.has(vid) ? ' [✓ Já na vitrine]' : '';
+            const canal = v.canal || v.fonte_nome || 'YouTube';
+            const tit = String(v.titulo_pt || v.titulo || 'Vídeo').slice(0, 95);
+            return `<option value="${idx}">[${escapeHtml(canal)}] ${escapeHtml(tit)}${ja}</option>`;
+          }).join('');
+      }
+
+      function renderTabelaShortsPs() {
+        const tbody = $('tbody-ps-shorts');
+        if (!tbody) return;
+        const lista = (pilulasShortsState.shorts || []).slice().sort((a, b) => {
+          const da = a.destaque ? 1 : 0;
+          const db = b.destaque ? 1 : 0;
+          if (db !== da) return db - da;
+          return (Number(a.ordem) || 999) - (Number(b.ordem) || 999);
+        });
+
+        if (!lista.length) {
+          const fbAtivo = pilulasShortsState.config && pilulasShortsState.config.usar_fallback_youtube !== false;
+          tbody.innerHTML = `<tr><td colspan="7" class="admin-sub" style="text-align:center;padding:1.5rem;">Nenhum Short manual cadastrado. ${fbAtivo ? 'A vitrine está exibindo o fallback automático de <code>data/noticias_youtube.json</code>.' : 'Cadastre um Short acima ou importe do feed.'}</td></tr>`;
+          return;
+        }
+
+        tbody.innerHTML = lista.map((s, idx) => {
+          const vid = s.video_id || extrairYoutubeVideoId(s.url || '');
+          const thumb = s.thumbnail || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : '');
+          const url = s.url || (vid ? `https://www.youtube.com/shorts/${vid}` : '#');
+          const ativo = s.ativo !== false;
+          const dest = Boolean(s.destaque);
+
+          return `
+            <tr>
+              <td>
+                <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" style="display:block;width:88px;height:52px;border-radius:6px;overflow:hidden;background:#000;position:relative;border:1px solid var(--border);">
+                  ${thumb ? `<img src="${escapeHtml(thumb)}" alt="" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />` : ''}
+                  <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);color:#fff;font-size:12px;">▶</span>
+                </a>
+              </td>
+              <td>
+                <div style="font-weight:600;line-height:1.35;">
+                  ${dest ? '<span class="badge badge-pinned" style="margin-right:4px;">⭐ Destaque</span>' : ''}
+                  <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" style="color:var(--text);text-decoration:none;">${escapeHtml(s.titulo || 'Sem título')} ↗</a>
+                </div>
+                <div class="admin-sub" style="margin-top:3px;font-size:0.74rem;">
+                  ID: <code>${escapeHtml(vid || s.id || '—')}</code>
+                </div>
+              </td>
+              <td><span class="badge badge-video">${escapeHtml(s.categoria || 'GEOPOLÍTICA')}</span></td>
+              <td>${escapeHtml(s.canal || 'Canal RoM')}</td>
+              <td>
+                <div style="display:inline-flex;align-items:center;gap:4px;">
+                  <strong>${Number(s.ordem) || (idx + 1)}</strong>
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 6px;" data-ps-short-action="up" data-ps-short-id="${escapeHtml(s.id)}" title="Subir ordem">↑</button>
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 6px;" data-ps-short-action="down" data-ps-short-id="${escapeHtml(s.id)}" title="Descer ordem">↓</button>
+                </div>
+              </td>
+              <td>
+                <div style="display:flex;flex-direction:column;gap:4px;align-items:flex-start;">
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 8px;font-size:0.74rem;" data-ps-short-action="toggle-ativo" data-ps-short-id="${escapeHtml(s.id)}">
+                    ${ativo ? '🟢 Ativo' : '⚪ Inativo'}
+                  </button>
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 8px;font-size:0.74rem;" data-ps-short-action="toggle-destaque" data-ps-short-id="${escapeHtml(s.id)}">
+                    ${dest ? '⭐ Em destaque' : '☆ Normal'}
+                  </button>
+                </div>
+              </td>
+              <td>
+                <div class="admin-actions">
+                  <button type="button" class="admin-btn admin-btn-sm" data-ps-short-action="editar" data-ps-short-id="${escapeHtml(s.id)}">Editar</button>
+                  <button type="button" class="admin-btn admin-btn-sm admin-btn-danger" data-ps-short-action="excluir" data-ps-short-id="${escapeHtml(s.id)}">Excluir</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function renderPreviewFaixaPs() {
+        const prev = $('ps-faixa-live-preview');
+        if (!prev) return;
+        const cfg = pilulasShortsState.config || {};
+        const label = cfg.label_faixa_pulso || 'PULSO DOS SHORTS RoM:';
+        const ativas = (pilulasShortsState.pilulas_faixa || [])
+          .filter((p) => p && p.ativo !== false && String(p.texto || '').trim())
+          .slice()
+          .sort((a, b) => (Number(a.ordem) || 999) - (Number(b.ordem) || 999));
+
+        if (!ativas.length) {
+          prev.innerHTML = '<span class="admin-sub">Nenhuma pílula ativa na faixa.</span>';
+          return;
+        }
+
+        const chipsHtml = ativas.map((p) => {
+          const est = String(p.estilo || 'default').toLowerCase();
+          let bg = 'rgba(245, 158, 11, 0.16)';
+          let border = 'rgba(245, 158, 11, 0.45)';
+          let color = '#fbbf24';
+          if (est === 'emerald') {
+            bg = 'rgba(16, 185, 129, 0.16)';
+            border = 'rgba(16, 185, 129, 0.45)';
+            color = '#34d399';
+          } else if (est === 'cyan') {
+            bg = 'rgba(56, 189, 248, 0.16)';
+            border = 'rgba(56, 189, 248, 0.45)';
+            color = '#38bdf8';
+          }
+          const iconHtml = p.icone
+            ? `<img src="${escapeHtml(p.icone)}" alt="" style="width:14px;height:14px;object-fit:contain;vertical-align:middle;margin-right:4px;" />`
+            : '';
+          return `<span style="display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;font-size:0.75rem;font-weight:700;background:${bg};border:1px solid ${border};color:${color};">${iconHtml}${escapeHtml(p.texto)}</span>`;
+        }).join('');
+
+        prev.innerHTML = `
+          <span style="font-size:0.74rem;font-weight:700;letter-spacing:0.05em;color:#94a3b8;display:inline-flex;align-items:center;gap:6px;">
+            <span class="dossie-pulse-dot"></span>
+            <span>${escapeHtml(label)}</span>
+          </span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">${chipsHtml}</div>
+        `;
+      }
+
+      function renderTabelaFaixaPs() {
+        const tbody = $('tbody-ps-faixa');
+        if (!tbody) return;
+        const lista = (pilulasShortsState.pilulas_faixa || []).slice().sort((a, b) => (Number(a.ordem) || 999) - (Number(b.ordem) || 999));
+
+        if (!lista.length) {
+          tbody.innerHTML = '<tr><td colspan="6" class="admin-sub" style="text-align:center;padding:1.5rem;">Nenhuma pílula tática cadastrada na faixa.</td></tr>';
+          renderPreviewFaixaPs();
+          return;
+        }
+
+        const estiloLabels = {
+          default: 'Âmbar / Padrão',
+          emerald: 'Verde Mercado (Emerald)',
+          cyan: 'Ciano Radar (Cyan)'
+        };
+
+        tbody.innerHTML = lista.map((p, idx) => {
+          const est = String(p.estilo || 'default').toLowerCase();
+          const ativo = p.ativo !== false;
+          return `
+            <tr>
+              <td>
+                <div style="font-weight:600;">${escapeHtml(p.texto)}</div>
+                ${p.icone ? `<div class="admin-sub" style="font-size:0.72rem;">Ícone: <code>${escapeHtml(p.icone)}</code></div>` : ''}
+              </td>
+              <td><code>${escapeHtml(p.href || '/radar')}</code></td>
+              <td><span class="badge">${escapeHtml(estiloLabels[est] || est)}</span></td>
+              <td>
+                <div style="display:inline-flex;align-items:center;gap:4px;">
+                  <strong>${Number(p.ordem) || (idx + 1)}</strong>
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 6px;" data-ps-faixa-action="up" data-ps-faixa-id="${escapeHtml(p.id)}" title="Subir">↑</button>
+                  <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 6px;" data-ps-faixa-action="down" data-ps-faixa-id="${escapeHtml(p.id)}" title="Descer">↓</button>
+                </div>
+              </td>
+              <td>
+                <button type="button" class="admin-btn admin-btn-sm" style="min-height:28px;padding:2px 8px;font-size:0.74rem;" data-ps-faixa-action="toggle-ativo" data-ps-faixa-id="${escapeHtml(p.id)}">
+                  ${ativo ? '🟢 Ativo' : '⚪ Inativo'}
+                </button>
+              </td>
+              <td>
+                <div class="admin-actions">
+                  <button type="button" class="admin-btn admin-btn-sm" data-ps-faixa-action="editar" data-ps-faixa-id="${escapeHtml(p.id)}">Editar</button>
+                  <button type="button" class="admin-btn admin-btn-sm admin-btn-danger" data-ps-faixa-action="excluir" data-ps-faixa-id="${escapeHtml(p.id)}">Excluir</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        renderPreviewFaixaPs();
+      }
+
+      function renderTudoPilulasShorts() {
+        atualizarContadoresPilulasShorts();
+        syncConfigInputsPilulasShorts();
+        renderSelectSugestoesYoutubePs();
+        renderTabelaShortsPs();
+        renderTabelaFaixaPs();
+      }
+
+      async function carregarSugestoesYoutubeFallbackPs() {
+        try {
+          const res = await fetch('/data/noticias_youtube.json?_t=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (data && Array.isArray(data.items) && data.items.length) {
+            pilulasShortsState.sugestoes_youtube = data.items;
+            renderSelectSugestoesYoutubePs();
+          }
+        } catch (_) {}
+      }
+
+      async function carregarPilulasShorts() {
+        let data = null;
+        try {
+          data = await apiFetch('/v2/admin/pilulas-shorts');
+        } catch (_) {
+          const urls = [
+            '/v2/pilulas-shorts?_t=' + Date.now(),
+            '/api/pilulas-shorts?_t=' + Date.now(),
+            '/data/pilulas_shorts.json?_t=' + Date.now()
+          ];
+          for (const u of urls) {
+            try {
+              const r = await fetch(u, { cache: 'no-store' });
+              if (r.ok) {
+                const j = await r.json();
+                if (j && (Array.isArray(j.shorts) || Array.isArray(j.pilulas_faixa) || j.config)) {
+                  data = j;
+                  break;
+                }
+              }
+            } catch (_e) {}
+          }
+        }
+
+        if (data) {
+          pilulasShortsState.atualizado_em = data.atualizado_em || null;
+          if (data.config && typeof data.config === 'object') {
+            pilulasShortsState.config = Object.assign({}, pilulasShortsState.config, data.config);
+          }
+          if (Array.isArray(data.shorts)) {
+            pilulasShortsState.shorts = data.shorts.map((s, idx) => {
+              const vid = s.video_id || extrairYoutubeVideoId(s.url || '');
+              return Object.assign({
+                id: s.id || ('ps-' + (idx + 1)),
+                video_id: vid,
+                titulo: s.titulo || 'Short Geopolítico',
+                canal: s.canal || 'Canal RoM',
+                categoria: s.categoria || 'GEOPOLÍTICA',
+                url: normalizarUrlYoutubeShort(s.url, vid),
+                thumbnail: s.thumbnail || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : ''),
+                ordem: Number(s.ordem) || (idx + 1),
+                destaque: Boolean(s.destaque),
+                ativo: s.ativo !== false
+              }, s);
+            });
+          }
+          if (Array.isArray(data.pilulas_faixa) && data.pilulas_faixa.length) {
+            pilulasShortsState.pilulas_faixa = data.pilulas_faixa.map((p, idx) => Object.assign({
+              id: p.id || ('pf-' + (idx + 1)),
+              texto: p.texto || '',
+              href: p.href || '/radar',
+              estilo: p.estilo || 'default',
+              icone: p.icone || '',
+              ordem: Number(p.ordem) || (idx + 1),
+              ativo: p.ativo !== false
+            }, p));
+          }
+          if (Array.isArray(data.sugestoes_youtube) && data.sugestoes_youtube.length) {
+            pilulasShortsState.sugestoes_youtube = data.sugestoes_youtube;
+          }
+        }
+
+        if (!pilulasShortsState.sugestoes_youtube || !pilulasShortsState.sugestoes_youtube.length) {
+          await carregarSugestoesYoutubeFallbackPs();
+        }
+
+        renderTudoPilulasShorts();
+      }
+
+      async function salvarPilulasShorts(silencioso = false) {
+        hideBanner('pilulas-shorts-banner');
+        lerConfigInputsPilulasShorts();
+
+        for (const p of (pilulasShortsState.pilulas_faixa || [])) {
+          const check = validarRotaInternaPilula(p.href);
+          if (!check.ok) {
+            showBanner('pilulas-shorts-banner', `Erro na pílula "${p.texto}": ${check.msg}`, 'err');
+            showToast(check.msg, 'err');
+            setPilulasShortsTab('faixa');
+            return false;
+          }
+        }
+
+        const payload = {
+          config: pilulasShortsState.config,
+          shorts: pilulasShortsState.shorts,
+          pilulas_faixa: pilulasShortsState.pilulas_faixa
+        };
+
+        const btns = [$('btn-ps-salvar-topo'), $('btn-ps-salvar-bottom')].filter(Boolean);
+        btns.forEach((b) => { b.disabled = true; b.textContent = 'Salvando...'; });
+
+        try {
+          const res = await apiFetch('/v2/admin/pilulas-shorts', {
+            method: 'PUT',
+            body: JSON.stringify(payload)
+          });
+          if (res && res.config) pilulasShortsState.config = Object.assign({}, pilulasShortsState.config, res.config);
+          if (res && Array.isArray(res.shorts)) pilulasShortsState.shorts = res.shorts;
+          if (res && Array.isArray(res.pilulas_faixa)) pilulasShortsState.pilulas_faixa = res.pilulas_faixa;
+          pilulasShortsState.atualizado_em = (res && res.atualizado_em) || new Date().toISOString();
+
+          sinalizarInvalidacaoPilulasShortsPublico(res || payload);
+          renderTudoPilulasShorts();
+          if (!silencioso) {
+            showBanner('pilulas-shorts-banner', 'Pílulas & Shorts salvos e publicados com sucesso no portal!', 'ok');
+            showToast('Pílulas & Shorts publicados ao vivo!', 'ok');
+          }
+          return true;
+        } catch (err) {
+          showBanner('pilulas-shorts-banner', 'Erro ao salvar Pílulas & Shorts: ' + err.message, 'err');
+          showToast('Erro ao salvar Pílulas & Shorts: ' + err.message, 'err');
+          return false;
+        } finally {
+          btns.forEach((b) => {
+            b.disabled = false;
+            b.textContent = b.id === 'btn-ps-salvar-bottom' ? '💾 Salvar e Publicar Pílulas & Shorts' : '💾 Salvar e Publicar';
+          });
+        }
+      }
+
+      function atualizarPreviewUrlFormShort() {
+        const urlVal = ($('ps-short-url') ? $('ps-short-url').value : '').trim();
+        const vid = extrairYoutubeVideoId(urlVal);
+        const box = $('ps-short-thumb-preview');
+        const img = $('ps-short-thumb-img');
+        const lbl = $('ps-short-video-id-label');
+        const thumbInp = $('ps-short-thumb');
+
+        if (vid) {
+          const autoThumb = `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`;
+          if (thumbInp && (!thumbInp.value.trim() || /i\.ytimg\.com\/vi\//i.test(thumbInp.value))) {
+            thumbInp.value = autoThumb;
+          }
+          if (img) img.src = (thumbInp && thumbInp.value.trim()) || autoThumb;
+          if (lbl) lbl.textContent = vid;
+          if (box) box.style.display = 'inline-flex';
+        } else {
+          if (box) box.style.display = 'none';
+        }
+      }
+
+      function limparFormularioShortPs() {
+        if ($('ps-short-id')) $('ps-short-id').value = '';
+        if ($('ps-short-url')) $('ps-short-url').value = '';
+        if ($('ps-short-titulo')) $('ps-short-titulo').value = '';
+        if ($('ps-short-categoria')) $('ps-short-categoria').value = 'GEOPOLÍTICA';
+        if ($('ps-short-canal')) $('ps-short-canal').value = 'Canal RoM';
+        if ($('ps-short-thumb')) $('ps-short-thumb').value = '';
+        if ($('ps-short-ordem')) $('ps-short-ordem').value = String((pilulasShortsState.shorts || []).length + 1);
+        if ($('ps-short-destaque')) $('ps-short-destaque').checked = false;
+        if ($('ps-short-ativo')) $('ps-short-ativo').checked = true;
+        if ($('ps-form-short-heading')) $('ps-form-short-heading').textContent = '+ Cadastrar / Editar Short ou Pílula em Vídeo';
+        if ($('btn-ps-short-submit')) $('btn-ps-short-submit').textContent = '+ Adicionar / Atualizar Short na Lista';
+        if ($('ps-short-thumb-preview')) $('ps-short-thumb-preview').style.display = 'none';
+      }
+
+      function limparFormularioFaixaPs() {
+        if ($('ps-faixa-id')) $('ps-faixa-id').value = '';
+        if ($('ps-faixa-texto')) $('ps-faixa-texto').value = '';
+        if ($('ps-faixa-href')) $('ps-faixa-href').value = '';
+        if ($('ps-faixa-estilo')) $('ps-faixa-estilo').value = 'default';
+        if ($('ps-faixa-icone')) $('ps-faixa-icone').value = '';
+        if ($('ps-faixa-ordem')) $('ps-faixa-ordem').value = String((pilulasShortsState.pilulas_faixa || []).length + 1);
+        if ($('ps-faixa-ativo')) $('ps-faixa-ativo').checked = true;
+        if ($('ps-form-faixa-heading')) $('ps-form-faixa-heading').textContent = '+ Adicionar / Editar Pílula Tática da Faixa ("Pulso dos Shorts RoM")';
+        if ($('btn-ps-faixa-submit')) $('btn-ps-faixa-submit').textContent = '+ Adicionar / Atualizar Pílula da Faixa';
+      }
+
+      async function adicionarOuAtualizarShortPs(itemInput, salvarNoServidor = true) {
+        const vid = itemInput.video_id || extrairYoutubeVideoId(itemInput.url || '');
+        const urlNorm = normalizarUrlYoutubeShort(itemInput.url, vid);
+        if (!urlNorm && !vid) {
+          throw new Error('Informe um link ou ID válido de vídeo/Short do YouTube.');
+        }
+        const titulo = String(itemInput.titulo || '').trim();
+        if (!titulo) {
+          throw new Error('Informe o título da Pílula/Short.');
+        }
+
+        const thumb = String(itemInput.thumbnail || '').trim() || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : '');
+        const list = pilulasShortsState.shorts || [];
+        const existingIdx = list.findIndex((x) => (itemInput.id && x.id === itemInput.id) || (vid && x.video_id === vid));
+
+        const novoObj = {
+          id: (existingIdx >= 0 ? list[existingIdx].id : (itemInput.id || ('ps-' + Date.now().toString(36)))),
+          video_id: vid,
+          titulo: titulo,
+          canal: String(itemInput.canal || 'Canal RoM').trim() || 'Canal RoM',
+          categoria: String(itemInput.categoria || 'GEOPOLÍTICA').trim().toUpperCase() || 'GEOPOLÍTICA',
+          url: urlNorm,
+          thumbnail: thumb,
+          ordem: Number(itemInput.ordem) || (existingIdx >= 0 ? Number(list[existingIdx].ordem) || 1 : list.length + 1),
+          destaque: Boolean(itemInput.destaque),
+          ativo: itemInput.ativo !== false,
+          criado_em: (existingIdx >= 0 && list[existingIdx].criado_em) ? list[existingIdx].criado_em : new Date().toISOString()
+        };
+
+        if (salvarNoServidor) {
+          try {
+            const res = await apiFetch('/v2/admin/pilulas-shorts/short', {
+              method: 'POST',
+              body: JSON.stringify(novoObj)
+            });
+            if (res && Array.isArray(res.shorts)) {
+              pilulasShortsState.shorts = res.shorts;
+              pilulasShortsState.atualizado_em = res.atualizado_em || new Date().toISOString();
+              sinalizarInvalidacaoPilulasShortsPublico(res);
+              renderTudoPilulasShorts();
+              return novoObj;
+            }
+          } catch (_) {
+            // Fallback para atualização local + PUT completo
+          }
+        }
+
+        if (existingIdx >= 0) {
+          list[existingIdx] = novoObj;
+        } else {
+          list.push(novoObj);
+        }
+        pilulasShortsState.shorts = list;
+        renderTudoPilulasShorts();
+        if (salvarNoServidor) {
+          await salvarPilulasShorts(true);
+        }
+        return novoObj;
+      }
+
+      async function enviarVideoRadarParaShorts(card, btnEl = null) {
+        if (!card) return;
+        const prevTxt = btnEl ? btnEl.textContent : '';
+        if (btnEl) {
+          btnEl.disabled = true;
+          btnEl.textContent = 'Enviando...';
+        }
+        try {
+          const url = card.fonte_url || card.url || (card.video_id ? `https://www.youtube.com/shorts/${card.video_id}` : '');
+          const vid = card.video_id || extrairYoutubeVideoId(url);
+          const catRaw = String(card.categoria || 'GEOPOLÍTICA').toUpperCase();
+          await adicionarOuAtualizarShortPs({
+            video_id: vid,
+            url: url,
+            titulo: card.titulo || 'Análise Geopolítica',
+            canal: card.fonte_nome || card.canal || 'Canal RoM',
+            categoria: catRaw,
+            thumbnail: card.thumbnail || card.imagem_url || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : ''),
+            ordem: 1,
+            destaque: true,
+            ativo: true
+          }, true);
+          showToast(`Vídeo enviado para a vitrine de Pílulas & Shorts!`, 'ok');
+          showBanner('radar-banner', `Vídeo "${card.titulo}" fixado na vitrine de Pílulas & Shorts Geopolíticos.`, 'ok');
+          if (btnEl) {
+            btnEl.textContent = '✓ Nos Shorts';
+          }
+        } catch (err) {
+          showToast('Erro ao enviar para Shorts: ' + err.message, 'err');
+          showBanner('radar-banner', 'Erro ao enviar para Shorts: ' + err.message, 'err');
+          if (btnEl) {
+            btnEl.disabled = false;
+            btnEl.textContent = prevTxt || '⚡ Enviar p/ Shorts';
+          }
+        }
+      }
+
+      // Listeners das sub-abas de Pílulas & Shorts
+      if ($('ps-subtabs')) {
+        $('ps-subtabs').addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-ps-tab]');
+          if (!btn) return;
+          setPilulasShortsTab(btn.getAttribute('data-ps-tab'));
+        });
+      }
+
+      if ($('ps-short-url')) {
+        $('ps-short-url').addEventListener('input', atualizarPreviewUrlFormShort);
+        $('ps-short-url').addEventListener('change', atualizarPreviewUrlFormShort);
+      }
+
+      if ($('btn-ps-short-limpar')) {
+        $('btn-ps-short-limpar').addEventListener('click', limparFormularioShortPs);
+      }
+
+      if ($('form-ps-short')) {
+        $('form-ps-short').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          hideBanner('pilulas-shorts-banner');
+          try {
+            const item = await adicionarOuAtualizarShortPs({
+              id: ($('ps-short-id') ? $('ps-short-id').value.trim() : '') || null,
+              url: $('ps-short-url') ? $('ps-short-url').value.trim() : '',
+              titulo: $('ps-short-titulo') ? $('ps-short-titulo').value.trim() : '',
+              categoria: $('ps-short-categoria') ? $('ps-short-categoria').value : 'GEOPOLÍTICA',
+              canal: $('ps-short-canal') ? $('ps-short-canal').value.trim() : 'Canal RoM',
+              thumbnail: $('ps-short-thumb') ? $('ps-short-thumb').value.trim() : '',
+              ordem: Number($('ps-short-ordem') ? $('ps-short-ordem').value : 1) || 1,
+              destaque: Boolean($('ps-short-destaque') && $('ps-short-destaque').checked),
+              ativo: Boolean($('ps-short-ativo') ? $('ps-short-ativo').checked : true)
+            }, true);
+            limparFormularioShortPs();
+            showBanner('pilulas-shorts-banner', `Short "${item.titulo}" salvo e publicado na vitrine!`, 'ok');
+            showToast('Short salvo na vitrine!', 'ok');
+          } catch (err) {
+            showBanner('pilulas-shorts-banner', err.message, 'err');
+            showToast(err.message, 'err');
+          }
+        });
+      }
+
+      // Importação com 1 clique do Feed do YouTube
+      function obterVideoSelecionadoImportacaoPs() {
+        const sel = $('ps-importar-youtube-select');
+        if (!sel || sel.value === '') return null;
+        const idx = Number(sel.value);
+        return (pilulasShortsState.sugestoes_youtube || [])[idx] || null;
+      }
+
+      if ($('btn-ps-preencher-youtube')) {
+        $('btn-ps-preencher-youtube').addEventListener('click', () => {
+          const v = obterVideoSelecionadoImportacaoPs();
+          if (!v) {
+            showToast('Selecione um vídeo da lista para carregar no formulário.', 'err');
+            return;
+          }
+          const vid = v.video_id || extrairYoutubeVideoId(v.url || '');
+          if ($('ps-short-id')) $('ps-short-id').value = '';
+          if ($('ps-short-url')) $('ps-short-url').value = v.url || (vid ? `https://www.youtube.com/shorts/${vid}` : '');
+          if ($('ps-short-titulo')) $('ps-short-titulo').value = String(v.titulo_pt || v.titulo || '').slice(0, 160);
+          if ($('ps-short-canal')) $('ps-short-canal').value = v.canal || v.fonte_nome || 'Canal RoM';
+          if ($('ps-short-thumb')) $('ps-short-thumb').value = v.thumbnail || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : '');
+          if ($('ps-short-ordem')) $('ps-short-ordem').value = String((pilulasShortsState.shorts || []).length + 1);
+          if ($('ps-short-ativo')) $('ps-short-ativo').checked = true;
+          atualizarPreviewUrlFormShort();
+          showToast('Dados carregados no formulário. Revise e clique em Adicionar.', 'ok');
+        });
+      }
+
+      if ($('btn-ps-importar-youtube')) {
+        $('btn-ps-importar-youtube').addEventListener('click', async () => {
+          const v = obterVideoSelecionadoImportacaoPs();
+          if (!v) {
+            showToast('Selecione um vídeo do feed do YouTube primeiro.', 'err');
+            return;
+          }
+          const vid = v.video_id || extrairYoutubeVideoId(v.url || '');
+          try {
+            const item = await adicionarOuAtualizarShortPs({
+              video_id: vid,
+              url: v.url || (vid ? `https://www.youtube.com/shorts/${vid}` : ''),
+              titulo: String(v.titulo_pt || v.titulo || 'Análise Geopolítica').slice(0, 160),
+              canal: v.canal || v.fonte_nome || 'Canal RoM',
+              categoria: String(v.categoria || 'GEOPOLÍTICA').toUpperCase(),
+              thumbnail: v.thumbnail || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : ''),
+              ordem: (pilulasShortsState.shorts || []).length + 1,
+              destaque: false,
+              ativo: true
+            }, true);
+            showBanner('pilulas-shorts-banner', `Vídeo "${item.titulo}" importado para a vitrine de Shorts!`, 'ok');
+            showToast('Vídeo importado para a vitrine de Shorts!', 'ok');
+          } catch (err) {
+            showBanner('pilulas-shorts-banner', 'Erro ao importar vídeo: ' + err.message, 'err');
+            showToast('Erro ao importar: ' + err.message, 'err');
+          }
+        });
+      }
+
+      // Ações na tabela de Shorts (#tbody-ps-shorts)
+      if ($('tbody-ps-shorts')) {
+        $('tbody-ps-shorts').addEventListener('click', async (e) => {
+          const btn = e.target.closest('button[data-ps-short-action]');
+          if (!btn) return;
+          const action = btn.getAttribute('data-ps-short-action');
+          const id = btn.getAttribute('data-ps-short-id');
+          const list = pilulasShortsState.shorts || [];
+          const idx = list.findIndex((s) => String(s.id) === String(id));
+          if (idx < 0) return;
+          const item = list[idx];
+
+          if (action === 'editar') {
+            if ($('ps-short-id')) $('ps-short-id').value = item.id || '';
+            if ($('ps-short-url')) $('ps-short-url').value = item.url || '';
+            if ($('ps-short-titulo')) $('ps-short-titulo').value = item.titulo || '';
+            if ($('ps-short-categoria')) $('ps-short-categoria').value = item.categoria || 'GEOPOLÍTICA';
+            if ($('ps-short-canal')) $('ps-short-canal').value = item.canal || 'Canal RoM';
+            if ($('ps-short-thumb')) $('ps-short-thumb').value = item.thumbnail || '';
+            if ($('ps-short-ordem')) $('ps-short-ordem').value = String(item.ordem || (idx + 1));
+            if ($('ps-short-destaque')) $('ps-short-destaque').checked = Boolean(item.destaque);
+            if ($('ps-short-ativo')) $('ps-short-ativo').checked = item.ativo !== false;
+            if ($('ps-form-short-heading')) $('ps-form-short-heading').textContent = `✏️ Editando Short: ${item.titulo.slice(0, 50)}`;
+            if ($('btn-ps-short-submit')) $('btn-ps-short-submit').textContent = '💾 Atualizar Short na Lista';
+            atualizarPreviewUrlFormShort();
+            $('form-ps-short').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+
+          if (action === 'toggle-ativo') {
+            item.ativo = item.ativo === false;
+            await salvarPilulasShorts(true);
+            showToast(item.ativo ? 'Short ativado na vitrine.' : 'Short ocultado da vitrine.', 'ok');
+            return;
+          }
+
+          if (action === 'toggle-destaque') {
+            item.destaque = !item.destaque;
+            await salvarPilulasShorts(true);
+            showToast(item.destaque ? 'Short marcado como destaque!' : 'Destaque removido do Short.', 'ok');
+            return;
+          }
+
+          if (action === 'up' || action === 'down') {
+            const sorted = list.slice().sort((a, b) => (Number(a.ordem) || 999) - (Number(b.ordem) || 999));
+            const sIdx = sorted.findIndex((s) => String(s.id) === String(id));
+            const swapIdx = action === 'up' ? sIdx - 1 : sIdx + 1;
+            if (swapIdx >= 0 && swapIdx < sorted.length) {
+              const temp = sorted[sIdx];
+              sorted[sIdx] = sorted[swapIdx];
+              sorted[swapIdx] = temp;
+              sorted.forEach((s, i) => { s.ordem = i + 1; });
+              pilulasShortsState.shorts = sorted;
+              await salvarPilulasShorts(true);
+            }
+            return;
+          }
+
+          if (action === 'excluir') {
+            if (!window.confirm(`Remover o Short "${item.titulo}" da vitrine?`)) return;
+            try {
+              const res = await apiFetch(`/v2/admin/pilulas-shorts/short/${encodeURIComponent(item.id)}`, { method: 'DELETE' });
+              if (res && Array.isArray(res.shorts)) {
+                pilulasShortsState.shorts = res.shorts;
+                sinalizarInvalidacaoPilulasShortsPublico(res);
+                renderTudoPilulasShorts();
+              } else {
+                pilulasShortsState.shorts = list.filter((s) => String(s.id) !== String(id));
+                await salvarPilulasShorts(true);
+              }
+              showToast('Short removido da vitrine.', 'ok');
+            } catch (_) {
+              pilulasShortsState.shorts = list.filter((s) => String(s.id) !== String(id));
+              await salvarPilulasShorts(true);
+              showToast('Short removido da vitrine.', 'ok');
+            }
+          }
+        });
+      }
+
+      // Formulário e tabela da Faixa "Pulso dos Shorts RoM"
+      if ($('btn-ps-faixa-limpar')) {
+        $('btn-ps-faixa-limpar').addEventListener('click', limparFormularioFaixaPs);
+      }
+
+      if ($('form-ps-faixa')) {
+        $('form-ps-faixa').addEventListener('submit', async (e) => {
+          e.preventDefault();
+          hideBanner('pilulas-shorts-banner');
+          const texto = ($('ps-faixa-texto') ? $('ps-faixa-texto').value : '').trim();
+          const hrefRaw = ($('ps-faixa-href') ? $('ps-faixa-href').value : '').trim();
+          const estilo = $('ps-faixa-estilo') ? $('ps-faixa-estilo').value : 'default';
+          const icone = ($('ps-faixa-icone') ? $('ps-faixa-icone').value : '').trim();
+          const ordem = Number($('ps-faixa-ordem') ? $('ps-faixa-ordem').value : 1) || 1;
+          const ativo = Boolean($('ps-faixa-ativo') ? $('ps-faixa-ativo').checked : true);
+          const editId = ($('ps-faixa-id') ? $('ps-faixa-id').value : '').trim();
+
+          if (!texto) {
+            showBanner('pilulas-shorts-banner', 'Informe o texto da pílula tática.', 'err');
+            return;
+          }
+          const rotaValid = validarRotaInternaPilula(hrefRaw);
+          if (!rotaValid.ok) {
+            showBanner('pilulas-shorts-banner', rotaValid.msg, 'err');
+            showToast(rotaValid.msg, 'err');
+            return;
+          }
+
+          const list = pilulasShortsState.pilulas_faixa || [];
+          const idx = editId ? list.findIndex((p) => String(p.id) === String(editId)) : -1;
+          const obj = {
+            id: idx >= 0 ? list[idx].id : ('pf-' + Date.now().toString(36)),
+            texto,
+            href: rotaValid.href,
+            estilo,
+            icone,
+            ordem,
+            ativo
+          };
+
+          if (idx >= 0) {
+            list[idx] = obj;
+          } else {
+            list.push(obj);
+          }
+          pilulasShortsState.pilulas_faixa = list;
+          limparFormularioFaixaPs();
+          await salvarPilulasShorts(false);
+        });
+      }
+
+      if ($('tbody-ps-faixa')) {
+        $('tbody-ps-faixa').addEventListener('click', async (e) => {
+          const btn = e.target.closest('button[data-ps-faixa-action]');
+          if (!btn) return;
+          const action = btn.getAttribute('data-ps-faixa-action');
+          const id = btn.getAttribute('data-ps-faixa-id');
+          const list = pilulasShortsState.pilulas_faixa || [];
+          const idx = list.findIndex((p) => String(p.id) === String(id));
+          if (idx < 0) return;
+          const item = list[idx];
+
+          if (action === 'editar') {
+            if ($('ps-faixa-id')) $('ps-faixa-id').value = item.id || '';
+            if ($('ps-faixa-texto')) $('ps-faixa-texto').value = item.texto || '';
+            if ($('ps-faixa-href')) $('ps-faixa-href').value = item.href || '/radar';
+            if ($('ps-faixa-estilo')) $('ps-faixa-estilo').value = item.estilo || 'default';
+            if ($('ps-faixa-icone')) $('ps-faixa-icone').value = item.icone || '';
+            if ($('ps-faixa-ordem')) $('ps-faixa-ordem').value = String(item.ordem || (idx + 1));
+            if ($('ps-faixa-ativo')) $('ps-faixa-ativo').checked = item.ativo !== false;
+            if ($('ps-form-faixa-heading')) $('ps-form-faixa-heading').textContent = `✏️ Editando Pílula: ${item.texto.slice(0, 45)}`;
+            if ($('btn-ps-faixa-submit')) $('btn-ps-faixa-submit').textContent = '💾 Atualizar Pílula da Faixa';
+            $('form-ps-faixa').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+
+          if (action === 'toggle-ativo') {
+            item.ativo = item.ativo === false;
+            await salvarPilulasShorts(true);
+            showToast(item.ativo ? 'Pílula ativada na faixa.' : 'Pílula ocultada da faixa.', 'ok');
+            return;
+          }
+
+          if (action === 'up' || action === 'down') {
+            const sorted = list.slice().sort((a, b) => (Number(a.ordem) || 999) - (Number(b.ordem) || 999));
+            const sIdx = sorted.findIndex((p) => String(p.id) === String(id));
+            const swapIdx = action === 'up' ? sIdx - 1 : sIdx + 1;
+            if (swapIdx >= 0 && swapIdx < sorted.length) {
+              const temp = sorted[sIdx];
+              sorted[sIdx] = sorted[swapIdx];
+              sorted[swapIdx] = temp;
+              sorted.forEach((p, i) => { p.ordem = i + 1; });
+              pilulasShortsState.pilulas_faixa = sorted;
+              await salvarPilulasShorts(true);
+            }
+            return;
+          }
+
+          if (action === 'excluir') {
+            if (!window.confirm(`Excluir a pílula "${item.texto}" da faixa?`)) return;
+            pilulasShortsState.pilulas_faixa = list.filter((p) => String(p.id) !== String(id));
+            await salvarPilulasShorts(true);
+            showToast('Pílula removida da faixa.', 'ok');
+          }
+        });
+      }
+
+      // Controles de configuração e botões Salvar / Recarregar
+      ['ps-cfg-vitrine-ativa', 'ps-cfg-faixa-ativa', 'ps-cfg-fallback-yt', 'ps-cfg-titulo', 'ps-cfg-subtitulo', 'ps-cfg-label-faixa'].forEach((id) => {
+        const el = $(id);
+        if (!el) return;
+        el.addEventListener('change', () => {
+          lerConfigInputsPilulasShorts();
+          atualizarContadoresPilulasShorts();
+          renderPreviewFaixaPs();
+        });
+      });
+
+      if ($('btn-ps-recarregar')) {
+        $('btn-ps-recarregar').addEventListener('click', async () => {
+          const btn = $('btn-ps-recarregar');
+          btn.disabled = true;
+          try {
+            await carregarPilulasShorts();
+            showToast('Pílulas & Shorts recarregados.', 'ok');
+          } finally {
+            btn.disabled = false;
+          }
+        });
+      }
+
+      if ($('btn-ps-salvar-topo')) {
+        $('btn-ps-salvar-topo').addEventListener('click', () => salvarPilulasShorts(false));
+      }
+      if ($('btn-ps-salvar-bottom')) {
+        $('btn-ps-salvar-bottom').addEventListener('click', () => salvarPilulasShorts(false));
+      }
+
+      // Painel rápido de Pílulas & Shorts dentro do Radar Editorial
+      if ($('btn-radar-abrir-gerenciador-ps')) {
+        $('btn-radar-abrir-gerenciador-ps').addEventListener('click', () => {
+          irPara('admin-section-pilulas-shorts');
+        });
+      }
+
+      if ($('btn-radar-ps-quick-add')) {
+        $('btn-radar-ps-quick-add').addEventListener('click', async () => {
+          const urlVal = ($('radar-ps-quick-url') ? $('radar-ps-quick-url').value : '').trim();
+          const titVal = ($('radar-ps-quick-titulo') ? $('radar-ps-quick-titulo').value : '').trim();
+          const catVal = $('radar-ps-quick-categoria') ? $('radar-ps-quick-categoria').value : 'GEOPOLÍTICA';
+          const canVal = ($('radar-ps-quick-canal') ? $('radar-ps-quick-canal').value : '').trim() || 'Canal RoM';
+
+          if (!urlVal || !titVal) {
+            showToast('Preencha o link do YouTube Short/Vídeo e o título.', 'err');
+            return;
+          }
+
+          const btn = $('btn-radar-ps-quick-add');
+          btn.disabled = true;
+          const prev = btn.textContent;
+          btn.textContent = 'Fixando...';
+          try {
+            const item = await adicionarOuAtualizarShortPs({
+              url: urlVal,
+              titulo: titVal,
+              categoria: catVal,
+              canal: canVal,
+              ordem: 1,
+              destaque: true,
+              ativo: true
+            }, true);
+            if ($('radar-ps-quick-url')) $('radar-ps-quick-url').value = '';
+            if ($('radar-ps-quick-titulo')) $('radar-ps-quick-titulo').value = '';
+            showToast(`Short "${item.titulo}" fixado na vitrine!`, 'ok');
+            showBanner('radar-banner', `Short "${item.titulo}" adicionado à vitrine de Pílulas & Shorts Geopolíticos.`, 'ok');
+          } catch (err) {
+            showToast(err.message, 'err');
+            showBanner('radar-banner', err.message, 'err');
+          } finally {
+            btn.disabled = false;
+            btn.textContent = prev;
+          }
+        });
+      }
     })();
   </script>
 </body>

@@ -210,6 +210,158 @@
   /* --------------------------------------------------------------------------
      6. VITRINE DE SHORTS & STORIES GEOPOLÍTICOS
      -------------------------------------------------------------------------- */
+  var SHORTS_PT_CACHE_KEY = 'rom_shorts_pt_cache_v1';
+
+  function loadShortsPtCache() {
+    try {
+      var raw = localStorage.getItem(SHORTS_PT_CACHE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') return parsed;
+      }
+    } catch (e) {}
+    return {};
+  }
+
+  function saveShortsPtCache(cache) {
+    try {
+      localStorage.setItem(SHORTS_PT_CACHE_KEY, JSON.stringify(cache));
+    } catch (e) {}
+  }
+
+  function parecePortuguesShorts(texto) {
+    if (!texto || typeof texto !== 'string') return true;
+    var t = texto.trim();
+    if (!t) return true;
+    if (/\b(the|with|from|into|entering|join|my|giveaway|why|how|what|when|where|who|inside|world|ancient|home|family|members|trillion|dollar|rebuild|fixing|broken|crushing|build|new|context|critical|big|three|america|american|china's|trump's|trump’s)\b/i.test(t)) {
+      return false;
+    }
+    if (/[ãõçêôàáéíóúâ]/i.test(t) || /\b(não|são|está|estão|após|contra|sobre|entre|para|pelo|pela|dos|das|uma|mais|com|como|por|que|no|na|nos|nas|do|da|ao|aos|às|brasil|mundo|guerra|economia|política|governo|presidente|ministro)\b/i.test(t)) {
+      return true;
+    }
+    return false;
+  }
+
+  function traduzirTextoFallbackGtx(texto) {
+    var url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=pt&dt=t&q=' + encodeURIComponent(texto);
+    return fetch(url)
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        if (Array.isArray(data) && Array.isArray(data[0])) {
+          var partes = [];
+          for (var i = 0; i < data[0].length; i++) {
+            if (data[0][i] && data[0][i][0]) {
+              partes.push(data[0][i][0]);
+            }
+          }
+          var joined = partes.join('').trim();
+          if (joined) return joined;
+        }
+        return texto;
+      })
+      .catch(function () {
+        return texto;
+      });
+  }
+
+  function garantirTitulosShortsEmPortugues(items, onUpdated) {
+    if (!Array.isArray(items) || !items.length) return;
+
+    var cache = loadShortsPtCache();
+    var pendentes = {};
+    var pendentesMap = {};
+    var temPendentes = false;
+
+    items.forEach(function (item, idx) {
+      if (!item) return;
+      if (item.titulo_pt) {
+        item.titulo = item.titulo_pt;
+        return;
+      }
+      var original = String(item.titulo || '').trim();
+      if (!original) return;
+
+      if (!parecePortuguesShorts(original)) {
+        if (cache[original]) {
+          item.titulo = cache[original];
+          item.titulo_pt = cache[original];
+        } else {
+          var key = 's' + idx;
+          pendentes[key] = original;
+          pendentesMap[key] = { item: item, original: original };
+          temPendentes = true;
+        }
+      }
+    });
+
+    if (!temPendentes) return;
+
+    function aplicarTraducoes(resultados) {
+      var mudou = false;
+      Object.keys(pendentesMap).forEach(function (key) {
+        var entry = pendentesMap[key];
+        var traduzido = resultados && resultados[key] ? String(resultados[key]).trim() : '';
+        if (traduzido && traduzido !== entry.original) {
+          entry.item.titulo = traduzido;
+          entry.item.titulo_pt = traduzido;
+          cache[entry.original] = traduzido;
+          mudou = true;
+        }
+      });
+      if (mudou) {
+        saveShortsPtCache(cache);
+        if (typeof onUpdated === 'function') {
+          onUpdated(items);
+        }
+      }
+    }
+
+    function executarFallbackGtx(chavesRestantes) {
+      var promessas = chavesRestantes.map(function (key) {
+        var entry = pendentesMap[key];
+        return traduzirTextoFallbackGtx(entry.original).then(function (trad) {
+          var obj = {};
+          obj[key] = trad;
+          return obj;
+        });
+      });
+      Promise.all(promessas).then(function (lista) {
+        var combinado = {};
+        lista.forEach(function (o) {
+          Object.keys(o).forEach(function (k) { combinado[k] = o[k]; });
+        });
+        aplicarTraducoes(combinado);
+      });
+    }
+
+    fetch('/api/traduzir', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ lang: 'pt', itens: pendentes })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var traducoes = (data && (data.itens || data.traducoes || data)) || {};
+        var faltantes = [];
+        Object.keys(pendentesMap).forEach(function (key) {
+          var val = traducoes[key];
+          if (!val || val === pendentesMap[key].original || !parecePortuguesShorts(val)) {
+            faltantes.push(key);
+          }
+        });
+        aplicarTraducoes(traducoes);
+        if (faltantes.length) {
+          executarFallbackGtx(faltantes);
+        }
+      })
+      .catch(function () {
+        executarFallbackGtx(Object.keys(pendentesMap));
+      });
+  }
+
   function syncShortsVisibility() {
     var section = document.getElementById('rom-shorts-section');
     if (!section) return;
@@ -237,15 +389,111 @@
     }
   }
 
-  function initShortsCarousel() {
+  function renderPilulasFaixa(data) {
+    var showcase = document.getElementById('v22-shorts-showcase');
+    if (!showcase) return;
+
+    var cfg = (data && data.config) || {};
+    if (cfg.faixa_pulso_ativa === false) {
+      showcase.hidden = true;
+      showcase.style.display = 'none';
+      return;
+    }
+
+    showcase.hidden = false;
+    showcase.style.display = '';
+
+    if (cfg.label_faixa_pulso) {
+      var labelSpans = showcase.querySelectorAll('.v22-shorts-showcase-label span:not(.hud-radar-dot)');
+      if (labelSpans && labelSpans.length) {
+        labelSpans[labelSpans.length - 1].textContent = cfg.label_faixa_pulso;
+      }
+    }
+
+    var rawList = (data && Array.isArray(data.pilulas_faixa)) ? data.pilulas_faixa : null;
+    if (!rawList) return;
+
+    var ativas = rawList
+      .filter(function (p) { return p && p.ativo !== false && String(p.texto || '').trim(); })
+      .slice()
+      .sort(function (a, b) {
+        return (Number(a.ordem) || 999) - (Number(b.ordem) || 999);
+      });
+
+    var tagsList = showcase.querySelector('.v22-shorts-tags-list');
+    if (!tagsList) return;
+
+    if (!ativas.length) {
+      showcase.hidden = true;
+      showcase.style.display = 'none';
+      return;
+    }
+
+    var html = '';
+    ativas.forEach(function (p) {
+      var href = String(p.href || '/radar').trim() || '/radar';
+      var isInternal = href.charAt(0) === '/';
+      var estilo = String(p.estilo || 'default').toLowerCase();
+      var extraClass = estilo === 'emerald' ? ' is-emerald' : (estilo === 'cyan' ? ' is-cyan' : '');
+      var linkAttrs = isInternal
+        ? 'href="' + escHtml(href) + '" data-spa-link'
+        : 'href="' + escHtml(href) + '" target="_blank" rel="noopener noreferrer"';
+      var iconHtml = '';
+      if (p.icone && String(p.icone).trim()) {
+        iconHtml = '<img src="' + escHtml(String(p.icone).trim()) + '" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"> ';
+      }
+      html += '<a ' + linkAttrs + ' class="v22-impact-strip' + extraClass + '">' + iconHtml + escHtml(p.texto) + '</a>';
+    });
+
+    tagsList.innerHTML = html;
+  }
+
+  function applyShortsVitrineHeader(cfg) {
     var section = document.getElementById('rom-shorts-section');
-    var track = document.getElementById('rom-shorts-track');
-    if (!track) return;
+    if (!section || !cfg) return;
+    var titleEl = section.querySelector('.rom-shorts-title-group h3');
+    var subEl = section.querySelector('.rom-shorts-title-group .rom-shorts-sub');
+    if (titleEl && cfg.titulo_vitrine) {
+      titleEl.textContent = cfg.titulo_vitrine;
+    }
+    if (subEl && cfg.subtitulo_vitrine) {
+      subEl.textContent = cfg.subtitulo_vitrine;
+    }
+  }
 
-    observeRadarForShorts();
-    syncShortsVisibility();
+  function fetchPilulasShortsConfig() {
+    var ts = Date.now();
+    var endpoints = [
+      '/v2/pilulas-shorts?_t=' + ts,
+      '/api/pilulas-shorts?_t=' + ts,
+      '/data/pilulas_shorts.json?_t=' + ts
+    ];
 
-    fetch('/data/noticias_youtube.json')
+    function tryNext(idx) {
+      if (idx >= endpoints.length) {
+        return Promise.resolve(null);
+      }
+      return fetch(endpoints[idx], { cache: 'no-store' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          if (data && (Array.isArray(data.shorts) || Array.isArray(data.pilulas_faixa) || data.config)) {
+            return data;
+          }
+          throw new Error('Formato inválido');
+        })
+        .catch(function () {
+          return tryNext(idx + 1);
+        });
+    }
+
+    return tryNext(0);
+  }
+
+  function carregarFallbackYoutubeShorts(section) {
+    return fetch('/data/noticias_youtube.json?_t=' + Date.now())
       .then(function (res) { return res.json(); })
       .then(function (data) {
         var items = (data && Array.isArray(data.items)) ? data.items : [];
@@ -259,7 +507,11 @@
 
         youtubeCache = items;
         if (section) section.dataset.hasItems = '1';
-        renderShortsItems(items.slice(0, 10));
+        var topItems = items.slice(0, 10);
+        garantirTitulosShortsEmPortugues(topItems, function (traduzidos) {
+          renderShortsItems(traduzidos);
+        });
+        renderShortsItems(topItems);
         setupShortsCarouselControls();
         syncShortsVisibility();
       })
@@ -268,6 +520,72 @@
           section.dataset.hasItems = '0';
           section.hidden = true;
         }
+      });
+  }
+
+  function initShortsCarousel() {
+    var section = document.getElementById('rom-shorts-section');
+    var track = document.getElementById('rom-shorts-track');
+    if (!track) return;
+
+    observeRadarForShorts();
+    syncShortsVisibility();
+
+    fetchPilulasShortsConfig()
+      .then(function (psData) {
+        if (psData) {
+          try {
+            localStorage.setItem('rom_pilulas_shorts_cache', JSON.stringify(psData));
+          } catch (e) {}
+
+          renderPilulasFaixa(psData);
+          var cfg = psData.config || {};
+          applyShortsVitrineHeader(cfg);
+
+          if (cfg.vitrine_ativa === false) {
+            if (section) {
+              section.dataset.hasItems = '0';
+              section.hidden = true;
+            }
+            return;
+          }
+
+          var rawShorts = Array.isArray(psData.shorts) ? psData.shorts : [];
+          var activeShorts = rawShorts
+            .filter(function (s) { return s && s.ativo !== false && (s.url || s.video_id); })
+            .slice()
+            .sort(function (a, b) {
+              var da = a.destaque ? 1 : 0;
+              var db = b.destaque ? 1 : 0;
+              if (db !== da) return db - da;
+              return (Number(a.ordem) || 999) - (Number(b.ordem) || 999);
+            });
+
+          if (activeShorts.length > 0) {
+            youtubeCache = activeShorts;
+            if (section) section.dataset.hasItems = '1';
+            garantirTitulosShortsEmPortugues(activeShorts, function (traduzidos) {
+              renderShortsItems(traduzidos);
+            });
+            renderShortsItems(activeShorts);
+            setupShortsCarouselControls();
+            syncShortsVisibility();
+            return;
+          }
+
+          if (cfg.usar_fallback_youtube === false) {
+            if (section) {
+              section.dataset.hasItems = '0';
+              section.hidden = true;
+            }
+            return;
+          }
+        }
+
+        return carregarFallbackYoutubeShorts(section);
+      })
+      .catch(function () {
+        carregarFallbackYoutubeShorts(section);
       });
   }
 
@@ -366,22 +684,23 @@
 
     var html = '';
     items.forEach(function (item) {
-      var thumb = item.thumbnail || item.imagem_url || 'https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=500&auto=format&fit=crop';
-      var title = item.titulo || 'Análise Geopolítica';
+      var vid = item.video_id || '';
+      var thumb = item.thumbnail || item.imagem_url || (vid ? ('https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg') : 'https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=500&auto=format&fit=crop');
+      var title = item.titulo_pt || item.titulo || 'Análise Geopolítica';
       var channel = item.canal || item.fonte_nome || 'Canal RoM';
-      var url = item.url || ('https://www.youtube.com/watch?v=' + (item.video_id || ''));
+      var url = item.url || (vid ? ('https://www.youtube.com/shorts/' + vid) : 'https://www.youtube.com/@rodando-o-mundo');
       var tag = item.categoria || 'ANÁLISE';
 
-      html += '<a class="rom-short-card" href="' + url + '" target="_blank" rel="noopener noreferrer" title="' + title.replace(/"/g, '&quot;') + '">';
-      html += '<img class="rom-short-thumb" src="' + thumb + '" alt="" loading="lazy">';
+      html += '<a class="rom-short-card" href="' + escHtml(url) + '" target="_blank" rel="noopener noreferrer" title="' + escHtml(title) + '">';
+      html += '<img class="rom-short-thumb" src="' + escHtml(thumb) + '" alt="" loading="lazy">';
       html += '<div class="rom-short-overlay"></div>';
       html += '<div class="rom-short-play-badge" aria-hidden="true">';
       html += '<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
       html += '</div>';
       html += '<div class="rom-short-content">';
-      html += '<span class="rom-short-tag">' + tag + '</span>';
-      html += '<h4 class="rom-short-title">' + title + '</h4>';
-      html += '<span class="rom-short-channel"><span>▶</span> ' + channel + '</span>';
+      html += '<span class="rom-short-tag">' + escHtml(tag) + '</span>';
+      html += '<h4 class="rom-short-title">' + escHtml(title) + '</h4>';
+      html += '<span class="rom-short-channel"><span>▶</span> ' + escHtml(channel) + '</span>';
       html += '</div>';
       html += '</a>';
     });

@@ -15,7 +15,11 @@ import * as apiTraduzir from './functions/api/traduzir.js';
 import * as apiUltimasNoticias from './functions/api/ultimas-noticias.js';
 import * as apiVitrineEmAlta from './functions/api/vitrine-em-alta.js';
 import * as apiPatrocinadores from './functions/api/patrocinadores.js';
-import { sortirCardsRodizioAmplo } from './functions/api/radar.js';
+import {
+  garantirCardsEmPortuguesRadar,
+  parecePortuguesRadar,
+  sortirCardsRodizioAmplo,
+} from './functions/api/radar.js';
 import {
   isRefreshRequest,
   newsResponseHeaders,
@@ -643,7 +647,8 @@ async function handleRadarHybrid(request, env) {
                 id: item.id || `yt-${idx + 1}`,
                 video_id: item.video_id || '',
                 slug: item.slug || `yt-${idx + 1}`,
-                titulo: item.titulo || '',
+                titulo: item.titulo_pt || item.titulo || '',
+                titulo_original: item.titulo_original || '',
                 resumo: resumoYt,
                 analise: analiseYt,
                 categoria: normalizarRadar(item.categoria || 'geopolitica') || 'geopolitica',
@@ -759,7 +764,8 @@ async function handleRadarHybrid(request, env) {
               id: card.id || `feed-${idx + 1}`,
               video_id: card.video_id || '',
               slug: card.slug || '',
-              titulo: card.titulo || '',
+              titulo: card.titulo_pt || card.titulo || '',
+              titulo_original: card.titulo_original || '',
               resumo: resumoCard,
               analise: analiseCard,
               categoria: normalizarRadar(card.categoria || 'geopolitica') || 'geopolitica',
@@ -801,10 +807,13 @@ async function handleRadarHybrid(request, env) {
       const vid = String(y.video_id || '').trim();
       const parFeed = (u && feedPorUrl.get(u)) || (vid && feedPorVid.get(vid));
       if (parFeed) {
-        if (parFeed.titulo && parFeed.titulo !== y.titulo) {
+        if (parFeed.titulo && parFeed.titulo !== y.titulo && parecePortuguesRadar(parFeed.titulo)) {
+          if (y.titulo && !parecePortuguesRadar(y.titulo) && !y.titulo_original) {
+            y.titulo_original = y.titulo;
+          }
           y.titulo = parFeed.titulo;
         }
-        if (parFeed.resumo && parFeed.resumo !== y.resumo) {
+        if (parFeed.resumo && parFeed.resumo !== y.resumo && parecePortuguesRadar(parFeed.resumo)) {
           y.resumo = parFeed.resumo;
         }
         if (parFeed.analise && !y.analise) {
@@ -812,6 +821,11 @@ async function handleRadarHybrid(request, env) {
         }
       }
     }
+
+    await Promise.all([
+      garantirCardsEmPortuguesRadar(cardsYt),
+      garantirCardsEmPortuguesRadar(cardsFeed),
+    ]);
 
     const titulosVistos = new Set();
     const urlsVideosVistos = new Set();

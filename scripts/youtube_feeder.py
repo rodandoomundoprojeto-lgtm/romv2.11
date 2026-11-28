@@ -18,6 +18,7 @@ import re
 import sys
 import tempfile
 import unicodedata
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -342,6 +343,236 @@ def _limpar_analise_youtube(analise: Any, resumo: str, resumo_bruto: str = "") -
     return cand
 
 
+_CACHE_TRADUCAO_YT: Dict[str, str] = {}
+
+_RE_INGLES_FORTE_YT = re.compile(
+    r"\b("
+    r"the|with|entering|join|my|giveaway|building|fixing|crushing|broken|world|ancient|home|"
+    r"family|members|trillion|dollar|rebuild|critical|context|big|three|build|new|america|"
+    r"from|into|about|this|that|what|when|where|why|how|who|which|their|there|here|after|"
+    r"before|under|over|between|through|during|without|within|against|among|around|behind|"
+    r"beyond|inside|outside|upon|toward|towards|unto|until|while|since|because|although|"
+    r"though|unless|whether|either|neither|both|each|every|other|another|such|only|own|"
+    r"same|than|too|very|just|now|then|also|well|back|still|even|most|some|many|much|"
+    r"more|few|less|least|first|last|next|old|young|long|great|little|good|bad|high|low|"
+    r"large|small|big|right|left|early|late|hard|easy|free|full|sure|clear|real|true|"
+    r"false|open|close|closed|dead|alive|ready|simple|single|double|whole|half|main|"
+    r"major|minor|final|recent|current|past|future|present|modern|foreign|local|national|"
+    r"global|public|private|common|special|general|human|social|political|economic|military|"
+    r"financial|cultural|historical|traditional|official|personal|natural|physical|mental|"
+    r"central|federal|legal|medical|nuclear|royal|civil|secret|dark|deep|wide|far|near|"
+    r"fast|slow|hot|cold|warm|cool|dry|wet|clean|dirty|safe|dangerous|rich|poor|happy|sad|"
+    r"angry|afraid|proud|strong|weak|heavy|light|hard|soft|loud|quiet|bright|clear|empty|"
+    r"hidden|mountains|giant|round|fortress|called|where|thousand|people|traditionally|live|"
+    r"together|roof|these|homes|were|built|centuries|ago|protect|entire|clans|today|they|"
+    r"heritage|site|special|discount|get|items|code|coupon|bundle|countries|country|city|"
+    r"cities|town|village|island|border|war|peace|army|force|power|system|systems|government|"
+    r"president|minister|king|queen|leader|party|state|states|united|kingdom|london|britain|"
+    r"british|american|chinese|russian|indian|european|african|asian|middle|east|west|north|"
+    r"south|watch|video|channel|subscribe|like|share|comment|episode|part|full|story|news|"
+    r"update|breaking|report|analysis|explained|interview|podcast|review|guide|tips|tricks|"
+    r"facts|truth|lies|secret|secrets|mystery|history|future|life|death|money|business|"
+    r"market|trade|crisis|collapse|rise|fall|end|beginning|start|stop|make|made|take|took|"
+    r"give|gave|go|went|come|came|see|saw|know|knew|think|thought|say|said|tell|told|find|"
+    r"found|look|looked|want|wanted|need|needed|use|used|work|worked|try|tried|ask|asked|"
+    r"feel|felt|become|became|leave|left|put|mean|meant|keep|kept|let|begin|began|seem|"
+    r"seemed|help|helped|talk|talked|turn|turned|show|showed|hear|heard|play|played|run|"
+    r"ran|move|moved|like|liked|live|lived|believe|believed|hold|held|bring|brought|happen|"
+    r"happened|write|wrote|provide|provided|sit|sat|stand|stood|lose|lost|pay|paid|meet|met|"
+    r"include|included|continue|continued|set|learn|learned|change|changed|lead|led|understand|"
+    r"understood|watch|watched|follow|followed|stop|stopped|create|created|speak|spoke|read|"
+    r"allow|allowed|add|added|spend|spent|grow|grew|open|opened|walk|walked|win|won|offer|"
+    r"offered|remember|remembered|love|loved|consider|considered|appear|appeared|buy|bought|"
+    r"wait|waited|serve|served|die|died|send|sent|expect|expected|build|built|stay|stayed|"
+    r"fall|fell|cut|reach|reached|kill|killed|remain|remained"
+    r")\b",
+    re.IGNORECASE,
+)
+
+_RE_POSSE_INGLES_YT = re.compile(r"\b[A-Za-z]{2,}['’]s\b")
+
+_RE_PORTUGUES_FORTE_YT = re.compile(
+    r"\b("
+    r"não|nao|você|voce|está|esta|estão|estao|são|sao|será|sera|seria|foram|fazer|feito|"
+    r"sobre|entre|contra|depois|antes|ainda|agora|hoje|ontem|amanhã|amanha|sempre|nunca|"
+    r"muito|muita|muitos|muitas|pouco|pouca|todo|toda|todos|todas|tudo|nada|algo|alguém|"
+    r"ninguém|qualquer|cada|outro|outra|outros|outras|mesmo|mesma|próprio|proprio|novo|nova|"
+    r"novos|novas|grande|grandes|pequeno|pequena|melhor|pior|maior|menor|primeiro|primeira|"
+    r"último|ultimo|última|ultima|nosso|nossa|nossos|nossas|dele|dela|deles|delas|este|esta|"
+    r"estes|estas|esse|essa|esses|essas|aquele|aquela|aqueles|aquelas|isto|isso|aquilo|"
+    r"onde|quando|como|porque|porquê|qual|quais|quem|cujo|cuja|para|pelo|pela|pelos|pelas|"
+    r"num|numa|nuns|numas|dum|duma|duns|dumas|daqui|dali|daí|aonde|enquanto|embora|apesar|"
+    r"durante|mediante|conforme|segundo|perante|através|atraves|além|alem|aquém|aquem|"
+    r"governo|presidente|ministro|ministério|ministerio|câmara|camara|senado|congresso|"
+    r"deputado|deputados|senador|senadores|stf|tse|justiça|justica|lei|leis|direito|direitos|"
+    r"país|pais|países|paises|mundo|brasil|brasileiro|brasileira|brasileiros|brasileiras|"
+    r"economia|econômico|economico|econômica|economica|mercado|mercados|dólar|dolar|juros|"
+    r"inflação|inflacao|imposto|impostos|dívida|divida|crise|recessão|recessao|bolsa|"
+    r"investimento|investimentos|dinheiro|salário|salario|trabalho|trabalhadores|empresa|"
+    r"empresas|banco|bancos|crédito|credito|renda|contas|públicas|publicas|público|publico|"
+    r"política|politica|político|politico|eleições|eleicoes|eleitoral|voto|partido|poder|"
+    r"guerra|conflito|ataque|ataques|defesa|militar|militares|acordo|cúpula|cupula|onu|"
+    r"otan|rússia|russia|ucrânia|ucrania|estados\s+unidos|eua|oriente\s+médio|irã|ira|"
+    r"israel|alemanha|frança|franca|reino\s+unido|japão|japao|índia|india|áfrica|africa|"
+    r"américa|america|sul|norte|leste|oeste|história|historia|histórico|historico|cultura|"
+    r"sociedade|educação|educacao|saúde|saude|segurança|seguranca|violência|violencia|"
+    r"clima|climático|climatico|floresta|florestas|energia|petróleo|petroleo|combustível|"
+    r"análise|analise|cobertura|vídeo|video|canal|entenda|veja|confira|assista|episódio|"
+    r"debate|discute|discutem|explica|mostra|revela|aponta|alerta|destaca|aprova|condena|ameaça|"
+    r"magia|negra|branca|arte|pela|são|sao|caetano|multiplicadores|participe|meu|sorteio|"
+    r"efeito|direita|esquerda|dividida|queimadas|volta|espanha|europa|conselho|tribunal|"
+    r"especial|recebe|xadrez|verbal|investiguei|nação|nacao|antiga|do|da|dos|das|no|na|nos|nas|"
+    r"ao|aos|às|as|os|um|uma|com|sem|por|em|de"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def parece_portugues_yt(texto: str) -> bool:
+    """
+    Detecta de forma determinística e robusta se um título ou resumo de vídeo do YouTube
+    já está em português (True) ou se está em inglês/outro idioma e precisa de tradução (False).
+    """
+    t = unicodedata.normalize("NFC", str(texto or "")).strip()
+    if not t:
+        return True
+
+    # Remove URLs, hashtags e handles para análise limpa
+    t_limpo = _RE_URL_YT.sub(" ", t)
+    t_limpo = _RE_HASHTAG_YT.sub(" ", t_limpo)
+    t_limpo = re.sub(r"@\S+", " ", t_limpo).strip()
+    if not t_limpo:
+        return True
+
+    # Posse em inglês (ex: China's, Trump’s, America’s) é indicador forte de inglês
+    tem_posse_en = bool(_RE_POSSE_INGLES_YT.search(t_limpo))
+    hits_en = len(_RE_INGLES_FORTE_YT.findall(t_limpo))
+    hits_pt = len(_RE_PORTUGUES_FORTE_YT.findall(t_limpo))
+    tem_diacritico_pt = bool(re.search(r"[ãõçêôáéíóúàâüÃÕÇÊÔÁÉÍÓÚÀÂÜ]", t_limpo))
+    tem_exclusivo_pt = bool(re.search(r"[ãõçÃÕÇ]", t_limpo))
+
+    # Se possui apóstrofo possessivo inglês ("China's", "Trump’s") e palavras inglesas
+    if tem_posse_en and hits_en >= 1 and not tem_exclusivo_pt:
+        return False
+
+    # Se tem 2+ marcadores fortes do inglês e mais inglês que português
+    if hits_en >= 2 and hits_en > hits_pt and not tem_exclusivo_pt:
+        return False
+
+    # Se tem pelo menos 1 marcador forte do inglês e nenhum sinal de português
+    if hits_en >= 1 and hits_pt == 0 and not tem_diacritico_pt:
+        return False
+
+    # Se tem caracteres exclusivos do português (ã, õ, ç) e não é dominado por inglês
+    if tem_exclusivo_pt and hits_en <= hits_pt + 1:
+        return True
+
+    # Se tem acentuação comum ao português e pelo menos 1 palavra portuguesa (ou zero inglês)
+    if tem_diacritico_pt and (hits_pt >= 1 or hits_en == 0):
+        return True
+
+    # Se tem palavras portuguesas inequívocas e não perde para o inglês
+    if hits_pt >= 1 and hits_pt >= hits_en:
+        return True
+
+    # Textos curtos sem palavras em inglês (ex: nomes próprios brasileiros / siglas)
+    palavras = re.findall(r"[A-Za-zÀ-ÿ]{2,}", t_limpo)
+    if len(palavras) <= 3 and hits_en == 0:
+        return True
+
+    return False
+
+
+def traduzir_texto_pt_yt(texto: str, timeout: float = 3.5) -> str:
+    """
+    Traduz um texto em idioma estrangeiro para português usando endpoints gratuitos do Google Translate
+    (clients5.google.com com fallback para translate.googleapis.com), com cache em memória.
+    """
+    bruto = str(texto or "").strip()
+    if not bruto or parece_portugues_yt(bruto):
+        return bruto
+
+    if bruto in _CACHE_TRADUCAO_YT:
+        return _CACHE_TRADUCAO_YT[bruto]
+
+    q_enc = urllib.parse.quote(bruto)
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/json, text/plain, */*",
+    }
+
+    # 1. Endpoint primário: clients5.google.com
+    url_clients5 = f"https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=pt&q={q_enc}"
+    try:
+        req = urllib.request.Request(url_clients5, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw_json = resp.read().decode("utf-8", errors="ignore")
+            dados = json.loads(raw_json)
+            trad = ""
+            if isinstance(dados, list) and dados:
+                primeiro = dados[0]
+                if isinstance(primeiro, list) and primeiro:
+                    trad = str(primeiro[0] or "").strip()
+                elif isinstance(primeiro, str):
+                    trad = primeiro.strip()
+            if trad:
+                _CACHE_TRADUCAO_YT[bruto] = trad
+                return trad
+    except Exception:
+        pass
+
+    # 2. Fallback: translate.googleapis.com
+    url_gtx = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=pt&dt=t&q={q_enc}"
+    try:
+        req2 = urllib.request.Request(url_gtx, headers=headers)
+        with urllib.request.urlopen(req2, timeout=timeout) as resp2:
+            raw_json2 = resp2.read().decode("utf-8", errors="ignore")
+            dados2 = json.loads(raw_json2)
+            if isinstance(dados2, list) and dados2 and isinstance(dados2[0], list):
+                partes = [str(seg[0]) for seg in dados2[0] if isinstance(seg, list) and seg and seg[0]]
+                trad2 = "".join(partes).strip()
+                if trad2:
+                    _CACHE_TRADUCAO_YT[bruto] = trad2
+                    return trad2
+    except Exception:
+        pass
+
+    return bruto
+
+
+def _garantir_item_em_portugues_yt(item: Dict[str, Any]) -> Dict[str, Any]:
+    """
+    Garante que `titulo` e `resumo` de um item de vídeo do YouTube estejam em português.
+    Se o título original for traduzido, preserva-o em `titulo_original`.
+    """
+    if not isinstance(item, dict):
+        return item
+
+    titulo_atual = str(item.get("titulo") or "").strip()
+    if titulo_atual and not parece_portugues_yt(titulo_atual):
+        trad_tit = traduzir_texto_pt_yt(titulo_atual)
+        if trad_tit and trad_tit != titulo_atual:
+            if not item.get("titulo_original"):
+                item["titulo_original"] = titulo_atual
+            item["titulo"] = trad_tit
+
+    resumo_atual = str(item.get("resumo") or "").strip()
+    if resumo_atual and not parece_portugues_yt(resumo_atual):
+        trad_res = traduzir_texto_pt_yt(resumo_atual)
+        if trad_res and trad_res != resumo_atual:
+            canal_nome = str(item.get("fonte_nome") or item.get("canal") or "YouTube").strip()
+            item["resumo"] = limpar_descricao_youtube(
+                trad_res,
+                titulo=str(item.get("titulo") or ""),
+                nome_canal=canal_nome,
+            )
+
+    return item
+
+
 def _normalizar_item_video(
     video_id: str,
     titulo: str,
@@ -392,7 +623,7 @@ def _normalizar_item_video(
         item["captura_tempo_real"] = True
     if recem_lancado:
         item["recem_lancado"] = True
-    return item
+    return _garantir_item_em_portugues_yt(item)
 
 
 def coletar_canal(source: Dict[str, Any], max_por_canal: int = 3) -> List[Dict[str, Any]]:
@@ -585,7 +816,9 @@ def _sincronizar_videos_com_feed_output(
         }
         if v.get("aprovado_manualmente"):
             card["aprovado_manualmente"] = True
-        return card
+        if v.get("titulo_original"):
+            card["titulo_original"] = v["titulo_original"]
+        return _garantir_item_em_portugues_yt(card)
 
     cards_videos = [
         _normalizar_para_card_feed(v)
@@ -627,10 +860,23 @@ def _sincronizar_videos_com_feed_output(
                 existente["origem_video"] = True
                 if not existente.get("origem") or existente.get("origem") == "rss":
                     existente["origem"] = "video"
+                tit_existente = str(existente.get("titulo") or "").strip()
+                if cv.get("titulo") and (not tit_existente or not parece_portugues_yt(tit_existente)):
+                    if tit_existente and not existente.get("titulo_original"):
+                        existente["titulo_original"] = tit_existente
+                    existente["titulo"] = cv["titulo"]
+                if cv.get("titulo_original") and not existente.get("titulo_original"):
+                    existente["titulo_original"] = cv["titulo_original"]
                 res_existente = str(existente.get("resumo") or "").strip()
-                res_eh_generico = not res_existente or res_existente.startswith("Análise publicada pelo canal") or res_existente.startswith("Análise e cobertura em vídeo")
+                res_eh_generico = (
+                    not res_existente
+                    or res_existente.startswith("Análise publicada pelo canal")
+                    or res_existente.startswith("Análise e cobertura em vídeo")
+                    or not parece_portugues_yt(res_existente)
+                )
                 if cv.get("resumo") and res_eh_generico:
                     existente["resumo"] = cv["resumo"]
+                _garantir_item_em_portugues_yt(existente)
                 existente["analise"] = _limpar_analise_youtube(
                     existente.get("analise"),
                     existente.get("resumo") or "",
@@ -806,7 +1052,8 @@ def _executar_bot_youtube_impl(
     for old_it in itens_existentes:
         old_vid = str(old_it.get("video_id") or "").strip()
         old_url = str(old_it.get("url") or old_it.get("fonte_url") or "").strip()
-        if old_it.get("analise") or (old_it.get("titulo") and any(c in old_it.get("titulo") for c in "áéíóúâêîôûãõçÁÉÍÓÚÂÊÎÔÛÃÕÇ")):
+        old_tit = str(old_it.get("titulo") or "").strip()
+        if old_it.get("analise") or (old_tit and parece_portugues_yt(old_tit)):
             if old_vid and old_vid not in traducoes_por_id:
                 traducoes_por_id[old_vid] = old_it
             if old_url and old_url not in traducoes_por_url:
@@ -844,13 +1091,20 @@ def _executar_bot_youtube_impl(
         # Enriquecimento com traduções em português se houver
         trad = (traducoes_por_id.get(vid) if vid else None) or (traducoes_por_url.get(vurl) if vurl else None)
         if trad is not None:
-            if trad.get("titulo") and trad["titulo"] != v_merged.get("titulo"):
-                v_merged["titulo"] = trad["titulo"]
-            if trad.get("resumo") and trad["resumo"] != v_merged.get("resumo"):
-                v_merged["resumo"] = trad["resumo"]
+            trad_tit = str(trad.get("titulo") or "").strip()
+            if trad_tit and parece_portugues_yt(trad_tit) and trad_tit != v_merged.get("titulo"):
+                if v_merged.get("titulo") and not parece_portugues_yt(str(v_merged["titulo"])) and not v_merged.get("titulo_original"):
+                    v_merged["titulo_original"] = v_merged["titulo"]
+                v_merged["titulo"] = trad_tit
+            if trad.get("titulo_original") and not v_merged.get("titulo_original"):
+                v_merged["titulo_original"] = trad["titulo_original"]
+            trad_res = str(trad.get("resumo") or "").strip()
+            if trad_res and parece_portugues_yt(trad_res) and trad_res != v_merged.get("resumo"):
+                v_merged["resumo"] = trad_res
             if trad.get("analise") and not v_merged.get("analise"):
                 v_merged["analise"] = trad["analise"]
 
+        _garantir_item_em_portugues_yt(v_merged)
         novos_enriquecidos.append(v_merged)
 
     # Itens protegidos que ainda não apareceram no RSS (ex: captura HTML em tempo real ou link direto avulso)
@@ -867,6 +1121,7 @@ def _executar_bot_youtube_impl(
         prot_res_limpo = limpar_descricao_youtube(prot_res_bruto, titulo=prot_tit, nome_canal=prot_canal)
         prot_limpo["resumo"] = prot_res_limpo
         prot_limpo["analise"] = _limpar_analise_youtube(prot_limpo.get("analise"), prot_res_limpo, prot_res_bruto)
+        _garantir_item_em_portugues_yt(prot_limpo)
         protegidos_ausentes_no_rss.append(prot_limpo)
         qtd_preservados += 1
 
@@ -1568,6 +1823,9 @@ def aprovar_video_manual_youtube(video_data: Dict[str, Any], target_path: Option
         "paises_envolvidos": paises,
         "aprovado_manualmente": True,
     }
+    if video_data.get("titulo_original"):
+        item_normalizado["titulo_original"] = str(video_data["titulo_original"]).strip()
+    _garantir_item_em_portugues_yt(item_normalizado)
 
     dados_arquivo = {
         "ok": True,
@@ -1723,6 +1981,7 @@ def adicionar_fonte_e_coletar_para_radar(
         link = str(old_v.get("url") or old_v.get("fonte_url") or "").strip()
         if (vid and vid in vistos_ids) or (link and link in vistos_links):
             continue
+        _garantir_item_em_portugues_yt(old_v)
         mesclados.append(old_v)
 
     # 4. Gravar atomicamente noticias_youtube.json
@@ -1755,6 +2014,75 @@ def adicionar_fonte_e_coletar_para_radar(
         "videos_adicionados": len(videos_inseridos),
         "total_videos_radar": len(mesclados),
         "videos": videos_inseridos,
+    }
+
+
+def higienizar_arquivos_youtube_pt(
+    yt_path: Optional[Path] = None,
+    feed_path: Optional[Path] = None,
+) -> Dict[str, Any]:
+    """
+    Varre data/noticias_youtube.json e data/feed_output.json, traduzindo para português
+    qualquer título ou resumo em idioma estrangeiro e sincronizando os vídeos traduzidos.
+    """
+    y_path = yt_path or DEFAULT_OUT_PATH
+    f_path = feed_path or FEED_OUTPUT_PATH
+    traduzidos_yt = 0
+    traduzidos_feed = 0
+    itens_yt: List[Dict[str, Any]] = []
+
+    if y_path.is_file():
+        try:
+            payload_yt = json.loads(y_path.read_text(encoding="utf-8"))
+            if isinstance(payload_yt, dict) and isinstance(payload_yt.get("items"), list):
+                for it in payload_yt["items"]:
+                    if not isinstance(it, dict):
+                        continue
+                    tit_ant = str(it.get("titulo") or "")
+                    res_ant = str(it.get("resumo") or "")
+                    _garantir_item_em_portugues_yt(it)
+                    if it.get("titulo") != tit_ant or it.get("resumo") != res_ant:
+                        traduzidos_yt += 1
+                    itens_yt.append(it)
+                payload_yt["items"] = itens_yt
+                payload_yt["atualizadoEm"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                gravar_payload_atomicamente(payload_yt, y_path)
+        except Exception as err_yt:
+            print(f"[!] Erro ao higienizar {y_path}: {err_yt}", file=sys.stderr)
+
+    if f_path.is_file():
+        try:
+            raw_feed = json.loads(f_path.read_text(encoding="utf-8"))
+            is_dict = isinstance(raw_feed, dict) and isinstance(raw_feed.get("items"), list)
+            lista_feed = raw_feed["items"] if is_dict else (raw_feed if isinstance(raw_feed, list) else [])
+            for card in lista_feed:
+                if not isinstance(card, dict):
+                    continue
+                tit_ant = str(card.get("titulo") or "")
+                res_ant = str(card.get("resumo") or "")
+                _garantir_item_em_portugues_yt(card)
+                if card.get("titulo") != tit_ant or card.get("resumo") != res_ant:
+                    traduzidos_feed += 1
+            if is_dict and isinstance(raw_feed, dict):
+                raw_feed["items"] = lista_feed
+                raw_feed["atualizadoEm"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                gravar_payload_atomicamente(raw_feed, f_path)
+            else:
+                gravar_payload_atomicamente(lista_feed, f_path)
+        except Exception as err_f:
+            print(f"[!] Erro ao higienizar {f_path}: {err_f}", file=sys.stderr)
+
+    if itens_yt:
+        try:
+            _sincronizar_videos_com_feed_output(itens_yt[:35], feed_path=f_path)
+        except Exception:
+            pass
+
+    return {
+        "ok": True,
+        "traduzidos_youtube": traduzidos_yt,
+        "traduzidos_feed_output": traduzidos_feed,
+        "total_youtube": len(itens_yt),
     }
 
 

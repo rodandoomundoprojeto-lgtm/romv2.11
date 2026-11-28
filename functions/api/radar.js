@@ -351,6 +351,86 @@ function limparAnaliseRadar(analiseBruta, resumo) {
   return analise;
 }
 
+const CACHE_TRAD_PT_RADAR = new Map();
+const RE_INGLES_RADAR = /\b(the|with|entering|join|my|giveaway|building|fixing|crushing|broken|world|ancient|home|family|members|trillion|dollar|rebuild|critical|context|big|three|build|new|america|from|into|about|this|that|what|when|where|why|how|who|which|their|there|after|before|under|over|between|through|during|without|within|against|countries|country|city|war|peace|government|president|minister|united|kingdom|london|britain|american|chinese|russian)\b/gi;
+const RE_PORTUGUES_RADAR = /\b(não|nao|você|voce|está|esta|estão|estao|são|sao|será|sera|sobre|entre|contra|depois|antes|ainda|agora|hoje|muito|todo|toda|todos|todas|governo|presidente|ministro|país|pais|países|paises|mundo|brasil|economia|mercado|dólar|dolar|juros|inflação|inflacao|política|politica|guerra|ataque|acordo|cúpula|cupula|rússia|russia|ucrânia|ucrania|eua|irã|ira|análise|analise|vídeo|video|canal|entenda|como|para|pelo|pela|pelos|pelas|do|da|dos|das|no|na|nos|nas|com|sem|por|em|de|participe|meu|sorteio|entrando|antiga|casa|membros|família|familia|contexto|crítico|critico|reconstrução|reconstrucao)\b/gi;
+
+export function parecePortuguesRadar(texto) {
+  const t = String(texto || '').normalize('NFC').trim();
+  if (!t) return true;
+  const temPosseEn = /\b[A-Za-z]{2,}['’]s\b/.test(t);
+  const hitsEn = (t.match(RE_INGLES_RADAR) || []).length;
+  const hitsPt = (t.match(RE_PORTUGUES_RADAR) || []).length;
+  const temExclusivoPt = /[ãõçÃÕÇ]/.test(t);
+  const temAcentoPt = /[ãõçêôáéíóúàâÃÕÇÊÔÁÉÍÓÚÀÂ]/.test(t);
+
+  if (temPosseEn && hitsEn >= 1 && !temExclusivoPt) return false;
+  if (hitsEn >= 2 && hitsEn > hitsPt && !temExclusivoPt) return false;
+  if (hitsEn >= 1 && hitsPt === 0 && !temAcentoPt) return false;
+  if (temExclusivoPt || temAcentoPt || hitsPt >= hitsEn) return true;
+  return false;
+}
+
+export async function traduzirTextoPtRadar(texto) {
+  const bruto = String(texto || '').trim();
+  if (!bruto || parecePortuguesRadar(bruto)) return bruto;
+  if (CACHE_TRAD_PT_RADAR.has(bruto)) return CACHE_TRAD_PT_RADAR.get(bruto);
+
+  try {
+    const url = 'https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=pt&q=' + encodeURIComponent(bruto);
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 3200);
+    const r = await fetch(url, { signal: ctrl.signal });
+    clearTimeout(timer);
+    if (r.ok) {
+      const j = await r.json();
+      const tr = (Array.isArray(j) && ((Array.isArray(j[0]) && j[0][0]) || (typeof j[0] === 'string' && j[0]))) || '';
+      if (tr && typeof tr === 'string' && tr.trim()) {
+        const limpo = tr.trim();
+        CACHE_TRAD_PT_RADAR.set(bruto, limpo);
+        return limpo;
+      }
+    }
+  } catch {}
+
+  try {
+    const urlGtx = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=pt&dt=t&q=' + encodeURIComponent(bruto);
+    const ctrl2 = new AbortController();
+    const timer2 = setTimeout(() => ctrl2.abort(), 3200);
+    const r2 = await fetch(urlGtx, { signal: ctrl2.signal });
+    clearTimeout(timer2);
+    if (r2.ok) {
+      const j2 = await r2.json();
+      if (Array.isArray(j2) && Array.isArray(j2[0])) {
+        const tr2 = j2[0].map((seg) => (Array.isArray(seg) && seg[0] ? String(seg[0]) : '')).join('').trim();
+        if (tr2) {
+          CACHE_TRAD_PT_RADAR.set(bruto, tr2);
+          return tr2;
+        }
+      }
+    }
+  } catch {}
+
+  return bruto;
+}
+
+export async function garantirCardsEmPortuguesRadar(cards) {
+  if (!Array.isArray(cards) || cards.length === 0) return cards;
+  const pendentes = cards.filter((c) => c && c.titulo && !parecePortuguesRadar(c.titulo)).slice(0, 12);
+  if (pendentes.length === 0) return cards;
+  await Promise.all(
+    pendentes.map(async (c) => {
+      const orig = c.titulo;
+      const trad = await traduzirTextoPtRadar(orig);
+      if (trad && trad !== orig) {
+        if (!c.titulo_original) c.titulo_original = orig;
+        c.titulo = trad;
+      }
+    })
+  );
+  return cards;
+}
+
 function mapearItemV2ParaRadar(item, urlsVideosCanais = new Set()) {
   const catRaw = item.categoria || item.categoria_primaria || 'Geopolitica_Radar';
   let catNorm = MAPA_CATEGORIA_RADAR[catRaw] || normalizar(catRaw) || 'geopolitica';
@@ -460,7 +540,8 @@ export async function onRequestGet(context) {
         ? ytData.items
             .filter((item) => item && typeof item === 'object')
             .map((item, idx) => {
-              const textoCard = `${item.titulo || ''} ${item.resumo || ''}`;
+              const tituloYt = item.titulo_pt || item.titulo || '';
+              const textoCard = `${tituloYt} ${item.resumo || ''}`;
               const dataPub = parseTimestampIso(
                 item.data_publicacao || item.published_at || item.publicado_em || ''
               );
@@ -472,7 +553,8 @@ export async function onRequestGet(context) {
                 id: item.id || `yt-${idx + 1}`,
                 video_id: item.video_id || '',
                 slug: item.slug || `yt-${idx + 1}`,
-                titulo: item.titulo || '',
+                titulo: tituloYt,
+                titulo_original: item.titulo_original || '',
                 resumo: resumoYt,
                 analise: analiseYt,
                 categoria: normalizar(item.categoria || 'geopolitica') || 'geopolitica',
@@ -527,7 +609,8 @@ export async function onRequestGet(context) {
               id: card.id || `feed-${idx + 1}`,
               video_id: card.video_id || '',
               slug: card.slug || '',
-              titulo: card.titulo || '',
+              titulo: card.titulo_pt || card.titulo || '',
+              titulo_original: card.titulo_original || '',
               resumo: resumoCard,
               analise: analiseCard,
               categoria: normalizar(card.categoria || 'geopolitica') || 'geopolitica',
@@ -566,10 +649,13 @@ export async function onRequestGet(context) {
       const vid = String(y.video_id || '').trim();
       const parFeed = (u && feedPorUrl.get(u)) || (vid && feedPorVid.get(vid));
       if (parFeed) {
-        if (parFeed.titulo && parFeed.titulo !== y.titulo) {
+        if (parFeed.titulo && parFeed.titulo !== y.titulo && parecePortuguesRadar(parFeed.titulo)) {
+          if (y.titulo && !parecePortuguesRadar(y.titulo) && !y.titulo_original) {
+            y.titulo_original = y.titulo;
+          }
           y.titulo = parFeed.titulo;
         }
-        if (parFeed.resumo && parFeed.resumo !== y.resumo) {
+        if (parFeed.resumo && parFeed.resumo !== y.resumo && parecePortuguesRadar(parFeed.resumo)) {
           y.resumo = parFeed.resumo;
         }
         if (parFeed.analise && !y.analise) {
@@ -577,6 +663,11 @@ export async function onRequestGet(context) {
         }
       }
     }
+
+    await Promise.all([
+      garantirCardsEmPortuguesRadar(cardsYt),
+      garantirCardsEmPortuguesRadar(cardsFeed),
+    ]);
 
     const titulosVistos = new Set();
     const urlsVideosVistos = new Set();
