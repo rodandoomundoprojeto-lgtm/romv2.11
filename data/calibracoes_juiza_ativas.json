@@ -1,54 +1,60 @@
 {
-  "batch_data": "2026-11-28",
-  "gerado_em": "2026-11-28T07:47:17.914388+00:00",
+  "batch_data": "2026-11-29",
+  "gerado_em": "2026-11-29T07:51:00.712400+00:00",
   "modelo_juiza": "gemini-3.8-flash",
-  "veredito_geral": "excelente",
+  "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "pesquisador_factual",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade para Eventos Aéreos e de Infraestrutura Global",
-      "instrucao_prompt": "Ao priorizar cabos internacionais da madrugada, preterir pautas cerimoniais e aprovações protocolares do Congresso quando houver fechamentos de espaço aéreo internacional, ataques de saturação em capitais mundiais ou rupturas sanitárias de magnitude global.",
+      "titulo_regra": "Filtro Geopolítico e Descarte Hiperlocal",
+      "instrucao_prompt": "Rejeitar sumariamente fatos de trânsito urbano municipal ou panes isoladas de metrô/ônibus (como a Linha 17 de SP) a menos que impliquem interrupção de aeroportos internacionais ou desastres civis de magnitude global.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "todos",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Conexão Obrigatória de Câmbio e Renda Fixa com o Viajante",
-      "instrucao_prompt": "Em toda análise cambial (queda/alta de dólar ou euro) ou de títulos públicos (Tesouro Direto), inserir obrigatoriamente um parágrafo avaliando a janela de oportunidade para o bolso do explorador: conversão em cartões multimoedas, compras no exterior e arbitragem de viagens.",
+      "titulo_regra": "Eliminação de Adjetivações Melodramáticas em Slugs",
+      "instrucao_prompt": "Proibir expressamente a atribuição de estados emotivos não declarados (como 'musk-furioso' ou 'em pânico') em títulos, resumos e slugs; adotar verbos de declaração neutros e precisos.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pulso_30m",
+      "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Atribuição Rígida em Conflitos com Alegações de Falsa Bandeira",
-      "instrucao_prompt": "Ao noticiar acusações mútuas entre nações beligerantes (ex: Irã, Ucrânia, potências da OTAN), não validar narrativas unilaterais nos títulos; empregar sempre verbos de declaração assertivos ('autoridades alegam', 'governo nega') e manter a apuração independente em destaque.",
-      "prioridade": 5
+      "titulo_regra": "Ancoragem Prática do Impacto Cambial e Fronteiriço",
+      "instrucao_prompt": "Sempre que cobrir movimentações fiscais de grande porte (como transições na Fazenda ou cortes de juros), converta a análise macroeconômica em impacto objetivo para o custo de vida, turismo internacional e cotações das principais divisas.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Consolidação e Desduplicação de Sufrágios Estrangeiros",
+      "instrucao_prompt": "Evitar criar múltiplos pulsos fragmentados sobre a mesma eleição (ex: eleições gerais na Espanha) em intervalo inferior a 6 horas; unificar análises prévias de boca de urna em uma síntese densa.",
+      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Ataque histórico com 1,2 mil drones em território russo: espaço aéreo fechado em Moscou e os novos riscos à aviação internacional",
-    "África na vanguarda da biotecnologia: Uganda inicia testes pioneiros de vacina de mRNA contra o Ebola",
-    "Guerra do Silício vs. Convivência Urbana: Por que bairros residenciais em Tóquio declararam guerra aos data centers gigantes de IA",
-    "A corrida pela Open BRL: O que significa a B3 e bancos lançarem uma stablecoin atrelada ao real para transferências no exterior",
-    "Macron vs. Agro Brasileiro: A geopolítica alimentar e os bastidores das travas europeias à carne sul-americana"
+    "Janela Cambial: A queda expressiva do dólar frente ao real e as estratégias práticas de hedge para despesas e viagens em 2027",
+    "Guerra Híbrida e Espaço Aéreo: Os novos alertas de sabotagem e a revisão das rotas e procedimentos de segurança na Europa",
+    "Taiwan pós-referendo: A retomada da energia nuclear e o equilíbrio geopolítico na cadeia de chips estratégicos",
+    "Reavaliação Psiquiátrica na Suécia: O laboratório europeu que investiga o excesso de diagnósticos de TDAH e autismo"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Taiwan realiza votação crucial sobre reativação de energia nuclear em meio à demanda da inteligência artificial",
-      "categoria": "Geopolítica & Tecnologia",
+      "titulo": "Pesquisadores mapeiam espécie rara de café gigante com notas sensoriais no Pará",
+      "categoria": "Agronegócio e Botânica Global",
       "nota_isencao": 97,
-      "texto_exemplo": "Taiwan realiza eleições locais sob forte pressão militar de Pequim, incorporando no debate das urnas o futuro da energia nuclear na ilha. O pleito é monitorado pelas principais praças de semicondutores do planeta, uma vez que a expansão de fundições como a TSMC e o avanço dos clusters de inteligência artificial colidem frontalmente com a meta de descarbonização e o risco de vulnerabilidade energética em caso de bloqueio aeronaval.",
-      "justificativa_excelencia": "Demonstra síntese impecável entre política local, gargalo tecnológico global, matriz energética e o tabuleiro militar do Indo-Pacífico sem recorrer a sensacionalismo."
+      "texto_exemplo": "Pesquisadores no Nordeste do Pará estão investigando o cultivo da espécie Coffea liberica, conhecida localmente como café beirão. A planta desenvolve árvores de até 11 metros de altura e produz frutos com sabor que remete ao chá-verde, representando cerca de 0,01% da produção global da bebida.",
+      "justificativa_excelencia": "Demonstra exata sinergia com o leitor explorador do portal: curiosidade científica rigorosa, dados agronômicos específicos, geografia regional e relevância para o mercado gastronômico internacional sem qualquer sensacionalismo."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Dólar despenca quase 4% e fecha em R$ 5,51 após indicação de Luiz Carlos Trabuco para a Fazenda",
-      "categoria": "Câmbio & Economia Prática",
-      "nota_isencao": 95,
-      "texto_exemplo": "O dólar comercial registrou recuo de 3,92% nesta sexta-feira, cotado a R$ 5,51, coroando uma das semanas de maior alívio cambial recente na praça de São Paulo. A reação dos mercados à confirmação de Luiz Carlos Trabuco no comando da Fazenda abre uma janela tática relevante para viajantes e remessas internacionais, que encontram cotações mais favoráveis após meses de estresse inflacionário importado.",
-      "justificativa_excelencia": "Conecta perfeitamente o gatilho macroeconômico factual à realidade prática do bolso do leitor que viaja ou opera em moeda forte."
+      "titulo": "Terremoto de magnitude 5 atinge o litoral de Los Angeles na Califórnia",
+      "categoria": "Geociências e Segurança em Viagem",
+      "nota_isencao": 98,
+      "texto_exemplo": "Conforme dados do Serviço Geológico dos Estados Unidos (USGS) repercutidos pelo G1 Mundo, um terremoto de magnitude 5 atingiu a costa da Califórnia na manhã deste sábado. O epicentro ocorreu próximo a Manhattan Beach, na região metropolitana de Los Angeles, sendo seguido por tremores secundários.",
+      "justificativa_excelencia": "Modelo irrepreensível de brevidade, precisão sísmica baseada em autoridade técnica (USGS) e utilidade imediata para circulação internacional na Costa Oeste norte-americana."
     }
   ]
 }
