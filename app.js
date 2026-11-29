@@ -10189,22 +10189,27 @@
     syncMobileEditorialToggle(state.editorialSection);
   }
 
+  function hideComparisonView() {
+    state.compareSlug = null;
+    var compView = document.getElementById('comparison-view');
+    if (compView) {
+      compView.hidden = true;
+      compView.classList.remove('is-inline-below-map');
+      compView.innerHTML = '';
+    }
+  }
+
   function hideSpecialViews() {
     state.notFound = false;
     state.hubRoute = null;
     state.entendaSlug = null;
     state.editorialSection = null;
-    state.compareSlug = null;
     updateRobotsMeta(false);
     if (notFoundView) {
       notFoundView.hidden = true;
       notFoundView.innerHTML = '';
     }
-    var compView = document.getElementById('comparison-view');
-    if (compView) {
-      compView.hidden = true;
-      compView.innerHTML = '';
-    }
+    hideComparisonView();
     if (thematicHubView) {
       thematicHubView.hidden = true;
       thematicHubView.innerHTML = '';
@@ -10351,6 +10356,7 @@
     hideMobileChip();
     if (panelFloatingClose) panelFloatingClose.hidden = true;
     if (notFoundView) notFoundView.hidden = true;
+    hideComparisonView();
     if (mapWrapSection) mapWrapSection.hidden = true;
     if (quickCountryView) quickCountryView.hidden = true;
     if (sectionKey !== 'radar') {
@@ -10512,7 +10518,6 @@
     state.hubRoute = null;
     state.entendaSlug = null;
     state.editorialSection = null;
-    state.compareSlug = null;
     state.cont = null;
     state.country = null;
     hideMobileChip();
@@ -10524,11 +10529,7 @@
     if (vitrineIaSec) vitrineIaSec.hidden = true;
     var dossiesRotSec = document.getElementById('dossies-rotativos');
     if (dossiesRotSec) dossiesRotSec.hidden = true;
-    var compView = document.getElementById('comparison-view');
-    if (compView) {
-      compView.hidden = true;
-      compView.innerHTML = '';
-    }
+    hideComparisonView();
     if (editorialHomeWrap) {
       editorialHomeWrap.hidden = true;
       editorialHomeWrap.classList.remove('is-ultimas-mode');
@@ -10709,6 +10710,7 @@
     hideMobileChip();
     if (panelFloatingClose) panelFloatingClose.hidden = true;
     if (notFoundView) notFoundView.hidden = true;
+    hideComparisonView();
     if (mapWrapSection) mapWrapSection.hidden = true;
     if (quickCountryView) quickCountryView.hidden = true;
     var vitrineIaSec = document.getElementById('vitrine-ia');
@@ -11995,6 +11997,7 @@
     hideMobileChip();
     if (panelFloatingClose) panelFloatingClose.hidden = true;
     if (notFoundView) notFoundView.hidden = true;
+    hideComparisonView();
     if (mapWrapSection) mapWrapSection.hidden = true;
     if (quickCountryView) quickCountryView.hidden = true;
     var vitrineIaSec = document.getElementById('vitrine-ia');
@@ -13506,6 +13509,7 @@
     hideMobileChip();
     if (panelFloatingClose) panelFloatingClose.hidden = true;
     if (notFoundView) notFoundView.hidden = true;
+    hideComparisonView();
     if (mapWrapSection) mapWrapSection.hidden = true;
     if (quickCountryView) quickCountryView.hidden = true;
     var vitrineIaSec = document.getElementById('vitrine-ia');
@@ -13915,6 +13919,7 @@
     hideMobileChip();
     if (panelFloatingClose) panelFloatingClose.hidden = true;
     if (notFoundView) notFoundView.hidden = true;
+    hideComparisonView();
     if (mapWrapSection) mapWrapSection.hidden = true;
     if (quickCountryView) quickCountryView.hidden = true;
     var vitrineIaSec = document.getElementById('vitrine-ia');
