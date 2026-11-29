@@ -5474,7 +5474,7 @@
 
     var atlasMinimized = false;
     try { atlasMinimized = localStorage.getItem('rom_atlas_live_minimized') === '1'; } catch (e) { }
-    var atlasSectionHtml = '<section class="atlas-live-section' + (atlasMinimized ? ' is-minimized' : '') + '" id="atlas-live-news-feed" data-country="' + esc(cCodeUp) + '" aria-labelledby="atlas-live-heading">' +
+    var atlasSectionHtml = '<section class="atlas-live-section' + (atlasMinimized ? ' is-minimized' : '') + '" id="atlas-live-news-feed" data-country="' + esc(cCodeUp) + '" aria-labelledby="atlas-live-heading" hidden>' +
       '<div class="atlas-live-head">' +
       '<div class="atlas-live-title-wrap">' +
       '<span class="atlas-live-dot" aria-hidden="true"></span>' +
@@ -5492,9 +5492,7 @@
       '</button>' +
       '</div>' +
       '</div>' +
-      '<div class="atlas-live-list is-loading" id="atlas-live-news-list" aria-live="polite"' + (atlasMinimized ? ' hidden' : '') + '>' +
-      '<div class="atlas-live-skeleton"></div><div class="atlas-live-skeleton"></div><div class="atlas-live-skeleton"></div>' +
-      '</div>' +
+      '<div class="atlas-live-list" id="atlas-live-news-list" aria-live="polite"' + (atlasMinimized ? ' hidden' : '') + '></div>' +
       '</section>';
 
     if (!cMed || !cMed.outlets || !cMed.outlets.length) {
@@ -5526,13 +5524,21 @@
     // Busca Contextual por País: [Sugestão 1] [Sugestão 2] [Sugestão 3] 🔍
     var cCodeCtx = (state.cont === 'sul' && (c.a2 === 'FR' || c.id === '250')) ? 'GF' : (c.a2 || c.id || '');
     var cachedCtx = getContextualSuggestionsCached(cCodeCtx);
-    var showFallbackOpen = !!(state.searchQuery && !state.searchFromContextualChip && !state.searchFromHotCompare);
 
     h += '<section class="topic-search-section perspective-compare-section" id="busca-assunto-wrap" aria-labelledby="comparar-perspectivas-heading">';
     h += '<div class="perspective-section-head">';
     h += '<h3 class="perspective-section-title" id="comparar-perspectivas-heading">Comparar perspectivas</h3>';
-    h += '<p class="perspective-section-sub">Compare as últimas notícias e as diferentes perspectivas sobre o assunto.</p>';
+    h += '<p class="perspective-section-sub">Compare como veículos de Esquerda, Imparciais e Direita cobrem o mesmo fato.</p>';
     h += '</div>';
+
+    h += '<form class="topic-search-form contextual-fallback-form" id="topic-search-form" role="search" novalidate>';
+    h += '<div class="topic-search-input-wrap">';
+    h += '<button type="submit" class="topic-search-icon-btn" aria-label="Comparar assunto" title="Comparar assunto"><svg class="topic-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg></button>';
+    h += '<input type="search" id="topic-search-input" class="topic-search-input" placeholder="Compare um assunto neste país (ex: economia, governo...)" aria-label="Compare um assunto neste país" autocomplete="off" value="' + esc(state.searchQuery) + '">';
+    h += '<button type="button" id="topic-search-clear" class="topic-search-clear" aria-label="Limpar busca" title="Limpar busca"' + (state.searchQuery ? '' : ' hidden') + '>✕</button>';
+    h += '</div>';
+    h += '<button type="submit" id="topic-search-btn" class="btn topic-search-btn">Comparar</button>';
+    h += '</form>';
 
     h += '<div class="contextual-search-bar" id="contextual-search-bar">';
     h += '<div class="contextual-chips-track" id="contextual-chips-track" role="list" aria-label="Assuntos em alta no país"' + (cachedCtx && cachedCtx.length ? '' : ' hidden') + '>';
@@ -5540,19 +5546,7 @@
       h += renderContextualChipsHTML(cachedCtx);
     }
     h += '</div>';
-    h += '<button type="button" class="contextual-loupe-btn" id="contextual-search-toggle" aria-expanded="' + (showFallbackOpen ? 'true' : 'false') + '" aria-controls="topic-search-form" aria-label="Pesquisar assunto específico" title="Pesquisar assunto específico">';
-    h += '<svg class="contextual-loupe-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg>';
-    h += '</button>';
     h += '</div>';
-
-    h += '<form class="topic-search-form contextual-fallback-form" id="topic-search-form" role="search" novalidate' + (showFallbackOpen ? '' : ' hidden') + '>';
-    h += '<div class="topic-search-input-wrap">';
-    h += '<button type="submit" class="topic-search-icon-btn" aria-label="Buscar" title="Buscar"><svg class="topic-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg></button>';
-    h += '<input type="search" id="topic-search-input" class="topic-search-input" placeholder="Procurar algo específico" aria-label="Procurar algo específico" autocomplete="off" value="' + esc(state.searchQuery) + '">';
-    h += '<button type="button" id="topic-search-clear" class="topic-search-clear" aria-label="Limpar busca" title="Limpar busca"' + (state.searchQuery ? '' : ' hidden') + '>✕</button>';
-    h += '</div>';
-    h += '<button type="submit" id="topic-search-btn" class="btn topic-search-btn">Buscar</button>';
-    h += '</form>';
 
     h += '<div id="topic-search-results" class="topic-search-results" aria-live="polite"></div>';
     h += '</section>';
@@ -5692,6 +5686,7 @@
   }
 
   var ATLAS_PAIS_TTL_MS = 3 * 60 * 1000;
+  var ATLAS_LIVE_MAX_AGE_MS = 6 * 60 * 60 * 1000; // 6 horas: janela estrita para manchetes ao vivo
   var atlasSessionRevalidated = {};
 
   function sortAtlasPaisItems(items) {
@@ -5705,24 +5700,39 @@
     });
   }
 
+  function filterLiveAtlasItems(items) {
+    if (!Array.isArray(items)) return [];
+    var now = Date.now();
+    return sortAtlasPaisItems(items.filter(function (it) {
+      if (!it || !it.publishedAt) return false;
+      var ts = new Date(it.publishedAt).getTime();
+      if (isNaN(ts)) return false;
+      var age = now - ts;
+      return age <= ATLAS_LIVE_MAX_AGE_MS && age >= -15 * 60 * 1000;
+    }));
+  }
+
   function renderAtlasPaisItems(items, cCode, updatedAtIso) {
+    var section = panel.querySelector('#atlas-live-news-feed');
     var listEl = panel.querySelector('#atlas-live-news-list');
     var updatedEl = panel.querySelector('#atlas-live-updated-label');
     if (!listEl) return;
 
     listEl.classList.remove('is-loading');
+
+    // Exibe a seção SOMENTE quando houver ao menos uma notícia realmente ao vivo (<= 6h).
+    var orderedItems = filterLiveAtlasItems(items);
+    if (!orderedItems.length) {
+      if (section) section.hidden = true;
+      listEl.innerHTML = '';
+      return;
+    }
+
+    if (section) section.hidden = false;
     if (updatedEl) {
       var rel = updatedAtIso ? formatSearchDate(updatedAtIso) : 'agora mesmo';
       updatedEl.textContent = 'Atualizado ' + (rel || 'agora mesmo');
     }
-
-    if (!Array.isArray(items) || !items.length) {
-      listEl.innerHTML = '<p class="atlas-live-empty">Nenhuma manchete recente encontrada no momento.</p>';
-      return;
-    }
-
-    // SUG-181: sempre 4 manchetes, da última notícia (mais recente) para a mais antiga.
-    var orderedItems = sortAtlasPaisItems(items);
 
     var html = '';
     orderedItems.slice(0, 4).forEach(function (it, idx) {
@@ -5739,6 +5749,7 @@
         '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-atlas-title-link>' + esc(pt) + '</a>' +
         '</h4>' +
         '<div class="atlas-live-card-actions">' +
+        '<button type="button" class="atlas-compare-btn" data-atlas-compare data-atlas-headline="' + esc(pt) + '" data-atlas-term="' + esc(extrairTermoAssuntoBusca(pt) || pt) + '" title="Comparar como outros veículos cobrem este fato">⚖️ Comparar</button>' +
         (temTraducao ? '<button type="button" class="atlas-lang-toggle" title="Traduzir para o idioma original" data-pt="' + esc(pt) + '" data-orig="' + esc(orig) + '" data-showing="pt">Ver original</button>' : '') +
         '<div class="item-action-btns">' +
         renderNewsFavBtn({ url: it.url, title: pt, source: it.source || 'Atlas', countryCode: cCode, publishedAt: it.publishedAt || '' }) +
@@ -5748,6 +5759,31 @@
         '</article>';
     });
     listEl.innerHTML = html;
+
+    listEl.querySelectorAll('[data-atlas-compare]').forEach(function (cBtn) {
+      cBtn.addEventListener('click', function () {
+        var headline = cBtn.getAttribute('data-atlas-headline') || '';
+        var term = cBtn.getAttribute('data-atlas-term') || headline;
+        if (!term) return;
+        state.searchFromContextualChip = false;
+        state.searchFromHotCompare = true;
+        state.searchHeadlineContext = headline;
+        var inputEl = panel.querySelector('#topic-search-input');
+        var clearEl = panel.querySelector('#topic-search-clear');
+        if (inputEl) inputEl.value = term;
+        if (clearEl) clearEl.hidden = !term;
+        executeTopicSearch(term, {
+          initialPeriod: '7d',
+          ignoreTopic: true,
+          fromHotCompareBtn: true,
+          headlineContext: headline
+        });
+        var searchWrap = panel.querySelector('#busca-assunto-wrap');
+        if (searchWrap) {
+          searchWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
 
     listEl.querySelectorAll('.atlas-lang-toggle').forEach(function (tBtn) {
       tBtn.addEventListener('click', function () {
@@ -5829,25 +5865,22 @@
       } catch (e) { }
     }
 
+    var liveCached = (cachedParsed && Array.isArray(cachedParsed.items))
+      ? filterLiveAtlasItems(cachedParsed.items)
+      : [];
+
     if (forceRefresh) {
       delete atlasSessionRevalidated[cCode];
       if (refreshBtn) refreshBtn.classList.add('is-refreshing');
-      if (listEl && (!cachedParsed || !Array.isArray(cachedParsed.items) || !cachedParsed.items.length)) {
-        listEl.classList.add('is-loading');
-      }
-    } else if (cachedParsed && Array.isArray(cachedParsed.items) && cachedParsed.items.length && Number(cachedParsed.ts) > 0) {
+    } else if (liveCached.length && Number(cachedParsed.ts) > 0) {
       var cacheAge = Date.now() - Number(cachedParsed.ts);
-      var sortedCached = sortAtlasPaisItems(cachedParsed.items);
-      var newestItem = sortedCached[0];
-      var newestTime = newestItem && newestItem.publishedAt ? new Date(newestItem.publishedAt).getTime() : 0;
-      var isStale = !newestTime || isNaN(newestTime) || (Date.now() - newestTime > 24 * 3600 * 1000);
 
-      // Renderiza imediatamente o que já temos em cache (Stale-While-Revalidate)
-      renderAtlasPaisItems(sortedCached, cCode, cachedParsed.updatedAt);
+      // Renderiza imediatamente o que já temos em cache dentro da janela ao vivo (<= 6h)
+      renderAtlasPaisItems(liveCached, cCode, cachedParsed.updatedAt);
 
-      if (cacheAge < ATLAS_PAIS_TTL_MS && !isStale) {
+      if (cacheAge < ATLAS_PAIS_TTL_MS) {
         atlasSessionRevalidated[cCode] = Number(cachedParsed.ts);
-        ensureAtlasItemsTranslated(sortedCached, cCode, function (updatedItems) {
+        ensureAtlasItemsTranslated(liveCached, cCode, function (updatedItems) {
           try {
             localStorage.setItem(cacheKey, JSON.stringify({ ts: cachedParsed.ts || Date.now(), updatedAt: cachedParsed.updatedAt, items: updatedItems }));
           } catch (e) { }
@@ -5866,7 +5899,7 @@
       }
     }
 
-    var qs = '?pais=' + encodeURIComponent(cCode) + '&nome=' + encodeURIComponent(cName) + '&_t=' + Date.now() + (forceRefresh ? '&refresh=1' : '');
+    var qs = '?pais=' + encodeURIComponent(cCode) + '&nome=' + encodeURIComponent(cName) + '&live_only=1&_t=' + Date.now() + (forceRefresh ? '&refresh=1' : '');
     var url = '/api/atlas-pais' + qs;
     var fetchOpts = { cache: 'no-store', headers: { Accept: 'application/json' } };
     var fromLiveApi = false;
@@ -5883,39 +5916,23 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (j) {
           if (j && Array.isArray(j.noticias) && j.noticias.length > 0) {
-            var mapped = j.noticias.slice(0, 8).map(function (n) {
+            var mapped = j.noticias.slice(0, 12).map(function (n) {
               return {
                 titleOriginal: n.titulo,
                 titlePt: n.titulo,
                 url: n.url,
                 source: n.fonte || 'Imprensa Brasileira',
-                publishedAt: n.publicadoEm || new Date().toISOString()
+                publishedAt: n.publicadoEm || ''
               };
             });
-            return { ok: true, updatedAt: new Date().toISOString(), items: mapped, fallback: true };
+            var liveMapped = filterLiveAtlasItems(mapped).slice(0, 8);
+            if (liveMapped.length > 0) {
+              return { ok: true, updatedAt: new Date().toISOString(), items: liveMapped, fallback: true };
+            }
           }
           return null;
         })
-        .catch(function () {
-          return fetch('/data/feed_output.json?_t=' + Date.now(), { cache: 'no-store' })
-            .then(function (r) { return r.ok ? r.json() : null; })
-            .then(function (list) {
-              if (Array.isArray(list) && list.length > 0) {
-                var mapped = list.slice(0, 8).map(function (n) {
-                  return {
-                    titleOriginal: n.titulo,
-                    titlePt: n.titulo,
-                    url: n.fonte_url || n.url || '#',
-                    source: n.fonte_nome || 'Imprensa Brasileira',
-                    publishedAt: n.data_publicacao || new Date().toISOString()
-                  };
-                });
-                return { ok: true, updatedAt: new Date().toISOString(), items: mapped, fallback: true };
-              }
-              return null;
-            })
-            .catch(function () { return null; });
-        });
+        .catch(function () { return null; });
     }
 
     function parseXmlStringItems(xmlStr, countryCode) {
@@ -6008,9 +6025,9 @@
         .then(function (xmlText) {
           if (xmlText && (xmlText.indexOf('<item') !== -1 || xmlText.indexOf('<entry') !== -1)) {
             var itemsParsed = parseXmlStringItems(xmlText, cCode);
-            if (itemsParsed.length > 0) {
-              var sortedFallback = sortAtlasPaisItems(itemsParsed).slice(0, 8);
-              return { ok: true, updatedAt: new Date().toISOString(), items: sortedFallback, fallback: true };
+            var liveFallback = filterLiveAtlasItems(itemsParsed).slice(0, 8);
+            if (liveFallback.length > 0) {
+              return { ok: true, updatedAt: new Date().toISOString(), items: liveFallback, fallback: true };
             }
           }
           return null;
@@ -6039,8 +6056,9 @@
                   publishedAt: isoPub
                 };
               }).filter(function (it) { return it.titleOriginal && it.url; });
-              var sortedFallback = sortAtlasPaisItems(mapped).slice(0, 8);
-              return { ok: true, updatedAt: new Date().toISOString(), items: sortedFallback, fallback: true };
+              var liveFallback = filterLiveAtlasItems(mapped).slice(0, 8);
+              if (!liveFallback.length) return null;
+              return { ok: true, updatedAt: new Date().toISOString(), items: liveFallback, fallback: true };
             })
             .catch(function () { return null; });
         });
@@ -6049,16 +6067,19 @@
     fetch(url, fetchOpts)
       .then(parseJsonIfValid)
       .then(function (data) {
-        if (data && data.ok && Array.isArray(data.items) && data.items.length) return data;
+        if (data && data.ok && Array.isArray(data.items) && filterLiveAtlasItems(data.items).length) return data;
         var isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
         if (isLocal && window.location.port !== '8000') {
           return fetch('http://127.0.0.1:8000/api/atlas-pais' + qs, fetchOpts).then(parseJsonIfValid).catch(function () { return null; });
         }
-        return null;
+        return data;
       })
       .then(function (data) {
-        if (data && data.ok && Array.isArray(data.items) && data.items.length) {
+        if (data && data.ok && Array.isArray(data.items) && filterLiveAtlasItems(data.items).length) {
           fromLiveApi = !data.fallback;
+          return data;
+        }
+        if (data && data.ok && data.liveOnly) {
           return data;
         }
         return fallbackRssBrowser();
@@ -6068,16 +6089,16 @@
         var currentFeed = panel.querySelector('#atlas-live-news-feed');
         if (!currentFeed || currentFeed.getAttribute('data-country') !== String(cCode)) return;
 
-        if (data && data.ok && Array.isArray(data.items) && data.items.length) {
-          var sortedItems = sortAtlasPaisItems(data.items);
+        var liveItems = (data && data.ok && Array.isArray(data.items)) ? filterLiveAtlasItems(data.items) : [];
+        if (liveItems.length) {
           var savedTs = Date.now();
           var updateIso = data.updatedAt || new Date().toISOString();
           atlasSessionRevalidated[cCode] = savedTs;
           try {
-            localStorage.setItem(cacheKey, JSON.stringify({ ts: savedTs, updatedAt: updateIso, items: sortedItems }));
+            localStorage.setItem(cacheKey, JSON.stringify({ ts: savedTs, updatedAt: updateIso, items: liveItems }));
           } catch (e) { }
-          renderAtlasPaisItems(sortedItems, cCode, updateIso);
-          ensureAtlasItemsTranslated(sortedItems, cCode, function (updatedItems) {
+          renderAtlasPaisItems(liveItems, cCode, updateIso);
+          ensureAtlasItemsTranslated(liveItems, cCode, function (updatedItems) {
             try {
               localStorage.setItem(cacheKey, JSON.stringify({ ts: savedTs, updatedAt: updateIso, items: updatedItems }));
             } catch (e) { }
@@ -6086,9 +6107,9 @@
               renderAtlasPaisItems(updatedItems, cCode, updateIso);
             }
           });
-        } else if (cachedParsed && Array.isArray(cachedParsed.items) && cachedParsed.items.length) {
-          // Se falhou a requisição de rede mas temos cache anterior, preserva os itens e avisa o usuário
-          renderAtlasPaisItems(cachedParsed.items, cCode, cachedParsed.updatedAt);
+        } else if (liveCached.length && (!data || !data.ok)) {
+          // Se falhou a requisição de rede mas temos cache ainda dentro da janela ao vivo (<= 6h)
+          renderAtlasPaisItems(liveCached, cCode, cachedParsed.updatedAt);
           var updatedEl = panel.querySelector('#atlas-live-updated-label');
           if (updatedEl) updatedEl.textContent = 'Atualizado anteriormente';
         } else {
@@ -6106,8 +6127,8 @@
       })
       .catch(function () {
         if (refreshBtn) refreshBtn.classList.remove('is-refreshing');
-        if (cachedParsed && Array.isArray(cachedParsed.items) && cachedParsed.items.length) {
-          renderAtlasPaisItems(cachedParsed.items, cCode, cachedParsed.updatedAt);
+        if (liveCached.length) {
+          renderAtlasPaisItems(liveCached, cCode, cachedParsed.updatedAt);
         } else {
           try { localStorage.removeItem(cacheKey); } catch (e) { }
           delete atlasSessionRevalidated[cCode];
@@ -6999,6 +7020,30 @@
       });
   }
 
+  function aguardarExpansaoBuscaIA(rawQuery, timeoutMs) {
+    var ms = typeof timeoutMs === 'number' ? timeoutMs : 450;
+    return new Promise(function (resolve) {
+      var done = false;
+      var finish = function (terms) {
+        if (done) return;
+        done = true;
+        resolve(Array.isArray(terms) ? terms : obterTermosExpandidosIA(rawQuery));
+      };
+      var timer = setTimeout(function () {
+        finish(obterTermosExpandidosIA(rawQuery));
+      }, ms);
+      try {
+        consultarExpansaoBuscaIA(rawQuery, function (terms) {
+          clearTimeout(timer);
+          finish(terms);
+        });
+      } catch (e) {
+        clearTimeout(timer);
+        finish(obterTermosExpandidosIA(rawQuery));
+      }
+    });
+  }
+
   function calcularBonusSemanticaIA(titNorm, resNorm, termoNorm, expandedTerms) {
     var lista = Array.isArray(expandedTerms) && expandedTerms.length ? expandedTerms : obterTermosExpandidosIA(termoNorm);
     if (!lista || !lista.length) return 0;
@@ -7486,6 +7531,464 @@
     return h;
   }
 
+  function computeSpectrumCoverage(grupos, backendCov) {
+    if (backendCov && typeof backendCov.totalVeiculos === 'number' && backendCov.totalVeiculos > 0) {
+      return backendCov;
+    }
+    var counts = { E: 0, I: 0, D: 0 };
+    (Array.isArray(grupos) ? grupos : []).forEach(function (g) {
+      var v = (g && (g.vies === 'E' || g.vies === 'I' || g.vies === 'D')) ? g.vies : 'I';
+      counts[v] += 1;
+    });
+    var total = counts.E + counts.I + counts.D;
+    if (!total) {
+      return { E: 0, I: 0, D: 0, totalVeiculos: 0, pctE: 0, pctI: 0, pctD: 0, pontoCego: null };
+    }
+    var pctE = Math.round((counts.E / total) * 100);
+    var pctD = Math.round((counts.D / total) * 100);
+    var pctI = Math.max(0, 100 - pctE - pctD);
+    var pontoCego = null;
+    if (total >= 3) {
+      var sides = [
+        { lado: 'E', rotulo: 'Esquerda', pct: pctE, cnt: counts.E },
+        { lado: 'I', rotulo: 'Imparcial', pct: pctI, cnt: counts.I },
+        { lado: 'D', rotulo: 'Direita', pct: pctD, cnt: counts.D }
+      ];
+      var maxSide = sides.reduce(function (a, b) { return b.pct > a.pct ? b : a; }, sides[0]);
+      var missing = sides.filter(function (s) { return s.cnt === 0; });
+      if (missing.length === 1 && maxSide.pct >= 50) {
+        pontoCego = {
+          lado: missing[0].lado,
+          rotulo: missing[0].rotulo,
+          pct: 0,
+          descricao: 'Nenhum veículo classificado como ' + missing[0].rotulo + ' apareceu na cobertura deste assunto neste período.'
+        };
+      } else {
+        var lowSide = sides.reduce(function (a, b) { return b.pct < a.pct ? b : a; }, sides[0]);
+        if (lowSide.pct <= 14 && maxSide.pct >= 60) {
+          pontoCego = {
+            lado: lowSide.lado,
+            rotulo: lowSide.rotulo,
+            pct: lowSide.pct,
+            descricao: 'Baixa cobertura de veículos de ' + lowSide.rotulo + ' (' + lowSide.pct + '% do total) em comparação com ' + maxSide.rotulo + ' (' + maxSide.pct + '%).'
+          };
+        }
+      }
+    }
+    return { E: counts.E, I: counts.I, D: counts.D, totalVeiculos: total, pctE: pctE, pctI: pctI, pctD: pctD, pontoCego: pontoCego };
+  }
+
+  function getSavedCompareViewMode() {
+    try {
+      var m = localStorage.getItem('rom_compare_view_mode');
+      if (m === 'by-outlet' || m === 'side-by-side') return m;
+    } catch (e) { }
+    return 'side-by-side';
+  }
+
+  function renderComparisonResultsUI(container, data, options) {
+    if (!container || !data) return;
+    options = options || {};
+    var rawGrupos = Array.isArray(data.grupos) ? data.grupos : [];
+    var cCode = options.countryCode || '';
+    var cont = options.cont || '';
+    var topic = options.topic || '';
+    var termoEfetivo = options.termoEfetivo || data.termo || '';
+    var queryOrig = options.query || termoEfetivo;
+    var foiCorrigido = !!options.foiCorrigido;
+    var fromHotCompare = !!options.fromHotCompare;
+    var ctxStr = options.contextLabel || '';
+    var currentPeriod = options.period || data.periodo || '24h';
+    var relatedLinksHTML = options.relatedLinksHTML || '';
+
+    var viewMode = getSavedCompareViewMode();
+    var onlyExact = false;
+
+    var hasExactOrHigh = false;
+    var hasRelated = false;
+    rawGrupos.forEach(function (g) {
+      (g && Array.isArray(g.artigos) ? g.artigos : []).forEach(function (a) {
+        if (a && (a.aderencia === 'exato' || a.aderencia === 'alto')) hasExactOrHigh = true;
+        if (a && a.aderencia === 'relacionado') hasRelated = true;
+      });
+    });
+    var canToggleOnlyExact = hasExactOrHigh && hasRelated;
+
+    var activeMobileSpec = 'I';
+    var specOrder = ['E', 'I', 'D'];
+    for (var si = 0; si < specOrder.length; si++) {
+      if (rawGrupos.some(function (g) { return (g.vies || 'I') === specOrder[si]; })) {
+        activeMobileSpec = specOrder[si];
+        break;
+      }
+    }
+
+    function renderAdherenceBadge(aderencia) {
+      if (aderencia === 'exato' || aderencia === 'alto') {
+        return '<span class="badge-adherence badge-adherence-exact" title="Cobertura direta sobre o mesmo fato">✓ Mesmo fato</span>';
+      }
+      if (aderencia === 'relacionado') {
+        return '<span class="badge-adherence badge-adherence-related" title="Contexto ou desdobramento relacionado">Relacionado</span>';
+      }
+      return '';
+    }
+
+    function renderBiasBadgeAlways(viesCode) {
+      var code = (viesCode === 'E' || viesCode === 'I' || viesCode === 'D') ? viesCode : 'I';
+      var label = BIAS[code] || 'Imparcial';
+      return '<span class="badge badge-bias badge-bias-' + code.toLowerCase() + '">' + esc(label) + '</span>';
+    }
+
+    function renderSingleArticleCard(rawArt, g, extraClass) {
+      var favDomain = g.dominio || host(g.urlVeiculo || '');
+      var art = EDITORIAL.vincularMateria(rawArt, {
+        pais: rawArt.pais || g.pais || cCode,
+        continente: cont,
+        tipoNoticia: topic || 'politica',
+        termoBusca: termoEfetivo
+      });
+      var dtFormatted = formatSearchDate(art.publicadoEm);
+      var validImgUrl = isValidNewsImageUrl(art.imagem || art.image || art.thumbnail || '');
+      var artSource = art.veiculo || g.veiculo;
+      var artFlag = outletFlagImg(artSource, rawArt.pais || g.pais || cCode, favDomain);
+      var adhBadge = renderAdherenceBadge(rawArt.aderencia || art.aderencia);
+      var biasBadge = renderBiasBadgeAlways(g.vies);
+      var enfoqueTxt = rawArt.enfoque || art.enfoque || '';
+
+      var card = '<article class="topic-news-card' + (extraClass ? ' ' + extraClass : '') + '">';
+      if (validImgUrl && !extraClass) {
+        card += '<a class="topic-news-card-media" href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" tabindex="-1">';
+        card += '<img src="' + esc(validImgUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var m=this.closest(\'.topic-news-card-media\');if(m)m.remove();" onload="if(this.naturalWidth<=2){var m=this.closest(\'.topic-news-card-media\');if(m)m.remove();}">';
+        card += '</a>';
+      }
+      card += '<div class="topic-news-card-body">';
+      card += '<div class="topic-news-meta">';
+      card += '<span class="topic-news-source">' +
+        '<img class="compare-card-favicon" src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(favDomain) + '&sz=32" alt="" loading="lazy" width="16" height="16"> ' +
+        artFlag + ' ' + esc(artSource) + '</span>';
+      card += biasBadge;
+      if (adhBadge) card += adhBadge;
+      if (dtFormatted) {
+        card += '<span class="topic-news-sep" aria-hidden="true">·</span>';
+        card += '<time class="topic-news-date" datetime="' + esc(art.publicadoEm) + '">' + esc(dtFormatted) + '</time>';
+      }
+      card += '</div>';
+      card += '<h5 class="topic-news-title"><a href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" data-orig-text="' + esc(art.titulo) + '">' + esc(art.titulo) + '</a></h5>';
+      if (enfoqueTxt) {
+        card += '<p class="topic-news-desc compare-card-enfoque" data-orig-text="' + esc(enfoqueTxt) + '"><span class="compare-enfoque-label">Ângulo:</span> ' + esc(enfoqueTxt) + '</p>';
+      } else if (art.resumo) {
+        card += '<p class="topic-news-desc" data-orig-text="' + esc(art.resumo) + '">' + esc(art.resumo) + '</p>';
+      }
+      if (art.vinculos && art.vinculos.paginaTematica) {
+        card += '<div class="topic-news-links-row">';
+        card += '<a class="card-internal-tag" href="' + esc(art.vinculos.paginaTematica) + '" data-spa-link>Hub temático</a>';
+        card += '</div>';
+      }
+      card += '<div class="topic-news-card-footer">';
+      card += '<a class="topic-news-open" href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" title="' + (isVideoContent(art.url, art) ? 'Assistir vídeo no canal original' : 'Abrir matéria no site original (alguns sites podem exigir assinatura)') + '">' + (isVideoContent(art.url, art) ? 'Assistir vídeo ' : 'Abrir matéria ') + ICON_ARROW + '</a>';
+      card += '<div class="topic-news-card-actions">' +
+        '<button type="button" class="topic-news-translate-btn" data-translate-card aria-pressed="false" title="Traduzir notícia para português">' + ICON_TRANSLATE + ' <span>Traduzir</span></button>' +
+        '<div class="item-action-btns">' +
+        renderNewsFavBtn({ url: art.url, title: art.titulo, source: artSource, countryCode: rawArt.pais || g.pais || cCode, publishedAt: art.publicadoEm }) +
+        renderShareBtn({ url: art.url, title: art.titulo, source: artSource, type: 'noticia' }) +
+        '</div>' +
+        '</div>';
+      card += '</div>';
+      card += '</div>';
+      card += '</article>';
+      return card;
+    }
+
+    function paint() {
+      var visibleGrupos = rawGrupos.map(function (g) {
+        var arts = Array.isArray(g.artigos) ? g.artigos : [];
+        if (onlyExact) {
+          arts = arts.filter(function (a) { return a && (a.aderencia === 'exato' || a.aderencia === 'alto'); });
+        }
+        return Object.assign({}, g, { artigos: arts });
+      }).filter(function (g) { return g.artigos.length > 0; });
+
+      var totalVisibleArts = visibleGrupos.reduce(function (acc, g) { return acc + g.artigos.length; }, 0);
+      var cov = computeSpectrumCoverage(visibleGrupos, onlyExact ? null : data.coberturaEspectro);
+      var juizAtivo = !!(data.juizSemantico && data.juizSemantico.ativo);
+      var consensoList = Array.isArray(data.consensoFactual) ? data.consensoFactual.filter(Boolean) : [];
+      var periods = [
+        { k: '24h', l: '24h' },
+        { k: '7d', l: '7d' },
+        { k: '30d', l: '30d' }
+      ];
+
+      var h = '';
+
+      if (options.bannerHTML) {
+        h += options.bannerHTML;
+      }
+
+      // Barra de controles unificada
+      h += '<div class="compare-controls-bar">';
+      h += '<div class="compare-controls-left">';
+      var summaryText = fromHotCompare
+        ? 'Cobertura em <strong>' + esc(ctxStr) + '</strong> · ' + visibleGrupos.length + (visibleGrupos.length === 1 ? ' veículo' : ' veículos') + ' (' + totalVisibleArts + (totalVisibleArts === 1 ? ' matéria' : ' matérias') + ')'
+        : 'Resultados para <strong>“' + esc(termoEfetivo) + '”</strong>' + (foiCorrigido ? ' <span class="topic-search-corrected-note">(corrigido de “' + esc(queryOrig) + '”)</span>' : '') + (ctxStr ? ' em <span>' + esc(ctxStr) + '</span>' : '') + ' · ' + visibleGrupos.length + (visibleGrupos.length === 1 ? ' veículo' : ' veículos');
+      h += '<p class="topic-search-summary">' + summaryText + '</p>';
+      if (juizAtivo) {
+        h += '<span class="compare-judge-badge" title="Classificação de relevância e ângulo editorial validada por IA">✨ Juiz Gemini 3.5</span>';
+      }
+      h += '</div>';
+
+      h += '<div class="compare-controls-right">';
+      // Toggle Lado a Lado vs Por Veículo
+      h += '<div class="compare-view-toggle" role="group" aria-label="Modo de visualização da comparação">';
+      h += '<button type="button" class="compare-ctrl-btn' + (viewMode === 'side-by-side' ? ' is-active' : '') + '" data-compare-view="side-by-side" aria-pressed="' + (viewMode === 'side-by-side') + '">Lado a Lado (E·I·D)</button>';
+      h += '<button type="button" class="compare-ctrl-btn' + (viewMode === 'by-outlet' ? ' is-active' : '') + '" data-compare-view="by-outlet" aria-pressed="' + (viewMode === 'by-outlet') + '">Por Veículo</button>';
+      h += '</div>';
+
+      // Filtro Só mesmo fato
+      if (canToggleOnlyExact) {
+        h += '<button type="button" class="compare-ctrl-btn compare-exact-toggle' + (onlyExact ? ' is-active' : '') + '" data-compare-only-exact aria-pressed="' + onlyExact + '" title="Ocultar matérias apenas relacionadas e manter apenas cobertura direta do mesmo fato">🎯 Só mesmo fato</button>';
+      }
+
+      // Período
+      h += '<div class="compare-period-group" role="group" aria-label="Período da busca">';
+      periods.forEach(function (p) {
+        h += '<button type="button" class="compare-ctrl-btn period-btn' + (currentPeriod === p.k ? ' is-active' : '') + '" data-period="' + p.k + '" aria-pressed="' + (currentPeriod === p.k) + '">' + p.l + '</button>';
+      });
+      h += '</div>';
+
+      // Traduzir todas + Atualizar
+      h += '<button type="button" class="topic-translate-all-btn" data-translate-all aria-pressed="false" title="Traduzir todos os títulos e resumos para português">' + ICON_TRANSLATE + ' <span>Traduzir todas</span></button>';
+      if (typeof options.onRefresh === 'function') {
+        h += '<button type="button" class="compare-ctrl-btn compare-refresh-btn" data-compare-refresh title="Atualizar resultados ignorando cache">↻ Atualizar</button>';
+      }
+      h += '</div>';
+      h += '</div>';
+
+      // Termômetro de Cobertura (E · I · D)
+      if (cov && cov.totalVeiculos > 0) {
+        h += '<div class="compare-thermometer" aria-label="Distribuição da cobertura por espectro editorial">';
+        h += '<div class="compare-thermometer-head">';
+        h += '<span class="compare-thermometer-title">Termômetro de Cobertura (E · I · D)</span>';
+        h += '<span class="compare-thermometer-total">' + cov.totalVeiculos + (cov.totalVeiculos === 1 ? ' veículo' : ' veículos') + '</span>';
+        h += '</div>';
+        h += '<div class="compare-thermometer-bar" role="img" aria-label="Esquerda ' + cov.pctE + '%, Imparcial ' + cov.pctI + '%, Direita ' + cov.pctD + '%">';
+        if (cov.pctE > 0) h += '<div class="compare-thermo-seg seg-e" style="width:' + cov.pctE + '%"></div>';
+        if (cov.pctI > 0) h += '<div class="compare-thermo-seg seg-i" style="width:' + cov.pctI + '%"></div>';
+        if (cov.pctD > 0) h += '<div class="compare-thermo-seg seg-d" style="width:' + cov.pctD + '%"></div>';
+        h += '</div>';
+        h += '<div class="compare-thermometer-legend">';
+        h += '<span class="thermo-leg-item leg-e"><i aria-hidden="true"></i> Esquerda: <strong>' + cov.E + '</strong> (' + cov.pctE + '%)</span>';
+        h += '<span class="thermo-leg-item leg-i"><i aria-hidden="true"></i> Imparcial: <strong>' + cov.I + '</strong> (' + cov.pctI + '%)</span>';
+        h += '<span class="thermo-leg-item leg-d"><i aria-hidden="true"></i> Direita: <strong>' + cov.D + '</strong> (' + cov.pctD + '%)</span>';
+        h += '</div>';
+        h += '</div>';
+      }
+
+      // Alerta de Ponto Cego
+      if (cov && cov.pontoCego) {
+        h += '<div class="compare-blindspot" role="note" aria-label="Alerta de ponto cego editorial">';
+        h += '<div class="compare-blindspot-icon" aria-hidden="true">⚠️</div>';
+        h += '<div class="compare-blindspot-body">';
+        h += '<strong>Ponto cego detectado (' + esc(cov.pontoCego.rotulo || cov.pontoCego.lado || '') + ' · ' + esc(String(cov.pontoCego.pct)) + '%)</strong>';
+        h += '<p>' + esc(cov.pontoCego.descricao || 'Cobertura desproporcional entre os espectros editoriais para este assunto.') + '</p>';
+        h += '</div>';
+        h += '</div>';
+      }
+
+      // Pontos em Comum (consensoFactual)
+      if (consensoList.length > 0) {
+        h += '<div class="compare-consensus" aria-label="Pontos factuais em comum">';
+        h += '<div class="compare-consensus-head">';
+        h += '<span class="compare-consensus-title">Pontos em comum entre os veículos</span>';
+        if (juizAtivo) {
+          h += '<span class="compare-judge-badge">✨ Juiz Gemini 3.5</span>';
+        }
+        h += '</div>';
+        h += '<ul class="compare-consensus-list">';
+        consensoList.forEach(function (pt) {
+          h += '<li>' + esc(pt) + '</li>';
+        });
+        h += '</ul>';
+        h += '</div>';
+      }
+
+      h += relatedLinksHTML;
+
+      // Renderização principal: Lado a Lado (E·I·D) vs Por Veículo
+      if (viewMode === 'side-by-side') {
+        var colsMeta = [
+          { code: 'E', label: 'Esquerda', cls: 'col-e', items: [] },
+          { code: 'I', label: 'Imparcial / Centro', cls: 'col-i', items: [] },
+          { code: 'D', label: 'Direita', cls: 'col-d', items: [] }
+        ];
+        visibleGrupos.forEach(function (g) {
+          var v = (g.vies === 'E' || g.vies === 'I' || g.vies === 'D') ? g.vies : 'I';
+          var targetCol = colsMeta.find(function (cm) { return cm.code === v; }) || colsMeta[1];
+          targetCol.items.push(g);
+        });
+
+        h += '<div class="compare-sbs-wrap">';
+        // Abas mobile
+        h += '<div class="compare-sbs-mobile-tabs" role="tablist" aria-label="Filtrar coluna por espectro editorial">';
+        colsMeta.forEach(function (cm) {
+          var isAct = cm.code === activeMobileSpec;
+          h += '<button type="button" class="compare-sbs-tab tab-' + cm.code.toLowerCase() + (isAct ? ' is-active' : '') + '" data-sbs-tab="' + cm.code + '" role="tab" aria-selected="' + isAct + '">' +
+            esc(cm.code === 'I' ? 'Imparcial' : cm.label) + ' <span class="tab-cnt">' + cm.items.length + '</span></button>';
+        });
+        h += '</div>';
+
+        // Grade 3 colunas desktop
+        h += '<div class="compare-sbs-grid">';
+        colsMeta.forEach(function (cm) {
+          var isMobAct = cm.code === activeMobileSpec;
+          h += '<section class="compare-sbs-col ' + cm.cls + (isMobAct ? ' is-mobile-active' : '') + '" data-sbs-col="' + cm.code + '" aria-label="' + esc(cm.label) + '">';
+          h += '<div class="compare-sbs-col-head">';
+          h += '<span class="compare-sbs-dot dot-' + cm.code.toLowerCase() + '" aria-hidden="true"></span>';
+          h += '<h4>' + esc(cm.label) + '</h4>';
+          h += '<span class="compare-sbs-col-count">' + cm.items.length + (cm.items.length === 1 ? ' veículo' : ' veículos') + '</span>';
+          h += '</div>';
+
+          if (!cm.items.length) {
+            h += '<div class="compare-sbs-empty">Nenhum veículo deste espectro encontrado neste período.</div>';
+          } else {
+            h += '<div class="compare-sbs-cards">';
+            cm.items.forEach(function (g, idx) {
+              var primaryArt = g.artigos[0];
+              var extraArts = g.artigos.slice(1);
+              var extraId = 'sbs-extra-' + cm.code + '-' + idx + '-' + Math.floor(Math.random() * 10000);
+              h += '<div class="compare-sbs-outlet-block">';
+              h += renderSingleArticleCard(primaryArt, g, 'compare-sbs-card');
+              if (extraArts.length > 0) {
+                h += '<button type="button" class="compare-more-btn" data-compare-expand="' + extraId + '" aria-expanded="false">+' + extraArts.length + (extraArts.length === 1 ? ' matéria' : ' matérias') + ' de ' + esc(g.veiculo) + '</button>';
+                h += '<div class="compare-extra-articles" id="' + extraId + '" hidden>';
+                extraArts.forEach(function (ea) {
+                  h += renderSingleArticleCard(ea, g, 'compare-sbs-card compare-sbs-card-extra');
+                });
+                h += '</div>';
+              }
+              h += '</div>';
+            });
+            h += '</div>';
+          }
+          h += '</section>';
+        });
+        h += '</div>';
+        h += '</div>';
+      } else {
+        // Modo Por Veículo (carrosséis)
+        h += '<div class="topic-carousels">';
+        visibleGrupos.forEach(function (g, gIdx) {
+          var trackId = 'carousel-track-' + gIdx + '-' + Math.floor(Math.random() * 10000);
+          var biasBadge = renderBiasBadgeAlways(g.vies);
+          var gSug = isOutletUserSuggested({ n: g.veiculo, u: g.urlVeiculo });
+          var sugBadge = gSug ? '<span class="badge badge-sug" data-dica="indicacao" title="Veículo indicado por usuário na aba Cadastrar Veículo"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg> Indicação</span>' : '';
+          var favDomain = g.dominio || host(g.urlVeiculo || '');
+          var gFlag = outletFlagImg(g.veiculo, g.pais || cCode, favDomain);
+          h += '<section class="outlet-carousel" aria-label="Matérias de ' + esc(g.veiculo) + '">';
+          h += '<div class="outlet-carousel-head">';
+          h += '<div class="outlet-carousel-title">';
+          h += '<img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(favDomain) + '&sz=64" alt="" loading="lazy" width="20" height="20">';
+          h += '<h4>' + gFlag + ' ' + esc(g.veiculo) + '</h4>';
+          h += biasBadge + sugBadge;
+          h += '<span class="outlet-carousel-count">' + g.artigos.length + (g.artigos.length === 1 ? ' matéria' : ' matérias') + '</span>';
+          h += '</div>';
+          h += '<div class="outlet-carousel-nav">';
+          h += '<button type="button" class="carousel-btn" data-target="' + trackId + '" data-dir="-1" aria-label="Matérias anteriores de ' + esc(g.veiculo) + '" title="Anterior">‹</button>';
+          h += '<button type="button" class="carousel-btn" data-target="' + trackId + '" data-dir="1" aria-label="Próximas matérias de ' + esc(g.veiculo) + '" title="Próximo">›</button>';
+          h += '</div>';
+          h += '</div>';
+          h += '<div class="outlet-carousel-track" id="' + trackId + '">';
+          g.artigos.forEach(function (rawArt) {
+            h += renderSingleArticleCard(rawArt, g, '');
+          });
+          h += '</div>';
+          h += '</section>';
+        });
+        h += '</div>';
+      }
+
+      container.innerHTML = h;
+
+      // Bindings
+      container.querySelectorAll('[data-compare-view]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var nextMode = btn.getAttribute('data-compare-view');
+          if (nextMode !== 'side-by-side' && nextMode !== 'by-outlet') return;
+          if (viewMode === nextMode) return;
+          viewMode = nextMode;
+          try { localStorage.setItem('rom_compare_view_mode', viewMode); } catch (e) { }
+          paint();
+        });
+      });
+
+      var exactBtn = container.querySelector('[data-compare-only-exact]');
+      if (exactBtn) {
+        exactBtn.addEventListener('click', function () {
+          onlyExact = !onlyExact;
+          paint();
+        });
+      }
+
+      container.querySelectorAll('[data-sbs-tab]').forEach(function (tabBtn) {
+        tabBtn.addEventListener('click', function () {
+          var code = tabBtn.getAttribute('data-sbs-tab');
+          activeMobileSpec = code;
+          container.querySelectorAll('[data-sbs-tab]').forEach(function (b) {
+            var act = b.getAttribute('data-sbs-tab') === code;
+            b.classList.toggle('is-active', act);
+            b.setAttribute('aria-selected', String(act));
+          });
+          container.querySelectorAll('[data-sbs-col]').forEach(function (col) {
+            col.classList.toggle('is-mobile-active', col.getAttribute('data-sbs-col') === code);
+          });
+        });
+      });
+
+      container.querySelectorAll('[data-compare-expand]').forEach(function (expBtn) {
+        expBtn.addEventListener('click', function () {
+          var targetId = expBtn.getAttribute('data-compare-expand');
+          var extraEl = document.getElementById(targetId);
+          if (!extraEl) return;
+          var willShow = extraEl.hidden;
+          extraEl.hidden = !willShow;
+          expBtn.setAttribute('aria-expanded', String(willShow));
+          expBtn.classList.toggle('is-expanded', willShow);
+        });
+      });
+
+      container.querySelectorAll('.period-btn').forEach(function (pBtn) {
+        pBtn.addEventListener('click', function () {
+          var per = pBtn.getAttribute('data-period') || '24h';
+          if (typeof options.onPeriodChange === 'function') {
+            options.onPeriodChange(per);
+          }
+        });
+      });
+
+      var refreshBtn = container.querySelector('[data-compare-refresh]');
+      if (refreshBtn && typeof options.onRefresh === 'function') {
+        refreshBtn.addEventListener('click', function () {
+          options.onRefresh();
+        });
+      }
+
+      container.querySelectorAll('.carousel-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tr = document.getElementById(btn.getAttribute('data-target'));
+          if (!tr) return;
+          var dir = Number(btn.getAttribute('data-dir')) || 1;
+          var step = Math.max(220, Math.round(tr.clientWidth * 0.8));
+          tr.scrollBy({ left: dir * step, behavior: 'smooth' });
+        });
+      });
+
+      bindCardTranslations(container);
+      bindDynamicEditorialActions(container);
+      bindNewsFavButtons(container);
+    }
+
+    paint();
+  }
+
   function renderTopicSearchResults() {
     var box = panel.querySelector('#topic-search-results');
     var tlBox = panel.querySelector('#panel-timeline-slot');
@@ -7509,7 +8012,8 @@
 
     var periods = [
       { k: '24h', l: 'Últimas 24 horas' },
-      { k: '7d', l: 'Últimos 7 dias' }
+      { k: '7d', l: 'Últimos 7 dias' },
+      { k: '30d', l: 'Últimos 30 dias' }
     ];
 
     function bindPeriodButtons(rootNode) {
@@ -7535,7 +8039,7 @@
       box.innerHTML =
         '<div class="topic-search-status loading" role="status">' +
         '<span class="topic-search-spinner" aria-hidden="true"></span>' +
-        '<p>Comparando cobertura…</p>' +
+        '<p>Comparando cobertura nos veículos…</p>' +
         '</div>';
       return;
     }
@@ -7547,12 +8051,6 @@
 
     var dynBanner = '';
     if (state.searchQuery) {
-      var periodBtnsHTML = '<div class="perspective-period-filters perspective-period-after-search" id="f-period" role="group" aria-label="Filtrar por período">';
-      periods.forEach(function (p) {
-        periodBtnsHTML += '<button type="button" class="period-btn" data-period="' + p.k + '" aria-pressed="' + (state.searchPeriod === p.k) + '">' + p.l + '</button>';
-      });
-      periodBtnsHTML += '</div>';
-
       var fallbackLongNote = (!state.searchFromHotCompare && data && data.fallbackDeFraseLonga)
         ? '<p class="perspective-dynamic-correction">Buscando termos centrais <strong>“' + esc(termoEfetivo) + '”</strong> <span class="perspective-correction-orig">(extraídos da busca ampla: “' + esc(data.fallbackDeFraseLonga) + '”)</span></p>'
         : '';
@@ -7566,9 +8064,7 @@
         '<h4 class="perspective-dynamic-title" id="perspective-dynamic-title">' + titleText + '</h4>' +
         fallbackLongNote +
         (!state.searchFromHotCompare && foiCorrigido && !fallbackLongNote ? '<p class="perspective-dynamic-correction">Exibindo resultados para <strong>“' + esc(termoEfetivo) + '”</strong> <span class="perspective-correction-orig">(em vez de “' + esc(state.searchQuery) + '”)</span></p>' : '') +
-        '<p class="perspective-dynamic-subtitle">Compare as últimas notícias e as diferentes perspectivas sobre o assunto.</p>' +
         '<p class="perspective-dynamic-meta">Contexto: <strong>' + esc(ctxStr) + '</strong> · Período: <strong>' + esc(perLabel) + '</strong></p>' +
-        periodBtnsHTML +
         '</div>';
     }
 
@@ -7576,7 +8072,12 @@
       if (tlBox) tlBox.innerHTML = '';
       var emptySugListErr = getSuggestionsForEmptyState(c, state.cont, state.topic, 4);
       var chipsErrHTML = renderEmptySuggestionsChipsHTML(emptySugListErr);
-      box.innerHTML = dynBanner +
+      var errPerHTML = '<div class="perspective-period-filters perspective-period-after-search" id="f-period" role="group" aria-label="Filtrar por período">';
+      periods.forEach(function (p) {
+        errPerHTML += '<button type="button" class="period-btn" data-period="' + p.k + '" aria-pressed="' + (state.searchPeriod === p.k) + '">' + p.l + '</button>';
+      });
+      errPerHTML += '</div>';
+      box.innerHTML = dynBanner + errPerHTML +
         '<div class="topic-search-status empty" role="status">' +
         '<p class="topic-search-empty-title">Nenhum resultado encontrado</p>' +
         '<p class="topic-search-empty-sub">' + esc(state.searchError) + '</p>' +
@@ -7671,8 +8172,13 @@
       var gNewsBtnLabel = state.searchFromHotCompare
         ? 'Ver notícias no Google '
         : 'Ver notícias sobre “' + esc(termoEfetivo) + '” no Google ';
+      var emptyPerHTML = '<div class="perspective-period-filters perspective-period-after-search" id="f-period" role="group" aria-label="Filtrar por período">';
+      periods.forEach(function (p) {
+        emptyPerHTML += '<button type="button" class="period-btn" data-period="' + p.k + '" aria-pressed="' + (state.searchPeriod === p.k) + '">' + p.l + '</button>';
+      });
+      emptyPerHTML += '</div>';
 
-      box.innerHTML = dynBanner +
+      box.innerHTML = dynBanner + emptyPerHTML +
         '<div class="topic-search-status empty" role="status">' +
         '<p class="topic-search-empty-title">Nenhum resultado encontrado neste período</p>' +
         '<p class="topic-search-empty-sub">' + emptySubText + '</p>' +
@@ -7706,113 +8212,46 @@
       return;
     }
 
-    var pol = state.topic === 'politica';
-    var h = dynBanner;
-    h += '<div class="topic-search-header">';
-    var summaryText = state.searchFromHotCompare
-      ? 'Resultados em <span>' + esc(ctxStr) + '</span> (' + grupos.length + (grupos.length === 1 ? ' veículo' : ' veículos') + ')'
-      : 'Resultados para <strong>“' + esc(termoEfetivo) + '”</strong>' + (foiCorrigido ? ' <span class="topic-search-corrected-note">(corrigido de “' + esc(state.searchQuery) + '”)</span>' : '') + ' em <span>' + esc(ctxStr) + '</span> (' + grupos.length + (grupos.length === 1 ? ' veículo' : ' veículos') + ')';
-    h += '<p class="topic-search-summary">' + summaryText + '</p>';
-    h += '<button type="button" class="topic-translate-all-btn" data-translate-all aria-pressed="false" title="Traduzir todos os títulos e resumos para português">' + ICON_TRANSLATE + ' <span>Traduzir todas</span></button>';
-    h += '</div>';
-    h += relatedLinksHTML;
-    h += '<div class="topic-carousels">';
-
-    grupos.forEach(function (g, gIdx) {
-      var trackId = 'carousel-track-' + gIdx;
-      var biasBadge = (pol && g.vies && BIAS[g.vies]) ? '<span class="badge badge-bias">' + esc(BIAS[g.vies]) + '</span>' : '';
-      var gSug = isOutletUserSuggested({ n: g.veiculo, u: g.urlVeiculo });
-      var sugBadge = gSug ? '<span class="badge badge-sug" data-dica="indicacao" title="Veículo indicado por usuário na aba Cadastrar Veículo"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg> Indicação</span>' : '';
-      var favDomain = g.dominio || host(g.urlVeiculo || '');
-      var gFlag = outletFlagImg(g.veiculo, g.pais || cCode, favDomain);
-      h += '<section class="outlet-carousel" aria-label="Matérias de ' + esc(g.veiculo) + '">';
-      h += '<div class="outlet-carousel-head">';
-      h += '<div class="outlet-carousel-title">';
-      h += '<img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(favDomain) + '&sz=64" alt="" loading="lazy" width="20" height="20">';
-      h += '<h4>' + gFlag + ' ' + esc(g.veiculo) + '</h4>';
-      h += biasBadge + sugBadge;
-      h += '<span class="outlet-carousel-count">' + g.artigos.length + (g.artigos.length === 1 ? ' matéria' : ' matérias') + '</span>';
-      h += '</div>';
-      h += '<div class="outlet-carousel-nav">';
-      h += '<button type="button" class="carousel-btn" data-target="' + trackId + '" data-dir="-1" aria-label="Matérias anteriores de ' + esc(g.veiculo) + '" title="Anterior">‹</button>';
-      h += '<button type="button" class="carousel-btn" data-target="' + trackId + '" data-dir="1" aria-label="Próximas matérias de ' + esc(g.veiculo) + '" title="Próximo">›</button>';
-      h += '</div>';
-      h += '</div>';
-
-      h += '<div class="outlet-carousel-track" id="' + trackId + '">';
-      g.artigos.forEach(function (rawArt) {
-        var art = EDITORIAL.vincularMateria(rawArt, {
-          pais: cCode,
-          continente: state.cont,
-          tipoNoticia: state.topic || 'politica',
-          termoBusca: termoEfetivo
-        });
-        var dtFormatted = formatSearchDate(art.publicadoEm);
-        var validImgUrl = isValidNewsImageUrl(art.imagem || art.image || art.thumbnail || '');
-        var artSource = art.veiculo || g.veiculo;
-        var artFlag = outletFlagImg(artSource, rawArt.pais || g.pais || cCode, favDomain);
-        h += '<article class="topic-news-card">';
-        if (validImgUrl) {
-          h += '<a class="topic-news-card-media" href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" tabindex="-1">';
-          h += '<img src="' + esc(validImgUrl) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="var m=this.closest(\'.topic-news-card-media\');if(m)m.remove();" onload="if(this.naturalWidth<=2){var m=this.closest(\'.topic-news-card-media\');if(m)m.remove();}">';
-          h += '</a>';
+    renderComparisonResultsUI(box, data, {
+      query: state.searchQuery,
+      termoEfetivo: termoEfetivo,
+      foiCorrigido: foiCorrigido,
+      fromHotCompare: state.searchFromHotCompare,
+      contextLabel: ctxStr,
+      countryCode: cCode,
+      cont: state.cont,
+      topic: state.topic,
+      period: state.searchPeriod,
+      bannerHTML: dynBanner,
+      relatedLinksHTML: relatedLinksHTML,
+      onPeriodChange: function (per) {
+        state.searchPeriod = per;
+        state.periodManual = true;
+        if (state.searchQuery) {
+          executeTopicSearch(state.searchQuery, {
+            manualPeriod: true,
+            fromHotCompareBtn: state.searchFromHotCompare,
+            headlineContext: state.searchHeadlineContext
+          });
         }
-        h += '<div class="topic-news-card-body">';
-        h += '<div class="topic-news-meta">';
-        h += '<span class="topic-news-source">' + artFlag + ' ' + esc(artSource) + '</span>';
-        if (dtFormatted) {
-          h += '<span class="topic-news-sep" aria-hidden="true">·</span>';
-          h += '<time class="topic-news-date" datetime="' + esc(art.publicadoEm) + '">' + esc(dtFormatted) + '</time>';
+      },
+      onRefresh: function () {
+        if (state.searchQuery) {
+          executeTopicSearch(state.searchQuery, {
+            keepPeriod: true,
+            refresh: true,
+            fromHotCompareBtn: state.searchFromHotCompare,
+            headlineContext: state.searchHeadlineContext
+          });
         }
-        h += '</div>';
-        h += '<h5 class="topic-news-title"><a href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" data-orig-text="' + esc(art.titulo) + '">' + esc(art.titulo) + '</a></h5>';
-        if (art.resumo) {
-          h += '<p class="topic-news-desc" data-orig-text="' + esc(art.resumo) + '">' + esc(art.resumo) + '</p>';
-        }
-        if (art.vinculos && art.vinculos.paginaTematica) {
-          h += '<div class="topic-news-links-row">';
-          h += '<a class="card-internal-tag" href="' + esc(art.vinculos.paginaTematica) + '" data-spa-link>Hub temático</a>';
-          h += '</div>';
-        }
-        h += '<div class="topic-news-card-footer">';
-        h += '<a class="topic-news-open" href="' + esc(art.url) + '" target="_blank" rel="noopener noreferrer" title="' + (isVideoContent(art.url, art) ? 'Assistir vídeo no canal original' : 'Abrir matéria no site original (alguns sites podem exigir assinatura)') + '">' + (isVideoContent(art.url, art) ? 'Assistir vídeo ' : 'Abrir matéria ') + ICON_ARROW + '</a>';
-        h += '<div class="topic-news-card-actions">' +
-          '<button type="button" class="topic-news-translate-btn" data-translate-card aria-pressed="false" title="Traduzir notícia para português">' + ICON_TRANSLATE + ' <span>Traduzir</span></button>' +
-          '<div class="item-action-btns">' +
-          renderNewsFavBtn({ url: art.url, title: art.titulo, source: artSource, countryCode: rawArt.pais || g.pais || cCode, publishedAt: art.publicadoEm }) +
-          renderShareBtn({ url: art.url, title: art.titulo, source: artSource, type: 'noticia' }) +
-          '</div>' +
-          '</div>';
-        h += '</div>';
-        h += '</div>';
-        h += '</article>';
-      });
-      h += '</div>';
-      h += '</section>';
+      }
     });
-
-    h += '</div>';
-    box.innerHTML = h;
 
     if (tlBox) {
       tlBox.innerHTML = matchedTimeline ? renderTimelineHTML(matchedTimeline, 'panel-tl', cCode) : '';
       bindDynamicEditorialActions(tlBox);
       bindNewsFavButtons(tlBox);
     }
-
-    box.querySelectorAll('.carousel-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var tr = document.getElementById(btn.getAttribute('data-target'));
-        if (!tr) return;
-        var dir = Number(btn.getAttribute('data-dir')) || 1;
-        var step = Math.max(220, Math.round(tr.clientWidth * 0.8));
-        tr.scrollBy({ left: dir * step, behavior: 'smooth' });
-      });
-    });
-    bindPeriodButtons(box);
-    bindCardTranslations(box);
-    bindDynamicEditorialActions(box);
-    bindNewsFavButtons(box);
   }
 
   function executeTopicSearch(rawQuery, opts) {
@@ -7856,7 +8295,9 @@
     var periodo = state.searchPeriod || '24h';
     var modeKey = isHotCompare ? ('hot:' + norm(effectiveHeadlineContext).slice(0, 36)) : 'std';
     var cacheKey = [norm(q), state.cont, cCode, state.topic || 'all', state.bias || 'all', periodo, modeKey].join('|');
-    if (clientSearchCache[cacheKey] && (Date.now() - clientSearchCache[cacheKey].ts < 5 * 60 * 1000)) {
+    if (opts.refresh) {
+      delete clientSearchCache[cacheKey];
+    } else if (clientSearchCache[cacheKey] && (Date.now() - clientSearchCache[cacheKey].ts < 5 * 60 * 1000)) {
       var cachedData = clientSearchCache[cacheKey].data;
       if (periodo === '24h' && (!cachedData.grupos || !cachedData.grupos.length) && !state.periodManual) {
         state.searchPeriod = '7d';
@@ -7882,172 +8323,181 @@
     if (activeSearchController) {
       try { activeSearchController.abort(); } catch (e) { }
     }
-    activeSearchController = window.AbortController ? new AbortController() : null;
+    var myController = window.AbortController ? new AbortController() : null;
+    activeSearchController = myController;
 
     state.searchQuery = q;
     state.searchLoading = true;
     state.searchError = '';
     renderTopicSearchResults();
 
-    // SUG-CURADORIA-IA: Pré-aquece termos expandidos da busca via /api/vitrine-em-alta?acao=expansao&q=...
-    consultarExpansaoBuscaIA(q, function () { });
+    // Aguarda até 450ms pela expansão semântica da Curadoria IA antes de montar o payload
+    aguardarExpansaoBuscaIA(q, 450).then(function (termosExpandidosBusca) {
+      if (myController && myController.signal && myController.signal.aborted) return;
 
-    var termosExpandidosBusca = obterTermosExpandidosIA(q);
-    var searchPayload = {
-      q: q,
-      headlineContext: effectiveHeadlineContext,
-      fromHotCompare: isHotCompare,
-      cont: state.cont || '',
-      country: cCode || '',
-      countryName: cName || '',
-      topic: (opts.ignoreTopic || isHotCompare) ? '' : (state.topic || ''),
-      topicTerm: (opts.ignoreTopic || isHotCompare) ? '' : (tTerm || ''),
-      periodo: periodo,
-      lang: lang,
-      outlets: outlets,
-      termosTurbinados: termosExpandidosBusca
-    };
+      var searchPayload = {
+        q: q,
+        headlineContext: effectiveHeadlineContext,
+        fromHotCompare: isHotCompare,
+        cont: state.cont || '',
+        country: cCode || '',
+        countryName: cName || '',
+        topic: (opts.ignoreTopic || isHotCompare) ? '' : (state.topic || ''),
+        topicTerm: (opts.ignoreTopic || isHotCompare) ? '' : (tTerm || ''),
+        periodo: periodo,
+        lang: lang,
+        outlets: outlets,
+        termosTurbinados: Array.isArray(termosExpandidosBusca) ? termosExpandidosBusca : obterTermosExpandidosIA(q),
+        usarJuiz: true,
+        refresh: !!opts.refresh
+      };
 
-    var searchTimer = null;
-    if (activeSearchController) {
-      searchTimer = setTimeout(function () {
-        if (activeSearchController) {
-          try { activeSearchController.abort(); } catch (e) { }
-        }
-      }, 14000);
-    }
+      var searchTimer = null;
+      if (myController) {
+        searchTimer = setTimeout(function () {
+          if (myController) {
+            try { myController.abort(); } catch (e) { }
+          }
+        }, 14000);
+      }
 
-    var doSearchFetch = function (url) {
-      var sep = url.indexOf('?') > -1 ? '&' : '?';
-      return fetch(url + sep + '_t=' + Date.now(), {
-        method: 'POST',
-        cache: 'no-store',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify(searchPayload),
-        signal: activeSearchController ? activeSearchController.signal : undefined
-      });
-    };
+      var doSearchFetch = function (url) {
+        var sep = url.indexOf('?') > -1 ? '&' : '?';
+        return fetch(url + sep + '_t=' + Date.now(), {
+          method: 'POST',
+          cache: 'no-store',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(searchPayload),
+          signal: myController ? myController.signal : undefined
+        });
+      };
 
-    doSearchFetch('/api/busca-assunto')
-      .then(function (r) {
-        if (!r.ok && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
-          return doSearchFetch('https://www.rodandoomundo.com.br/api/busca-assunto');
-        }
-        return r;
-      })
-      .then(function (r) {
-        if (searchTimer) clearTimeout(searchTimer);
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json();
-      })
-      .then(function (data) {
-        if (searchTimer) clearTimeout(searchTimer);
-        if (!data || !Array.isArray(data.grupos)) throw new Error('Invalid payload');
-        if (periodo === '24h' && data.grupos.length === 0 && data.periodo !== '7d' && !state.periodManual) {
-          state.searchPeriod = '7d';
-          executeTopicSearch(q, {
-            keepPeriod: true,
-            ignoreTopic: opts.ignoreTopic,
-            fromHotCompareBtn: isHotCompare,
-            headlineContext: effectiveHeadlineContext,
-            hasFallbackShortTerm: opts.hasFallbackShortTerm,
-            originalLongQuery: opts.originalLongQuery
-          });
-          return;
-        }
-        if (periodo === '7d' && data.grupos.length === 0 && !state.periodManual) {
-          if (isHotCompare) {
-            if (data.periodo !== '30d' && data.periodo !== 'all') {
-              state.searchPeriod = '30d';
-              executeTopicSearch(q, {
-                keepPeriod: true,
-                ignoreTopic: true,
-                fromHotCompareBtn: true,
-                headlineContext: effectiveHeadlineContext,
-                hasFallbackShortTerm: opts.hasFallbackShortTerm,
-                originalLongQuery: opts.originalLongQuery
-              });
-              return;
-            }
-          } else if (data.periodo !== 'all') {
-            state.searchPeriod = 'all';
+      doSearchFetch('/api/busca-assunto')
+        .then(function (r) {
+          if (!r.ok && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+            return doSearchFetch('https://www.rodandoomundo.com.br/api/busca-assunto');
+          }
+          return r;
+        })
+        .then(function (r) {
+          if (searchTimer) clearTimeout(searchTimer);
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(function (data) {
+          if (searchTimer) clearTimeout(searchTimer);
+          if (!data || !Array.isArray(data.grupos)) throw new Error('Invalid payload');
+          if (periodo === '24h' && data.grupos.length === 0 && data.periodo !== '7d' && !state.periodManual) {
+            state.searchPeriod = '7d';
             executeTopicSearch(q, {
               keepPeriod: true,
-              ignoreTopic: true,
-              fromHotCompareBtn: false,
+              ignoreTopic: opts.ignoreTopic,
+              fromHotCompareBtn: isHotCompare,
               headlineContext: effectiveHeadlineContext,
               hasFallbackShortTerm: opts.hasFallbackShortTerm,
               originalLongQuery: opts.originalLongQuery
             });
             return;
           }
-        }
-        if (data.grupos.length === 0 && !opts.hasFallbackShortTerm && !isHotCompare) {
-          var qSemPais = desacoplarPaisTextoClient(q, cName, cCode, true) || q;
-          var rawWords = tokenizarPreservandoHifenInterno(qSemPais);
-          if (rawWords.length > 4) {
-            var centralTerm = extrairTermoAssuntoBusca(qSemPais);
-            var centralTokens = tokenizarPreservandoHifenInterno(centralTerm);
-            if (centralTerm && centralTokens.length >= 2 && norm(centralTerm) !== norm(q) && (!cName || norm(centralTerm) !== norm(cName))) {
-              var inpFallback = panel ? panel.querySelector('#topic-search-input') : null;
-              if (inpFallback) inpFallback.value = centralTerm;
-              executeTopicSearch(centralTerm, {
-                hasFallbackShortTerm: true,
-                originalLongQuery: q,
-                headlineContext: effectiveHeadlineContext || q,
+          if (periodo === '7d' && data.grupos.length === 0 && !state.periodManual) {
+            if (isHotCompare) {
+              if (data.periodo !== '30d' && data.periodo !== 'all') {
+                state.searchPeriod = '30d';
+                executeTopicSearch(q, {
+                  keepPeriod: true,
+                  ignoreTopic: true,
+                  fromHotCompareBtn: true,
+                  headlineContext: effectiveHeadlineContext,
+                  hasFallbackShortTerm: opts.hasFallbackShortTerm,
+                  originalLongQuery: opts.originalLongQuery
+                });
+                return;
+              }
+            } else if (data.periodo !== 'all') {
+              state.searchPeriod = 'all';
+              executeTopicSearch(q, {
                 keepPeriod: true,
-                ignoreTopic: opts.ignoreTopic,
-                fromHotCompareBtn: false
+                ignoreTopic: true,
+                fromHotCompareBtn: false,
+                headlineContext: effectiveHeadlineContext,
+                hasFallbackShortTerm: opts.hasFallbackShortTerm,
+                originalLongQuery: opts.originalLongQuery
               });
               return;
             }
           }
-        }
-        if (opts.originalLongQuery && !isHotCompare) {
-          data.fallbackDeFraseLonga = opts.originalLongQuery;
-        }
-        if (data.periodo && !state.periodManual) {
-          state.searchPeriod = data.periodo;
-        }
-        // Ponderação adicional pelos termos expandidos da Curadoria IA
-        var qNormPond = norm(q);
-        var expPond = obterTermosExpandidosIA(q);
-        if (expPond.length > 0 && Array.isArray(data.grupos)) {
-          data.grupos.forEach(function (g) {
-            if (g && Array.isArray(g.artigos)) {
-              g.artigos.forEach(function (art) {
-                art.rel = (typeof art.rel === 'number' ? art.rel : 0) + calcularBonusSemanticaIA(norm(art.titulo || ''), norm(art.resumo || ''), qNormPond, expPond);
-              });
-              g.artigos.sort(function (a, b) {
-                var diffRel = (b.rel || 0) - (a.rel || 0);
-                if (Math.abs(diffRel) >= 15) return diffRel;
-                return (b.publicadoEm || '').localeCompare(a.publicadoEm || '');
-              });
+          if (data.grupos.length === 0 && !opts.hasFallbackShortTerm && !isHotCompare) {
+            var qSemPais = desacoplarPaisTextoClient(q, cName, cCode, true) || q;
+            var rawWords = tokenizarPreservandoHifenInterno(qSemPais);
+            if (rawWords.length > 4) {
+              var centralTerm = extrairTermoAssuntoBusca(qSemPais);
+              var centralTokens = tokenizarPreservandoHifenInterno(centralTerm);
+              if (centralTerm && centralTokens.length >= 2 && norm(centralTerm) !== norm(q) && (!cName || norm(centralTerm) !== norm(cName))) {
+                var inpFallback = panel ? panel.querySelector('#topic-search-input') : null;
+                if (inpFallback) inpFallback.value = centralTerm;
+                executeTopicSearch(centralTerm, {
+                  hasFallbackShortTerm: true,
+                  originalLongQuery: q,
+                  headlineContext: effectiveHeadlineContext || q,
+                  keepPeriod: true,
+                  ignoreTopic: opts.ignoreTopic,
+                  fromHotCompareBtn: false
+                });
+                return;
+              }
             }
-          });
-        }
-        clientSearchCache[cacheKey] = { ts: Date.now(), data: data };
-        if (data.periodo && data.periodo !== periodo) {
-          var effKey = [norm(q), state.cont, cCode, state.topic || 'all', state.bias || 'all', data.periodo, modeKey].join('|');
-          clientSearchCache[effKey] = { ts: Date.now(), data: data };
-        }
-        if (data.topicosEmAlta && Array.isArray(data.topicosEmAlta) && data.topicosEmAlta.length) {
-          incorporarTopicosEmAlta(cCode, data.topicosEmAlta);
-          refreshQuickSuggestionsUI();
-        }
-        state.searchLoading = false;
-        state.searchError = '';
-        state.searchData = data;
-        renderTopicSearchResults();
-      })
-      .catch(function (err) {
-        if (searchTimer) clearTimeout(searchTimer);
-        if (err && err.name === 'AbortError' && state.searchQuery !== q) return;
-        clientSideRssFallback(q, outlets, tTerm, lang, cacheKey, periodo, false, opts.originalLongQuery, effectiveHeadlineContext, isHotCompare);
-      });
+          }
+          if (opts.originalLongQuery && !isHotCompare) {
+            data.fallbackDeFraseLonga = opts.originalLongQuery;
+          }
+          if (data.periodo && !state.periodManual) {
+            state.searchPeriod = data.periodo;
+          }
+          // Ponderação adicional pelos termos expandidos da Curadoria IA (compatível com relevancia e rel)
+          var qNormPond = norm(q);
+          var expPond = obterTermosExpandidosIA(q);
+          if (expPond.length > 0 && Array.isArray(data.grupos)) {
+            data.grupos.forEach(function (g) {
+              if (g && Array.isArray(g.artigos)) {
+                g.artigos.forEach(function (art) {
+                  var baseRel = typeof art.relevancia === 'number' ? art.relevancia : (typeof art.rel === 'number' ? art.rel : 0);
+                  var bonusIa = calcularBonusSemanticaIA(norm(art.titulo || ''), norm(art.resumo || ''), qNormPond, expPond);
+                  art.relevancia = baseRel + bonusIa;
+                  art.rel = art.relevancia;
+                });
+                g.artigos.sort(function (a, b) {
+                  var ra = typeof a.relevancia === 'number' ? a.relevancia : (a.rel || 0);
+                  var rb = typeof b.relevancia === 'number' ? b.relevancia : (b.rel || 0);
+                  var diffRel = rb - ra;
+                  if (Math.abs(diffRel) >= 15) return diffRel;
+                  return (b.publicadoEm || '').localeCompare(a.publicadoEm || '');
+                });
+              }
+            });
+          }
+          clientSearchCache[cacheKey] = { ts: Date.now(), data: data };
+          if (data.periodo && data.periodo !== periodo) {
+            var effKey = [norm(q), state.cont, cCode, state.topic || 'all', state.bias || 'all', data.periodo, modeKey].join('|');
+            clientSearchCache[effKey] = { ts: Date.now(), data: data };
+          }
+          if (data.topicosEmAlta && Array.isArray(data.topicosEmAlta) && data.topicosEmAlta.length) {
+            incorporarTopicosEmAlta(cCode, data.topicosEmAlta);
+            refreshQuickSuggestionsUI();
+          }
+          state.searchLoading = false;
+          state.searchError = '';
+          state.searchData = data;
+          renderTopicSearchResults();
+        })
+        .catch(function (err) {
+          if (searchTimer) clearTimeout(searchTimer);
+          if (err && err.name === 'AbortError' && state.searchQuery !== q) return;
+          clientSideRssFallback(q, outlets, tTerm, lang, cacheKey, periodo, false, opts.originalLongQuery, effectiveHeadlineContext, isHotCompare);
+        });
+    });
   }
 
   function extractRealLink(rawLink) {
@@ -9834,7 +10284,7 @@
         if (l.id === 'nav-curadoria' || l.id === 'mobile-nav-curadoria') isActive = (radarHubSubtab === 'curadoria');
         else if (l.id === 'nav-radar' || l.id === 'mobile-nav-radar') isActive = (radarHubSubtab !== 'curadoria');
         else if (hrefPath === '/radar' && l.id.indexOf('curadoria') === -1) isActive = (radarHubSubtab !== 'curadoria');
-      } else if (path && (hrefPath === path || ((path === '/dossies' || path.indexOf('/dossies/') === 0 || path === '/temas' || path === '/temas-hubs') && (hrefPath === '/dossies' || hrefPath === '/temas')))) {
+      } else if (path && (hrefPath === path || ((path === '/comparar' || path.indexOf('/comparar/') === 0) && hrefPath === '/comparar') || ((path === '/dossies' || path.indexOf('/dossies/') === 0 || path === '/temas' || path === '/temas-hubs') && (hrefPath === '/dossies' || hrefPath === '/temas')))) {
         isActive = true;
       }
       if (isActive) {
@@ -10137,8 +10587,492 @@
     return String.fromCodePoint.apply(String, codePoints);
   }
 
+  var hubCompareState = {
+    scope: 'BR',
+    query: '',
+    period: '7d',
+    controller: null
+  };
+
+  function getCompareHubScopeMeta(scope) {
+    var map = {
+      BR: { code: 'BR', label: '🇧🇷 Brasil', name: 'Brasil', cont: 'sul', lang: 'pt', countries: ['BR'] },
+      US: { code: 'US', label: '🇺🇸 EUA', name: 'Estados Unidos', cont: 'norte', lang: 'en', countries: ['US'] },
+      EU: { code: 'EU', label: '🇪🇺 Europa', name: 'Europa', cont: 'europa', lang: 'en', countries: ['FR', 'DE', 'GB', 'ES', 'IT', 'PT'] },
+      GLOBAL: { code: 'GLOBAL', label: '🌍 Global Multi-país', name: 'Global Multi-país', cont: '', lang: 'pt', countries: ['BR', 'US', 'GB', 'FR', 'DE'] }
+    };
+    return map[scope] || map.BR;
+  }
+
+  function getCompareHubOutlets(scope) {
+    var meta = getCompareHubScopeMeta(scope);
+    var out = [];
+    var seenDom = {};
+    var perCountryMax = meta.countries.length === 1 ? 24 : (meta.code === 'EU' ? 4 : 5);
+    meta.countries.forEach(function (cc) {
+      var cMed = (DATA && DATA.media) ? DATA.media[cc] : null;
+      if (!cMed || !Array.isArray(cMed.outlets)) return;
+      var list = cMed.outlets.slice();
+      // Balanceia E, I, D quando agregando múltiplos países
+      var picked = [];
+      if (meta.countries.length > 1) {
+        var byBias = { E: [], I: [], D: [] };
+        list.forEach(function (o) {
+          var b = (o.b === 'E' || o.b === 'I' || o.b === 'D') ? o.b : 'I';
+          byBias[b].push(o);
+        });
+        var round = 0;
+        while (picked.length < perCountryMax && round < 4) {
+          ['E', 'I', 'D'].forEach(function (bk) {
+            if (picked.length < perCountryMax && byBias[bk][round]) {
+              picked.push(byBias[bk][round]);
+            }
+          });
+          round++;
+        }
+      } else {
+        picked = list.slice(0, perCountryMax);
+      }
+      picked.forEach(function (o) {
+        var dom = siteScope(o.u);
+        if (!dom || seenDom[dom]) return;
+        seenDom[dom] = true;
+        var oLang = o.lang || OUT_LANG[o.n] || cMed.lang || '';
+        var item = {
+          n: o.n,
+          u: o.u,
+          d: dom,
+          b: o.b || 'I',
+          ind: !!(o.ind === 1 || o.ind === true),
+          st: !!o.st,
+          pais: cc
+        };
+        if (oLang) item.lang = oLang;
+        out.push(item);
+      });
+    });
+    return out;
+  }
+
+  function getCompareHubTrending(scope) {
+    var fallbacks = {
+      BR: ['Taxa Selic e Copom', 'Reforma tributária', 'Governo Lula', 'Dólar e inflação', 'STF e Congresso', 'Petróleo e Petrobras'],
+      US: ['Tarifas comerciais EUA', 'Federal Reserve juros', 'Casa Branca e Congresso', 'Big Tech e IA', 'Imigração nos EUA', 'Wall Street economia'],
+      EU: ['União Europeia defesa', 'Guerra na Ucrânia', 'Banco Central Europeu', 'Energia e clima Europa', 'Imigração na Europa', 'Eleições na Europa'],
+      GLOBAL: ['Guerra na Ucrânia', 'Oriente Médio cessar-fogo', 'Tarifas EUA e China', 'Inteligência Artificial regulação', 'Crise climática global', 'Economia mundial juros']
+    };
+    var items = [];
+    var seen = {};
+    var addTopic = function (txt) {
+      var t = String(txt || '').trim();
+      var tn = norm(t);
+      if (!t || t.length < 3 || seen[tn]) return;
+      seen[tn] = true;
+      items.push(t);
+    };
+    if (scope === 'BR' || scope === 'US') {
+      var cached = getContextualSuggestionsCached(scope);
+      if (Array.isArray(cached)) {
+        cached.forEach(function (it) {
+          addTopic(typeof it === 'string' ? it : (it && (it.termo || it.label || it.titulo)));
+        });
+      }
+    }
+    (fallbacks[scope] || fallbacks.BR).forEach(addTopic);
+    return items.slice(0, 6);
+  }
+
+  function showCompareHubPage(opts) {
+    opts = opts || {};
+    var rawSearch = (typeof opts.searchQuery === 'string') ? opts.searchQuery : (window.location.search || '');
+    var urlQ = '';
+    var urlPais = '';
+    if (rawSearch && rawSearch.length > 1) {
+      try {
+        var sp = new URLSearchParams(rawSearch);
+        urlQ = (sp.get('q') || '').trim();
+        urlPais = (sp.get('pais') || '').trim().toUpperCase();
+      } catch (e) { }
+    }
+    var validScopes = { BR: 1, US: 1, EU: 1, GLOBAL: 1 };
+    hubCompareState.scope = validScopes[urlPais] ? urlPais : (hubCompareState.scope || 'BR');
+    hubCompareState.query = urlQ || '';
+    if (!hubCompareState.period) hubCompareState.period = '7d';
+
+    state.notFound = false;
+    state.hubRoute = null;
+    state.entendaSlug = null;
+    state.editorialSection = null;
+    state.compareSlug = '__hub__';
+    state.cont = null;
+    state.country = null;
+    hideMobileChip();
+    if (panelFloatingClose) panelFloatingClose.hidden = true;
+    if (notFoundView) notFoundView.hidden = true;
+    if (mapWrapSection) mapWrapSection.hidden = true;
+    if (quickCountryView) quickCountryView.hidden = true;
+    var vitrineIaSec = document.getElementById('vitrine-ia');
+    if (vitrineIaSec) vitrineIaSec.hidden = true;
+    var dossiesRotSec = document.getElementById('dossies-rotativos');
+    if (dossiesRotSec) dossiesRotSec.hidden = true;
+    if (thematicHubView) {
+      thematicHubView.hidden = true;
+      thematicHubView.innerHTML = '';
+    }
+    if (editorialHomeWrap) {
+      editorialHomeWrap.hidden = true;
+      editorialHomeWrap.classList.remove('is-ultimas-mode');
+    }
+
+    var compView = document.getElementById('comparison-view');
+    if (!compView) return;
+    compView.hidden = false;
+    compView.classList.remove('is-inline-below-map');
+
+    var scopes = [
+      { code: 'BR', label: '🇧🇷 Brasil' },
+      { code: 'US', label: '🇺🇸 EUA' },
+      { code: 'EU', label: '🇪🇺 Europa' },
+      { code: 'GLOBAL', label: '🌍 Global Multi-país' }
+    ];
+
+    var curatedList = (EDITORIAL && EDITORIAL.comparacoes) ? Object.values(EDITORIAL.comparacoes) : [];
+
+    var h = '<div class="comparison-container compare-hub-container">';
+    h += '<div class="comparison-nav-bar">';
+    h += '<a href="/" class="comparison-back-btn" data-home data-spa-link>← Voltar ao mapa</a>';
+    h += '<span class="comparison-nav-sep" aria-hidden="true">/</span>';
+    h += '<span class="comparison-nav-current">Comparar Coberturas</span>';
+    h += '</div>';
+
+    h += '<header class="compare-hub-hero">';
+    h += '<div class="comparison-badge-row">';
+    h += '<span class="comparison-tag">COMPARADOR EM TEMPO REAL</span>';
+    h += '<span class="comparison-live-badge"><span class="comparison-live-dot" aria-hidden="true"></span> Esquerda · Imparcial/Centro · Direita</span>';
+    h += '</div>';
+    h += '<h1 class="compare-hub-title">Compare como a imprensa cobre o mesmo fato</h1>';
+    h += '<p class="compare-hub-subtitle">Digite qualquer assunto ou escolha um tema em alta para ver lado a lado o enquadramento de veículos de <strong>Esquerda</strong>, <strong>Imparcial/Centro</strong> e <strong>Direita</strong>, com detecção de ponto cego e consenso factual.</p>';
+
+    h += '<form class="compare-hub-form" id="hub-compare-form" role="search" novalidate>';
+    h += '<div class="compare-hub-input-wrap">';
+    h += '<svg class="compare-hub-search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
+    h += '<input type="search" id="hub-compare-input" class="compare-hub-input" placeholder="Ex: Taxa Selic, tarifas dos EUA, reforma tributária, Ucrânia..." aria-label="Assunto para comparar cobertura" autocomplete="off" value="' + esc(hubCompareState.query) + '">';
+    h += '<button type="button" id="hub-compare-clear" class="compare-hub-clear" aria-label="Limpar assunto" title="Limpar"' + (hubCompareState.query ? '' : ' hidden') + '>✕</button>';
+    h += '</div>';
+    h += '<button type="submit" class="btn compare-hub-submit" id="hub-compare-submit">Comparar agora</button>';
+    h += '</form>';
+
+    h += '<div class="compare-hub-scopes" role="group" aria-label="Escopo geográfico da comparação">';
+    scopes.forEach(function (sc) {
+      var act = sc.code === hubCompareState.scope;
+      h += '<button type="button" class="compare-scope-btn' + (act ? ' is-active' : '') + '" data-compare-scope="' + sc.code + '" aria-pressed="' + act + '">' + esc(sc.label) + '</button>';
+    });
+    h += '</div>';
+
+    h += '<div class="compare-hub-trending-wrap">';
+    h += '<span class="compare-hub-trending-label">Em alta para comparar agora:</span>';
+    h += '<div class="compare-hub-trending" id="hub-compare-trending" role="list"></div>';
+    h += '</div>';
+    h += '</header>';
+
+    h += '<section class="compare-hub-results" id="hub-compare-results" aria-live="polite"></section>';
+
+    if (curatedList.length) {
+      h += '<section class="compare-hub-curated" aria-labelledby="hub-curated-heading">';
+      h += '<div class="compare-hub-curated-head">';
+      h += '<h2 id="hub-curated-heading">Comparações Editoriais Curadas</h2>';
+      h += '<p>Análises aprofundadas preparadas pela redação com consenso factual e síntese por região.</p>';
+      h += '</div>';
+      h += '<div class="compare-hub-curated-grid">';
+      curatedList.forEach(function (item) {
+        if (!item || !item.slug) return;
+        var titulo = item.tituloFato || item.tituloNeutro || item.slug;
+        var cat = item.categoria || 'Comparação Editorial';
+        var vCount = item.totalVeiculos || item.veiculosCount || (Array.isArray(item.perspectivas) ? item.perspectivas.length : 12);
+        var pCount = item.paisesCobertura || item.paisesCount || 6;
+        h += '<a class="compare-curated-card" href="/comparar/' + esc(item.slug) + '" data-spa-link>';
+        h += '<span class="compare-curated-cat">' + esc(cat) + '</span>';
+        h += '<h3 class="compare-curated-title">' + esc(titulo) + '</h3>';
+        h += '<div class="compare-curated-meta">';
+        h += '<span>' + esc(String(vCount)) + ' veículos · ' + esc(String(pCount)) + ' países</span>';
+        h += '<span class="compare-curated-cta">Abrir análise →</span>';
+        h += '</div>';
+        h += '</a>';
+      });
+      h += '</div>';
+      h += '</section>';
+    }
+
+    h += '</div>';
+    compView.innerHTML = h;
+
+    var formEl = compView.querySelector('#hub-compare-form');
+    var inputEl = compView.querySelector('#hub-compare-input');
+    var clearEl = compView.querySelector('#hub-compare-clear');
+    var trendingEl = compView.querySelector('#hub-compare-trending');
+    var resultsEl = compView.querySelector('#hub-compare-results');
+
+    function syncHubUrl(qVal, scopeVal) {
+      try {
+        var params = new URLSearchParams();
+        if (qVal) params.set('q', qVal);
+        if (scopeVal) params.set('pais', scopeVal);
+        var qs = params.toString();
+        var nextUrl = '/comparar' + (qs ? '?' + qs : '');
+        history.replaceState({ compareSlug: '__hub__', q: qVal, pais: scopeVal }, '', nextUrl);
+      } catch (e) { }
+    }
+
+    function renderHubTrendingChips() {
+      if (!trendingEl) return;
+      var list = getCompareHubTrending(hubCompareState.scope);
+      trendingEl.innerHTML = list.map(function (topicTxt) {
+        var isSel = hubCompareState.query && norm(hubCompareState.query) === norm(topicTxt);
+        return '<button type="button" class="compare-trending-chip' + (isSel ? ' is-active' : '') + '" data-hub-trend="' + esc(topicTxt) + '">' + esc(topicTxt) + '</button>';
+      }).join('');
+      trendingEl.querySelectorAll('[data-hub-trend]').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var t = chip.getAttribute('data-hub-trend') || '';
+          if (!t) return;
+          if (inputEl) inputEl.value = t;
+          if (clearEl) clearEl.hidden = false;
+          runHubCompareSearch(t, { refresh: false });
+        });
+      });
+    }
+
+    function runHubCompareSearch(rawQ, searchOpts) {
+      searchOpts = searchOpts || {};
+      var q = String(rawQ || '').trim();
+      hubCompareState.query = q;
+      if (searchOpts.period) hubCompareState.period = searchOpts.period;
+      var scopeMeta = getCompareHubScopeMeta(hubCompareState.scope);
+      syncHubUrl(q, scopeMeta.code);
+      renderHubTrendingChips();
+
+      if (q.length < 2) {
+        if (resultsEl) {
+          resultsEl.innerHTML = q ? '<div class="topic-search-status empty"><p class="topic-search-empty-title">Digite pelo menos 2 caracteres para comparar.</p></div>' : '';
+        }
+        return;
+      }
+
+      var outlets = getCompareHubOutlets(scopeMeta.code);
+      var periodo = hubCompareState.period || '7d';
+      var cacheKey = ['hub', norm(q), scopeMeta.code, periodo].join('|');
+
+      if (searchOpts.refresh) {
+        delete clientSearchCache[cacheKey];
+      } else if (clientSearchCache[cacheKey] && (Date.now() - clientSearchCache[cacheKey].ts < 5 * 60 * 1000)) {
+        paintHubResults(clientSearchCache[cacheKey].data, q, scopeMeta, periodo);
+        return;
+      }
+
+      if (hubCompareState.controller) {
+        try { hubCompareState.controller.abort(); } catch (e) { }
+      }
+      var ctrl = window.AbortController ? new AbortController() : null;
+      hubCompareState.controller = ctrl;
+
+      if (resultsEl) {
+        resultsEl.innerHTML =
+          '<div class="topic-search-status loading" role="status">' +
+          '<span class="topic-search-spinner" aria-hidden="true"></span>' +
+          '<p>Comparando cobertura em <strong>' + esc(scopeMeta.name) + '</strong> (' + outlets.length + ' veículos)…</p>' +
+          '</div>';
+      }
+
+      aguardarExpansaoBuscaIA(q, 450).then(function (termosExp) {
+        if (ctrl && ctrl.signal && ctrl.signal.aborted) return;
+        var payload = {
+          q: q,
+          headlineContext: '',
+          fromHotCompare: false,
+          cont: scopeMeta.cont,
+          country: scopeMeta.code,
+          countryName: scopeMeta.name,
+          topic: '',
+          topicTerm: '',
+          periodo: periodo,
+          lang: scopeMeta.lang,
+          outlets: outlets,
+          termosTurbinados: Array.isArray(termosExp) ? termosExp : obterTermosExpandidosIA(q),
+          usarJuiz: true,
+          refresh: !!searchOpts.refresh
+        };
+
+        var timer = ctrl ? setTimeout(function () {
+          try { ctrl.abort(); } catch (e) { }
+        }, 16000) : null;
+
+        var doFetch = function (url) {
+          var sep = url.indexOf('?') > -1 ? '&' : '?';
+          return fetch(url + sep + '_t=' + Date.now(), {
+            method: 'POST',
+            cache: 'no-store',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload),
+            signal: ctrl ? ctrl.signal : undefined
+          });
+        };
+
+        doFetch('/api/busca-assunto')
+          .then(function (r) {
+            if (!r.ok && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+              return doFetch('https://www.rodandoomundo.com.br/api/busca-assunto');
+            }
+            return r;
+          })
+          .then(function (r) {
+            if (timer) clearTimeout(timer);
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.json();
+          })
+          .then(function (data) {
+            if (timer) clearTimeout(timer);
+            if (!data || !Array.isArray(data.grupos)) throw new Error('Invalid payload');
+            clientSearchCache[cacheKey] = { ts: Date.now(), data: data };
+            paintHubResults(data, q, scopeMeta, data.periodo || periodo);
+          })
+          .catch(function (err) {
+            if (timer) clearTimeout(timer);
+            if (err && err.name === 'AbortError') return;
+            if (resultsEl) {
+              resultsEl.innerHTML =
+                '<div class="topic-search-status empty" role="status">' +
+                '<p class="topic-search-empty-title">Não foi possível completar a comparação agora</p>' +
+                '<p class="topic-search-empty-sub">Tente novamente em instantes ou altere o escopo/período.</p>' +
+                '</div>';
+            }
+          });
+      });
+    }
+
+    function paintHubResults(data, q, scopeMeta, periodo) {
+      if (!resultsEl) return;
+      var grupos = Array.isArray(data.grupos) ? data.grupos : [];
+      var termoSugerido = data.termoCorrigido || corrigirTermoBusca(q);
+      var termoEfetivo = (termoSugerido && norm(termoSugerido) !== norm(q)) ? termoSugerido : q;
+      var foiCorrigido = norm(termoEfetivo) !== norm(q);
+
+      if (!grupos.length) {
+        resultsEl.innerHTML =
+          '<div class="topic-search-status empty" role="status">' +
+          '<p class="topic-search-empty-title">Nenhuma matéria encontrada para “' + esc(termoEfetivo) + '”</p>' +
+          '<p class="topic-search-empty-sub">Tente ampliar o período para 30d ou alternar para <strong>Global Multi-país</strong>.</p>' +
+          '<div class="topic-search-empty-actions" style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">' +
+          (periodo !== '30d' ? '<button type="button" class="btn btn-sm btn-outline" id="hub-try-30d">Buscar nos últimos 30 dias</button>' : '') +
+          (scopeMeta.code !== 'GLOBAL' ? '<button type="button" class="btn btn-sm btn-secondary" id="hub-try-global">Buscar no Global Multi-país</button>' : '') +
+          '</div>' +
+          '</div>';
+        var b30 = resultsEl.querySelector('#hub-try-30d');
+        if (b30) b30.addEventListener('click', function () { runHubCompareSearch(q, { period: '30d' }); });
+        var bGl = resultsEl.querySelector('#hub-try-global');
+        if (bGl) bGl.addEventListener('click', function () {
+          hubCompareState.scope = 'GLOBAL';
+          compView.querySelectorAll('[data-compare-scope]').forEach(function (sb) {
+            var a = sb.getAttribute('data-compare-scope') === 'GLOBAL';
+            sb.classList.toggle('is-active', a);
+            sb.setAttribute('aria-pressed', String(a));
+          });
+          runHubCompareSearch(q, { period: periodo });
+        });
+        return;
+      }
+
+      renderComparisonResultsUI(resultsEl, data, {
+        query: q,
+        termoEfetivo: termoEfetivo,
+        foiCorrigido: foiCorrigido,
+        fromHotCompare: false,
+        contextLabel: scopeMeta.name,
+        countryCode: scopeMeta.code,
+        cont: scopeMeta.cont,
+        topic: '',
+        period: periodo,
+        onPeriodChange: function (per) {
+          runHubCompareSearch(q, { period: per });
+        },
+        onRefresh: function () {
+          runHubCompareSearch(q, { period: periodo, refresh: true });
+        }
+      });
+    }
+
+    renderHubTrendingChips();
+
+    if (inputEl) {
+      inputEl.addEventListener('input', function () {
+        if (clearEl) clearEl.hidden = !inputEl.value.trim();
+      });
+    }
+    if (clearEl && inputEl) {
+      clearEl.addEventListener('click', function () {
+        inputEl.value = '';
+        clearEl.hidden = true;
+        hubCompareState.query = '';
+        if (resultsEl) resultsEl.innerHTML = '';
+        syncHubUrl('', hubCompareState.scope);
+        renderHubTrendingChips();
+        inputEl.focus();
+      });
+    }
+    if (formEl && inputEl) {
+      formEl.addEventListener('submit', function (e) {
+        e.preventDefault();
+        runHubCompareSearch(inputEl.value || '', { refresh: false });
+      });
+    }
+
+    compView.querySelectorAll('[data-compare-scope]').forEach(function (scBtn) {
+      scBtn.addEventListener('click', function () {
+        var nextScope = scBtn.getAttribute('data-compare-scope') || 'BR';
+        hubCompareState.scope = nextScope;
+        compView.querySelectorAll('[data-compare-scope]').forEach(function (b) {
+          var a = b.getAttribute('data-compare-scope') === nextScope;
+          b.classList.toggle('is-active', a);
+          b.setAttribute('aria-pressed', String(a));
+        });
+        renderHubTrendingChips();
+        if (hubCompareState.query && hubCompareState.query.length >= 2) {
+          runHubCompareSearch(hubCompareState.query, { refresh: false });
+        } else {
+          syncHubUrl('', nextScope);
+        }
+      });
+    });
+
+    updateSeoMeta(
+      'Comparar Coberturas — Esquerda, Imparcial e Direita | Rodando o Mundo',
+      'Compare em tempo real como veículos de esquerda, centro/imparcial e direita cobrem o mesmo fato no Brasil, EUA, Europa e no mundo.',
+      '/comparar'
+    );
+    updateNavActive('/comparar');
+    window.scrollTo({ top: 0, behavior: 'auto' });
+
+    if (!opts.fromPopState) {
+      try {
+        var initParams = new URLSearchParams();
+        if (hubCompareState.query) initParams.set('q', hubCompareState.query);
+        if (urlPais) initParams.set('pais', hubCompareState.scope);
+        var initQs = initParams.toString();
+        var initTarget = '/comparar' + (initQs ? '?' + initQs : '');
+        if (opts.replaceUrl) history.replaceState({ compareSlug: '__hub__' }, '', initTarget);
+        else if (location.pathname !== '/comparar' || location.hash) history.pushState({ compareSlug: '__hub__' }, '', initTarget);
+      } catch (e) { }
+    }
+
+    if (hubCompareState.query && hubCompareState.query.length >= 2) {
+      runHubCompareSearch(hubCompareState.query, { refresh: false });
+    }
+  }
+
   function showComparisonPage(slug, opts) {
     opts = opts || {};
+    if (!slug && !opts.inlineBelowMap) {
+      showCompareHubPage(opts);
+      return;
+    }
     var compData = null;
     if (window.ROM_EDITORIAL && typeof window.ROM_EDITORIAL.encontrarComparacaoPorSlug === 'function') {
       compData = window.ROM_EDITORIAL.encontrarComparacaoPorSlug(slug);
@@ -10554,6 +11488,7 @@
     var pageDesc = 'Compare como ' + totalVeiculos + ' veículos de ' + paisesCobertura + ' países cobrem: "' + tituloFato + '". Veja o que é consenso e as diferentes perspectivas.';
     updateSeoMeta(pageTitle, pageDesc, '/comparar/' + compData.slug);
     if (!isInlineBelowMap) {
+      updateNavActive('/comparar/' + compData.slug);
       window.scrollTo({ top: 0, behavior: 'auto' });
     } else {
       requestAnimationFrame(function () {
@@ -17105,7 +18040,7 @@
       return;
     }
     if (parsed.type === 'comparar') {
-      showComparisonPage(parsed.compareSlug, { fromPopState: false });
+      showComparisonPage(parsed.compareSlug, { fromPopState: false, searchQuery: u.search || '' });
       return;
     }
     if (parsed.type === 'editorial-section') {
@@ -17140,7 +18075,7 @@
       return;
     }
     if (parsed.type === 'comparar') {
-      showComparisonPage(parsed.compareSlug, { fromPopState: !parsed.replaceUrl, replaceUrl: parsed.replaceUrl });
+      showComparisonPage(parsed.compareSlug, { fromPopState: !parsed.replaceUrl, replaceUrl: parsed.replaceUrl, searchQuery: location.search || '' });
       return;
     }
     if (parsed.type === 'editorial-section') {

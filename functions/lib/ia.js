@@ -98,3 +98,108 @@ export function chaveURL(u) {
 export function dominio(u) {
   try { return new URL(u).hostname.toLowerCase().replace(/^www\d*\./, ''); } catch { return ''; }
 }
+
+function parseJsonSeguro(texto) {
+  if (!texto) return null;
+  const limpo = String(texto).trim();
+  if (!limpo) return null;
+  try {
+    return JSON.parse(limpo);
+  } catch {
+    return extrairJSON(limpo);
+  }
+}
+
+// Chamada estruturada em JSON usando Google Gemini 3.5 (REST oficial) com fallback para Gateway OpenAI/OpenRouter.
+export async function geminiJson({
+  prompt,
+  systemInstruction = '',
+  model = '',
+  env = {},
+  timeoutMs = 3500,
+  temperature = 0.0,
+} = {}) {
+  const modelo = String(model || env.GEMINI_JUIZ_MODEL || env.GEMINI_MODEL || 'gemini-3.5-flash').trim();
+  const textoPrompt = String(prompt || '').trim();
+  if (!textoPrompt) {
+    return { ok: false, motivo: 'prompt_vazio', modelo };
+  }
+
+  // 1. Preferência: API REST oficial do Google Gemini
+  if (env && env.GEMINI_API_KEY) {
+    const url =
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent` +
+      `?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+    const body = {
+      contents: [{ role: 'user', parts: [{ text: textoPrompt }] }],
+      generationConfig: {
+        temperature,
+        responseMimeType: 'application/json',
+      },
+    };
+    if (systemInstruction) {
+      body.systemInstruction = { parts: [{ text: String(systemInstruction) }] };
+    }
+
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const resp = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+        signal: ctrl.signal,
+      });
+      if (!resp.ok) {
+        return { ok: false, motivo: `http_${resp.status}`, modelo };
+      }
+      const raw = await resp.json();
+      const parts = raw?.candidates?.[0]?.content?.parts || [];
+      const texto = parts.map((p) => (typeof p?.text === 'string' ? p.text : '')).join('\n').trim();
+      const data = parseJsonSeguro(texto);
+      if (!data || typeof data !== 'object') {
+        return { ok: false, motivo: 'json_invalido', modelo };
+      }
+      return { ok: true, data, modelo };
+    } catch (err) {
+      const motivo = err && err.name === 'AbortError' ? 'timeout' : 'erro_rede';
+      return { ok: false, motivo, modelo };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  // 2. Fallback: Gateway compatível (OpenRouter / OpenAI)
+  if (gateway(env)) {
+    const baseModel = String(model || env.GEMINI_JUIZ_MODEL || 'google/gemini-3.5-flash').trim();
+    const gwModel = baseModel.includes('/') ? baseModel : `google/${baseModel}`;
+    const messages = [];
+    if (systemInstruction) {
+      messages.push({ role: 'system', content: String(systemInstruction) });
+    }
+    messages.push({ role: 'user', content: textoPrompt });
+
+    try {
+      const res = await chat(
+        {
+          model: gwModel,
+          temperature,
+          response_format: { type: 'json_object' },
+          messages,
+        },
+        env,
+        timeoutMs
+      );
+      const content = res?.choices?.[0]?.message?.content || '';
+      const data = parseJsonSeguro(content);
+      if (!data || typeof data !== 'object') {
+        return { ok: false, motivo: 'json_invalido', modelo: gwModel };
+      }
+      return { ok: true, data, modelo: gwModel };
+    } catch (err) {
+      return { ok: false, motivo: (err && err.code) || 'erro_gateway', modelo: gwModel };
+    }
+  }
+
+  return { ok: false, motivo: 'sem_chave', modelo };
+}

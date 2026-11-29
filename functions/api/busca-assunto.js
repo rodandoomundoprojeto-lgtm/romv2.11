@@ -2,7 +2,7 @@
 // Busca notícias por palavra-chave respeitando continente, país e tipo de notícia,
 // consultando feeds RSS (Bing News RSS + Google News RSS) para os veículos cadastrados,
 // filtrando, ordenando por data e agrupando os resultados em carrosséis por veículo.
-import { json, limparTermo } from '../lib/ia.js';
+import { json, limparTermo, geminiJson } from '../lib/ia.js';
 import {
   isRefreshRequest,
   newsResponseHeaders,
@@ -797,6 +797,49 @@ function extrairUrlReal(rawLink) {
     return '';
   }
   return '';
+}
+
+// Rejeita páginas de índice, tag, autor, categoria ou homepage pura que não são matérias jornalísticas reais.
+const PADRAO_PATH_INDICE_TAG_RE = /(?:^|\/)(?:tudo-sobre|topicos?|topics?|tags?|autor(?:es)?|authors?|colunistas?|categorias?|category|categories|etiquetas?|assuntos?|subjects?|temas?|secoes|sections?|archive|archives|arquivo|arquivos|busca|search|pesquisa)(?:\/|$)/i;
+const PADRAO_PATH_ULTIMAS_FIM_RE = /(?:^|\/)(?:ultimas-noticias|ultimas|latest-news|latest|breaking-news|live-updates|noticias|news|index\.(?:html?|php|aspx?)|home|inicio)$/i;
+
+function ehUrlIndiceOuTagRuido(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== 'string') return false;
+  try {
+    const u = new URL(rawUrl.trim());
+    const host = u.hostname.toLowerCase();
+    // Links de redirecionamento de agregadores RSS não são avaliados como índice do veículo
+    if (host.includes('news.google.com') || host.includes('bing.com')) return false;
+
+    const pathLimpo = u.pathname.replace(/\/+$/, '').toLowerCase();
+    // Homepage pura sem path de matéria (ou apenas prefixo de idioma/país ex: /pt, /en, /br)
+    if (!pathLimpo || pathLimpo === '/' || /^\/(?:pt|en|es|fr|de|it|ar|br|us|uk|eu|intl|world)$/.test(pathLimpo)) {
+      return true;
+    }
+
+    if (PADRAO_PATH_INDICE_TAG_RE.test(pathLimpo)) {
+      return true;
+    }
+
+    if (PADRAO_PATH_ULTIMAS_FIM_RE.test(pathLimpo)) {
+      return true;
+    }
+
+    // Editoria pura de 1 único segmento curto sem slug de matéria (ex: /politica, /economia, /mundo)
+    const segmentos = pathLimpo.split('/').filter(Boolean);
+    if (
+      segmentos.length === 1 &&
+      !segmentos[0].includes('-') &&
+      !/\d{3,}/.test(segmentos[0]) &&
+      segmentos[0].length <= 20
+    ) {
+      return true;
+    }
+
+    return false;
+  } catch {
+    return false;
+  }
 }
 
 function normalizarImagem(rawImg) {
@@ -2090,8 +2133,17 @@ async function construirPlanoSemanticoMultilingue({
   country,
   countryName,
   clientLang,
+  idiomasExtras = [],
 }) {
   const idiomasPais = obterIdiomasPais(country, clientLang);
+  if (Array.isArray(idiomasExtras)) {
+    for (const lgEx of idiomasExtras) {
+      const code = normalizarCodigoIdioma(lgEx, country);
+      if (code && !idiomasPais.includes(code) && idiomasPais.length < 6) {
+        idiomasPais.push(code);
+      }
+    }
+  }
   const desacopladoQ = desacoplarPaisDaConsulta(qLocal || qOriginal, country, countryName);
   const countryTokensSet = new Set(desacopladoQ.countryTokensSet);
 
@@ -2383,16 +2435,30 @@ function bucketCasaEmTexto(bucket, textoNorm, palavrasTexto) {
   return false;
 }
 
+const PESO_ADERENCIA = {
+  exato: 3,
+  alto: 2,
+  relacionado: 1,
+};
+
+function pesoAderencia(ad) {
+  return PESO_ADERENCIA[ad] || 1;
+}
+
+function melhorAderenciaEntre(a, b) {
+  return pesoAderencia(a) >= pesoAderencia(b) ? (a || 'relacionado') : (b || 'relacionado');
+}
+
 function avaliarArtigoContraPlano(item, plano, topicKey = '') {
-  if (!item || !item.titulo) return { aprovado: false, score: 0 };
-  if (!plano) return { aprovado: true, score: 10 };
+  if (!item || !item.titulo) return { aprovado: false, score: 0, aderencia: 'relacionado' };
+  if (!plano) return { aprovado: true, score: 10, aderencia: 'relacionado' };
 
   const tituloRaw = String(item.titulo || '');
   const resumoRaw = String(item.resumo || '');
   const tituloNorm = normalizar(tituloRaw);
   const resumoNorm = normalizar(resumoRaw);
   const comboNorm = `${tituloNorm} ${resumoNorm}`.trim();
-  if (!comboNorm) return { aprovado: false, score: 0 };
+  if (!comboNorm) return { aprovado: false, score: 0, aderencia: 'relacionado' };
 
   const palavrasTit = tituloNorm.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
   const palavrasRes = resumoNorm.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
@@ -2420,7 +2486,7 @@ function avaliarArtigoContraPlano(item, plano, topicKey = '') {
         ? tokenCasaScriptSemitico(ctk, textoComboCheck, palavrasSemCombo)
         : tokenCasaComLimite(ctk, comboNorm, palavrasCombo)
     );
-    return { aprovado: temPais, score: temPais ? 60 : 0 };
+    return { aprovado: temPais, score: temPais ? 60 : 0, aderencia: temPais ? 'alto' : 'relacionado' };
   }
 
   let coreTit = 0;
@@ -2451,7 +2517,7 @@ function avaliarArtigoContraPlano(item, plano, topicKey = '') {
   }
 
   if (!aprovado) {
-    return { aprovado: false, score: 0 };
+    return { aprovado: false, score: 0, aderencia: 'relacionado' };
   }
 
   let score = coreTit * 55 + (coreCombo - coreTit) * 26 + auxTit * 22 + (auxCombo - auxTit) * 10;
@@ -2459,8 +2525,17 @@ function avaliarArtigoContraPlano(item, plano, topicKey = '') {
   if (coreTit >= 2) score += 35;
 
   const qSemPaisNorm = normalizar(plano.qSemPais || '');
-  if (qSemPaisNorm && qSemPaisNorm.length >= 4 && tituloNorm.includes(qSemPaisNorm)) {
+  const fraseExataNoTitulo = Boolean(qSemPaisNorm && qSemPaisNorm.length >= 4 && tituloNorm.includes(qSemPaisNorm));
+  if (fraseExataNoTitulo) {
     score += 90;
+  }
+
+  // Classificação de aderência semântica: exato > alto > relacionado
+  let aderencia = 'relacionado';
+  if (fraseExataNoTitulo || coreTit === listaCoreRef.length) {
+    aderencia = 'exato';
+  } else if (coreCombo === listaCoreRef.length || (coreTit >= 1 && (coreCombo >= 2 || auxTit >= 1 || auxCombo >= 1))) {
+    aderencia = 'alto';
   }
 
   // Números da manchete ("30", "2027", etc.) SÓ entram como bônus de desempate APÓS aprovação lexical
@@ -2500,33 +2575,40 @@ function avaliarArtigoContraPlano(item, plano, topicKey = '') {
     }
   }
 
-  return { aprovado: true, score };
+  return { aprovado: true, score, aderencia };
 }
 
 function deduplicarEOrdenarComPlano(lista, plano = null, maxItens = MAX_POR_VEICULO_PADRAO, topicKey = '', isEnrich = false) {
   const mapa = new Map();
   for (const item of lista) {
+    if (!item || !item.titulo) continue;
+    if (!isEnrich && item.url && ehUrlIndiceOuTagRuido(item.url)) continue;
+
     const chave = normalizar(item.titulo).replace(/[^\p{L}\p{N}]/gu, '').slice(0, 58);
     if (!chave) continue;
 
-    let rel = 20;
+    let rel = typeof item.relevancia === 'number' ? item.relevancia : 20;
+    let aderencia = item.aderencia || 'relacionado';
     if (!isEnrich && plano) {
       const aval = avaliarArtigoContraPlano(item, plano, topicKey);
       if (!aval.aprovado) continue;
       rel = aval.score;
+      aderencia = aval.aderencia || 'relacionado';
     }
 
     const existente = mapa.get(chave);
     if (!existente) {
-      mapa.set(chave, { ...item, relevancia: rel });
+      mapa.set(chave, { ...item, relevancia: rel, rel, aderencia });
     } else {
-      if (existente.url.includes('news.google.com') && !item.url.includes('news.google.com')) {
+      if (existente.url && existente.url.includes('news.google.com') && item.url && !item.url.includes('news.google.com')) {
         existente.url = item.url;
       }
       if (!existente.imagem && item.imagem) existente.imagem = item.imagem;
       if (!existente.resumo && item.resumo) existente.resumo = item.resumo;
       if (!existente.publicadoEm && item.publicadoEm) existente.publicadoEm = item.publicadoEm;
       existente.relevancia = Math.max(existente.relevancia || 0, rel);
+      existente.rel = existente.relevancia;
+      existente.aderencia = melhorAderenciaEntre(existente.aderencia, aderencia);
     }
   }
 
@@ -2535,6 +2617,8 @@ function deduplicarEOrdenarComPlano(lista, plano = null, maxItens = MAX_POR_VEIC
       const hasA = Boolean(parseTimestampIso(a.publicadoEm));
       const hasB = Boolean(parseTimestampIso(b.publicadoEm));
       if (hasA !== hasB) return hasA ? -1 : 1;
+      const diffAd = pesoAderencia(b.aderencia) - pesoAderencia(a.aderencia);
+      if (diffAd !== 0) return diffAd;
       const diffRel = (b.relevancia || 0) - (a.relevancia || 0);
       if (Math.abs(diffRel) >= 15) return diffRel;
       return compareIsoDesc(a.publicadoEm, b.publicadoEm);
@@ -2585,9 +2669,15 @@ async function buscarPorVeiculo(
   if (!dom) return [];
   const maxArtigos = limiteArtigosPorPeriodo(periodo);
 
-  const idiomasPais = (plano && plano.idiomasPais) || obterIdiomasPais(country);
-  const langVeic = detectarIdiomaPreferencialVeiculo(veiculo, country, idiomasPais);
-  const locEfetivo = localeParams(langVeic, country);
+  const isGlobal = String(country || '').toUpperCase() === 'GLOBAL';
+  const paisEfetivo = isGlobal
+    ? String(veiculo.pais || 'US').toUpperCase()
+    : String(veiculo.pais || country || 'BR').toUpperCase();
+  const idiomasPais = isGlobal
+    ? obterIdiomasPais(paisEfetivo)
+    : ((plano && plano.idiomasPais) || obterIdiomasPais(paisEfetivo));
+  const langVeic = detectarIdiomaPreferencialVeiculo(veiculo, paisEfetivo, idiomasPais);
+  const locEfetivo = localeParams(langVeic, paisEfetivo);
 
   if (isEnrich) {
     const tFoco = topicTradMap[langVeic] || topicTerm || '';
@@ -2690,34 +2780,48 @@ function limparCacheExpirado() {
   }
 }
 
-// Busca agregada em lotes de domínios agrupados por idioma real do veículo (nativo + inglês em países mistos)
+// Busca agregada em lotes de domínios agrupados por idioma real do veículo (nativo + inglês em países mistos ou GLOBAL multi-país)
 async function buscarArtigosAgregadosPais(listaVeiculos, country, plano, per, isRefresh = false) {
   if (!listaVeiculos || !listaVeiculos.length || !plano) return [];
   const whenTag = per === '24h' ? ' when:1d' : (per === '7d' ? ' when:7d' : (per === '30d' ? ' when:30d' : ''));
   const bingInterval = per === '24h' ? '&qft=interval%3d%227%22' : (per === '7d' ? '&qft=interval%3d%228%22' : (per === '30d' ? '&qft=interval%3d%229%22' : ''));
+  const isGlobal = String(country || '').toUpperCase() === 'GLOBAL';
 
-  const dominiosPorIdioma = new Map();
+  const gruposLote = new Map();
   for (const v of listaVeiculos) {
     if (!v || !v.d) continue;
-    const lg = detectarIdiomaPreferencialVeiculo(v, country, plano.idiomasPais);
-    if (!dominiosPorIdioma.has(lg)) dominiosPorIdioma.set(lg, []);
-    const arr = dominiosPorIdioma.get(lg);
-    if (!arr.includes(v.d)) arr.push(v.d);
+    const paisVeic = isGlobal
+      ? String(v.pais || 'US').toUpperCase()
+      : String(country || v.pais || 'BR').toUpperCase();
+    const idiomasRef = isGlobal ? obterIdiomasPais(paisVeic) : plano.idiomasPais;
+    const lg = detectarIdiomaPreferencialVeiculo(v, paisVeic, idiomasRef);
+    const chave = isGlobal ? `${lg}|${paisVeic}` : lg;
+    if (!gruposLote.has(chave)) {
+      gruposLote.set(chave, { lg, pais: paisVeic, doms: [] });
+    }
+    const entry = gruposLote.get(chave);
+    if (!entry.doms.includes(v.d)) entry.doms.push(v.d);
   }
 
   // Se o país possui múltiplos idiomas oficiais (ex: EG com ar + en, JP com ja + en), garante lote no idioma nativo primário também
-  const nativoPrim = plano.idiomasPais[0];
-  if (nativoPrim && !dominiosPorIdioma.has(nativoPrim)) {
-    dominiosPorIdioma.set(nativoPrim, listaVeiculos.map((v) => v.d).filter(Boolean).slice(0, 9));
+  if (!isGlobal) {
+    const nativoPrim = plano.idiomasPais[0];
+    if (nativoPrim && !gruposLote.has(nativoPrim)) {
+      gruposLote.set(nativoPrim, {
+        lg: nativoPrim,
+        pais: String(country || 'BR').toUpperCase(),
+        doms: listaVeiculos.map((v) => v.d).filter(Boolean).slice(0, 9),
+      });
+    }
   }
 
   const consultas = [];
   const tamanhoLote = 9;
 
-  for (const [lg, doms] of dominiosPorIdioma.entries()) {
+  for (const { lg, pais, doms } of gruposLote.values()) {
     const qInfo = plano.queriesPorIdioma[lg] || plano.queriesPorIdioma.en;
     if (!qInfo || !doms.length) continue;
-    const locLg = localeParams(lg, country);
+    const locLg = localeParams(lg, pais);
     const qUso = qInfo.booleana || qInfo.primaria;
 
     const lotes = [];
@@ -2817,7 +2921,461 @@ function extrairTopicosEmAlta(grupos, termoAtual) {
     .slice(0, 10);
 }
 
-async function handleBuscaAssunto(req) {
+function ordenarArtigosGrupo(artigos) {
+  return [...(artigos || [])]
+    .map((art) => {
+      const relevancia = typeof art.relevancia === 'number' ? art.relevancia : (typeof art.rel === 'number' ? art.rel : 20);
+      return {
+        ...art,
+        relevancia,
+        rel: relevancia,
+        aderencia: art.aderencia || 'relacionado',
+      };
+    })
+    .sort((a, b) => {
+      const diffAd = pesoAderencia(b.aderencia) - pesoAderencia(a.aderencia);
+      if (diffAd !== 0) return diffAd;
+      const diffRel = (b.relevancia || 0) - (a.relevancia || 0);
+      if (Math.abs(diffRel) >= 5) return diffRel;
+      return compareIsoDesc(a.publicadoEm, b.publicadoEm);
+    });
+}
+
+// Ordena grupos por melhorAderencia desc e equilibra espectros (E, I, D) dentro da mesma faixa de aderência.
+function ordenarGruposComparacao(grupos) {
+  if (!Array.isArray(grupos) || !grupos.length) return [];
+  const normalizados = grupos
+    .filter((g) => g && Array.isArray(g.artigos) && g.artigos.length > 0)
+    .map((g) => {
+      const artigosOrdenados = ordenarArtigosGrupo(g.artigos);
+      const melhorAderencia = (artigosOrdenados[0] && artigosOrdenados[0].aderencia) || 'relacionado';
+      const maxRel = (artigosOrdenados[0] && artigosOrdenados[0].relevancia) || 0;
+      return {
+        ...g,
+        melhorAderencia,
+        artigos: artigosOrdenados,
+        _maxRel: maxRel,
+      };
+    });
+
+  const faixas = ['exato', 'alto', 'relacionado'];
+  const resultado = [];
+
+  for (const faixa of faixas) {
+    const daFaixa = normalizados.filter((g) => g.melhorAderencia === faixa);
+    if (!daFaixa.length) continue;
+
+    const filas = {
+      E: daFaixa.filter((g) => String(g.vies || '').toUpperCase() === 'E').sort((a, b) => b._maxRel - a._maxRel),
+      I: daFaixa.filter((g) => {
+        const v = String(g.vies || 'I').toUpperCase();
+        return v !== 'E' && v !== 'D';
+      }).sort((a, b) => b._maxRel - a._maxRel),
+      D: daFaixa.filter((g) => String(g.vies || '').toUpperCase() === 'D').sort((a, b) => b._maxRel - a._maxRel),
+    };
+
+    let adicionou = true;
+    while (adicionou) {
+      adicionou = false;
+      for (const lado of ['E', 'I', 'D']) {
+        if (filas[lado].length > 0) {
+          const item = filas[lado].shift();
+          const { _maxRel, ...limpo } = item;
+          resultado.push(limpo);
+          adicionou = true;
+        }
+      }
+    }
+  }
+
+  return resultado;
+}
+
+// Coesão inter-veículos: identifica tokens/entidades recorrentes em >= 2 veículos distintos,
+// aplica bônus de +25 pts nos artigos que compartilham o evento principal e extrai consenso lexical.
+function aplicarCoesaoInterVeiculos(grupos) {
+  if (!Array.isArray(grupos) || grupos.length < 2) {
+    return { grupos: ordenarGruposComparacao(grupos || []), consensoLexical: [], tokensCompartilhados: [] };
+  }
+
+  const extrairTokensTitulo = (titulo) => {
+    const limpo = String(titulo || '')
+      .replace(/[«»""''„”()\[\]:,;!?|।،؛]/g, ' ')
+      .replace(/(^|\s)-+(\s|$)/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!limpo) return [];
+    const out = new Set();
+    for (const raw of limpo.split(/\s+/)) {
+      const w = raw.replace(/^-+|-+$/g, '');
+      const n = normalizar(w);
+      if (!n || STOPWORDS_BUSCA.has(n) || PALAVRAS_VAZIAS_CONTEXTO.has(n) || MODIFICADORES_SECUNDARIOS.has(n) || ehTokenNumericoPuro(n)) {
+        continue;
+      }
+      const ehSigla = /^[A-ZÀ-Ý0-9]{2,5}$/.test(w);
+      if (ehSigla || ehTokenCJK(w) || ehScriptSemitico(w) || n.length >= 4) {
+        out.add(n);
+      }
+    }
+    return [...out];
+  };
+
+  const docFreq = new Map();
+  const formaCanon = new Map();
+
+  for (const g of grupos) {
+    const tokensVeiculo = new Set();
+    const amostra = (g.artigos || []).slice(0, 3);
+    for (const art of amostra) {
+      const rawWords = String(art.titulo || '').replace(/[^\p{L}\p{N}\s'-]/gu, ' ').split(/\s+/).filter(Boolean);
+      for (const rw of rawWords) {
+        const rn = normalizar(rw);
+        if (rn && !formaCanon.has(rn)) formaCanon.set(rn, rw);
+      }
+      for (const tk of extrairTokensTitulo(art.titulo)) {
+        tokensVeiculo.add(tk);
+      }
+    }
+    for (const tk of tokensVeiculo) {
+      docFreq.set(tk, (docFreq.get(tk) || 0) + 1);
+    }
+  }
+
+  const tokensCompartilhados = new Set(
+    [...docFreq.entries()]
+      .filter(([, count]) => count >= 2)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 24)
+      .map(([tk]) => tk)
+  );
+
+  if (tokensCompartilhados.size === 0) {
+    return { grupos: ordenarGruposComparacao(grupos), consensoLexical: [], tokensCompartilhados: [] };
+  }
+
+  const artigosCoesos = [];
+  const gruposAtualizados = grupos.map((g) => {
+    const artigos = (g.artigos || []).map((art) => {
+      const toksArt = extrairTokensTitulo(art.titulo);
+      let hits = 0;
+      let maxDfHit = 0;
+      for (const tk of toksArt) {
+        if (tokensCompartilhados.has(tk)) {
+          hits++;
+          maxDfHit = Math.max(maxDfHit, docFreq.get(tk) || 0);
+        }
+      }
+      const baseRel = typeof art.relevancia === 'number' ? art.relevancia : (typeof art.rel === 'number' ? art.rel : 20);
+      const ganhouBonus = hits >= 2 || (hits >= 1 && maxDfHit >= 3);
+      const novaRel = ganhouBonus ? baseRel + 25 : baseRel;
+      if (ganhouBonus) {
+        artigosCoesos.push({ veiculo: g.veiculo, titulo: art.titulo, hits, rel: novaRel });
+      }
+      return {
+        ...art,
+        relevancia: novaRel,
+        rel: novaRel,
+      };
+    });
+    return { ...g, artigos };
+  });
+
+  // Constrói até 2-3 pontos de consenso lexical objetivos quando o Juiz Semântico não rodar
+  const consensoLexical = [];
+  const topTokens = [...tokensCompartilhados]
+    .sort((a, b) => (docFreq.get(b) || 0) - (docFreq.get(a) || 0))
+    .slice(0, 5)
+    .map((tk) => formaCanon.get(tk) || tk);
+
+  if (topTokens.length >= 2) {
+    const veiculosComCoesao = new Set(artigosCoesos.map((a) => a.veiculo)).size;
+    if (veiculosComCoesao >= 2) {
+      consensoLexical.push(
+        `Foco convergente em ${veiculosComCoesao} veículos envolvendo ${topTokens.slice(0, 4).join(', ')}.`
+      );
+    }
+  }
+
+  const titulosUsados = new Set();
+  const veiculosUsados = new Set();
+  artigosCoesos.sort((a, b) => b.hits - a.hits || b.rel - a.rel);
+  for (const cand of artigosCoesos) {
+    if (consensoLexical.length >= 3) break;
+    const chaveTit = normalizar(cand.titulo).slice(0, 40);
+    if (veiculosUsados.has(cand.veiculo) || titulosUsados.has(chaveTit)) continue;
+    veiculosUsados.add(cand.veiculo);
+    titulosUsados.add(chaveTit);
+    consensoLexical.push(`${cand.veiculo}: ${cand.titulo}`);
+  }
+
+  return {
+    grupos: ordenarGruposComparacao(gruposAtualizados),
+    consensoLexical: consensoLexical.slice(0, 3),
+    tokensCompartilhados: [...tokensCompartilhados],
+  };
+}
+
+// Calcula distribuição de cobertura editorial por espectro (E, I, D) e detecta Ponto Cego.
+function calcularCoberturaEspectro(grupos) {
+  let E = 0;
+  let I = 0;
+  let D = 0;
+
+  if (Array.isArray(grupos)) {
+    for (const g of grupos) {
+      if (!g || !Array.isArray(g.artigos) || g.artigos.length === 0) continue;
+      const v = String(g.vies || 'I').toUpperCase();
+      if (v === 'E') E++;
+      else if (v === 'D') D++;
+      else I++;
+    }
+  }
+
+  const totalVeiculos = E + I + D;
+  if (totalVeiculos === 0) {
+    return { E: 0, I: 0, D: 0, totalVeiculos: 0, pctE: 0, pctI: 0, pctD: 0, pontoCego: null };
+  }
+
+  const pctE = Math.round((E / totalVeiculos) * 100);
+  const pctD = Math.round((D / totalVeiculos) * 100);
+  const pctI = Math.max(0, 100 - pctE - pctD);
+
+  let pontoCego = null;
+  if (totalVeiculos >= 3) {
+    if (E === 0 && D >= 1) {
+      pontoCego = {
+        lado: 'E',
+        rotulo: 'Esquerda',
+        pct: 0,
+        descricao: `Ponto cego à Esquerda: 0 de ${totalVeiculos} veículos cobriram o assunto nesta amostra.`,
+      };
+    } else if (D === 0 && E >= 1) {
+      pontoCego = {
+        lado: 'D',
+        rotulo: 'Direita',
+        pct: 0,
+        descricao: `Ponto cego à Direita: 0 de ${totalVeiculos} veículos cobriram o assunto nesta amostra.`,
+      };
+    } else if (E === 1 && pctE <= 15 && D >= 3) {
+      pontoCego = {
+        lado: 'E',
+        rotulo: 'Esquerda',
+        pct: pctE,
+        descricao: `Baixa cobertura à Esquerda (${pctE}% — apenas 1 de ${totalVeiculos} veículos).`,
+      };
+    } else if (D === 1 && pctD <= 15 && E >= 3) {
+      pontoCego = {
+        lado: 'D',
+        rotulo: 'Direita',
+        pct: pctD,
+        descricao: `Baixa cobertura à Direita (${pctD}% — apenas 1 de ${totalVeiculos} veículos).`,
+      };
+    }
+  }
+
+  return { E, I, D, totalVeiculos, pctE, pctI, pctD, pontoCego };
+}
+
+function calcularQualidadeComparacao(grupos) {
+  if (!Array.isArray(grupos) || grupos.length === 0) return 'ampla';
+  const total = grupos.length;
+  const exatos = grupos.filter((g) => g.melhorAderencia === 'exato').length;
+  const altosOuExatos = grupos.filter((g) => g.melhorAderencia === 'exato' || g.melhorAderencia === 'alto').length;
+
+  if (total >= 3 && (exatos >= 2 || altosOuExatos >= 3)) return 'alta';
+  if (total >= 2 && altosOuExatos >= 1) return 'media';
+  return 'ampla';
+}
+
+// Juiz Semântico Gemini 3.5: audita relevância factual, remove falsos positivos,
+// sintetiza enfoque editorial por manchete e extrai pontos factuais em comum.
+async function executarJuizSemantico({
+  termo,
+  headlineContext = '',
+  grupos = [],
+  env = {},
+  tempoRestanteMs = 3500,
+  chamarJuizFn = geminiJson,
+} = {}) {
+  const modeloDefault = String((env && (env.GEMINI_JUIZ_MODEL || env.GEMINI_MODEL)) || 'gemini-3.5-flash').trim();
+  const fallbackRes = {
+    grupos: ordenarGruposComparacao(grupos),
+    consensoFactual: [],
+    juizSemantico: { ativo: false, modelo: modeloDefault, avaliados: 0, removidos: 0 },
+  };
+
+  if (!Array.isArray(grupos) || grupos.length === 0 || tempoRestanteMs < 2600) {
+    return fallbackRes;
+  }
+
+  // Seleciona até 24 artigos top candidatos (até 2 por veículo, priorizando 1º de cada veículo primeiro)
+  const candidatosMap = new Map();
+  const listaCandidatos = [];
+  let seqId = 1;
+
+  for (let round = 0; round < 2 && listaCandidatos.length < 24; round++) {
+    for (let gIdx = 0; gIdx < grupos.length && listaCandidatos.length < 24; gIdx++) {
+      const g = grupos[gIdx];
+      if (!g || !Array.isArray(g.artigos) || !g.artigos[round]) continue;
+      const art = g.artigos[round];
+      const id = seqId++;
+      candidatosMap.set(id, { gIdx, aIdx: round });
+      listaCandidatos.push({
+        id,
+        veiculo: g.veiculo,
+        vies: g.vies || 'I',
+        titulo: String(art.titulo || '').slice(0, 180),
+        resumo: String(art.resumo || '').slice(0, 140),
+      });
+    }
+  }
+
+  if (listaCandidatos.length === 0) {
+    return fallbackRes;
+  }
+
+  const systemInstruction = [
+    'Você é um Juiz Semântico jornalístico imparcial do projeto Rodando o Mundo.',
+    'Sua tarefa é comparar matérias de diferentes veículos sobre um mesmo assunto pesquisado.',
+    'Para cada item da lista (identificado por "id"), retorne:',
+    '- "veredito": "exato" (cobre diretamente o mesmo fato/evento), "alto" (cobre o mesmo tema central diretamente), "relacionado" (contexto periférico ou análise genérica), ou "descartar" (falso positivo, pauta alheia ou homônimo).',
+    '- "enfoque": 1 frase curta e neutra em português (máx. 110 caracteres) explicando o ângulo editorial da manchete (omitir ou vazio se descartar).',
+    'Retorne também "consenso": array com 2 a 3 frases curtas em português com os pontos factuais em comum entre os veículos aprovados.',
+    'Responda ESTRITAMENTE em JSON válido no formato: {"avaliacoes":[{"id":1,"veredito":"exato","enfoque":"..."}],"consenso":["...","..."]}.',
+  ].join('\n');
+
+  const prompt = JSON.stringify({
+    assuntoBuscado: termo,
+    mancheteReferencia: headlineContext || undefined,
+    artigos: listaCandidatos,
+  });
+
+  const timeoutEfetivo = Math.min(3500, Math.max(1500, tempoRestanteMs - 300));
+  const resp = await chamarJuizFn({
+    prompt,
+    systemInstruction,
+    env,
+    timeoutMs: timeoutEfetivo,
+    temperature: 0.0,
+  });
+
+  if (!resp || !resp.ok || !resp.data || !Array.isArray(resp.data.avaliacoes)) {
+    return {
+      ...fallbackRes,
+      juizSemantico: {
+        ativo: false,
+        modelo: (resp && resp.modelo) || modeloDefault,
+        avaliados: 0,
+        removidos: 0,
+      },
+    };
+  }
+
+  const vereditosValidos = new Set(['exato', 'alto', 'relacionado', 'descartar']);
+  const avalPorPos = new Map();
+  let avaliados = 0;
+
+  for (const av of resp.data.avaliacoes) {
+    if (!av || typeof av !== 'object') continue;
+    const idNum = Number(av.id);
+    const pos = candidatosMap.get(idNum);
+    if (!pos) continue;
+    const veredito = String(av.veredito || '').toLowerCase().trim();
+    if (!vereditosValidos.has(veredito)) continue;
+    const enfoque = typeof av.enfoque === 'string'
+      ? av.enfoque.replace(/\s+/g, ' ').trim().slice(0, 140)
+      : '';
+    avalPorPos.set(`${pos.gIdx}:${pos.aIdx}`, { veredito, enfoque });
+    avaliados++;
+  }
+
+  if (avaliados === 0) {
+    return {
+      ...fallbackRes,
+      juizSemantico: { ativo: false, modelo: resp.modelo || modeloDefault, avaliados: 0, removidos: 0 },
+    };
+  }
+
+  // Trava de segurança: verifica se aplicar os descartes zeraria todos os artigos
+  let artigosRestantes = 0;
+  for (let gIdx = 0; gIdx < grupos.length; gIdx++) {
+    const g = grupos[gIdx];
+    for (let aIdx = 0; aIdx < (g.artigos || []).length; aIdx++) {
+      const av = avalPorPos.get(`${gIdx}:${aIdx}`);
+      if (!av || av.veredito !== 'descartar') {
+        artigosRestantes++;
+      }
+    }
+  }
+
+  const ativarTravaSeguranca = artigosRestantes === 0;
+  let removidos = 0;
+
+  const gruposAuditados = grupos
+    .map((g, gIdx) => {
+      const artigos = [];
+      for (let aIdx = 0; aIdx < (g.artigos || []).length; aIdx++) {
+        const art = g.artigos[aIdx];
+        const av = avalPorPos.get(`${gIdx}:${aIdx}`);
+        if (!av) {
+          artigos.push(art);
+          continue;
+        }
+        if (av.veredito === 'descartar') {
+          if (ativarTravaSeguranca) {
+            const baseRel = typeof art.relevancia === 'number' ? art.relevancia : 20;
+            artigos.push({
+              ...art,
+              relevancia: baseRel,
+              rel: baseRel,
+              aderencia: 'relacionado',
+              juizAvaliado: true,
+            });
+          } else {
+            removidos++;
+          }
+          continue;
+        }
+
+        const baseRel = typeof art.relevancia === 'number' ? art.relevancia : 20;
+        const bonusVeredito = av.veredito === 'exato' ? 40 : (av.veredito === 'alto' ? 15 : 0);
+        const novaRel = baseRel + bonusVeredito;
+        const atualizado = {
+          ...art,
+          relevancia: novaRel,
+          rel: novaRel,
+          aderencia: av.veredito,
+          juizAvaliado: true,
+        };
+        if (av.enfoque) {
+          atualizado.enfoque = av.enfoque;
+        }
+        artigos.push(atualizado);
+      }
+      return { ...g, artigos };
+    })
+    .filter((g) => g.artigos.length > 0);
+
+  const consensoFactual = Array.isArray(resp.data.consenso)
+    ? resp.data.consenso
+        .map((s) => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 180))
+        .filter((s) => s.length >= 8)
+        .slice(0, 3)
+    : [];
+
+  return {
+    grupos: ordenarGruposComparacao(gruposAuditados),
+    consensoFactual,
+    juizSemantico: {
+      ativo: true,
+      modelo: resp.modelo || modeloDefault,
+      avaliados,
+      removidos,
+    },
+  };
+}
+
+async function handleBuscaAssunto(req, env = {}) {
   if (req.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: CORS_HEADERS });
   }
@@ -2848,6 +3406,7 @@ async function handleBuscaAssunto(req) {
       topicTerm: u.searchParams.get('topicTerm') || '',
       lang: u.searchParams.get('lang') || 'pt',
       periodo: u.searchParams.get('periodo') || '24h',
+      usarJuiz: (u.searchParams.get('usarJuiz') === '0' || u.searchParams.get('usarJuiz') === 'false') ? false : true,
       outlets: [],
       termosTurbinados: [],
     };
@@ -2923,14 +3482,32 @@ async function handleBuscaAssunto(req) {
   }
 
   if (!listaVeiculos.length) {
+    const modeloDefault = String((env && (env.GEMINI_JUIZ_MODEL || env.GEMINI_MODEL)) || 'gemini-3.5-flash').trim();
     return json({
       termo: q,
       contexto: { cont, country, countryName, topic },
       grupos: [],
+      resultados: [],
+      coberturaEspectro: calcularCoberturaEspectro([]),
+      consensoFactual: [],
+      juizSemantico: { ativo: false, modelo: modeloDefault, avaliados: 0, removidos: 0 },
+      qualidadeComparacao: 'ampla',
       totalArtigos: 0,
       fallback: true,
       atualizadoEm: new Date().toISOString(),
     }, 200, SEM_CACHE);
+  }
+
+  const isGlobalCountry = String(country || '').toUpperCase() === 'GLOBAL';
+  const idiomasExtrasGlobal = [];
+  if (isGlobalCountry) {
+    for (const v of listaVeiculos) {
+      const pVeic = String(v.pais || 'US').toUpperCase();
+      const lgVeic = detectarIdiomaPreferencialVeiculo(v, pVeic, obterIdiomasPais(pVeic));
+      if (lgVeic && !idiomasExtrasGlobal.includes(lgVeic) && idiomasExtrasGlobal.length < 5) {
+        idiomasExtrasGlobal.push(lgVeic);
+      }
+    }
   }
 
   const chaveCache = [
@@ -3013,6 +3590,7 @@ async function handleBuscaAssunto(req) {
         country,
         countryName,
         clientLang: lang,
+        idiomasExtras: idiomasExtrasGlobal,
       }),
       (jaCorrigiuEstatico || fromHotCompare || Boolean(headlineContext))
         ? Promise.resolve('')
@@ -3045,6 +3623,7 @@ async function handleBuscaAssunto(req) {
       country,
       countryName,
       clientLang: lang,
+      idiomasExtras: idiomasExtrasGlobal,
     });
   }
 
@@ -3055,7 +3634,7 @@ async function handleBuscaAssunto(req) {
     normalizar(qCorrigido) !== normalizar(planoSemantico.qSemPais)
       ? qCorrigido
       : '';
-  const codigoBandeiraPadrao = String(country || '').toLowerCase();
+  const codigoBandeiraPadrao = isGlobalCountry ? '' : String(country || '').toLowerCase();
 
   async function coletarPorPeriodo(per) {
     const maxArtigos = limiteArtigosPorPeriodo(per);
@@ -3099,6 +3678,7 @@ async function handleBuscaAssunto(req) {
     const artigosPorDominio = new Map();
     for (const art of agregadosRaw) {
       if (!art || !art.url) continue;
+      if (!isEnrich && ehUrlIndiceOuTagRuido(art.url)) continue;
       if (!dentroDoPeriodo(art.publicadoEm, per)) continue;
       if (planoSemantico && !avaliarArtigoContraPlano(art, planoSemantico, topic).aprovado) continue;
 
@@ -3208,6 +3788,45 @@ async function handleBuscaAssunto(req) {
     }
   }
 
+  const modeloDefaultJuiz = String((env && (env.GEMINI_JUIZ_MODEL || env.GEMINI_MODEL)) || 'gemini-3.5-flash').trim();
+  let juizSemantico = { ativo: false, modelo: modeloDefaultJuiz, avaliados: 0, removidos: 0 };
+  let consensoFactual = [];
+
+  if (!isEnrich && grupos.length > 0) {
+    const coesaoRes = aplicarCoesaoInterVeiculos(grupos);
+    grupos = coesaoRes.grupos;
+    consensoFactual = coesaoRes.consensoLexical || [];
+
+    const tempoRestanteMs = TEMPO_LIMITE_MS - (Date.now() - inicioExecucao);
+    const deveRodarJuiz =
+      !isEnrich &&
+      !isTrendingMode &&
+      params.usarJuiz !== false &&
+      grupos.length > 0 &&
+      tempoRestanteMs >= 2600;
+
+    if (deveRodarJuiz) {
+      const juizRes = await executarJuizSemantico({
+        termo: q,
+        headlineContext,
+        grupos,
+        env,
+        tempoRestanteMs,
+      });
+      grupos = juizRes.grupos;
+      juizSemantico = juizRes.juizSemantico;
+      if (Array.isArray(juizRes.consensoFactual) && juizRes.consensoFactual.length > 0) {
+        consensoFactual = juizRes.consensoFactual;
+      }
+    } else {
+      grupos = ordenarGruposComparacao(grupos);
+    }
+  } else {
+    grupos = ordenarGruposComparacao(grupos);
+  }
+
+  const coberturaEspectro = calcularCoberturaEspectro(grupos);
+  const qualidadeComparacao = calcularQualidadeComparacao(grupos);
   const totalArtigos = grupos.reduce((acc, g) => acc + g.artigos.length, 0);
   const topicosEmAlta = isEnrich ? [] : extrairTopicosEmAlta(grupos, q);
   const isFallback = totalArtigos === 0;
@@ -3220,6 +3839,10 @@ async function handleBuscaAssunto(req) {
     contexto: { cont, country, countryName, topic },
     grupos,
     resultados: grupos,
+    coberturaEspectro,
+    consensoFactual,
+    juizSemantico,
+    qualidadeComparacao,
     topicosEmAlta,
     totalArtigos,
     fallback: isFallback,
@@ -3241,16 +3864,27 @@ async function handleBuscaAssunto(req) {
 }
 
 export async function onRequestGet(context) {
-  return handleBuscaAssunto(context.request);
+  return handleBuscaAssunto(context.request, context.env || {});
 }
 
 export async function onRequestPost(context) {
-  return handleBuscaAssunto(context.request);
+  return handleBuscaAssunto(context.request, context.env || {});
 }
 
 export async function onRequestOptions() {
   return new Response(null, { status: 204, headers: CORS_HEADERS });
 }
+
+export const __testables = {
+  ehUrlIndiceOuTagRuido,
+  avaliarArtigoContraPlano,
+  deduplicarEOrdenarComPlano,
+  aplicarCoesaoInterVeiculos,
+  calcularCoberturaEspectro,
+  executarJuizSemantico,
+  ordenarGruposComparacao,
+  calcularQualidadeComparacao,
+};
 
 
 

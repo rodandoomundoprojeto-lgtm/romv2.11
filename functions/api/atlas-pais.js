@@ -17,8 +17,20 @@ const CORS_HEADERS = {
 };
 
 const CACHE_TTL_MS = 8 * 60 * 1000; // 8 minutos em memória / cache para alta frescura
+const LIVE_MAX_AGE_MS = 6 * 60 * 60 * 1000; // 6 horas: janela estrita para manchetes ao vivo
 const CACHE_LOCAL = new Map();
 const PT_COUNTRIES = new Set(['BR', 'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL']);
+
+function filterLiveOnlyItems(list, nowMs = Date.now()) {
+  if (!Array.isArray(list)) return [];
+  return list.filter((it) => {
+    if (!it || !it.publishedAt) return false;
+    const ts = new Date(it.publishedAt).getTime();
+    if (Number.isNaN(ts)) return false;
+    const age = nowMs - ts;
+    return age <= LIVE_MAX_AGE_MS && age >= -15 * 60 * 1000;
+  });
+}
 
 // Edições Nativas Oficiais do Google News (Top Headlines direto de capa por país)
 const GOOGLE_NEWS_EDITIONS = {
@@ -370,6 +382,7 @@ export async function handleAtlasPais(request, env = {}) {
   const pais = String(url.searchParams.get('pais') || 'BR').toUpperCase().trim();
   const nomePais = String(url.searchParams.get('nome') || pais).trim();
   const isRefresh = isRefreshRequest(request);
+  const liveOnly = url.searchParams.get('live_only') === '1';
 
   const cacheKey = `atlas_${pais}`;
   const agora = Date.now();
@@ -382,16 +395,19 @@ export async function handleAtlasPais(request, env = {}) {
   if (!isRefresh && CACHE_LOCAL.has(cacheKey)) {
     const entry = CACHE_LOCAL.get(cacheKey);
     if (entry && Array.isArray(entry.items) && entry.items.length > 0 && agora - entry.timestamp < CACHE_TTL_MS) {
+      const cachedItems = liveOnly ? filterLiveOnlyItems(entry.items, agora) : entry.items;
       return json({
         ok: true,
         cached: true,
         fallback: false,
+        liveOnly,
         source: 'memory_cache',
         country: pais,
         countryName: nomePais,
         updatedAt: new Date(entry.timestamp).toISOString(),
-        items: entry.items,
-      }, 200, newsResponseHeaders({ isRefresh: false, isFallback: false, corsHeaders: CORS_HEADERS }));
+        total: cachedItems.length,
+        items: cachedItems,
+      }, 200, newsResponseHeaders({ isRefresh: false, isFallback: cachedItems.length === 0, corsHeaders: CORS_HEADERS }));
     }
   }
 
@@ -447,7 +463,7 @@ export async function handleAtlasPais(request, env = {}) {
   }
 
   // Fallback 1: se o Top Headlines da edição nativa ou o when:24h retornar vazio, tenta busca com when:2d
-  if (items.length === 0 && pais !== 'BR') {
+  if (!liveOnly && items.length === 0 && pais !== 'BR') {
     const searchLang = (edition && edition.hl) || (PT_COUNTRIES.has(pais) ? 'pt-BR' : 'en');
     const langPrefix = searchLang.split('-')[0];
     const fallbackUrl2d = `https://news.google.com/rss/search?q=${encodeURIComponent(`${searchName} when:2d`)}&hl=${searchLang}&gl=${encodeURIComponent(pais)}&ceid=${encodeURIComponent(pais)}:${langPrefix}`;
@@ -459,7 +475,7 @@ export async function handleAtlasPais(request, env = {}) {
   }
 
   // Fallback 2: se ainda vazio, tenta busca expandida (when:7d) para microterritórios/ilhas isoladas
-  if (items.length === 0 && pais !== 'BR') {
+  if (!liveOnly && items.length === 0 && pais !== 'BR') {
     const searchLang = (edition && edition.hl) || (PT_COUNTRIES.has(pais) ? 'pt-BR' : 'en');
     const langPrefix = searchLang.split('-')[0];
     const fallbackUrl7d = `https://news.google.com/rss/search?q=${encodeURIComponent(`${searchName} when:7d`)}&hl=${searchLang}&gl=${encodeURIComponent(pais)}&ceid=${encodeURIComponent(pais)}:${langPrefix}`;
@@ -472,7 +488,7 @@ export async function handleAtlasPais(request, env = {}) {
 
   // Contingência com Backend FastAPI (Motor V2):
   // Se ainda vazio e houver backend configurado, consulta o endpoint com cache persistido no PostgreSQL
-  if (items.length === 0) {
+  if (!liveOnly && items.length === 0) {
     const backendUrl = resolverBackendUrl(env, request);
     if (backendUrl) {
       try {
@@ -494,6 +510,11 @@ export async function handleAtlasPais(request, env = {}) {
         }
       } catch { }
     }
+  }
+
+  // No modo live_only, mantém estritamente notícias publicadas dentro da janela ao vivo (6h)
+  if (liveOnly) {
+    items = filterLiveOnlyItems(items, agora);
   }
 
   // Ordena cronologicamente ANTES de selecionar os 4 itens mais recentes para tradução
@@ -530,6 +551,7 @@ export async function handleAtlasPais(request, env = {}) {
     ok: true,
     cached: false,
     fallback: isFallback,
+    liveOnly,
     source: 'live_hybrid',
     country: pais,
     countryName: nomePais,
