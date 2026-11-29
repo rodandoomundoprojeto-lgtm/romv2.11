@@ -7636,7 +7636,7 @@
     function renderBiasBadgeAlways(viesCode) {
       var code = (viesCode === 'E' || viesCode === 'I' || viesCode === 'D') ? viesCode : 'I';
       var label = BIAS[code] || 'Imparcial';
-      return '<span class="badge badge-bias badge-bias-' + code.toLowerCase() + '">' + esc(label) + '</span>';
+      return '<span class="badge badge-bias badge-bias-' + code.toLowerCase() + '" data-dica="vies" tabindex="0">' + esc(label) + '</span>';
     }
 
     function renderSingleArticleCard(rawArt, g, extraClass) {
@@ -7767,7 +7767,7 @@
       if (cov && cov.totalVeiculos > 0) {
         h += '<div class="compare-thermometer" aria-label="Distribuição da cobertura por espectro editorial">';
         h += '<div class="compare-thermometer-head">';
-        h += '<span class="compare-thermometer-title">Termômetro de Cobertura (E · I · D)</span>';
+        h += '<span class="compare-thermometer-title">Termômetro de Cobertura (E · I · D)<button type="button" class="info-btn" data-dica="vies" aria-label="Sobre a classificação de viés">i</button></span>';
         h += '<span class="compare-thermometer-total">' + cov.totalVeiculos + (cov.totalVeiculos === 1 ? ' veículo' : ' veículos') + '</span>';
         h += '</div>';
         h += '<div class="compare-thermometer-bar" role="img" aria-label="Esquerda ' + cov.pctE + '%, Imparcial ' + cov.pctI + '%, Direita ' + cov.pctD + '%">';
@@ -7843,7 +7843,7 @@
           h += '<section class="compare-sbs-col ' + cm.cls + (isMobAct ? ' is-mobile-active' : '') + '" data-sbs-col="' + cm.code + '" aria-label="' + esc(cm.label) + '">';
           h += '<div class="compare-sbs-col-head">';
           h += '<span class="compare-sbs-dot dot-' + cm.code.toLowerCase() + '" aria-hidden="true"></span>';
-          h += '<h4>' + esc(cm.label) + '</h4>';
+          h += '<h4 data-dica="vies" tabindex="0">' + esc(cm.label) + '</h4>';
           h += '<span class="compare-sbs-col-count">' + cm.items.length + (cm.items.length === 1 ? ' veículo' : ' veículos') + '</span>';
           h += '</div>';
 
@@ -10191,6 +10191,10 @@
 
   function hideComparisonView() {
     state.compareSlug = null;
+    if (typeof hubCompareState !== 'undefined' && hubCompareState && hubCompareState.controller) {
+      try { hubCompareState.controller.abort(); } catch (e) { }
+      hubCompareState.controller = null;
+    }
     var compView = document.getElementById('comparison-view');
     if (compView) {
       compView.hidden = true;
@@ -10750,7 +10754,7 @@
     h += '<header class="compare-hub-hero">';
     h += '<div class="comparison-badge-row">';
     h += '<span class="comparison-tag">COMPARADOR EM TEMPO REAL</span>';
-    h += '<span class="comparison-live-badge"><span class="comparison-live-dot" aria-hidden="true"></span> Esquerda · Imparcial/Centro · Direita</span>';
+    h += '<span class="comparison-live-badge"><span class="comparison-live-dot" aria-hidden="true"></span> Esquerda · Imparcial/Centro · Direita <button type="button" class="info-btn" data-dica="vies" aria-label="Sobre a classificação de viés">i</button></span>';
     h += '</div>';
     h += '<h1 class="compare-hub-title">Compare como a imprensa cobre o mesmo fato</h1>';
     h += '<p class="compare-hub-subtitle">Digite qualquer assunto ou escolha um tema em alta para ver lado a lado o enquadramento de veículos de <strong>Esquerda</strong>, <strong>Imparcial/Centro</strong> e <strong>Direita</strong>, com detecção de ponto cego e consenso factual.</p>';
