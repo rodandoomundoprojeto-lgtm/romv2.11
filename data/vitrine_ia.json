@@ -2,53 +2,134 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T21:42:24Z",
-  "batch_id": "20261129-2142",
+  "updatedAt": "2026-11-29T22:01:12Z",
+  "batch_id": "20261129-2201",
   "temas_ativos": [
     {
-      "slug": "pluxee-cancela-cartoes-virtuais-incidente-seguranca",
-      "titulo_tema": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
-      "titulo_curto": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
+      "slug": "tensao-estreito-hormuz-petroleo-geopolitica",
+      "titulo_tema": "Escalada de tensões no Estreito de Hormuz e impactos globais",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:01:12Z",
+      "palavras_chave_busca": [
+        "estreito de hormuz",
+        "irã",
+        "petróleo",
+        "oriente médio",
+        "segurança energética",
+        "geopolítica global"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a crise no Estreito de Hormuz e os reflexos imediatos no mercado de energia e inflação.",
+      "sintese_nerd": "O aumento das restrições e confrontos militares no Estreito de Hormuz eleva o risco de choques na oferta global de petróleo. Para o Brasil, a instabilidade na rota marítima ameaça pressionar os preços dos combustíveis e impactar as expectativas inflacionárias.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    },
+    {
+      "slug": "eleicoes-espanha-direita-maioria-parlamentar",
+      "titulo_tema": "Direita conquista maioria parlamentar nas eleições na Espanha",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/eleicoes",
       "relevancia_score": 90,
-      "urgencia_score": 91,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T22:01:12Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições",
+        "direita",
+        "parlamento",
+        "política europeia",
+        "governo sánchez"
+      ],
+      "gatilho_vitrine": "Exibir cobertura sobre a virada à direita nas urnas espanholas e o fim da era do Partido Socialista.",
+      "sintese_nerd": "A vitória da direita nas eleições legislativas na Espanha encerra um longo ciclo político liderado pelo PSOE de Pedro Sánchez e altera o equilíbrio de forças progressistas na Europa Ocidental. O novo cenário reconfigura as prioridades diplomáticas e econômicas do país ibérico em relação à União Europeia.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    },
+    {
+      "slug": "serpo-data-centers-reforma-tributaria",
+      "titulo_tema": "Serpo investe em data centers para suportar reforma tributária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-03T22:01:12Z",
+      "palavras_chave_busca": [
+        "serpro",
+        "reforma tributária",
+        "data centers",
+        "soberania digital",
+        "governo federal",
+        "tecnologia"
+      ],
+      "gatilho_vitrine": "Destacar investimentos em infraestrutura tecnológica estatal para suportar as mudanças estruturais da tributação nacional.",
+      "sintese_nerd": "O plano do Serpro de construir novos data centers robustos visa processar o enorme volume de transações gerado pela reforma tributária, reforçando a soberania digital do Estado. Essa infraestrutura é essencial para garantir a segurança dos dados fiscais e a eficiência operacional das novas regras tributárias.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    },
+    {
+      "slug": "pluxee-cancela-cartoes-virtuais-incidente-seguranca",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T21:42:24Z",
-      "palavras_chave_busca": [
-        "pluxee",
-        "segurança da informação",
-        "benefícios",
-        "cartão virtual"
+      "updated_at": "2026-11-29T21:42:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
       ],
+      "titulo_tema": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
+      "resumo_pulso": "Conforme comunicado divulgado pela Agência Brasil, a Pluxee realizou o cancelamento preventivo de parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado ao seu ambiente tecnológico no Brasil. A empresa adotou medidas de contenção para proteger os dados e os benefícios dos clientes.",
+      "sintese_nerd": "Trabalhadores que utilizam benefícios de vale-refeição e vale-alimentação podem ter instabilidades temporárias em pagamentos digitais.",
+      "titulo_curto": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "pluxee",
         "segurança da informação",
         "benefícios",
         "cartão virtual"
       ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-11-29T20:24:00Z",
       "gatilho_vitrine": "Conforme comunicado divulgado pela Agência Brasil, a Pluxee realizou o cancelamento preventivo de parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado ao seu ambiente tecnológico no Brasil. A empresa adotou medidas de contenção para proteger os dados e os benefícios dos clientes.",
-      "resumo_pulso": "Conforme comunicado divulgado pela Agência Brasil, a Pluxee realizou o cancelamento preventivo de parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado ao seu ambiente tecnológico no Brasil. A empresa adotou medidas de contenção para proteger os dados e os benefícios dos clientes.",
-      "sintese_nerd": "Trabalhadores que utilizam benefícios de vale-refeição e vale-alimentação podem ter instabilidades temporárias em pagamentos digitais.",
       "impacto_pratico": "Trabalhadores que utilizam benefícios de vale-refeição e vale-alimentação podem ter instabilidades temporárias em pagamentos digitais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-11-29T20:24:00Z",
-      "updated_at": "2026-11-29T21:42:24Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pluxee",
+        "segurança da informação",
+        "benefícios",
+        "cartão virtual"
+      ]
     },
     {
       "slug": "tempestade-juiz-de-fora-alerta-maximo",
@@ -96,86 +177,6 @@
       ]
     },
     {
-      "slug": "eleicoes-espanha-participacao-recorde-impactos-politicos",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Eleições parlamentares na Espanha registram alta participação e definem rumos políticos na Europa",
-      "sintese_nerd": "O pleito antecipado convocado pelo premiê Pedro Sánchez mobilizou os eleitores em meio a crises habitacionais e pressões da extrema-direita. A alta taxa de comparecimento altera a correlação de forças políticas na Espanha, redesenhandno acordos de governabilidade na União Europeia.",
-      "rota_editoria": "/eleicoes",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Destaque a análise de impacto das eleições espanholas e o avanço da polarização política na Europa na editoria de Eleições e Geopolítica.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sanchez",
-        "eleicoes espanha",
-        "parlamento espanhol",
-        "esquerda e direita",
-        "europa"
-      ]
-    },
-    {
-      "slug": "juros-altos-custo-brasil-trabuco-desafios-2027",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Juros altos travam redução do Custo Brasil, aponta diagnóstico econômico",
-      "sintese_nerd": "Avaliações macroeconômicas indicam que a manutenção de taxas de juros elevadas perpetua trilhões em gargalos estruturais conhecidos como Custo Brasil. Isso encarece o crédito produtivo e restringe a atração de investimentos de longo prazo para a economia real.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Vincule o impacto dos juros elevados estruturais aos entraves bilionários que emperram a competitividade da indústria e o crescimento do PIB nacional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "custo brasil",
-        "taxa de juros",
-        "economia brasileira",
-        "politica fiscal",
-        "selic",
-        "investimentos"
-      ]
-    },
-    {
-      "slug": "riscos-globais-investimentos-2027-ia-china-petroleo",
-      "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-04T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Mapeamento de riscos globais para investimentos em 2027 destaca bolha de IA e China",
-      "sintese_nerd": "Grandes instituições financeiras alertam que volatilidades ligadas à sustentabilidade da inteligência artificial, desaceleração chinesa e choques energéticos representam os principais perigos para os mercados globais. A interdependência tecnológica e comercial exige cautela redobrada dos investidores internacionais e locais.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Posicione este alerta de investimentos no topo da editoria de Economia para orientar o leitor sobre os riscos sistêmicos globais mapeados por grandes gestoras.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "investimentos 2027",
-        "bolha de ia",
-        "china",
-        "mercado financeiro",
-        "riscos globais",
-        "petroleo"
-      ]
-    },
-    {
       "slug": "fachin-chama-de-inadequada-possibilidade-indicar-nomes-stf",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -220,52 +221,52 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
-      "titulo_tema": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
-      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "urgencia_score": 96,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T18:43:53Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "eleições",
-        "partido popular",
-        "parlamento"
+      "updated_at": "2026-11-29T21:42:24Z",
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
+        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
+      "titulo_tema": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
+      "sintese_nerd": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
+      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "espanha",
         "eleições",
         "partido popular",
         "parlamento"
       ],
+      "urgencia_score": 96,
+      "data_publicacao": "2026-11-29T18:40:00Z",
       "gatilho_vitrine": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "sintese_nerd": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
       "impacto_pratico": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
-      "paises_envolvidos": [
-        "ES"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Mundo",
         "The New York Times - World"
       ],
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
-        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+      "relevancia_score": 95,
+      "paises_envolvidos": [
+        "ES"
       ],
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "updated_at": "2026-11-29T21:42:24Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições",
+        "partido popular",
+        "parlamento"
+      ]
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -877,43 +878,126 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "tensao-estreito-hormuz-petroleo-geopolitica",
+      "titulo_tema": "Escalada de tensões no Estreito de Hormuz e impactos globais",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:01:12Z",
+      "palavras_chave_busca": [
+        "estreito de hormuz",
+        "irã",
+        "petróleo",
+        "oriente médio",
+        "segurança energética",
+        "geopolítica global"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a crise no Estreito de Hormuz e os reflexos imediatos no mercado de energia e inflação.",
+      "sintese_nerd": "O aumento das restrições e confrontos militares no Estreito de Hormuz eleva o risco de choques na oferta global de petróleo. Para o Brasil, a instabilidade na rota marítima ameaça pressionar os preços dos combustíveis e impactar as expectativas inflacionárias.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    },
+    {
+      "slug": "eleicoes-espanha-direita-maioria-parlamentar",
+      "titulo_tema": "Direita conquista maioria parlamentar nas eleições na Espanha",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T22:01:12Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições",
+        "direita",
+        "parlamento",
+        "política europeia",
+        "governo sánchez"
+      ],
+      "gatilho_vitrine": "Exibir cobertura sobre a virada à direita nas urnas espanholas e o fim da era do Partido Socialista.",
+      "sintese_nerd": "A vitória da direita nas eleições legislativas na Espanha encerra um longo ciclo político liderado pelo PSOE de Pedro Sánchez e altera o equilíbrio de forças progressistas na Europa Ocidental. O novo cenário reconfigura as prioridades diplomáticas e econômicas do país ibérico em relação à União Europeia.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    },
+    {
+      "slug": "serpo-data-centers-reforma-tributaria",
+      "titulo_tema": "Serpo investe em data centers para suportar reforma tributária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-03T22:01:12Z",
+      "palavras_chave_busca": [
+        "serpro",
+        "reforma tributária",
+        "data centers",
+        "soberania digital",
+        "governo federal",
+        "tecnologia"
+      ],
+      "gatilho_vitrine": "Destacar investimentos em infraestrutura tecnológica estatal para suportar as mudanças estruturais da tributação nacional.",
+      "sintese_nerd": "O plano do Serpro de construir novos data centers robustos visa processar o enorme volume de transações gerado pela reforma tributária, reforçando a soberania digital do Estado. Essa infraestrutura é essencial para garantir a segurança dos dados fiscais e a eficiência operacional das novas regras tributárias.",
+      "data_publicacao": "2026-11-29T22:01:12Z",
+      "updated_at": "2026-11-29T22:01:12Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "pluxee-cancela-cartoes-virtuais-incidente-seguranca",
-      "titulo_curto": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
-      "resumo_pulso": "Conforme comunicado divulgado pela Agência Brasil, a Pluxee realizou o cancelamento preventivo de parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado ao seu ambiente tecnológico no Brasil. A empresa adotou medidas de contenção para proteger os dados e os benefícios dos clientes.",
-      "impacto_pratico": "Trabalhadores que utilizam benefícios de vale-refeição e vale-alimentação podem ter instabilidades temporárias em pagamentos digitais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-11-30T21:42:24Z",
+      "updated_at": "2026-11-29T21:42:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
       ],
+      "resumo_pulso": "Conforme comunicado divulgado pela Agência Brasil, a Pluxee realizou o cancelamento preventivo de parte dos cartões virtuais de seus usuários após detectar um acesso não autorizado ao seu ambiente tecnológico no Brasil. A empresa adotou medidas de contenção para proteger os dados e os benefícios dos clientes.",
+      "titulo_curto": "Pluxee cancela cartões virtuais preventivamente após incidente de segurança",
       "palavras_chave": [
         "Pluxee",
         "Segurança da Informação",
         "Benefícios",
         "Cartão Virtual"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-11-29T20:24:00Z",
+      "impacto_pratico": "Trabalhadores que utilizam benefícios de vale-refeição e vale-alimentação podem ter instabilidades temporárias em pagamentos digitais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os impactos de ocorrências no setor de serviços e comércio nacional."
+          "motivo_conexao": "Acompanha os impactos de ocorrências no setor de serviços e comércio nacional.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-11-30T21:42:24Z",
-      "updated_at": "2026-11-29T21:42:24Z"
+      ]
     },
     {
       "slug": "tempestade-juiz-de-fora-alerta-maximo",
@@ -990,44 +1074,44 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
-      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "impacto_pratico": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "ES"
-      ],
-      "urgencia_score": 96,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Mundo",
-        "The New York Times - World"
-      ],
+      "expires_at": "2026-11-30T18:43:53Z",
+      "updated_at": "2026-11-29T21:42:24Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
         "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
         "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
+      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
+      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
       "palavras_chave": [
         "Espanha",
         "Eleições",
         "Partido Popular",
         "Parlamento"
       ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-11-29T18:40:00Z",
+      "impacto_pratico": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo",
+        "The New York Times - World"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "ES"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza os processos eleitorais e disputas políticas na Europa e no mundo."
+          "motivo_conexao": "Contextualiza os processos eleitorais e disputas políticas na Europa e no mundo.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-29T21:42:24Z"
+      ]
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -1637,88 +1721,6 @@
         "CN"
       ],
       "links_internos_relacionados": []
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "eleicoes-espanha-participacao-recorde-impactos-politicos",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Eleições parlamentares na Espanha registram alta participação e definem rumos políticos na Europa",
-      "sintese_nerd": "O pleito antecipado convocado pelo premiê Pedro Sánchez mobilizou os eleitores em meio a crises habitacionais e pressões da extrema-direita. A alta taxa de comparecimento altera a correlação de forças políticas na Espanha, redesenhandno acordos de governabilidade na União Europeia.",
-      "rota_editoria": "/eleicoes",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Destaque a análise de impacto das eleições espanholas e o avanço da polarização política na Europa na editoria de Eleições e Geopolítica.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sanchez",
-        "eleicoes espanha",
-        "parlamento espanhol",
-        "esquerda e direita",
-        "europa"
-      ]
-    },
-    {
-      "slug": "juros-altos-custo-brasil-trabuco-desafios-2027",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Juros altos travam redução do Custo Brasil, aponta diagnóstico econômico",
-      "sintese_nerd": "Avaliações macroeconômicas indicam que a manutenção de taxas de juros elevadas perpetua trilhões em gargalos estruturais conhecidos como Custo Brasil. Isso encarece o crédito produtivo e restringe a atração de investimentos de longo prazo para a economia real.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Vincule o impacto dos juros elevados estruturais aos entraves bilionários que emperram a competitividade da indústria e o crescimento do PIB nacional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "custo brasil",
-        "taxa de juros",
-        "economia brasileira",
-        "politica fiscal",
-        "selic",
-        "investimentos"
-      ]
-    },
-    {
-      "slug": "riscos-globais-investimentos-2027-ia-china-petroleo",
-      "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-04T19:37:34Z",
-      "updated_at": "2026-11-29T19:37:34Z",
-      "titulo_tema": "Mapeamento de riscos globais para investimentos em 2027 destaca bolha de IA e China",
-      "sintese_nerd": "Grandes instituições financeiras alertam que volatilidades ligadas à sustentabilidade da inteligência artificial, desaceleração chinesa e choques energéticos representam os principais perigos para os mercados globais. A interdependência tecnológica e comercial exige cautela redobrada dos investidores internacionais e locais.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T19:37:34Z",
-      "gatilho_vitrine": "Posicione este alerta de investimentos no topo da editoria de Economia para orientar o leitor sobre os riscos sistêmicos globais mapeados por grandes gestoras.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "investimentos 2027",
-        "bolha de ia",
-        "china",
-        "mercado financeiro",
-        "riscos globais",
-        "petroleo"
-      ]
     }
   ]
 }
