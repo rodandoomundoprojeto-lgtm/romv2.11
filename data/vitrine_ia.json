@@ -2,33 +2,131 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T06:59:23Z",
-  "batch_id": "20261129-0659",
+  "updatedAt": "2026-11-29T07:30:55Z",
+  "batch_id": "20261129-0730",
   "temas_ativos": [
     {
-      "slug": "ataques-russia-dnipropetrovsk-feridos",
-      "titulo_tema": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
-      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
+      "slug": "trabuco-na-fazenda-desafios-mercado-fiscal",
+      "titulo_tema": "Trabuco no Ministério da Fazenda: Euforia do Mercado e Desafios Fiscais",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T07:30:55Z",
+      "palavras_chave_busca": [
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "ibovespa",
+        "dólar",
+        "contas públicas",
+        "inflação",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a nova gestão na Fazenda e o impacto imediato na bolsa e no câmbio",
+      "sintese_nerd": "A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda gerou forte otimismo no mercado financeiro, refletido na alta do Ibovespa e na queda do dólar. O grande desafio da nova gestão será consolidar a credibilidade fiscal por meio do controle rigoroso de gastos e do equacionamento da dívida pública brasileira.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "eleicoes-espanha-extrema-direita-governo",
+      "titulo_tema": "Eleições na Espanha: Ascensão da Direta e Risco de Participação da Extrema-Direita",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Politica"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "urgencia_score": 90,
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T07:30:55Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições espanholas",
+        "extrema-direita",
+        "governo",
+        "partido conservador",
+        "política europeia"
+      ],
+      "gatilho_vitrine": "Exibir cobertura sobre as eleições na Espanha e o impacto político na União Europeia",
+      "sintese_nerd": "As eleições gerais na Espanha colocam em xeque a estabilidade do governo socialista diante do avanço conservador e da possibilidade inédita de aliados da extrema-direita integrarem o executivo nacional. O resultado reconfigura o eixo político na Europa ocidental e afeta debates migratórios e econômicos do bloco.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "spacex-milhao-satelites-IA-astronomia",
+      "titulo_tema": "Aprovação de Satélites da SpaceX para IA Gera Alerta na Astronomia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T07:30:55Z",
+      "palavras_chave_busca": [
+        "spacex",
+        "elon musk",
+        "satélites",
+        "astronomia",
+        "inteligência artificial",
+        "fcc",
+        "órbita terrestre"
+      ],
+      "gatilho_vitrine": "Destacar a corrida tecnológica global e os conflitos regulatórios entre exploração espacial e ciência",
+      "sintese_nerd": "A autorização concedida pela agência reguladora americana para que a SpaceX lance um milhão de satélites voltados ao suporte de computação em IA gerou forte resistência da comunidade astronômica internacional. A expansão desmedida da constelação orbital ameaça a observação científica do cosmos e reacende debates sobre a regulamentação do espaço exterior.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "suica-neutralidade-regras-exportacao-armas",
+      "titulo_tema": "Suíça Vota Flexibilização de Regras de Exportação de Armas em Meio a Debate sobre Neutralidade",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T07:30:55Z",
+      "palavras_chave_busca": [
+        "suíça",
+        "neutralidade suíça",
+        "exportação de armas",
+        "geopolítica europeia",
+        "defesa"
+      ],
+      "gatilho_vitrine": "Apresentar discussões sobre a quebra de paradigmas históricos de neutralidade de potências europeias",
+      "sintese_nerd": "O plebiscito na Suíça sobre a alteração nas regras de exportação de armamentos desafia a tradicional política de neutralidade do país alpino diante das pressões de segurança na Europa. A flexibilização pode impulsionar o setor industrial de defesa local, mas gera temores internos sobre o envolvimento indireto em conflitos armados internacionais.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "ataques-russia-dnipropetrovsk-feridos",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T06:59:23Z",
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "dnipropetrovsk",
-        "ataque",
-        "guerra"
+      "updated_at": "2026-11-29T06:59:23Z",
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html"
       ],
+      "titulo_tema": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
+      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
+      "sintese_nerd": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "ucrânia",
         "rússia",
@@ -36,94 +134,94 @@
         "ataque",
         "guerra"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-11-29T06:58:00Z",
       "gatilho_vitrine": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
-      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
-      "sintese_nerd": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
       "impacto_pratico": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "relevancia_score": 86,
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
-      "veiculos_origem": [
-        "Ukrinform"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html"
-      ],
-      "data_publicacao": "2026-11-29T06:58:00Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "dnipropetrovsk",
+        "ataque",
+        "guerra"
+      ]
     },
     {
       "slug": "suioca-vota-regras-exportacao-armas-neutralidade",
-      "titulo_tema": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
-      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "urgencia_score": 88,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T06:59:23Z",
-      "palavras_chave_busca": [
-        "suíça",
-        "armas",
-        "neutralidade",
-        "exportação",
-        "referendo"
-      ],
-      "palavras_chave": [
-        "suíça",
-        "armas",
-        "neutralidade",
-        "exportação",
-        "referendo"
-      ],
-      "gatilho_vitrine": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
-      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
-      "sintese_nerd": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
-      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
-      "paises_envolvidos": [
-        "CH"
-      ],
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
       ],
+      "titulo_tema": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
+      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "sintese_nerd": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
+      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "suíça",
+        "armas",
+        "neutralidade",
+        "exportação",
+        "referendo"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-11-29T05:44:12Z",
-      "updated_at": "2026-11-29T06:59:23Z"
-    },
-    {
-      "slug": "espanha-eleicoes-gerais-direita-jovens",
-      "titulo_tema": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
-      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 85,
+      "paises_envolvidos": [
+        "CH"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 94,
+      "palavras_chave_busca": [
+        "suíça",
+        "armas",
+        "neutralidade",
+        "exportação",
+        "referendo"
+      ]
+    },
+    {
+      "slug": "espanha-eleicoes-gerais-direita-jovens",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "eleições",
-        "direita",
-        "jovens",
-        "política"
+      "updated_at": "2026-11-29T06:59:23Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-antecipadas.ghtml"
       ],
+      "titulo_tema": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
+      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
+      "sintese_nerd": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
+      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "espanha",
         "eleições",
@@ -131,47 +229,47 @@
         "jovens",
         "política"
       ],
+      "urgencia_score": 94,
+      "data_publicacao": "2026-11-29T05:10:34Z",
       "gatilho_vitrine": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
-      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
-      "sintese_nerd": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
       "impacto_pratico": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
-      "paises_envolvidos": [
-        "ES"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Mundo",
         "Al Jazeera"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-antecipadas.ghtml"
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "ES"
       ],
-      "data_publicacao": "2026-11-29T05:10:34Z",
-      "updated_at": "2026-11-29T06:59:23Z"
-    },
-    {
-      "slug": "guerra-hibrida-sabotagem-russa-europa",
-      "titulo_tema": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
-      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
-      "status": "novo",
-      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 92,
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições",
+        "direita",
+        "jovens",
+        "política"
+      ]
+    },
+    {
+      "slug": "guerra-hibrida-sabotagem-russa-europa",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
-      "palavras_chave_busca": [
-        "rússia",
-        "europa",
-        "sabotagem",
-        "guerra híbrida",
-        "segurança"
+      "updated_at": "2026-11-29T06:59:23Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml"
       ],
+      "titulo_tema": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
+      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
+      "sintese_nerd": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
+      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "rússia",
         "europa",
@@ -179,132 +277,31 @@
         "guerra híbrida",
         "segurança"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-11-29T05:10:27Z",
       "gatilho_vitrine": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
-      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
-      "sintese_nerd": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
       "impacto_pratico": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 89,
       "paises_envolvidos": [
         "RU",
         "DE",
         "GB"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml"
-      ],
-      "data_publicacao": "2026-11-29T05:10:27Z",
-      "updated_at": "2026-11-29T06:59:23Z"
-    },
-    {
-      "slug": "reforma-judiciario-stf-congresso-2027",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Reforma do Judiciário e o Choque Institucional entre STF e o Novo Congresso",
-      "sintese_nerd": "O avanço de centenas de propostas de emenda constitucional (PECs) miradas no Judiciário e o julgamento iminente da Lei da Dosimetria criam um ambiente de alta tensão institucional para o início do novo governo em 2027. A articulação entre o Palácio do Planalto e um Congresso de maioria oposicionista será o fiel da balança para definir os limites de atuação do Supremo Tribunal Federal.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Exibir no topo da editoria de Política e na home para contextualizar a pressão política sobre o STF e as dezenas de PECs em tramitação no Congresso.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 94,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "reforma do judiciario",
-        "stf",
-        "congresso nacional",
-        "pecs",
-        "lei da dosimetria",
-        "poder legislativo",
-        "supremo tribunal federal"
-      ]
-    },
-    {
-      "slug": "crise-taiwan-china-reunificacao-eleicoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Pressão da China por Reunificação após Avanços do Partido Governista em Taiwan",
-      "sintese_nerd": "A insistência de Pequim na 'reunificação' após ganhos do partido governista em Taiwan acirra as disputas no Estreito de Formosa e pressiona a diplomacia internacional. Qualquer escalada militar na região ameaça diretamente a produção global de semicondutores, impactando a economia e a inflação mundial.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Destacar na editoria de Geopolitica_Radar para monitorar impactos nas cadeias globais de suprimentos de tecnologia e semicondutores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "taiwan",
-        "china",
-        "reunificacao",
-        "geopolitica",
-        "semicondutores",
-        "taipei",
-        "tensao internacional"
-      ]
-    },
-    {
-      "slug": "ucrania-zelensky-rejeita-acordo-trump-sancoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Zelensky Rejeita Acordo de Paz Mediado pelos EUA e Amplia Sanções Industriais",
-      "sintese_nerd": "A recusa pública do presidente ucraniano Volodymyr Zelensky a termos de paz que façam Kiev arcar com os custos do conflito, somada a novas sanções contra a cadeia de drones russa, paralisa avanços diplomáticos. O impasse prolonga os choques energéticos e de insumos agrícolas que afetam os mercados globais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Posicionar no radar de conflitos globais para atualizar leitores sobre os impasses diplomáticos envolvendo o leste europeu e Washington.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ucrania",
-        "zelensky",
-        "russia",
-        "sancoes",
-        "estados unidos",
-        "industria militar",
-        "guerra na ucrania"
-      ]
-    },
-    {
-      "slug": "crise-brb-tribunais-contratos-publicos",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Crise no Banco de Brasília (BRB) e Questionamentos sobre Contratos com Tribunais",
-      "sintese_nerd": "O Banco de Brasília (BRB) enfrenta investigações e questionamentos jurídicos sobre contratos bilionários de depósitos judiciais firmados com tribunais estaduais e distritais. A exposição a contestações contratuais e operações financeiras complexas pressiona a governança do banco controlado pelo GDF.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Alocar na editoria de Política e Economia para evidenciar os riscos operacionais e institucionais envolvendo bancos públicos regionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "brb",
-        "banco de brasilia",
-        "tribunais de justica",
-        "banco master",
-        "depositos judiciais",
-        "governo do distrito federal"
+        "rússia",
+        "europa",
+        "sabotagem",
+        "guerra híbrida",
+        "segurança"
       ]
     },
     {
@@ -404,28 +401,19 @@
     },
     {
       "slug": "crise-brb-contratos-depositos-judiciais",
-      "titulo_tema": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
-      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 89,
-      "urgencia_score": 91,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
-      "palavras_chave_busca": [
-        "brb",
-        "depósitos judiciais",
-        "economia",
-        "justiça",
-        "distrito federal"
+      "updated_at": "2026-11-29T06:59:23Z",
+      "fontes_urls": [
+        "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml"
       ],
+      "titulo_tema": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
+      "sintese_nerd": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
+      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "brb",
         "depósitos judiciais",
@@ -433,21 +421,30 @@
         "justiça",
         "distrito federal"
       ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-11-29T04:06:52Z",
       "gatilho_vitrine": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
-      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
-      "sintese_nerd": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
       "impacto_pratico": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-11-29T04:06:52Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "brb",
+        "depósitos judiciais",
+        "economia",
+        "justiça",
+        "distrito federal"
+      ]
     },
     {
       "slug": "zelensky-impoe-sancoes-industria-defesa-russia",
@@ -877,28 +874,127 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "trabuco-na-fazenda-desafios-mercado-fiscal",
+      "titulo_tema": "Trabuco no Ministério da Fazenda: Euforia do Mercado e Desafios Fiscais",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T07:30:55Z",
+      "palavras_chave_busca": [
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "ibovespa",
+        "dólar",
+        "contas públicas",
+        "inflação",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a nova gestão na Fazenda e o impacto imediato na bolsa e no câmbio",
+      "sintese_nerd": "A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda gerou forte otimismo no mercado financeiro, refletido na alta do Ibovespa e na queda do dólar. O grande desafio da nova gestão será consolidar a credibilidade fiscal por meio do controle rigoroso de gastos e do equacionamento da dívida pública brasileira.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "eleicoes-espanha-extrema-direita-governo",
+      "titulo_tema": "Eleições na Espanha: Ascensão da Direta e Risco de Participação da Extrema-Direita",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T07:30:55Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições espanholas",
+        "extrema-direita",
+        "governo",
+        "partido conservador",
+        "política europeia"
+      ],
+      "gatilho_vitrine": "Exibir cobertura sobre as eleições na Espanha e o impacto político na União Europeia",
+      "sintese_nerd": "As eleições gerais na Espanha colocam em xeque a estabilidade do governo socialista diante do avanço conservador e da possibilidade inédita de aliados da extrema-direita integrarem o executivo nacional. O resultado reconfigura o eixo político na Europa ocidental e afeta debates migratórios e econômicos do bloco.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "spacex-milhao-satelites-IA-astronomia",
+      "titulo_tema": "Aprovação de Satélites da SpaceX para IA Gera Alerta na Astronomia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T07:30:55Z",
+      "palavras_chave_busca": [
+        "spacex",
+        "elon musk",
+        "satélites",
+        "astronomia",
+        "inteligência artificial",
+        "fcc",
+        "órbita terrestre"
+      ],
+      "gatilho_vitrine": "Destacar a corrida tecnológica global e os conflitos regulatórios entre exploração espacial e ciência",
+      "sintese_nerd": "A autorização concedida pela agência reguladora americana para que a SpaceX lance um milhão de satélites voltados ao suporte de computação em IA gerou forte resistência da comunidade astronômica internacional. A expansão desmedida da constelação orbital ameaça a observação científica do cosmos e reacende debates sobre a regulamentação do espaço exterior.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    },
+    {
+      "slug": "suica-neutralidade-regras-exportacao-armas",
+      "titulo_tema": "Suíça Vota Flexibilização de Regras de Exportação de Armas em Meio a Debate sobre Neutralidade",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T07:30:55Z",
+      "palavras_chave_busca": [
+        "suíça",
+        "neutralidade suíça",
+        "exportação de armas",
+        "geopolítica europeia",
+        "defesa"
+      ],
+      "gatilho_vitrine": "Apresentar discussões sobre a quebra de paradigmas históricos de neutralidade de potências europeias",
+      "sintese_nerd": "O plebiscito na Suíça sobre a alteração nas regras de exportação de armamentos desafia a tradicional política de neutralidade do país alpino diante das pressões de segurança na Europa. A flexibilização pode impulsionar o setor industrial de defesa local, mas gera temores internos sobre o envolvimento indireto em conflitos armados internacionais.",
+      "data_publicacao": "2026-11-29T07:30:55Z",
+      "updated_at": "2026-11-29T07:30:55Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "ataques-russia-dnipropetrovsk-feridos",
-      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
-      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
-      "impacto_pratico": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 86,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Ukrinform"
-      ],
+      "expires_at": "2026-11-30T06:59:23Z",
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html"
       ],
+      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
+      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
       "palavras_chave": [
         "Ucrânia",
         "Rússia",
@@ -906,37 +1002,38 @@
         "Ataque",
         "Guerra"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-11-29T06:58:00Z",
+      "impacto_pratico": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "relevancia_score": 86,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Permite acompanhar o cenário geopolítico e os impactos dos conflitos internacionais."
+          "motivo_conexao": "Permite acompanhar o cenário geopolítico e os impactos dos conflitos internacionais.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-11-30T06:59:23Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      ]
     },
     {
       "slug": "suioca-vota-regras-exportacao-armas-neutralidade",
-      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
-      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
-      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "CH"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 85,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-11-30T06:59:23Z",
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
       "palavras_chave": [
         "Suíça",
         "Armas",
@@ -944,38 +1041,37 @@
         "Exportação",
         "Referendo"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-11-29T05:44:12Z",
+      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 85,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "CH"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza restrições comerciais e regulatórias no setor de defesa e comércio internacional."
+          "motivo_conexao": "Contextualiza restrições comerciais e regulatórias no setor de defesa e comércio internacional.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-11-30T06:59:23Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      ]
     },
     {
       "slug": "espanha-eleicoes-gerais-direita-jovens",
-      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
-      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
-      "impacto_pratico": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "ES"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Al Jazeera"
-      ],
+      "expires_at": "2026-11-30T05:54:02Z",
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-antecipadas.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
+      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
       "palavras_chave": [
         "Espanha",
         "Eleições",
@@ -983,39 +1079,38 @@
         "Jovens",
         "Política"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-11-29T05:10:34Z",
+      "impacto_pratico": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Al Jazeera"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "ES"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza as tendências eleitorais globais e o avanço de correntes conservadoras."
+          "motivo_conexao": "Contextualiza as tendências eleitorais globais e o avanço de correntes conservadoras.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      ]
     },
     {
       "slug": "guerra-hibrida-sabotagem-russa-europa",
-      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
-      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
-      "impacto_pratico": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "RU",
-        "DE",
-        "GB"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-11-30T05:54:02Z",
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml"
       ],
+      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
+      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
       "palavras_chave": [
         "Rússia",
         "Europa",
@@ -1023,16 +1118,27 @@
         "Guerra Híbrida",
         "Segurança"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-11-29T05:10:27Z",
+      "impacto_pratico": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "RU",
+        "DE",
+        "GB"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica os instrumentos geopolíticos utilizados no enfrentamento a crises e conflitos na Europa."
+          "motivo_conexao": "Explica os instrumentos geopolíticos utilizados no enfrentamento a crises e conflitos na Europa.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      ]
     },
     {
       "slug": "paises-europeus-exigem-eleicoes-autoridade-palestina",
@@ -1114,24 +1220,15 @@
     },
     {
       "slug": "crise-brb-contratos-depositos-judiciais",
-      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
-      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
-      "impacto_pratico": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "expires_at": "2026-11-30T05:54:02Z",
+      "updated_at": "2026-11-29T06:59:23Z",
       "fontes_urls": [
         "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
+      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
       "palavras_chave": [
         "BRB",
         "Depósitos Judiciais",
@@ -1139,16 +1236,25 @@
         "Justiça",
         "Distrito Federal"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-11-29T04:06:52Z",
+      "impacto_pratico": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os desdobramentos de instituições financeiras e o cenário econômico nacional."
+          "motivo_conexao": "Acompanha os desdobramentos de instituições financeiras e o cenário econômico nacional.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T06:59:23Z"
+      ]
     },
     {
       "slug": "zelensky-impoe-sancoes-industria-defesa-russia",
@@ -1624,118 +1730,6 @@
           "motivo_conexao": "Acompanha os desdobramentos da equipe econômica e os impactos na inflação e nas contas públicas.",
           "titulo_existente": "Economia no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "reforma-judiciario-stf-congresso-2027",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Reforma do Judiciário e o Choque Institucional entre STF e o Novo Congresso",
-      "sintese_nerd": "O avanço de centenas de propostas de emenda constitucional (PECs) miradas no Judiciário e o julgamento iminente da Lei da Dosimetria criam um ambiente de alta tensão institucional para o início do novo governo em 2027. A articulação entre o Palácio do Planalto e um Congresso de maioria oposicionista será o fiel da balança para definir os limites de atuação do Supremo Tribunal Federal.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Exibir no topo da editoria de Política e na home para contextualizar a pressão política sobre o STF e as dezenas de PECs em tramitação no Congresso.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 94,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "reforma do judiciario",
-        "stf",
-        "congresso nacional",
-        "pecs",
-        "lei da dosimetria",
-        "poder legislativo",
-        "supremo tribunal federal"
-      ]
-    },
-    {
-      "slug": "crise-taiwan-china-reunificacao-eleicoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Pressão da China por Reunificação após Avanços do Partido Governista em Taiwan",
-      "sintese_nerd": "A insistência de Pequim na 'reunificação' após ganhos do partido governista em Taiwan acirra as disputas no Estreito de Formosa e pressiona a diplomacia internacional. Qualquer escalada militar na região ameaça diretamente a produção global de semicondutores, impactando a economia e a inflação mundial.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Destacar na editoria de Geopolitica_Radar para monitorar impactos nas cadeias globais de suprimentos de tecnologia e semicondutores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "taiwan",
-        "china",
-        "reunificacao",
-        "geopolitica",
-        "semicondutores",
-        "taipei",
-        "tensao internacional"
-      ]
-    },
-    {
-      "slug": "ucrania-zelensky-rejeita-acordo-trump-sancoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Zelensky Rejeita Acordo de Paz Mediado pelos EUA e Amplia Sanções Industriais",
-      "sintese_nerd": "A recusa pública do presidente ucraniano Volodymyr Zelensky a termos de paz que façam Kiev arcar com os custos do conflito, somada a novas sanções contra a cadeia de drones russa, paralisa avanços diplomáticos. O impasse prolonga os choques energéticos e de insumos agrícolas que afetam os mercados globais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Posicionar no radar de conflitos globais para atualizar leitores sobre os impasses diplomáticos envolvendo o leste europeu e Washington.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ucrania",
-        "zelensky",
-        "russia",
-        "sancoes",
-        "estados unidos",
-        "industria militar",
-        "guerra na ucrania"
-      ]
-    },
-    {
-      "slug": "crise-brb-tribunais-contratos-publicos",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T04:46:04Z",
-      "updated_at": "2026-11-29T04:46:04Z",
-      "titulo_tema": "Crise no Banco de Brasília (BRB) e Questionamentos sobre Contratos com Tribunais",
-      "sintese_nerd": "O Banco de Brasília (BRB) enfrenta investigações e questionamentos jurídicos sobre contratos bilionários de depósitos judiciais firmados com tribunais estaduais e distritais. A exposição a contestações contratuais e operações financeiras complexas pressiona a governança do banco controlado pelo GDF.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T04:46:04Z",
-      "gatilho_vitrine": "Alocar na editoria de Política e Economia para evidenciar os riscos operacionais e institucionais envolvendo bancos públicos regionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "brb",
-        "banco de brasilia",
-        "tribunais de justica",
-        "banco master",
-        "depositos judiciais",
-        "governo do distrito federal"
       ]
     }
   ]
