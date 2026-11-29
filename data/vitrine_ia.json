@@ -2,83 +2,206 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T15:40:52Z",
-  "batch_id": "20261129-1539",
+  "updatedAt": "2026-11-29T15:59:15Z",
+  "batch_id": "20261129-1558",
   "temas_ativos": [
     {
-      "slug": "ucrania-ataca-usina-quimica-russia-bombardeios-kharkiv",
-      "titulo_tema": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
-      "titulo_curto": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
+      "slug": "escalada-drones-russia-ucrania-tensoes-polonia",
+      "titulo_tema": "Ataques de Drones em Larga Escala e Pressão Diplomática na Europa Oriental",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 93,
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T15:59:15Z",
+      "palavras_chave_busca": [
+        "guerra na ucrania",
+        "drones russia",
+        "polonia relacoes russia",
+        "zelensky defesa aerea",
+        "seguranca europeia",
+        "otan"
+      ],
+      "gatilho_vitrine": "SELECIONAR artigos de analise militar, estabilidade geopolitica europeia e impactos no mercado de commodities",
+      "sintese_nerd": "A intensificação dos ataques com drones entre Rússia e Ucrânia e o aumento da pressão pública na Polônia por rompimento diplomático com Moscou sinalizam um novo pico de instabilidade na Europa Oriental. O prolongamento do conflito mantém elevado o risco geopolítico global, afetando preços de energia e a volatilidade nos mercados emergentes.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "opep-manutencao-producao-petroleo-impacto-combustiveis",
+      "titulo_tema": "Manutenção da Produção pela OPEP+ e Previsões para o Mercado Global de Petróleo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T15:59:15Z",
+      "palavras_chave_busca": [
+        "opep mais",
+        "producao de petroleo",
+        "preco do barril brent",
+        "inflacao combustiveis",
+        "petrobras mercado",
+        "cartel petroleo"
+      ],
+      "gatilho_vitrine": "SELECIONAR conteudos sobre macroeconomia global, precos de energia, inflacao no brasil e acoes da Petrobras",
+      "sintese_nerd": "A estratégia da OPEP+ de manter inalterada a produção de petróleo busca estabilizar as cotações globais diante da incerteza na demanda e da oferta de produtores fora do cartel. Para o Brasil, a precificação do barril impacta diretamente os custos de combustíveis, as projeções de inflação e a arrecadação de royalties.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "argentina-tribunal-exploracao-petroleo-malvinas-falklands",
+      "titulo_tema": "Derrota Judicial da Argentina em Disputa de Exploração Petrolífera nas Malvinas",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 82,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-03T15:59:15Z",
+      "palavras_chave_busca": [
+        "argentina malvinas",
+        "falklands oil drilling",
+        "disputa territorial recursos",
+        "direito internacional maritimo",
+        "geopolitica sul americana"
+      ],
+      "gatilho_vitrine": "SELECIONAR artigos de geopolitica da America Latina, direito internacional e soberania sobre recursos energeticos",
+      "sintese_nerd": "A rejeição do pedido argentino para barrar a perfuração de petróleo nas ilhas Malvinas consolida os interesses de consórcios internacionais e enfraquece a contestação diplomática de Buenos Aires. O veredito reforça as disputas por jurisdição energética e marítima no Atlântico Sul.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "sucessao-stf-articulacao-senado-indicacao-presidencial",
+      "titulo_tema": "Debates sobre a Indicação Presidencial para a Vaga no STF e Rito no Senado",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 78,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T15:59:15Z",
+      "palavras_chave_busca": [
+        "indicacao stf",
+        "sabatina senado",
+        "jorge messias stf",
+        "fachin stf",
+        "poder judiciario brasil",
+        "articulacao politica lula"
+      ],
+      "gatilho_vitrine": "SELECIONAR conteudos de politica institucional brasileira, funcionamento do STF e relacao entre Poderes",
+      "sintese_nerd": "As declarações de ministros destacando a prerrogativa do Executivo na escolha de novos integrantes do STF evidenciam o afunilamento das negociações políticas antes da sabatina no Senado. A composição da Suprema Corte é central para o equilíbrio entre Poderes e a segurança jurídica de reformas estruturais no país.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "india-expansao-parlamento-lok-sabha-representacao-democratica",
+      "titulo_tema": "Índia Propõe Expansão de 50% nas Cadeiras do Parlamento em Sessão Especial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 74,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T15:59:15Z",
+      "palavras_chave_busca": [
+        "parlamento india",
+        "lok sabha expansao",
+        "democracia indiana",
+        "reforma eleitoral india",
+        "geopolitica asia",
+        "representacao populacional"
+      ],
+      "gatilho_vitrine": "SELECIONAR materiais de sistemas eleitorais comparados, democracia global e geopolitica asiática",
+      "sintese_nerd": "A proposta de ampliação expressiva de cadeiras no Lok Sabha busca adequar o sistema legislativo indiano ao crescimento demográfico da maior população do planeta. A medida altera o peso regional do eleitorado e redefine as estratégias políticas das forças governistas e de oposição no país.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "ucrania-ataca-usina-quimica-russia-bombardeios-kharkiv",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 12,
       "expires_at": "2026-11-30T03:40:52Z",
-      "palavras_chave_busca": [
-        "guerra na ucrânia",
-        "kharkiv",
-        "samara",
-        "drones",
-        "ataques aéreos"
-      ],
-      "palavras_chave": [
-        "guerra na ucrânia",
-        "kharkiv",
-        "samara",
-        "drones",
-        "ataques aéreos"
-      ],
-      "gatilho_vitrine": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
-      "resumo_pulso": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
-      "sintese_nerd": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
-      "impacto_pratico": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Moscow Times"
-      ],
+      "updated_at": "2026-11-29T15:40:52Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-ato/4189820-russian-forces-strike-kharkiv-again-casualties-reported.html",
         "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403"
       ],
+      "titulo_tema": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
+      "resumo_pulso": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
+      "sintese_nerd": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
+      "titulo_curto": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "guerra na ucrânia",
+        "kharkiv",
+        "samara",
+        "drones",
+        "ataques aéreos"
+      ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-11-29T15:28:00Z",
-      "updated_at": "2026-11-29T15:40:52Z"
-    },
-    {
-      "slug": "surto-ebola-republica-democratica-congo-mortes",
-      "titulo_tema": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
-      "titulo_curto": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
-      "status": "novo",
+      "gatilho_vitrine": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
+      "impacto_pratico": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Moscow Times"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Ciencia_Clima",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 91,
+      "palavras_chave_busca": [
+        "guerra na ucrânia",
+        "kharkiv",
+        "samara",
+        "drones",
+        "ataques aéreos"
+      ]
+    },
+    {
+      "slug": "surto-ebola-republica-democratica-congo-mortes",
+      "status": "novo",
+      "categoria": "Ciencia_Clima",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T15:40:52Z",
-      "palavras_chave_busca": [
-        "ebola",
-        "congo",
-        "saúde pública",
-        "oms",
-        "epidemia"
+      "updated_at": "2026-11-29T15:40:52Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
       ],
+      "titulo_tema": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
+      "resumo_pulso": "Segundo dados divulgados pela Al Jazeera, a epidemia de ebola na República Democrática do Congo atingiu a marca de 6 mil mortos. Autoridades de saúde e entidades internacionais relatam que conflitos armados no leste do país e escassez de recursos hospitalares dificultam a vacinação e a contenção do vírus.",
+      "sintese_nerd": "Alerta sanitário internacional para órgãos de vigilância epidemiológica e restrições locais de circulação.",
+      "titulo_curto": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "ebola",
         "congo",
@@ -86,126 +209,47 @@
         "oms",
         "epidemia"
       ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-11-29T15:13:09Z",
       "gatilho_vitrine": "Segundo dados divulgados pela Al Jazeera, a epidemia de ebola na República Democrática do Congo atingiu a marca de 6 mil mortos. Autoridades de saúde e entidades internacionais relatam que conflitos armados no leste do país e escassez de recursos hospitalares dificultam a vacinação e a contenção do vírus.",
-      "resumo_pulso": "Segundo dados divulgados pela Al Jazeera, a epidemia de ebola na República Democrática do Congo atingiu a marca de 6 mil mortos. Autoridades de saúde e entidades internacionais relatam que conflitos armados no leste do país e escassez de recursos hospitalares dificultam a vacinação e a contenção do vírus.",
-      "sintese_nerd": "Alerta sanitário internacional para órgãos de vigilância epidemiológica e restrições locais de circulação.",
       "impacto_pratico": "Alerta sanitário internacional para órgãos de vigilância epidemiológica e restrições locais de circulação.",
-      "paises_envolvidos": [
-        "CD"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Al Jazeera English"
       ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "CD"
       ],
-      "data_publicacao": "2026-11-29T15:13:09Z",
-      "updated_at": "2026-11-29T15:40:52Z"
-    },
-    {
-      "slug": "zelensky-cessar-fogo-ucrania-linhas-atuais",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "Zelensky aponta abertura para cessar-fogo na Ucrânia nas linhas atuais",
-      "sintese_nerd": "O presidente ucraniano declarou disposição para negociar um cessar-fogo mantendo as linhas atuais de front, buscando pressionar por maiores sanções ocidentais à Rússia. A mudança diplomática altera o tabuleiro geopolítico e traz alívio potencial para cadeias globais de suprimentos pressionadas pelo conflito.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Destacar a guinada diplomática ucraniana e os reflexos nos mercados globais de energia e grãos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "zelensky",
-        "ucrânia",
-        "cessar-fogo",
-        "guerra na ucrânia",
-        "rússia",
-        "sanções econômicas"
-      ]
-    },
-    {
-      "slug": "stf-restricao-pautas-bombas-fiscal",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "STF avança em votação para restringir 'pautas-bombas' e frear gastos públicos",
-      "sintese_nerd": "A proposta em votação no Supremo Tribunal Federal exige que órgãos públicos estimem formalmente o impacto orçamentário e financeiro de leis que gerem novas despesas. A medida atua como barreira contra o avanço de pautas-bombas legislativas, blindando o arcabouço fiscal brasileiro.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Enfatizar a trava institucional imposta pelo Judiciário ao controle das contas públicas e impacto na credibilidade fiscal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "pauta-bomba",
-        "gastos públicos",
-        "orçamento",
-        "gilmar mendes",
-        "responsabilidade fiscal"
-      ]
-    },
-    {
-      "slug": "crise-inadimplencia-agro-pib-2027",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-03T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "Crise de inadimplência no agronegócio ameaça enfraquecer PIB em 2027",
-      "sintese_nerd": "O aumento da inadimplência e a escassez de recursos para financiamento rural tendem a retrair investimentos do setor, reduzindo a compra de máquinas e serviços. Esse freio no principal motor de exportação do país projeta um cenário de menor dinamismo para o PIB nos próximos anos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Conectar as dificuldades de crédito e repactuação de dívidas no campo com as perspectivas de desaceleração econômica futura.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "agro",
-        "inadimplência",
-        "pib 2027",
-        "crédito rural",
-        "economia brasileira",
-        "maquinário agrícola"
+        "ebola",
+        "congo",
+        "saúde pública",
+        "oms",
+        "epidemia"
       ]
     },
     {
       "slug": "lula-reafirma-investimentos-educacao-pib",
-      "titulo_tema": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
-      "titulo_curto": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 89,
-      "urgencia_score": 87,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T15:40:52Z",
-      "palavras_chave_busca": [
-        "lula",
-        "investimento público",
-        "pib",
-        "mec",
-        "educação"
+      "updated_at": "2026-11-29T15:40:52Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
+        "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml"
       ],
+      "titulo_tema": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
+      "resumo_pulso": "Segundo reportado pela Agência Brasil e pelo G1 Política, o presidente Luiz Inácio Lula da Silva afirmou em Brasília que o país precisa expandir a taxa de investimento público em relação ao PIB. O chefe do Executivo reiterou que o financiamento educacional será prioridade no encerramento de sua gestão.",
+      "sintese_nerd": "Sinalizações sobre a meta de investimentos públicos impactam o planejamento do Orçamento Geral da União e diretrizes fiscais.",
+      "titulo_curto": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "lula",
         "investimento público",
@@ -213,23 +257,31 @@
         "mec",
         "educação"
       ],
+      "urgencia_score": 87,
+      "data_publicacao": "2026-11-29T13:48:00Z",
       "gatilho_vitrine": "Segundo reportado pela Agência Brasil e pelo G1 Política, o presidente Luiz Inácio Lula da Silva afirmou em Brasília que o país precisa expandir a taxa de investimento público em relação ao PIB. O chefe do Executivo reiterou que o financiamento educacional será prioridade no encerramento de sua gestão.",
-      "resumo_pulso": "Segundo reportado pela Agência Brasil e pelo G1 Política, o presidente Luiz Inácio Lula da Silva afirmou em Brasília que o país precisa expandir a taxa de investimento público em relação ao PIB. O chefe do Executivo reiterou que o financiamento educacional será prioridade no encerramento de sua gestão.",
-      "sintese_nerd": "Sinalizações sobre a meta de investimentos públicos impactam o planejamento do Orçamento Geral da União e diretrizes fiscais.",
       "impacto_pratico": "Sinalizações sobre a meta de investimentos públicos impactam o planejamento do Orçamento Geral da União e diretrizes fiscais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)",
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
-        "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-11-29T13:48:00Z",
-      "updated_at": "2026-11-29T15:40:52Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "lula",
+        "investimento público",
+        "pib",
+        "mec",
+        "educação"
+      ]
     },
     {
       "slug": "edinho-afirma-anistia-a-golpistas-inegociavel-pt",
@@ -784,125 +836,155 @@
         "tpi",
         "crimes contra a humanidade"
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "escalada-drones-russia-ucrania-tensoes-polonia",
+      "titulo_tema": "Ataques de Drones em Larga Escala e Pressão Diplomática na Europa Oriental",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T15:59:15Z",
+      "palavras_chave_busca": [
+        "guerra na ucrania",
+        "drones russia",
+        "polonia relacoes russia",
+        "zelensky defesa aerea",
+        "seguranca europeia",
+        "otan"
+      ],
+      "gatilho_vitrine": "SELECIONAR artigos de analise militar, estabilidade geopolitica europeia e impactos no mercado de commodities",
+      "sintese_nerd": "A intensificação dos ataques com drones entre Rússia e Ucrânia e o aumento da pressão pública na Polônia por rompimento diplomático com Moscou sinalizam um novo pico de instabilidade na Europa Oriental. O prolongamento do conflito mantém elevado o risco geopolítico global, afetando preços de energia e a volatilidade nos mercados emergentes.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
     },
     {
-      "slug": "china-e-brasil-ampliam-cooperacao-tecnologica",
+      "slug": "opep-manutencao-producao-petroleo-impacto-combustiveis",
+      "titulo_tema": "Manutenção da Produção pela OPEP+ e Previsões para o Mercado Global de Petróleo",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T09:23:49Z",
-      "updated_at": "2026-11-29T09:23:49Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-china/china-e-brasil-ampliam-cooperacao-para-alem-das-commodities/"
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "titulo_tema": "China e Brasil expandem parceria bilateral para além do comércio de commodities",
-      "resumo_pulso": "Conforme análises divulgadas pelo Poder360, especialistas apontam um avanço expressivo na cooperação tecnológica, de investimentos e de serviços entre Brasil e China. O movimento sinaliza uma diversificação estratégica nas relações diplomáticas e comerciais entre as duas nações.",
-      "sintese_nerd": "Oportunidades de negócios em setores de alta tecnologia e expansão de investimentos conjuntos.",
-      "titulo_curto": "China e Brasil expandem parceria bilateral para além do comércio de commodities",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "brasil",
-        "china",
-        "comércio exterior",
-        "tecnologia",
-        "investimentos"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-11-29T09:20:44Z",
-      "gatilho_vitrine": "Conforme análises divulgadas pelo Poder360, especialistas apontam um avanço expressivo na cooperação tecnológica, de investimentos e de serviços entre Brasil e China. O movimento sinaliza uma diversificação estratégica nas relações diplomáticas e comerciais entre as duas nações.",
-      "impacto_pratico": "Oportunidades de negócios em setores de alta tecnologia e expansão de investimentos conjuntos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "rota_editoria": "/economia",
       "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR",
-        "CN"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T15:59:15Z",
       "palavras_chave_busca": [
-        "brasil",
-        "china",
-        "comércio exterior",
-        "tecnologia",
-        "investimentos"
-      ]
+        "opep mais",
+        "producao de petroleo",
+        "preco do barril brent",
+        "inflacao combustiveis",
+        "petrobras mercado",
+        "cartel petroleo"
+      ],
+      "gatilho_vitrine": "SELECIONAR conteudos sobre macroeconomia global, precos de energia, inflacao no brasil e acoes da Petrobras",
+      "sintese_nerd": "A estratégia da OPEP+ de manter inalterada a produção de petróleo busca estabilizar as cotações globais diante da incerteza na demanda e da oferta de produtores fora do cartel. Para o Brasil, a precificação do barril impacta diretamente os custos de combustíveis, as projeções de inflação e a arrecadação de royalties.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
     },
     {
-      "slug": "servico-geologico-do-brasil-lucro-social",
+      "slug": "argentina-tribunal-exploracao-petroleo-malvinas-falklands",
+      "titulo_tema": "Derrota Judicial da Argentina em Disputa de Exploração Petrolífera nas Malvinas",
       "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T09:23:49Z",
-      "updated_at": "2026-11-29T09:23:49Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-sustentavel/servico-geologico-do-brasil-rende-r-14-por-real-investido/"
-      ],
-      "titulo_tema": "Serviço Geológico do Brasil registra alto retorno social em mineração e monitoramento",
-      "resumo_pulso": "Segundo balanço reportado pelo Poder360, o Serviço Geologico do Brasil alcançou um rendimento expressivo de R$ 14 por cada real investido, com destaque para iniciativas de apoio à mineração e monitoramento de bacias hidrográficas.",
-      "sintese_nerd": "Aprimoramento na gestão de recursos naturais e prevenção de desastres ambientais.",
-      "titulo_curto": "Serviço Geológico do Brasil registra alto retorno social em mineração e monitoramento",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "serviço geológico",
-        "mineração",
-        "economia sustentável",
-        "recursos hídricos"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-11-29T09:10:51Z",
-      "gatilho_vitrine": "Segundo balanço reportado pelo Poder360, o Serviço Geologico do Brasil alcançou um rendimento expressivo de R$ 14 por cada real investido, com destaque para iniciativas de apoio à mineração e monitoramento de bacias hidrográficas.",
-      "impacto_pratico": "Aprimoramento na gestão de recursos naturais e prevenção de desastres ambientais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 83,
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
-        "Resumo_Ultimas"
+        "Politica"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 82,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-03T15:59:15Z",
       "palavras_chave_busca": [
-        "serviço geológico",
-        "mineração",
-        "economia sustentável",
-        "recursos hídricos"
-      ]
+        "argentina malvinas",
+        "falklands oil drilling",
+        "disputa territorial recursos",
+        "direito internacional maritimo",
+        "geopolitica sul americana"
+      ],
+      "gatilho_vitrine": "SELECIONAR artigos de geopolitica da America Latina, direito internacional e soberania sobre recursos energeticos",
+      "sintese_nerd": "A rejeição do pedido argentino para barrar a perfuração de petróleo nas ilhas Malvinas consolida os interesses de consórcios internacionais e enfraquece a contestação diplomática de Buenos Aires. O veredito reforça as disputas por jurisdição energética e marítima no Atlântico Sul.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "sucessao-stf-articulacao-senado-indicacao-presidencial",
+      "titulo_tema": "Debates sobre a Indicação Presidencial para a Vaga no STF e Rito no Senado",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 78,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T15:59:15Z",
+      "palavras_chave_busca": [
+        "indicacao stf",
+        "sabatina senado",
+        "jorge messias stf",
+        "fachin stf",
+        "poder judiciario brasil",
+        "articulacao politica lula"
+      ],
+      "gatilho_vitrine": "SELECIONAR conteudos de politica institucional brasileira, funcionamento do STF e relacao entre Poderes",
+      "sintese_nerd": "As declarações de ministros destacando a prerrogativa do Executivo na escolha de novos integrantes do STF evidenciam o afunilamento das negociações políticas antes da sabatina no Senado. A composição da Suprema Corte é central para o equilíbrio entre Poderes e a segurança jurídica de reformas estruturais no país.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
+    },
+    {
+      "slug": "india-expansao-parlamento-lok-sabha-representacao-democratica",
+      "titulo_tema": "Índia Propõe Expansão de 50% nas Cadeiras do Parlamento em Sessão Especial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 74,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T15:59:15Z",
+      "palavras_chave_busca": [
+        "parlamento india",
+        "lok sabha expansao",
+        "democracia indiana",
+        "reforma eleitoral india",
+        "geopolitica asia",
+        "representacao populacional"
+      ],
+      "gatilho_vitrine": "SELECIONAR materiais de sistemas eleitorais comparados, democracia global e geopolitica asiática",
+      "sintese_nerd": "A proposta de ampliação expressiva de cadeiras no Lok Sabha busca adequar o sistema legislativo indiano ao crescimento demográfico da maior população do planeta. A medida altera o peso regional do eleitorado e redefine as estratégias políticas das forças governistas e de oposição no país.",
+      "data_publicacao": "2026-11-29T15:59:15Z",
+      "updated_at": "2026-11-29T15:59:15Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "ucrania-ataca-usina-quimica-russia-bombardeios-kharkiv",
-      "titulo_curto": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
-      "resumo_pulso": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
-      "impacto_pratico": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 6,
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Moscow Times"
-      ],
+      "expires_at": "2026-11-30T03:40:52Z",
+      "updated_at": "2026-11-29T15:40:52Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-ato/4189820-russian-forces-strike-kharkiv-again-casualties-reported.html",
         "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403"
       ],
+      "resumo_pulso": "De acordo com as agências Ukrinform e The Moscow Times, forças ucranianas realizaram um ataque com drones contra uma fábrica de produtos químicos na região russa de Samara. Em resposta, ataques de artilharia e mísseis russos atingiram o distrito de Saltivskyi, em Kharkiv, resultando em feridos.",
+      "titulo_curto": "Ucrânia reivindica ataque a usina na Rússia e bombardeios russos deixam feridos em Kharkiv",
       "palavras_chave": [
         "Guerra na Ucrânia",
         "Kharkiv",
@@ -910,31 +992,33 @@
         "Drones",
         "Ataques Aéreos"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-11-29T15:28:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-11-30T03:40:52Z",
-      "updated_at": "2026-11-29T15:40:52Z"
+      "impacto_pratico": "Risco elevado de paralisação de infraestruturas industriais e degradação da segurança para residentes no leste da Ucrânia.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Moscow Times"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 6,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "surto-ebola-republica-democratica-congo-mortes",
-      "titulo_curto": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
-      "resumo_pulso": "Segundo dados divulgados pela Al Jazeera, a epidemia de ebola na República Democrática do Congo atingiu a marca de 6 mil mortos. Autoridades de saúde e entidades internacionais relatam que conflitos armados no leste do país e escassez de recursos hospitalares dificultam a vacinação e a contenção do vírus.",
-      "impacto_pratico": "Alerta sanitário internacional para órgãos de vigilância epidemiológica e restrições locais de circulação.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "CD"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-11-30T15:40:52Z",
+      "updated_at": "2026-11-29T15:40:52Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo dados divulgados pela Al Jazeera, a epidemia de ebola na República Democrática do Congo atingiu a marca de 6 mil mortos. Autoridades de saúde e entidades internacionais relatam que conflitos armados no leste do país e escassez de recursos hospitalares dificultam a vacinação e a contenção do vírus.",
+      "titulo_curto": "Surto de ebola na República Democrática do Congo ultrapassa 6 mil mortes",
       "palavras_chave": [
         "Ebola",
         "Congo",
@@ -942,33 +1026,32 @@
         "OMS",
         "Epidemia"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-11-29T15:13:09Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-11-30T15:40:52Z",
-      "updated_at": "2026-11-29T15:40:52Z"
+      "impacto_pratico": "Alerta sanitário internacional para órgãos de vigilância epidemiológica e restrições locais de circulação.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "CD"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "lula-reafirma-investimentos-educacao-pib",
-      "titulo_curto": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
-      "resumo_pulso": "Segundo reportado pela Agência Brasil e pelo G1 Política, o presidente Luiz Inácio Lula da Silva afirmou em Brasília que o país precisa expandir a taxa de investimento público em relação ao PIB. O chefe do Executivo reiterou que o financiamento educacional será prioridade no encerramento de sua gestão.",
-      "impacto_pratico": "Sinalizações sobre a meta de investimentos públicos impactam o planejamento do Orçamento Geral da União e diretrizes fiscais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 87,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Política"
-      ],
+      "expires_at": "2026-11-30T15:40:52Z",
+      "updated_at": "2026-11-29T15:40:52Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
         "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml"
       ],
+      "resumo_pulso": "Segundo reportado pela Agência Brasil e pelo G1 Política, o presidente Luiz Inácio Lula da Silva afirmou em Brasília que o país precisa expandir a taxa de investimento público em relação ao PIB. O chefe do Executivo reiterou que o financiamento educacional será prioridade no encerramento de sua gestão.",
+      "titulo_curto": "Lula defende elevação do investimento público acima de 20% do PIB e foco na educação",
       "palavras_chave": [
         "Lula",
         "Investimento Público",
@@ -976,16 +1059,26 @@
         "MEC",
         "Educação"
       ],
+      "urgencia_score": 87,
       "data_publicacao": "2026-11-29T13:48:00Z",
+      "impacto_pratico": "Sinalizações sobre a meta de investimentos públicos impactam o planejamento do Orçamento Geral da União e diretrizes fiscais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "G1 Política"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é o Orçamento?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Compreenda como os investimentos públicos em educação dependem da alocação orçamentária federal."
+          "motivo_conexao": "Compreenda como os investimentos públicos em educação dependem da alocação orçamentária federal.",
+          "titulo_existente": "O que é o Orçamento?"
         }
-      ],
-      "expires_at": "2026-11-30T15:40:52Z",
-      "updated_at": "2026-11-29T15:40:52Z"
+      ]
     },
     {
       "slug": "edinho-afirma-anistia-a-golpistas-inegociavel-pt",
@@ -1631,88 +1724,6 @@
           "motivo_conexao": "Contextualiza restrições comerciais e regulatórias no setor de defesa e comércio internacional.",
           "titulo_existente": "O que é uma sanção internacional?"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "zelensky-cessar-fogo-ucrania-linhas-atuais",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "Zelensky aponta abertura para cessar-fogo na Ucrânia nas linhas atuais",
-      "sintese_nerd": "O presidente ucraniano declarou disposição para negociar um cessar-fogo mantendo as linhas atuais de front, buscando pressionar por maiores sanções ocidentais à Rússia. A mudança diplomática altera o tabuleiro geopolítico e traz alívio potencial para cadeias globais de suprimentos pressionadas pelo conflito.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Destacar a guinada diplomática ucraniana e os reflexos nos mercados globais de energia e grãos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "zelensky",
-        "ucrânia",
-        "cessar-fogo",
-        "guerra na ucrânia",
-        "rússia",
-        "sanções econômicas"
-      ]
-    },
-    {
-      "slug": "stf-restricao-pautas-bombas-fiscal",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "STF avança em votação para restringir 'pautas-bombas' e frear gastos públicos",
-      "sintese_nerd": "A proposta em votação no Supremo Tribunal Federal exige que órgãos públicos estimem formalmente o impacto orçamentário e financeiro de leis que gerem novas despesas. A medida atua como barreira contra o avanço de pautas-bombas legislativas, blindando o arcabouço fiscal brasileiro.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Enfatizar a trava institucional imposta pelo Judiciário ao controle das contas públicas e impacto na credibilidade fiscal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "pauta-bomba",
-        "gastos públicos",
-        "orçamento",
-        "gilmar mendes",
-        "responsabilidade fiscal"
-      ]
-    },
-    {
-      "slug": "crise-inadimplencia-agro-pib-2027",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-03T13:49:08Z",
-      "updated_at": "2026-11-29T13:49:08Z",
-      "titulo_tema": "Crise de inadimplência no agronegócio ameaça enfraquecer PIB em 2027",
-      "sintese_nerd": "O aumento da inadimplência e a escassez de recursos para financiamento rural tendem a retrair investimentos do setor, reduzindo a compra de máquinas e serviços. Esse freio no principal motor de exportação do país projeta um cenário de menor dinamismo para o PIB nos próximos anos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-29T13:49:08Z",
-      "gatilho_vitrine": "Conectar as dificuldades de crédito e repactuação de dívidas no campo com as perspectivas de desaceleração econômica futura.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "agro",
-        "inadimplência",
-        "pib 2027",
-        "crédito rural",
-        "economia brasileira",
-        "maquinário agrícola"
       ]
     }
   ]
