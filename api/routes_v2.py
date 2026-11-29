@@ -7115,8 +7115,15 @@ def obter_pilulas_shorts_publico(
     shorts = list(dados.get("shorts") or [])
 
     shorts_ativos = [s for s in shorts if isinstance(s, dict) and s.get("ativo", True)]
-    if not shorts_ativos and config.get("usar_fallback_youtube", True):
-        shorts = _carregar_sugestoes_youtube(limit=8)
+    if len(shorts_ativos) < 8 and config.get("usar_fallback_youtube", True):
+        vids_existentes = {str(s.get("video_id") or "").strip() for s in shorts_ativos}
+        sugestoes = _carregar_sugestoes_youtube(limit=12)
+        for sug in sugestoes:
+            vid = str(sug.get("video_id") or "").strip()
+            if vid and vid not in vids_existentes and len(shorts_ativos) < 10:
+                vids_existentes.add(vid)
+                shorts_ativos.append(sug)
+        shorts = shorts_ativos
 
     shorts.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
     pilulas_faixa = list(dados.get("pilulas_faixa") or [])

@@ -52,7 +52,16 @@ def exportar_todos_os_estados():
                 up_at = row[0].get("updatedAt", "desconhecido")
                 print(f"[OK] data/vitrine_ia.json exportado (updatedAt: {up_at})")
 
-        # 3. entenda_v2
+            # 3. pilulas_shorts
+            cur.execute("SELECT payload FROM ai_pipeline_state WHERE chave = 'pilulas_shorts'")
+            row = cur.fetchone()
+            if row and row[0]:
+                out_path = data_dir / "pilulas_shorts.json"
+                out_path.write_text(json.dumps(row[0], ensure_ascii=False, indent=2), encoding="utf-8")
+                up_at = row[0].get("atualizado_em", "desconhecido")
+                print(f"[OK] data/pilulas_shorts.json exportado (atualizado_em: {up_at})")
+
+        # 4. entenda_v2
         try:
             from api.routes_v2 import _sincronizar_espelho_entenda_v2
             snap = _sincronizar_espelho_entenda_v2(conn)

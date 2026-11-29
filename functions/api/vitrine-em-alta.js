@@ -253,24 +253,38 @@ async function carregarSnapshotEstatico(request, env, isRefresh = false) {
         }
       }
     }
-    if (isRefresh) {
-      assetUrl.searchParams.set('_t', String(Date.now()));
-    }
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 3000);
-    try {
-      const resp = await fetch(assetUrl.toString(), {
-        cache: 'no-store',
-        signal: ctrl.signal,
-      });
-      if (resp && resp.ok) {
-        const data = await resp.json();
-        if (data && Array.isArray(data.temas_ativos) && data.temas_ativos.length > 0) {
-          return data;
-        }
+    if (request && request.url && !/^https:\/\/(?:www\.)?rodandoomundo\.com\.br/i.test(request.url)) {
+      if (isRefresh) {
+        assetUrl.searchParams.set('_t', String(Date.now()));
       }
-    } finally {
-      clearTimeout(timer);
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 3000);
+      try {
+        const resp = await fetch(assetUrl.toString(), {
+          cache: 'no-store',
+          signal: ctrl.signal,
+        });
+        if (resp && resp.ok) {
+          const data = await resp.json();
+          if (data && Array.isArray(data.temas_ativos) && data.temas_ativos.length > 0) {
+            return data;
+          }
+        }
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    if (typeof process !== 'undefined' && process.versions && process.versions.node) {
+      const fsMod = await import('node:' + 'fs/promises');
+      const pathMod = await import('node:' + 'path');
+      const urlMod = await import('node:' + 'url');
+      const here = pathMod.dirname(urlMod.fileURLToPath(import.meta.url));
+      const fullPath = pathMod.resolve(here, '../..', 'data/vitrine_ia.json');
+      const raw = await fsMod.readFile(fullPath, 'utf8');
+      const data = JSON.parse(raw);
+      if (data && Array.isArray(data.temas_ativos) && data.temas_ativos.length > 0) {
+        return data;
+      }
     }
   } catch {
     // Usa fallback embutido
@@ -322,66 +336,8 @@ export async function handleVitrineEmAlta(request, env = {}) {
   const backendUrl = resolverBackendUrl(env, request);
 
   try {
-    if (acao === 'expansao') {
-      if (backendUrl && q.trim().length >= 2) {
-        const params = new URLSearchParams({ q: q.trim() });
-        if (isRefresh) {
-          params.set('refresh', '1');
-          params.set('force', '1');
-          params.set('_t', String(Date.now()));
-        }
-        const ext = await consultarBackendExterno(backendUrl, 'v1/busca/expansao', params, 9000);
-        if (ext && Array.isArray(ext.termos_turbinados)) {
-          return json(
-            { ok: true, fallback: false, ...ext },
-            200,
-            construirHeadersCache(isRefresh, false)
-          );
-        }
-      }
-      const snap = await carregarSnapshotEstatico(request, env, isRefresh);
-      const temas = filtrarExpiradosComResguardo((snap.temas_ativos || []).map(normalizarItemVitrine));
-      return json(
-        { ...expandirTermoLocal(q, temas), fallback: true },
-        200,
-        construirHeadersCache(isRefresh, true)
-      );
-    }
-
-    if (backendUrl) {
-      const params = new URLSearchParams({ limite: String(limite) });
-      if (categoria) params.set('categoria', categoria);
-      if (isRefresh) {
-        params.set('refresh', '1');
-        params.set('force', '1');
-        params.set('_t', String(Date.now()));
-      }
-      const ext = await consultarBackendExterno(backendUrl, 'v1/vitrine/em-alta', params, 9000);
-      if (ext && Array.isArray(ext.temas_ativos) && ext.temas_ativos.length > 0) {
-        let temasApi = filtrarExpiradosComResguardo(ext.temas_ativos.map(normalizarItemVitrine));
-        if (categoria) {
-          temasApi = temasApi.filter(
-            (t) =>
-              t.categoria_primaria === categoria ||
-              (Array.isArray(t.categorias_cruzadas) && t.categorias_cruzadas.includes(categoria))
-          );
-        }
-        temasApi.sort((a, b) => compararRecenciaDesc(a, b, 'relevancia_score'));
-        return json(
-          {
-            ok: true,
-            cached: false,
-            fallback: false,
-            source: 'api',
-            updatedAt: ext.updatedAt || '',
-            temas_ativos: temasApi.slice(0, limite),
-          },
-          200,
-          construirHeadersCache(isRefresh, false)
-        );
-      }
-
-      // Fallback ao vivo para /v1/estado/vitrine_ia antes de usar o snapshot estático
+    const carregarEstadoVivo = async () => {
+      if (!backendUrl) return null;
       const estadoParams = isRefresh
         ? new URLSearchParams({ refresh: '1', _t: String(Date.now()) })
         : new URLSearchParams();
@@ -395,6 +351,56 @@ export async function handleVitrineEmAlta(request, env = {}) {
         estadoRaw && Object.prototype.hasOwnProperty.call(estadoRaw, 'payload')
           ? estadoRaw.payload
           : estadoRaw;
+      if (
+        estadoPayload &&
+        Array.isArray(estadoPayload.temas_ativos) &&
+        estadoPayload.temas_ativos.length > 0
+      ) {
+        return estadoPayload;
+      }
+      const nqRaw = await consultarBackendExterno(backendUrl, 'v1/noticias-quentes', estadoParams, 7000);
+      if (nqRaw && Array.isArray(nqRaw.noticias_quentes) && nqRaw.noticias_quentes.length > 0) {
+        return {
+          updatedAt: nqRaw.updatedAt || '',
+          temas_ativos: nqRaw.noticias_quentes.map((n) => ({
+            slug: n.slug || '',
+            titulo_tema: n.titulo_curto || n.titulo_tema || '',
+            status: 'em_alta',
+            categoria_primaria: n.categoria || 'Geopolitica_Radar',
+            categorias_cruzadas: [],
+            relevancia_score: Number(n.relevancia_score || n.urgencia_score || 80),
+            palavras_chave_busca: Array.isArray(n.palavras_chave) ? n.palavras_chave : [],
+            gatilho_vitrine: n.resumo_pulso || '',
+            sintese_nerd: n.impacto_pratico || '',
+            data_publicacao: n.data_publicacao || n.updated_at || '',
+            updated_at: n.updated_at || '',
+          })),
+        };
+      }
+      return null;
+    };
+
+    if (acao === 'expansao') {
+      const estadoPayload = await carregarEstadoVivo();
+      if (estadoPayload && Array.isArray(estadoPayload.temas_ativos)) {
+        const temasVivos = filtrarExpiradosComResguardo(estadoPayload.temas_ativos.map(normalizarItemVitrine));
+        return json(
+          { ...expandirTermoLocal(q, temasVivos), fallback: false },
+          200,
+          construirHeadersCache(isRefresh, false)
+        );
+      }
+      const snap = await carregarSnapshotEstatico(request, env, isRefresh);
+      const temas = filtrarExpiradosComResguardo((snap.temas_ativos || []).map(normalizarItemVitrine));
+      return json(
+        { ...expandirTermoLocal(q, temas), fallback: true },
+        200,
+        construirHeadersCache(isRefresh, true)
+      );
+    }
+
+    if (backendUrl) {
+      const estadoPayload = await carregarEstadoVivo();
       if (
         estadoPayload &&
         Array.isArray(estadoPayload.temas_ativos) &&

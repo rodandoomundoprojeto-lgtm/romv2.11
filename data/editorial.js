@@ -1905,7 +1905,11 @@
     return {
       titulo: artigo.titulo,
       resumo: artigo.resumo || '',
-      imagem: artigo.imagem || '',
+      imagem: artigo.imagem || artigo.image || artigo.thumbnail || '',
+      image: artigo.image || artigo.imagem || '',
+      thumbnail: artigo.thumbnail || '',
+      aderencia: artigo.aderencia || '',
+      enfoque: artigo.enfoque || '',
       url: artigo.url,
       veiculo: artigo.veiculo || artigo.fonte || '',
       publicadoEm: artigo.publicadoEm || artigo.data || '',

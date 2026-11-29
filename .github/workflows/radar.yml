@@ -60,16 +60,17 @@ jobs:
         run: |
           python main.py
 
-      - name: Atualizar Pilulas e Shorts do YouTube (RSS Feeder)
+      - name: Atualizar Pilulas e Shorts do YouTube (RSS Feeder e Atualizador)
         if: always()
         env:
           DATABASE_URL: ${{ secrets.CURADORIA_DATABASE_URL }}
           CURADORIA_DATABASE_URL: ${{ secrets.CURADORIA_DATABASE_URL }}
         run: |
           python scripts/youtube_feeder.py || true
+          python scripts/atualizar_pilulas_shorts.py || true
 
       - name: Sincronizar dados gerados no Git
         if: always()
         run: |
           python scripts/export_db_to_assets.py || true
-          bash scripts/sync_generated_data.sh "chore(radar): atualiza feed_output, vitrine_ia e noticias_youtube" data/feed_output.json data/history.json data/vitrine_ia.json data/noticias_youtube.json
+          bash scripts/sync_generated_data.sh "chore(radar): atualiza feed_output, vitrine_ia, noticias_youtube e pilulas_shorts" data/feed_output.json data/history.json data/vitrine_ia.json data/noticias_youtube.json data/pilulas_shorts.json

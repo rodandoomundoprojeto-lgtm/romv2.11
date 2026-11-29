@@ -15,8 +15,58 @@ const MAX_POR_VEICULO_PADRAO = 12;
 const MAX_POR_VEICULO_30D = 16;
 const MAX_POR_VEICULO_ALL = 24; // "Todo o período" abrange muito mais matérias por veículo
 const MAX_VEICULOS_PAIS = 36;   // Abrange todos os veículos de países grandes (ex: EUA = 34, BR = 31)
+const MAX_SUBREQUESTS_POR_REQUISICAO = 40; // Teto rígido abaixo dos 50 subrequests do Cloudflare Workers
+const MAX_INDIVIDUAIS_POR_PASSAGEM = 8;
 const CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutos em memória no servidor
 const CACHE_MEMORIA = new Map();
+
+function criarOrcamentoSubrequests(limite = MAX_SUBREQUESTS_POR_REQUISICAO) {
+  return {
+    usados: 0,
+    limite,
+    restantes() {
+      return Math.max(0, this.limite - this.usados);
+    },
+    pode(reserva = 0) {
+      return this.usados + reserva < this.limite;
+    },
+    consumir(reserva = 0) {
+      if (this.usados + reserva >= this.limite) return false;
+      this.usados++;
+      return true;
+    },
+  };
+}
+
+async function carregarAssetLocal(relPath, request, env) {
+  const cleanPath = String(relPath || '').replace(/^\/+/, '');
+  try {
+    const baseUrl = request && request.url ? request.url : 'https://www.rodandoomundo.com.br/';
+    const assetUrl = new URL('/' + cleanPath, baseUrl);
+    if (env && env.ASSETS && typeof env.ASSETS.fetch === 'function') {
+      const resp = await env.ASSETS.fetch(new Request(assetUrl, { method: 'GET' }));
+      if (resp && resp.ok) {
+        return await resp.json();
+      }
+    }
+  } catch {
+    // Segue para fallback local
+  }
+  try {
+    if (typeof process !== 'undefined' && process.versions && process.versions.node) {
+      const fsMod = await import('node:' + 'fs/promises');
+      const pathMod = await import('node:' + 'path');
+      const urlMod = await import('node:' + 'url');
+      const here = pathMod.dirname(urlMod.fileURLToPath(import.meta.url));
+      const rootDir = pathMod.resolve(here, '../..');
+      const raw = await fsMod.readFile(pathMod.resolve(rootDir, cleanPath), 'utf8');
+      return JSON.parse(raw);
+    }
+  } catch {
+    // Sem acesso a filesystem local
+  }
+  return null;
+}
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
@@ -160,6 +210,7 @@ const STOPWORDS_BUSCA = new Set([
   'afirma', 'afirmou', 'anuncia', 'anunciou', 'aponta', 'apontou', 'mostra', 'mostrou', 'revela', 'revelou', 'pede', 'pediu', 'cobra', 'cobrou',
   'novo', 'nova', 'novos', 'novas', 'hoje', 'ontem', 'agora', 'onde', 'quando', 'porque', 'isso', 'aquilo',
   'este', 'esta', 'estes', 'estas', 'esse', 'essa', 'esses', 'essas', 'aquele', 'aquela',
+  'taxa', 'taxas',
   'the', 'of', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'about', 'from', 'into', 'over', 'after', 'amid', 'least', 'more', 'than',
   'leaves', 'left', 'catches', 'caught', 'says', 'said', 'has', 'have', 'had', 'was', 'were', 'are', 'is', 'been', 'will', 'would', 'could',
   'la', 'el', 'los', 'las', 'del', 'al', 'en', 'con', 'un', 'una', 'tras', 'ante', 'bajo',
@@ -1292,9 +1343,9 @@ const GRUPOS_SINONIMOS_UNIVERSAIS = [
   },
   {
     id: 'interest_rates',
-    triggers: ['juros', 'taxa de juros', 'selic', 'corte de juros', 'alta de juros', 'interest rate', 'interest rates'],
+    triggers: ['juros', 'taxa de juros', 'taxa selic', 'selic', 'corte de juros', 'alta de juros', 'interest rate', 'interest rates'],
     queryByLang: {
-      en: '("interest rates" OR "interest rate" OR "rate cut" OR "rate hike")',
+      en: '("interest rates" OR "interest rate" OR "rate cut" OR "rate hike" OR Selic)',
       ar: '("أسعار الفائدة" OR "سعر الفائدة" OR الفائدة)',
       de: '(Zinsen OR Leitzins)',
       fr: '("taux d\'intérêt" OR taux)',
@@ -1303,8 +1354,8 @@ const GRUPOS_SINONIMOS_UNIVERSAIS = [
       ko: '(금리 OR 기준금리)',
     },
     matchTerms: [
-      'interest rate', 'interest rates', 'rate cut', 'rate hike', 'benchmark rate', 'policy rate', 'borrowing costs',
-      'juros', 'selic',
+      'interest rate', 'interest rates', 'rate cut', 'rate hike', 'benchmark rate', 'policy rate', 'borrowing costs', 'rates',
+      'juros', 'selic', 'taxa selic',
       'أسعار الفائدة', 'سعر الفائدة', 'الفائدة', 'ריבית', '金利', '利上げ', '利下げ', '政策金利', '금리', '기준금리', 'ключевая ставка', 'ставка', '利率', '降息', '加息'
     ],
     matchTermsByLang: {
@@ -1318,9 +1369,9 @@ const GRUPOS_SINONIMOS_UNIVERSAIS = [
     id: 'tariffs',
     triggers: ['tarifa', 'tarifas', 'tarifaco', 'imposto de importacao', 'tariff', 'tariffs'],
     queryByLang: {
-      en: '(tariffs OR tariff OR duties)',
+      en: '(tariffs OR tariff OR trade OR duties)',
       ar: '(رسوم جمركية OR تعريفات)',
-      de: '(Zölle OR Strafzölle)',
+      de: '(Zölle OR Strafzölle OR Handel)',
       fr: '("droits de douane" OR tarifs)',
       es: '(aranceles OR tarifas)',
       ja: '(関税)',
@@ -1328,8 +1379,8 @@ const GRUPOS_SINONIMOS_UNIVERSAIS = [
       ko: '(관세)',
     },
     matchTerms: [
-      'tariff', 'tariffs', 'duties', 'customs duties', 'trade war', 'levies',
-      'tarifa', 'tarifas', 'tarifaco',
+      'tariff', 'tariffs', 'duties', 'customs duties', 'trade war', 'levies', 'trade',
+      'tarifa', 'tarifas', 'tarifaco', 'comercio', 'comerciais',
       'رسوم جمركية', 'تعريفات', 'جمركية', 'מכסים', 'تعرفه', '関税', '관세', '关税', '關稅', 'пошлины', 'тарифы'
     ],
     matchTermsByLang: {
@@ -1338,6 +1389,97 @@ const GRUPOS_SINONIMOS_UNIVERSAIS = [
       de: ['zolle', 'strafzolle'],
       tr: ['gumruk vergisi'],
     },
+  },
+  {
+    id: 'trade_commerce',
+    triggers: ['comercio', 'comercial', 'comerciais', 'comercio exterior', 'comercio internacional', 'trade', 'commerce'],
+    queryByLang: {
+      en: '(trade OR tariffs OR commerce)',
+      pt: '(comércio OR tarifas OR exportações)',
+      es: '(comercio OR aranceles)',
+      fr: '(commerce OR tarifs)',
+      de: '(Handel OR Zölle)',
+    },
+    matchTerms: [
+      'trade', 'commerce', 'comercio', 'comercial', 'comerciais',
+      'tariffs', 'tariff', 'tarifa', 'tarifas', 'tarifaco', 'exportacoes', 'exports', 'imports', 'importacoes', 'handel'
+    ],
+  },
+  {
+    id: 'federal_reserve',
+    triggers: ['federal reserve', 'fed', 'fomc', 'jerome powell', 'powell'],
+    queryByLang: {
+      en: '("Federal Reserve" OR Fed OR FOMC OR Powell)',
+      pt: '("Federal Reserve" OR Fed OR Powell)',
+      es: '("Reserva Federal" OR Fed OR Powell)',
+      fr: '("Réserve fédérale" OR Fed OR Powell)',
+      de: '(Fed OR "Federal Reserve" OR US-Notenbank)',
+    },
+    matchTerms: [
+      'federal reserve', 'fed', 'fomc', 'jerome powell', 'powell',
+      'reserva federal', 'reserve federale', 'us-notenbank'
+    ],
+  },
+  {
+    id: 'copom_bc',
+    triggers: ['copom', 'banco central', 'central bank'],
+    queryByLang: {
+      en: '("central bank" OR Copom)',
+      pt: '(Copom OR "Banco Central")',
+      es: '("banco central" OR Copom)',
+      fr: '("banque centrale")',
+      de: '(Zentralbank)',
+    },
+    matchTerms: [
+      'copom', 'banco central', 'central bank', 'banque centrale', 'zentralbank', 'banca centrale', 'bcb'
+    ],
+  },
+  {
+    id: 'ecb_bce',
+    triggers: ['bce', 'ecb', 'banco central europeu', 'european central bank'],
+    queryByLang: {
+      en: '(ECB OR "European Central Bank")',
+      pt: '(BCE OR "Banco Central Europeu")',
+      es: '(BCE OR "Banco Central Europeo")',
+      fr: '(BCE OR "Banque centrale européenne")',
+      de: '(EZB OR "Europäische Zentralbank")',
+      it: '(BCE OR "Banca centrale europea")',
+    },
+    matchTerms: [
+      'bce', 'ecb', 'ezb', 'banco central europeu', 'european central bank',
+      'banco central europeo', 'banque centrale europeenne', 'europaische zentralbank', 'banca centrale europea'
+    ],
+  },
+  {
+    id: 'wall_street',
+    triggers: ['wall street', 'nyse', 'nasdaq', 'dow jones', 's&p 500'],
+    queryByLang: {
+      en: '("Wall Street" OR Nasdaq OR NYSE OR "S&P 500" OR stocks)',
+      pt: '("Wall Street" OR Nasdaq OR bolsas OR mercados)',
+      es: '("Wall Street" OR Nasdaq OR mercados)',
+      fr: '("Wall Street" OR Nasdaq OR bourse)',
+      de: '("Wall Street" OR Nasdaq OR Börse)',
+    },
+    matchTerms: [
+      'wall street', 'nyse', 'nasdaq', 'dow jones', 's&p 500', 'sp 500',
+      'mercados', 'stock market', 'stocks', 'equities', 'bolsa', 'bolsas'
+    ],
+  },
+  {
+    id: 'immigration',
+    triggers: ['imigracao', 'imigrante', 'imigrantes', 'migracao', 'migrantes', 'immigration', 'immigrants', 'migrants', 'fronteira', 'border'],
+    queryByLang: {
+      en: '(immigration OR immigrants OR border OR migrants)',
+      pt: '(imigração OR imigrantes OR fronteira)',
+      es: '(inmigración OR inmigrantes OR frontera)',
+      fr: '(immigration OR migrants OR frontière)',
+      de: '(Migration OR Einwanderung OR Grenze)',
+    },
+    matchTerms: [
+      'imigracao', 'imigrante', 'imigrantes', 'migracao', 'migrantes',
+      'immigration', 'immigrant', 'immigrants', 'migrant', 'migrants',
+      'border', 'fronteira', 'fronteiras', 'inmigracion', 'einwanderung', 'asylum'
+    ],
   },
   {
     id: 'inflation',
@@ -1565,7 +1707,10 @@ function obterIdiomasPais(countryCode, clientLang = '') {
   return lista;
 }
 
-async function fetchXml(url, timeoutMs = 4200, isRefresh = false) {
+async function fetchXml(url, timeoutMs = 4200, isRefresh = false, orcamento = null) {
+  if (orcamento && !orcamento.consumir(0)) {
+    return '';
+  }
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
@@ -1730,6 +1875,33 @@ const DICIONARIO_SIGLAS_TERMOS = {
     en: 'interest rate', es: 'tasa de interés', fr: "taux d'intérêt", de: 'Leitzins',
     it: 'tasso di interesse', ja: '政策金利', 'zh-CN': '利率', 'zh-TW': '利率', zh: '利率', ko: '기준금리',
     ar: 'سعر الفائدة', ru: 'ключевая ставка',
+  },
+  copom: {
+    en: 'central bank', es: 'banco central', fr: 'banque centrale', de: 'Zentralbank', pt: 'Copom',
+  },
+  'federal reserve': {
+    en: 'Federal Reserve', es: 'Reserva Federal', fr: 'Réserve fédérale', de: 'Federal Reserve', pt: 'Federal Reserve',
+  },
+  fed: {
+    en: 'Fed', es: 'Fed', fr: 'Fed', de: 'Fed', pt: 'Fed',
+  },
+  'wall street': {
+    en: 'Wall Street', es: 'Wall Street', fr: 'Wall Street', de: 'Wall Street', pt: 'Wall Street',
+  },
+  tarifas: {
+    en: 'tariffs', es: 'aranceles', fr: 'tarifs', de: 'Zölle', it: 'dazi', ja: '関税', ar: 'رسوم جمركية',
+  },
+  comercio: {
+    en: 'trade', es: 'comercio', fr: 'commerce', de: 'Handel', it: 'commercio',
+  },
+  comerciais: {
+    en: 'trade', es: 'comerciales', fr: 'commerciaux', de: 'Handels',
+  },
+  imigracao: {
+    en: 'immigration', es: 'inmigración', fr: 'immigration', de: 'Einwanderung', it: 'immigrazione',
+  },
+  fronteira: {
+    en: 'border', es: 'frontera', fr: 'frontière', de: 'Grenze', it: 'confine',
   },
 };
 

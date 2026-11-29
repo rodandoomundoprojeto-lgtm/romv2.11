@@ -6,6 +6,7 @@
  */
 import * as apiAtlasPais from './functions/api/atlas-pais.js';
 import * as apiBuscaAssunto from './functions/api/busca-assunto.js';
+import * as apiCompararDestaque from './functions/api/comparar-destaque.js';
 import * as apiNewsletterSubscribe from './functions/api/newsletter-subscribe.js';
 import * as apiNoticiasQuentes from './functions/api/noticias-quentes.js';
 import * as apiNoticias from './functions/api/noticias.js';
@@ -32,6 +33,7 @@ import {
 const API_FUNCTION_ROUTES = {
   '/api/atlas-pais': apiAtlasPais,
   '/api/busca-assunto': apiBuscaAssunto,
+  '/api/comparar-destaque': apiCompararDestaque,
   '/api/newsletter-subscribe': apiNewsletterSubscribe,
   '/api/noticias-quentes': apiNoticiasQuentes,
   '/api/noticias': apiNoticias,
@@ -498,17 +500,32 @@ function formatarRotuloRelativoWorker(isoDateStr) {
 }
 
 async function carregarAssetWorker(path, request, env) {
+  const cleanPath = String(path || '').replace(/^\/+/, '');
   try {
-    const assetUrl = new URL(path.startsWith('/') ? path : '/' + path, request.url);
+    const assetUrl = new URL('/' + cleanPath, request.url);
     if (env && env.ASSETS && typeof env.ASSETS.fetch === 'function') {
       const res = await env.ASSETS.fetch(new Request(assetUrl, { method: 'GET' }));
       if (res && res.ok) {
         return await res.json();
       }
     }
-    const res = await fetch(assetUrl.toString(), { cache: 'no-store' });
-    if (res && res.ok) {
-      return await res.json();
+    if (request && request.url && !/^https:\/\/(?:www\.)?rodandoomundo\.com\.br/i.test(request.url)) {
+      const res = await fetch(assetUrl.toString(), { cache: 'no-store' });
+      if (res && res.ok) {
+        return await res.json();
+      }
+    }
+  } catch {
+    // Segue para fallback local
+  }
+  try {
+    if (typeof process !== 'undefined' && process.versions && process.versions.node) {
+      const fsMod = await import('node:' + 'fs/promises');
+      const pathMod = await import('node:' + 'path');
+      const urlMod = await import('node:' + 'url');
+      const here = pathMod.dirname(urlMod.fileURLToPath(import.meta.url));
+      const raw = await fsMod.readFile(pathMod.resolve(here, cleanPath), 'utf8');
+      return JSON.parse(raw);
     }
   } catch {
     // Falha silenciosa
@@ -1017,6 +1034,388 @@ async function handlePatrocinadoresPublico(request, env, url) {
   });
 }
 
+const STOPWORDS_V2_EDGE = new Set([
+  'de', 'da', 'do', 'das', 'dos', 'e', 'em', 'no', 'na', 'nos', 'nas', 'o', 'a', 'os', 'as',
+  'para', 'pra', 'com', 'por', 'pelo', 'pela', 'que', 'se', 'um', 'uma', 'sobre', 'ao', 'aos',
+  'como', 'mais', 'menos', 'mas', 'ou', 'seu', 'sua', 'apos', 'entre', 'contra', 'desde', 'ate',
+  'the', 'of', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'from', 'into', 'over',
+]);
+
+const EU_PAISES_EDGE = new Set([
+  'EU', 'FR', 'DE', 'ES', 'IT', 'PT', 'GB', 'UK', 'NL', 'BE', 'PL', 'SE', 'NO',
+  'DK', 'FI', 'IE', 'AT', 'CH', 'GR', 'CZ', 'HU', 'RO', 'BG', 'HR', 'SK', 'SI', 'UA',
+]);
+
+const BLOCOS_INDIRETOS_EDGE = {
+  BR: ['UN', 'BRICS', 'MERCOSUL', 'LATAM', 'brasil', 'america do sul', 'america latina', 'mercosul', 'g20'],
+  US: ['UN', 'OTAN', 'NATO', 'G7', 'estados unidos', 'eua', 'washington', 'otan', 'g7', 'g20'],
+  EU: ['EU', 'UN', 'OTAN', 'NATO', 'G7', 'europa', 'uniao europeia', 'ucrania', 'bce', 'otan'],
+};
+
+function construirPoolArtigosV2Edge(vitrineSnap, feedOutput) {
+  const itens = [];
+  const vistos = new Set();
+
+  const adicionar = (obj) => {
+    if (!obj || !obj.titulo) return;
+    const chave = normalizarRadar(obj.titulo).slice(0, 72);
+    if (!chave || vistos.has(chave)) return;
+    vistos.add(chave);
+    itens.push(obj);
+  };
+
+  const temas = [
+    ...((vitrineSnap && Array.isArray(vitrineSnap.temas_ativos)) ? vitrineSnap.temas_ativos : []),
+    ...((vitrineSnap && Array.isArray(vitrineSnap.noticias_quentes)) ? vitrineSnap.noticias_quentes : []),
+  ];
+
+  for (const t of temas) {
+    if (!t || typeof t !== 'object') continue;
+    const titulo = String(t.titulo_tema || t.titulo_curto || '').trim();
+    if (!titulo) continue;
+    const kws = Array.isArray(t.palavras_chave_busca)
+      ? t.palavras_chave_busca
+      : (Array.isArray(t.palavras_chave) ? t.palavras_chave : []);
+    const pubIso = parseTimestampIso(t.data_publicacao || t.created_at || t.updated_at || '') || new Date().toISOString();
+    const updIso = parseTimestampIso(t.updated_at || t.data_publicacao || '') || pubIso;
+    adicionar({
+      slug: String(t.slug || normalizarRadar(titulo).replace(/[^a-z0-9]+/g, '-')).slice(0, 100),
+      titulo,
+      resumo: String(t.gatilho_vitrine || t.resumo_pulso || '').trim() || titulo,
+      impacto_pratico: String(t.sintese_nerd || t.impacto_pratico || '').trim(),
+      categoria: String(t.categoria_primaria || t.categoria || 'Geopolitica_Radar'),
+      paises_envolvidos: Array.isArray(t.paises_envolvidos) && t.paises_envolvidos.length ? t.paises_envolvidos.map((p) => String(p).toUpperCase()) : ['BR'],
+      veiculos_origem: Array.isArray(t.veiculos_origem) && t.veiculos_origem.length ? t.veiculos_origem : ['Síntese Rodando o Mundo'],
+      fontes_urls: Array.isArray(t.fontes_urls) ? t.fontes_urls.filter(Boolean) : [],
+      palavras_chave: kws.map((k) => String(k || '').trim()).filter(Boolean),
+      urgencia_score: Number(t.urgencia_score || t.relevancia_score || 80),
+      relevancia_score: Number(t.relevancia_score || t.urgencia_score || 80),
+      data_publicacao: pubIso,
+      atualizado_em: formatarHoraCurtaWorker(updIso),
+      updated_at: updIso,
+    });
+  }
+
+  if (Array.isArray(feedOutput)) {
+    for (let idx = 0; idx < feedOutput.length; idx++) {
+      const card = feedOutput[idx];
+      if (!card || typeof card !== 'object') continue;
+      const titulo = String(card.titulo_pt || card.titulo || '').trim();
+      if (!titulo) continue;
+      const url = String(card.fonte_url || card.url || '').trim();
+      const pubIso = parseTimestampIso(card.data_publicacao || card.updated_at || '') || new Date().toISOString();
+      const paises = Array.isArray(card.paises_envolvidos) && card.paises_envolvidos.length
+        ? card.paises_envolvidos.map((p) => String(p).toUpperCase())
+        : (/\.(br)|globo\.com|poder360|uol\.com\.br|nexojornal|jota\.info/i.test(url) ? ['BR'] : ['GLOBAL']);
+      const kws = Array.isArray(card.palavras_chave) && card.palavras_chave.length
+        ? card.palavras_chave
+        : titulo.split(/\s+/).filter((w) => w.length >= 4).slice(0, 4);
+      adicionar({
+        slug: String(card.slug || `feed-${idx + 1}`),
+        titulo,
+        resumo: String(card.resumo || '').trim() || titulo,
+        impacto_pratico: String(card.analise || '').trim(),
+        categoria: String(card.categoria || 'geopolitica'),
+        paises_envolvidos: paises,
+        veiculos_origem: [String(card.fonte_nome || card.canal || 'Radar Editorial')],
+        fontes_urls: url ? [url] : [],
+        palavras_chave: kws,
+        urgencia_score: Number(card.urgencia_score || 72),
+        relevancia_score: Number(card.urgencia_score || 72),
+        data_publicacao: pubIso,
+        atualizado_em: formatarHoraCurtaWorker(pubIso),
+        updated_at: pubIso,
+      });
+    }
+  }
+
+  return itens;
+}
+
+function tokenCasaV2Edge(tk, textoNorm, palavrasTexto) {
+  if (!tk) return false;
+  if (tk.length <= 3) return palavrasTexto.includes(tk);
+  if (palavrasTexto.includes(tk)) return true;
+  return textoNorm.includes(tk);
+}
+
+function compatibilidadePaisV2Edge(artigo, paisNorm, escopo) {
+  const paises = Array.isArray(artigo.paises_envolvidos) ? artigo.paises_envolvidos : [];
+  if (!paisNorm || paisNorm === 'GLOBAL' || escopo === 'global') return 1;
+  if (paisNorm === 'EU') {
+    if (paises.some((p) => EU_PAISES_EDGE.has(p))) return 3;
+    const txt = normalizarRadar(`${artigo.titulo} ${artigo.resumo}`);
+    if (/\b(europa|uniao europeia|ucrania|espanha|alemanha|franca|reino unido|bce)\b/.test(txt)) return 2;
+    return 0;
+  }
+  if (escopo === 'direto') {
+    return paises.includes(paisNorm) ? 3 : 0;
+  }
+  // indireto
+  if (paises.includes(paisNorm)) return 1;
+  const blocoTerms = BLOCOS_INDIRETOS_EDGE[paisNorm] || [paisNorm.toLowerCase()];
+  const txt = normalizarRadar(`${artigo.titulo} ${artigo.resumo} ${(artigo.palavras_chave || []).join(' ')}`);
+  if (paises.some((p) => blocoTerms.includes(p)) || blocoTerms.some((bt) => bt.length >= 3 && txt.includes(normalizarRadar(bt)))) {
+    return 2;
+  }
+  return 0;
+}
+
+function filtrarArtigosV2Edge(pool, termoEfetivo, paisNorm, escopo, categoria = '') {
+  const termoNorm = normalizarRadar(termoEfetivo);
+  const tokens = termoNorm
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length >= 2 && !STOPWORDS_V2_EDGE.has(w));
+  const catNorm = normalizarRadar(categoria);
+
+  const pontuados = [];
+  for (const art of pool) {
+    if (catNorm && normalizarRadar(art.categoria) !== catNorm) continue;
+    const titNorm = normalizarRadar(art.titulo);
+    const resNorm = normalizarRadar(`${art.resumo} ${art.impacto_pratico}`);
+    const kwsNorm = (art.palavras_chave || []).map((k) => normalizarRadar(k));
+    const comboNorm = `${titNorm} ${kwsNorm.join(' ')} ${resNorm}`;
+    const palavrasTit = titNorm.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+    const palavrasCombo = comboNorm.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+
+    let score = 0;
+    if (termoNorm) {
+      if (kwsNorm.includes(termoNorm)) score += 95;
+      if (titNorm.includes(termoNorm)) score += 100;
+      else if (resNorm.includes(termoNorm)) score += 55;
+
+      let matchedTokens = 0;
+      for (const tk of tokens) {
+        const emTit = tokenCasaV2Edge(tk, titNorm, palavrasTit);
+        const emKw = kwsNorm.some((kw) => kw.includes(tk) && (tk.length > 3 || kw.split(/\s+/).includes(tk)));
+        const emCombo = emTit || emKw || tokenCasaV2Edge(tk, comboNorm, palavrasCombo);
+        if (emTit) score += 32;
+        else if (emKw) score += 26;
+        else if (emCombo) score += 14;
+        if (emCombo) matchedTokens++;
+      }
+      if (tokens.length > 0 && matchedTokens === tokens.length) score += 50;
+      if (score === 0) continue;
+    }
+
+    const compatPais = compatibilidadePaisV2Edge(art, paisNorm, escopo);
+    score += compatPais * 18;
+    score += Number(art.urgencia_score || 0) * 0.2;
+    pontuados.push({ art, score, compatPais });
+  }
+
+  pontuados.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return Date.parse(b.art.updated_at || '') - Date.parse(a.art.updated_at || '');
+  });
+
+  return pontuados.map((p) => p.art);
+}
+
+async function handleSugestoesContextuaisEdge(request, env, url) {
+  if (request.method === 'OPTIONS') {
+    return new Response(null, { status: 204, headers: CORS_HEADERS });
+  }
+  const noStoreHeaders = {
+    ...CORS_HEADERS,
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store, no-cache, must-revalidate',
+    Pragma: 'no-cache',
+    Expires: '0',
+  };
+
+  const backendUrl = resolverBackendUrl(env, request);
+  if (backendUrl) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    try {
+      const proxyUrl = new URL(url.pathname + url.search, backendUrl);
+      const res = await fetch(proxyUrl.toString(), {
+        signal: ctrl.signal,
+        cache: 'no-store',
+        headers: {
+          Accept: 'application/json',
+          'X-ROM-Edge-Proxy': '1',
+          'X-Rom-Edge-Hop': '1',
+        },
+      });
+      if (res && res.ok) {
+        const data = await res.json().catch(() => null);
+        if (data && Array.isArray(data.sugestoes) && data.sugestoes.length > 0) {
+          return new Response(JSON.stringify(data), { status: 200, headers: noStoreHeaders });
+        }
+      }
+    } catch {
+      // Fallback para snapshot estático
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  const paisRaw = url.searchParams.get('pais') || '';
+  const paisNorm = paisRaw.trim().toUpperCase() || null;
+  const catRaw = (url.searchParams.get('categoria') || '').trim();
+  const limitParam = parseInt(url.searchParams.get('limit') || '4', 10);
+  const limit = Number.isNaN(limitParam) ? 4 : Math.min(6, Math.max(1, limitParam));
+
+  const [vitrineSnap, feedOutput] = await Promise.all([
+    carregarAssetWorker('data/vitrine_ia.json', request, env),
+    carregarAssetWorker('data/feed_output.json', request, env),
+  ]);
+
+  const pool = construirPoolArtigosV2Edge(vitrineSnap, feedOutput);
+  const sugestoes = [];
+  const seen = new Set();
+
+  const coletarPorEscopo = (escopo) => {
+    const grupos = new Map();
+    for (const art of pool) {
+      if (catRaw && normalizarRadar(art.categoria) !== normalizarRadar(catRaw)) continue;
+      const compat = compatibilidadePaisV2Edge(art, paisNorm, escopo);
+      if (paisNorm && paisNorm !== 'GLOBAL' && escopo !== 'global' && compat <= 0) continue;
+
+      for (const kwRaw of art.palavras_chave || []) {
+        const kw = String(kwRaw || '').trim();
+        const kwNorm = normalizarRadar(kw);
+        if (!kwNorm || kwNorm.length < 2 || STOPWORDS_V2_EDGE.has(kwNorm) || seen.has(kwNorm)) continue;
+        if (!grupos.has(kwNorm)) {
+          grupos.set(kwNorm, {
+            kw,
+            scoreMax: 0,
+            ultima: art.updated_at || new Date().toISOString(),
+          });
+        }
+        const g = grupos.get(kwNorm);
+        const sc = Number(art.urgencia_score || 0) * 0.6 + Number(art.relevancia_score || 0) * 0.4;
+        if (sc > g.scoreMax) g.scoreMax = sc;
+      }
+    }
+
+    const candidatos = [...grupos.entries()]
+      .sort((a, b) => b[1].scoreMax - a[1].scoreMax);
+
+    for (const [kwNorm, info] of candidatos) {
+      if (sugestoes.length >= limit) break;
+      if (seen.has(kwNorm)) continue;
+      const matches = filtrarArtigosV2Edge(pool, info.kw, paisNorm, escopo, catRaw);
+      if (matches.length <= 0) continue;
+      seen.add(kwNorm);
+      sugestoes.push({
+        termo: info.kw,
+        termo_busca: info.kw,
+        prioridade: escopo,
+        count: matches.length,
+        score: Math.round(info.scoreMax * 100) / 100,
+        ultima_atualizacao: info.ultima,
+      });
+    }
+  };
+
+  if (paisNorm && paisNorm !== 'GLOBAL') {
+    coletarPorEscopo('direto');
+    if (sugestoes.length < Math.min(3, limit)) coletarPorEscopo('indireto');
+    if (sugestoes.length < Math.min(3, limit)) coletarPorEscopo('global');
+  } else {
+    coletarPorEscopo('global');
+  }
+
+  return new Response(JSON.stringify({
+    ok: true,
+    cached: false,
+    fallback: true,
+    source: 'edge_snapshot',
+    pais: paisNorm,
+    total: sugestoes.length,
+    sugestoes,
+  }), { status: 200, headers: noStoreHeaders });
+}
+
+async function handleArtigosPorAssuntoEdge(request, env, url) {
+  if (request.method === 'OPTIONS') {
+    return new Response(null, { status: 204, headers: CORS_HEADERS });
+  }
+  const noStoreHeaders = {
+    ...CORS_HEADERS,
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store, no-cache, must-revalidate',
+    Pragma: 'no-cache',
+    Expires: '0',
+  };
+
+  const backendUrl = resolverBackendUrl(env, request);
+  if (backendUrl) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    try {
+      const proxyUrl = new URL(url.pathname + url.search, backendUrl);
+      const res = await fetch(proxyUrl.toString(), {
+        signal: ctrl.signal,
+        cache: 'no-store',
+        headers: {
+          Accept: 'application/json',
+          'X-ROM-Edge-Proxy': '1',
+          'X-Rom-Edge-Hop': '1',
+        },
+      });
+      if (res && res.ok) {
+        const data = await res.json().catch(() => null);
+        if (data && Array.isArray(data.artigos) && data.artigos.length > 0) {
+          return new Response(JSON.stringify(data), { status: 200, headers: noStoreHeaders });
+        }
+      }
+    } catch {
+      // Fallback para snapshot estático
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  const termoEfetivo = (url.searchParams.get('termo') || url.searchParams.get('q') || '').trim();
+  const paisRaw = url.searchParams.get('pais') || '';
+  const paisNorm = paisRaw.trim().toUpperCase() || null;
+  const escopoParam = (url.searchParams.get('escopo') || 'direto').trim().toLowerCase();
+  const escopoEfetivo = paisNorm ? (['direto', 'indireto', 'global'].includes(escopoParam) ? escopoParam : 'direto') : 'global';
+  const catRaw = (url.searchParams.get('categoria') || '').trim();
+  const limitParam = parseInt(url.searchParams.get('limit') || '20', 10);
+  const limit = Number.isNaN(limitParam) ? 20 : Math.min(50, Math.max(1, limitParam));
+
+  if (!termoEfetivo) {
+    return new Response(JSON.stringify({
+      ok: true,
+      fallback: true,
+      source: 'edge_snapshot',
+      termo: '',
+      pais: paisNorm,
+      escopo: escopoEfetivo,
+      total: 0,
+      artigos: [],
+    }), { status: 200, headers: noStoreHeaders });
+  }
+
+  const [vitrineSnap, feedOutput] = await Promise.all([
+    carregarAssetWorker('data/vitrine_ia.json', request, env),
+    carregarAssetWorker('data/feed_output.json', request, env),
+  ]);
+  const pool = construirPoolArtigosV2Edge(vitrineSnap, feedOutput);
+  let artigos = filtrarArtigosV2Edge(pool, termoEfetivo, paisNorm, escopoEfetivo, catRaw);
+  if (artigos.length === 0 && escopoEfetivo !== 'global') {
+    artigos = filtrarArtigosV2Edge(pool, termoEfetivo, paisNorm, 'global', catRaw);
+  }
+  const selecionados = artigos.slice(0, limit);
+
+  return new Response(JSON.stringify({
+    ok: true,
+    fallback: true,
+    source: 'edge_snapshot',
+    termo: termoEfetivo,
+    pais: paisNorm,
+    escopo: escopoEfetivo,
+    total: selecionados.length,
+    artigos: selecionados,
+  }), { status: 200, headers: noStoreHeaders });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -1029,6 +1428,14 @@ export default {
     // Rota pública de patrocinadores: backend com fallback resiliente para snapshot estático
     if (url.pathname === '/v2/patrocinadores' && request.method === 'GET') {
       return handlePatrocinadoresPublico(request, env, url);
+    }
+
+    // Rotas contextuais V2 com fallback Edge resiliente (Contract BUG-COMPARAR-FINAL §5.1)
+    if (url.pathname === '/v2/sugestoes-contextuais') {
+      return handleSugestoesContextuaisEdge(request, env, url);
+    }
+    if (url.pathname === '/v2/artigos-por-assunto') {
+      return handleArtigosPorAssuntoEdge(request, env, url);
     }
 
     // Rota da API de Contato / Formulários

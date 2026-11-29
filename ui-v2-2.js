@@ -570,6 +570,41 @@
             renderShortsItems(activeShorts);
             setupShortsCarouselControls();
             syncShortsVisibility();
+
+            // Se houver menos de 8 itens e fallback ativo, complementa com vídeos recentes
+            if (activeShorts.length < 8 && cfg.usar_fallback_youtube !== false) {
+              fetch('/data/noticias_youtube.json?_t=' + Date.now())
+                .then(function (res) { return res.json(); })
+                .then(function (ytData) {
+                  var extras = (ytData && Array.isArray(ytData.items)) ? ytData.items : [];
+                  var vidsExistentes = new Set(activeShorts.map(function (s) { return s.video_id; }));
+                  var adicionados = 0;
+                  extras.forEach(function (ex) {
+                    var vid = String(ex.video_id || '').trim();
+                    if (vid && !vidsExistentes.has(vid) && activeShorts.length < 10) {
+                      vidsExistentes.add(vid);
+                      activeShorts.push({
+                        id: 'ps-' + vid,
+                        video_id: vid,
+                        titulo: String(ex.titulo || '').trim(),
+                        canal: String(ex.canal || ex.fonte_nome || 'Canal RoM').trim(),
+                        categoria: String(ex.categoria || 'GEOPOLÍTICA').trim().toUpperCase(),
+                        url: String(ex.url || ex.fonte_url || 'https://www.youtube.com/shorts/' + vid).trim(),
+                        thumbnail: String(ex.thumbnail || ex.imagem_url || 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg').trim(),
+                        ordem: activeShorts.length + 1,
+                        destaque: false,
+                        ativo: true
+                      });
+                      adicionados++;
+                    }
+                  });
+                  if (adicionados > 0) {
+                    youtubeCache = activeShorts;
+                    renderShortsItems(activeShorts);
+                  }
+                })
+                .catch(function () {});
+            }
             return;
           }
 
@@ -863,9 +898,12 @@
     initDossieObserver();
     initBreakingNewsTicker();
     initShortsCarousel();
+    setInterval(initShortsCarousel, 900000); // Auto-refresh a cada 15 min
     initTeleporteGlobal();
     initMapHoverCard();
   }
+
+  window.initShortsCarousel = initShortsCarousel;
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', boot);

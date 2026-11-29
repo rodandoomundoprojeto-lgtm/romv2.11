@@ -4522,6 +4522,9 @@
       if (typeof carregarColunasEntendaV2 === 'function') {
         carregarColunasEntendaV2(false, true);
       }
+      if (typeof window.initShortsCarousel === 'function') {
+        window.initShortsCarousel();
+      }
     }, AUTONOMOUS_INTERVAL_MS);
 
     // 2. Revalidação ao alternar de aba (visibilitychange único e deduplicado)
@@ -4543,6 +4546,10 @@
         }
         if (typeof carregarColunasEntendaV2 === 'function' && (now - lastAutonomousFetchTimestamps.entendaV2 >= VISIBILITY_STALE_MS)) {
           carregarColunasEntendaV2(false, true);
+        }
+        if (typeof window.initShortsCarousel === 'function' && (now - (lastAutonomousFetchTimestamps.shorts || 0) >= VISIBILITY_STALE_MS)) {
+          lastAutonomousFetchTimestamps.shorts = now;
+          window.initShortsCarousel();
         }
         flushPendingAutonomousUpdates();
       }
@@ -6138,23 +6145,62 @@
   }
 
   function refreshQuickSuggestionsUI() {
-    var listEl = panel.querySelector('#quick-tags-list');
+    if (!panel || !state.country) return;
+    var trackEl = panel.querySelector('#contextual-chips-track');
+    var legacyListEl = panel.querySelector('#quick-tags-list');
     var inputEl = panel.querySelector('#topic-search-input');
     var clearEl = panel.querySelector('#topic-search-clear');
-    if (!listEl) return;
-    var terms = getQuickSuggestions(state.country, state.cont, state.topic, 3);
-    listEl.innerHTML = terms.map(function (qt) {
-      return '<button type="button" class="quick-tag-chip" data-quick-term="' + esc(qt) + '">' + esc(qt) + '</button>';
-    }).join('');
-    listEl.querySelectorAll('[data-quick-term]').forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        var term = chip.getAttribute('data-quick-term') || '';
-        if (!term) return;
-        if (inputEl) inputEl.value = term;
-        if (clearEl) clearEl.hidden = false;
-        executeTopicSearch(term);
+    var c = state.country;
+    var cCodeCtx = (state.cont === 'sul' && (c.a2 === 'FR' || c.id === '250')) ? 'GF' : (c.a2 || c.id || '');
+    var cachedCtx = getContextualSuggestionsCached(cCodeCtx);
+    var quickTerms = getQuickSuggestions(state.country, state.cont, state.topic, 4);
+
+    if (trackEl) {
+      var merged = [];
+      var seen = {};
+      var addSug = function (item) {
+        if (!item) return;
+        var label = typeof item === 'string' ? item : (item.termo || item.termo_busca || '');
+        var query = typeof item === 'string' ? item : (item.termo_busca || label);
+        var clean = String(label || '').trim();
+        var k = norm(clean);
+        if (!k || k.length < 2 || seen[k]) return;
+        seen[k] = true;
+        merged.push({
+          termo: clean,
+          termo_busca: String(query || clean).trim(),
+          prioridade: (typeof item === 'object' && item.prioridade) ? item.prioridade : 'direto'
+        });
+      };
+      if (Array.isArray(cachedCtx)) {
+        cachedCtx.forEach(addSug);
+      }
+      quickTerms.forEach(addSug);
+      var finalSugs = merged.slice(0, 4);
+      if (finalSugs.length) {
+        trackEl.innerHTML = renderContextualChipsHTML(finalSugs);
+        trackEl.hidden = false;
+        bindContextualChips();
+      } else {
+        trackEl.innerHTML = '';
+        trackEl.hidden = true;
+      }
+    }
+
+    if (legacyListEl) {
+      legacyListEl.innerHTML = quickTerms.slice(0, 3).map(function (qt) {
+        return '<button type="button" class="quick-tag-chip" data-quick-term="' + esc(qt) + '">' + esc(qt) + '</button>';
+      }).join('');
+      legacyListEl.querySelectorAll('[data-quick-term]').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var term = chip.getAttribute('data-quick-term') || '';
+          if (!term) return;
+          if (inputEl) inputEl.value = term;
+          if (clearEl) clearEl.hidden = false;
+          executeTopicSearch(term);
+        });
       });
-    });
+    }
   }
 
   function formatSearchDate(isoStr) {
@@ -7157,7 +7203,7 @@
     return alvo.indexOf(tk) > -1 || tokenCombinaFuzzy(tk, alvo, palavrasAlvo);
   }
 
-  function combinaTextoFuzzy(alvoTexto, termoNorm, tokens, expandedTerms) {
+  function combinaTextoFuzzy(alvoTexto, termoNorm, tokens, expandedTerms, opts) {
     if (!termoNorm) return true;
     var alvo = norm(String(alvoTexto || ''));
     if (!alvo) return false;
@@ -7211,7 +7257,11 @@
       if (casados === 1 && casouEspecifico) return true;
     }
     if (list.length >= 3) {
-      if (casados >= Math.max(2, Math.ceil(list.length * 0.5))) return true;
+      if (opts && opts.weightedRss) {
+        if (casados >= 2 || (casados === 1 && casouEspecifico)) return true;
+      } else if (casados >= Math.max(2, Math.ceil(list.length * 0.5))) {
+        return true;
+      }
     }
 
     // Se o artigo contiver algum dos termos expandidos não-numéricos pela Curadoria IA, exige também sentido semântico
@@ -7296,8 +7346,7 @@
       : '';
     if (String(curPais || '').toUpperCase() !== String(paisCode || '').toUpperCase()) return;
     if (!Array.isArray(sugestoes) || !sugestoes.length) {
-      track.innerHTML = '';
-      track.hidden = true;
+      refreshQuickSuggestionsUI();
       return;
     }
     track.innerHTML = renderContextualChipsHTML(sugestoes);
@@ -7371,17 +7420,18 @@
     var qs = '?termo=' + encodeURIComponent(termoBusca) +
       (cCode ? '&pais=' + encodeURIComponent(cCode) : '') +
       '&escopo=' + encodeURIComponent(escopo) +
-      '&limit=20';
+      '&limit=20&_t=' + Date.now();
     var isFile = (location.protocol === 'file:');
     var primaryUrl = (isFile ? 'https://www.rodandoomundo.com.br' : '') + '/v2/artigos-por-assunto' + qs;
 
     fetch(primaryUrl, {
+      cache: 'no-store',
       headers: { Accept: 'application/json' },
       signal: activeSearchController ? activeSearchController.signal : undefined
     })
       .then(function (r) {
         if (!r.ok && (location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-          return fetch('https://www.rodandoomundo.com.br/v2/artigos-por-assunto' + qs, { headers: { Accept: 'application/json' } });
+          return fetch('https://www.rodandoomundo.com.br/v2/artigos-por-assunto' + qs, { cache: 'no-store', headers: { Accept: 'application/json' } });
         }
         return r;
       })
@@ -7391,6 +7441,15 @@
       })
       .then(function (data) {
         var artigos = (data && Array.isArray(data.artigos)) ? data.artigos : [];
+        if (!artigos.length) {
+          state.searchFromContextualChip = false;
+          var inputElEmpty = panel ? panel.querySelector('#topic-search-input') : null;
+          var clearElEmpty = panel ? panel.querySelector('#topic-search-clear') : null;
+          if (inputElEmpty) inputElEmpty.value = label || termoBusca;
+          if (clearElEmpty) clearElEmpty.hidden = false;
+          executeTopicSearch(termoBusca || label, { initialPeriod: '7d', ignoreTopic: true });
+          return;
+        }
         state.searchLoading = false;
         state.searchError = '';
         state.searchData = {
@@ -7406,10 +7465,12 @@
       })
       .catch(function (err) {
         if (err && err.name === 'AbortError') return;
-        state.searchLoading = false;
-        state.searchError = 'Não foi possível carregar as matérias deste assunto agora.';
-        state.searchData = null;
-        renderTopicSearchResults();
+        state.searchFromContextualChip = false;
+        var inputElErr = panel ? panel.querySelector('#topic-search-input') : null;
+        var clearElErr = panel ? panel.querySelector('#topic-search-clear') : null;
+        if (inputElErr) inputElErr.value = label || termoBusca;
+        if (clearElErr) clearElErr.hidden = false;
+        executeTopicSearch(termoBusca || label, { initialPeriod: '7d', ignoreTopic: true });
       });
   }
 
@@ -8543,6 +8604,38 @@
     return /\b(Daily News|Ahram Online|Independent|Times|Herald|Post|Guardian|Telegraph|Chronicle|Tribune|Gazette|Standard|Monitor|Observer|Mirror|Express|NHK World|DW|France 24|SCMP|CNA|Middle East Eye|Al Jazeera)\b/i.test(nome);
   }
 
+  function balanceOutletsByBias(outlets, maxCount) {
+    var list = Array.isArray(outlets) ? outlets.slice() : [];
+    var cap = typeof maxCount === 'number' && maxCount > 0 ? maxCount : 6;
+    if (list.length <= cap) return list;
+    var byBias = { E: [], I: [], D: [] };
+    list.forEach(function (o) {
+      if (!o) return;
+      var b = (o.b === 'E' || o.b === 'I' || o.b === 'D') ? o.b : 'I';
+      byBias[b].push(o);
+    });
+    var picked = [];
+    var seen = {};
+    var round = 0;
+    while (picked.length < cap && round < list.length) {
+      var addedThisRound = false;
+      ['E', 'I', 'D'].forEach(function (bk) {
+        var cand = byBias[bk][round];
+        if (cand && picked.length < cap) {
+          var key = String(cand.d || cand.n || cand.u || '').toLowerCase();
+          if (!seen[key]) {
+            seen[key] = true;
+            picked.push(cand);
+          }
+          addedThisRound = true;
+        }
+      });
+      if (!addedThisRound) break;
+      round++;
+    }
+    return picked;
+  }
+
   function clientSideRssFallback(q, outlets, tTerm, lang, cacheKey, periodo, isRetry, originalLongQuery, headlineContext, isHotCompare) {
     var cCur = state.country;
     var cCode = cCur ? ((state.cont === 'sul' && (cCur.a2 === 'FR' || cCur.id === '250')) ? 'GF' : (cCur.a2 || cCur.id || '')) : '';
@@ -8583,9 +8676,10 @@
 
       var mktNative = lang === 'pt' ? 'pt-BR' : (lang === 'es' ? 'es-ES' : (lang === 'fr' ? 'fr-FR' : 'en-US'));
       var intervalQft = periodo === '24h' ? '&qft=interval%3d%227%22' : '&qft=interval%3d%228%22';
-      var maxFallbackOutlets = 5;
+      var maxFallbackOutlets = 6;
       var maxArticlesPerOutlet = 10;
-      var promises = outlets.slice(0, maxFallbackOutlets).map(function (veic) {
+      var balancedOutlets = balanceOutletsByBias(outlets, maxFallbackOutlets);
+      var promises = balancedOutlets.map(function (veic) {
         var useEn = ehVeiculoEmInglesClient(veic, lang);
         var qTarget = useEn ? (qEnEffective || qEffective) : qEffective;
         var mktTarget = useEn ? 'en-US' : mktNative;
@@ -8620,10 +8714,10 @@
               if (!withinPeriodClient(art.publicadoEm, periodo)) return false;
               // Apenas título e resumo (NUNCA incluir a URL codificada com Base64)
               var textoAlvo = art.titulo + ' ' + (art.resumo || '');
-              return combinaTextoFuzzy(textoAlvo, termoNorm, tokens) ||
-                combinaTextoFuzzy(textoAlvo, termoTradNorm, tokensTrad) ||
-                combinaTextoFuzzy(textoAlvo, termoEnNorm, tokensEn) ||
-                combinaTextoFuzzy(textoAlvo, termoOrigNorm, tokensOrig);
+              return combinaTextoFuzzy(textoAlvo, termoNorm, tokens, null, { weightedRss: true }) ||
+                combinaTextoFuzzy(textoAlvo, termoTradNorm, tokensTrad, null, { weightedRss: true }) ||
+                combinaTextoFuzzy(textoAlvo, termoEnNorm, tokensEn, null, { weightedRss: true }) ||
+                combinaTextoFuzzy(textoAlvo, termoOrigNorm, tokensOrig, null, { weightedRss: true });
             }).map(function (art) {
               art.rel = Math.max(
                 calcularRelevanciaClient(art, termoNorm, tokens),
@@ -10599,6 +10693,17 @@
     controller: null
   };
 
+  var HUB_TRENDING_FALLBACKS = {
+    BR: ['Selic', 'Reforma tributária', 'Lula', 'Inflação', 'STF', 'Petrobras'],
+    US: ['Tarifas EUA', 'Federal Reserve', 'Trump', 'Inteligência Artificial', 'Imigração', 'Wall Street'],
+    EU: ['União Europeia', 'Ucrânia', 'Banco Central Europeu', 'Energia', 'Imigração', 'Eleições'],
+    GLOBAL: ['Ucrânia', 'Oriente Médio', 'Tarifas China', 'Inteligência Artificial', 'Clima', 'Juros']
+  };
+
+  var hubTrendingCache = {};
+  var hubCuratedHighlightCache = {};
+  var hubHighlightSeq = 0;
+
   function getCompareHubScopeMeta(scope) {
     var map = {
       BR: { code: 'BR', label: '🇧🇷 Brasil', name: 'Brasil', cont: 'sul', lang: 'pt', countries: ['BR'] },
@@ -10618,7 +10723,6 @@
       var cMed = (DATA && DATA.media) ? DATA.media[cc] : null;
       if (!cMed || !Array.isArray(cMed.outlets)) return;
       var list = cMed.outlets.slice();
-      // Balanceia E, I, D quando agregando múltiplos países
       var picked = [];
       if (meta.countries.length > 1) {
         var byBias = { E: [], I: [], D: [] };
@@ -10659,32 +10763,586 @@
     return out;
   }
 
-  function getCompareHubTrending(scope) {
-    var fallbacks = {
-      BR: ['Taxa Selic e Copom', 'Reforma tributária', 'Governo Lula', 'Dólar e inflação', 'STF e Congresso', 'Petróleo e Petrobras'],
-      US: ['Tarifas comerciais EUA', 'Federal Reserve juros', 'Casa Branca e Congresso', 'Big Tech e IA', 'Imigração nos EUA', 'Wall Street economia'],
-      EU: ['União Europeia defesa', 'Guerra na Ucrânia', 'Banco Central Europeu', 'Energia e clima Europa', 'Imigração na Europa', 'Eleições na Europa'],
-      GLOBAL: ['Guerra na Ucrânia', 'Oriente Médio cessar-fogo', 'Tarifas EUA e China', 'Inteligência Artificial regulação', 'Crise climática global', 'Economia mundial juros']
-    };
-    var items = [];
-    var seen = {};
-    var addTopic = function (txt) {
-      var t = String(txt || '').trim();
-      var tn = norm(t);
-      if (!t || t.length < 3 || seen[tn]) return;
-      seen[tn] = true;
-      items.push(t);
-    };
-    if (scope === 'BR' || scope === 'US') {
-      var cached = getContextualSuggestionsCached(scope);
-      if (Array.isArray(cached)) {
-        cached.forEach(function (it) {
-          addTopic(typeof it === 'string' ? it : (it && (it.termo || it.label || it.titulo)));
-        });
+  function loadLocalSnapshotsOnce() {
+    var pVitrine = window._romVitrineJsonCache
+      ? Promise.resolve(window._romVitrineJsonCache)
+      : fetch('/data/vitrine_ia.json?_t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r && r.ok ? r.json() : null; })
+        .then(function (j) {
+          var list = (j && Array.isArray(j.temas_ativos)) ? j.temas_ativos : (Array.isArray(j) ? j : []);
+          window._romVitrineJsonCache = list;
+          return list;
+        })
+        .catch(function () { return []; });
+
+    var pFeed = window._romFeedOutputCache
+      ? Promise.resolve(window._romFeedOutputCache)
+      : fetch('/data/feed_output.json?_t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r && r.ok ? r.json() : []; })
+        .then(function (arr) {
+          var list = Array.isArray(arr) ? arr : [];
+          window._romFeedOutputCache = list;
+          return list;
+        })
+        .catch(function () { return []; });
+
+    return Promise.all([pVitrine, pFeed]).then(function (res) {
+      return { vitrine: res[0] || [], feed: res[1] || [] };
+    });
+  }
+
+  function themeMatchesCompareScope(tema, scope) {
+    if (!tema) return false;
+    var sc = String(scope || 'BR').toUpperCase();
+    if (sc === 'GLOBAL') return true;
+    var paises = Array.isArray(tema.paises_envolvidos)
+      ? tema.paises_envolvidos.map(function (p) { return String(p || '').toUpperCase(); })
+      : [];
+    if (!paises.length) return sc === 'BR';
+    if (sc === 'BR') return paises.indexOf('BR') > -1 || paises.indexOf('BRA') > -1 || paises.indexOf('BRASIL') > -1;
+    if (sc === 'US') return paises.indexOf('US') > -1 || paises.indexOf('USA') > -1 || paises.indexOf('EUA') > -1;
+    if (sc === 'EU') {
+      return paises.some(function (p) {
+        return ['EU', 'FR', 'DE', 'GB', 'UK', 'ES', 'IT', 'PT', 'UA', 'PL', 'NL', 'BE'].indexOf(p) > -1;
+      });
+    }
+    return true;
+  }
+
+  function cleanHubTrendCandidate(rawLabel, rawQuery) {
+    var lbl = String(rawLabel || '').trim();
+    var qry = String(rawQuery || lbl).trim();
+    if (!lbl || lbl.length < 2) return null;
+    if (/^https?:\/\//i.test(lbl) || /^https?:\/\//i.test(qry)) return null;
+    var words = qry.split(/\s+/).filter(Boolean);
+    if (words.length > 4) {
+      var extracted = extrairTermoAssuntoBusca(qry);
+      if (extracted && extracted.length >= 2) {
+        qry = extracted;
+        if (lbl.split(/\s+/).length > 5) lbl = extracted;
       }
     }
-    (fallbacks[scope] || fallbacks.BR).forEach(addTopic);
+    if (qry.length < 2 || qry.length > 52) return null;
+    if (lbl.length > 44) lbl = qry;
+    return { label: lbl, query: qry };
+  }
+
+  function getCompareHubTrending(scope) {
+    var sc = String(scope || 'BR').toUpperCase();
+    var items = [];
+    var seen = {};
+    var addItem = function (rawLabel, rawQuery) {
+      var cand = cleanHubTrendCandidate(rawLabel, rawQuery);
+      if (!cand) return;
+      var qn = norm(cand.query);
+      var ln = norm(cand.label);
+      if (!qn || seen[qn] || seen[ln]) return;
+      seen[qn] = true;
+      seen[ln] = true;
+      items.push(cand);
+    };
+
+    var hydrated = hubTrendingCache[sc];
+    if (hydrated && Array.isArray(hydrated.items) && hydrated.items.length) {
+      hydrated.items.forEach(function (it) {
+        if (it) addItem(it.label || it.termo || it, it.query || it.termo_busca || it.label || it);
+      });
+    }
+
+    var cachedCtx = getContextualSuggestionsCached(sc);
+    if (Array.isArray(cachedCtx)) {
+      cachedCtx.forEach(function (it) {
+        if (!it) return;
+        addItem(typeof it === 'string' ? it : (it.termo || it.label || it.titulo), typeof it === 'string' ? it : (it.termo_busca || it.termo || it.label));
+      });
+    }
+
+    if ((sc === 'BR' || sc === 'US') && Array.isArray(liveTrendingByCountry[sc])) {
+      liveTrendingByCountry[sc].forEach(function (lt) {
+        addItem(lt, lt);
+      });
+    }
+
+    var memTemas = lerCacheVitrineIA(false);
+    if (Array.isArray(memTemas) && memTemas.length) {
+      memTemas.forEach(function (tm) {
+        if (!themeMatchesCompareScope(tm, sc)) return;
+        var kw = (Array.isArray(tm.palavras_chave_busca) && tm.palavras_chave_busca[0]) ? tm.palavras_chave_busca[0] : '';
+        var lbl = extrairTermoAssuntoBusca(tm.titulo_tema || kw || '');
+        addItem(lbl || kw, kw || lbl);
+      });
+    }
+
+    (HUB_TRENDING_FALLBACKS[sc] || HUB_TRENDING_FALLBACKS.BR).forEach(function (fb) {
+      addItem(fb, fb);
+    });
     return items.slice(0, 6);
+  }
+
+  function loadCompareHubTrending(scope, onDone) {
+    var sc = String(scope || 'BR').toUpperCase();
+    var cached = hubTrendingCache[sc];
+    if (cached && (Date.now() - cached.ts < 3 * 60 * 1000) && Array.isArray(cached.items) && cached.items.length) {
+      if (typeof onDone === 'function') onDone(getCompareHubTrending(sc));
+      return Promise.resolve(getCompareHubTrending(sc));
+    }
+
+    var meta = getCompareHubScopeMeta(sc);
+    var ts = Date.now();
+    var safeJson = function (url) {
+      return fetch(url, { cache: 'no-store', headers: { Accept: 'application/json' } })
+        .then(function (r) { return r && r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    };
+
+    var pCtx = safeJson('/v2/sugestoes-contextuais?limit=6&pais=' + encodeURIComponent(sc) + '&_t=' + ts);
+    var pVit = safeJson('/api/vitrine-em-alta?_t=' + ts);
+    var pTrend = safeJson('/api/busca-assunto?mode=trending&country=' + encodeURIComponent(sc) + '&lang=' + encodeURIComponent(meta.lang) + '&_t=' + ts);
+    var pSnap = loadLocalSnapshotsOnce();
+
+    return Promise.all([pCtx, pVit, pTrend, pSnap]).then(function (res) {
+      var ctxData = res[0];
+      var vitData = res[1];
+      var trendData = res[2];
+      var snapData = res[3] || { vitrine: [], feed: [] };
+
+      var collected = [];
+      var seen = {};
+      var pushCand = function (lbl, qry) {
+        var c = cleanHubTrendCandidate(lbl, qry);
+        if (!c) return;
+        var qn = norm(c.query);
+        var ln = norm(c.label);
+        if (!qn || seen[qn] || seen[ln]) return;
+        seen[qn] = true;
+        seen[ln] = true;
+        collected.push(c);
+      };
+
+      if (ctxData && Array.isArray(ctxData.sugestoes)) {
+        if (ctxData.sugestoes.length) {
+          contextualSuggestionsCache[sc] = { ts: Date.now(), sugestoes: ctxData.sugestoes };
+        }
+        ctxData.sugestoes.forEach(function (s) {
+          if (s) pushCand(s.termo || s.termo_busca, s.termo_busca || s.termo);
+        });
+      }
+
+      var vitTemas = (vitData && Array.isArray(vitData.temas_ativos) && vitData.temas_ativos.length)
+        ? vitData.temas_ativos
+        : (Array.isArray(snapData.vitrine) ? snapData.vitrine : []);
+      if (vitTemas.length) {
+        vitTemas.forEach(function (tm) {
+          if (!themeMatchesCompareScope(tm, sc)) return;
+          var kws = Array.isArray(tm.palavras_chave_busca) ? tm.palavras_chave_busca : [];
+          var shortLbl = extrairTermoAssuntoBusca(tm.titulo_tema || '');
+          var qPref = (kws[0] && String(kws[0]).trim().length >= 3) ? kws[0] : shortLbl;
+          pushCand(shortLbl || qPref, qPref || shortLbl);
+        });
+      }
+
+      if (trendData && Array.isArray(trendData.topicosEmAlta)) {
+        trendData.topicosEmAlta.forEach(function (tp) {
+          var s = String(tp || '').trim();
+          if (s && s.split(/\s+/).length <= 4) {
+            pushCand(s, s);
+          }
+        });
+      }
+
+      if (collected.length < 4 && Array.isArray(snapData.feed) && snapData.feed.length) {
+        var scopedFeed = snapData.feed.filter(function (it) {
+          if (!it || !it.titulo) return false;
+          if (sc === 'BR') return String(it.pais || 'BR').toUpperCase() === 'BR' || /brasil|lula|stf|selic|fazenda/i.test(it.titulo);
+          if (sc === 'US') return String(it.pais || '').toUpperCase() === 'US' || /trump|eua|fed|washington|tarifa/i.test(it.titulo);
+          if (sc === 'EU') return /europa|ucrania|ue|bruxelas|bce|macron|alemanha/i.test(it.titulo);
+          return true;
+        });
+        var extractedTopics = extrairTopicosEmAltaClient([{ artigos: scopedFeed.slice(0, 20) }], '');
+        extractedTopics.forEach(function (et) {
+          pushCand(et, et);
+        });
+      }
+
+      (HUB_TRENDING_FALLBACKS[sc] || HUB_TRENDING_FALLBACKS.BR).forEach(function (fb) {
+        pushCand(fb, fb);
+      });
+
+      hubTrendingCache[sc] = { ts: Date.now(), items: collected.slice(0, 6) };
+      if (typeof onDone === 'function' && state.compareSlug === '__hub__' && hubCompareState.scope === sc) {
+        onDone(getCompareHubTrending(sc));
+      }
+      return getCompareHubTrending(sc);
+    }).catch(function () {
+      return getCompareHubTrending(sc);
+    });
+  }
+
+  function lookupOutletMetaByNameOrDomain(name, urlOrDom) {
+    var nNorm = norm(String(name || ''));
+    var dom = String(urlOrDom || '').toLowerCase();
+    if (dom.indexOf('http') === 0) dom = siteScope(dom);
+    dom = dom.replace(/^www\./, '');
+    if (DATA && DATA.media) {
+      var codes = Object.keys(DATA.media);
+      for (var ci = 0; ci < codes.length; ci++) {
+        var cc = codes[ci];
+        var m = DATA.media[cc];
+        if (!m || !Array.isArray(m.outlets)) continue;
+        for (var oi = 0; oi < m.outlets.length; oi++) {
+          var o = m.outlets[oi];
+          if (!o) continue;
+          var oDom = siteScope(o.u).replace(/^www\./, '').toLowerCase();
+          if ((dom && oDom && (oDom === dom || oDom.indexOf(dom) > -1 || dom.indexOf(oDom) > -1)) ||
+            (nNorm && o.n && norm(o.n) === nNorm)) {
+            return {
+              veiculo: o.n,
+              dominio: oDom || dom,
+              urlVeiculo: o.u,
+              vies: (o.b === 'E' || o.b === 'I' || o.b === 'D') ? o.b : 'I',
+              independente: !!(o.ind === 1 || o.ind === true),
+              estatal: !!o.st,
+              pais: cc
+            };
+          }
+        }
+      }
+    }
+    return {
+      veiculo: name || dom || 'Imprensa',
+      dominio: dom,
+      urlVeiculo: dom ? ('https://' + dom + '/') : '',
+      vies: 'I',
+      independente: false,
+      estatal: false,
+      pais: ''
+    };
+  }
+
+  function resolveSnapshotArticleUrl(rawUrl, titulo, veiculo, tituloOrig) {
+    var u = String(rawUrl || '').trim();
+    if (u && /^https?:\/\//i.test(u) && !isGenericOutletUrl(u)) {
+      return { href: u, isGeneric: false, attrs: '' };
+    }
+    // Tenta encontrar matéria real no cache de feed ou vitrine em memória
+    var vNorm = norm(veiculo || '');
+    var tTokens = tokenizarPreservandoHifenInterno(norm(titulo || '')).filter(function (tk) {
+      return tk.length >= 4 && !STOPWORDS_BUSCA[tk];
+    });
+    var pools = [];
+    if (Array.isArray(window._romFeedOutputCache)) pools = pools.concat(window._romFeedOutputCache);
+    if (Array.isArray(vitrineIaMemoryTemas)) {
+      vitrineIaMemoryTemas.forEach(function (tm) {
+        if (tm && Array.isArray(tm.fontes_urls)) {
+          tm.fontes_urls.forEach(function (fu, idx) {
+            pools.push({
+              titulo: tm.titulo_tema || '',
+              fonte_nome: (Array.isArray(tm.veiculos_origem) && tm.veiculos_origem[idx]) ? tm.veiculos_origem[idx] : '',
+              fonte_url: fu
+            });
+          });
+        }
+      });
+    }
+    for (var i = 0; i < pools.length; i++) {
+      var cand = pools[i];
+      var cu = cand && (cand.fonte_url || cand.url || '');
+      if (!cu || !/^https?:\/\//i.test(cu) || isGenericOutletUrl(cu)) continue;
+      var cn = norm(cand.fonte_nome || cand.veiculo || '');
+      var ct = norm(cand.titulo || '');
+      var outletMatch = vNorm && cn && (cn === vNorm || cn.indexOf(vNorm) > -1 || vNorm.indexOf(cn) > -1);
+      var tokMatch = tTokens.some(function (tk) { return ct.indexOf(tk) > -1; });
+      if (outletMatch && tokMatch) {
+        return { href: cu, isGeneric: false, attrs: '' };
+      }
+    }
+    return buildArticleLinkAttrs(u, titulo, veiculo, tituloOrig || titulo);
+  }
+
+  function buildInstantCuratedHighlight(scope) {
+    var sc = String(scope || 'BR').toUpperCase();
+    var comps = (EDITORIAL && EDITORIAL.comparacoes) ? EDITORIAL.comparacoes : {};
+    var preferredByScope = {
+      BR: ['orcamento-brasil-fiscal', 'banco-central-selic'],
+      US: ['transicao-eua-tarifas'],
+      EU: ['guerra-ucrania-europa'],
+      GLOBAL: ['transicao-eua-tarifas', 'transicao-energetica-cop30']
+    };
+    var slugOrder = (preferredByScope[sc] || preferredByScope.BR).concat(Object.keys(comps));
+    var compData = null;
+    for (var i = 0; i < slugOrder.length; i++) {
+      if (comps[slugOrder[i]]) {
+        compData = comps[slugOrder[i]];
+        break;
+      }
+    }
+    if (!compData) {
+      return null;
+    }
+    var rawList = Array.isArray(compData.perspectivas) ? compData.perspectivas : (Array.isArray(compData.veiculosComparados) ? compData.veiculosComparados : []);
+    // Seleciona 2 veículos distintos com contraste editorial (E vs D, ou I vs D/E)
+    var mapped = rawList.map(function (p) {
+      var meta = lookupOutletMetaByNameOrDomain(p.veiculo, p.urlMateria || p.url);
+      var v = (p.vies === 'E' || p.vies === 'I' || p.vies === 'D') ? p.vies : meta.vies;
+      var dom = meta.dominio || siteScope(p.urlMateria || p.url || '');
+      var pais = String(p.codigoPais || p.pais || meta.pais || sc || 'BR').toUpperCase();
+      if (pais.length !== 2) pais = sc === 'GLOBAL' ? 'BR' : (sc === 'EU' ? 'GB' : sc);
+      var pubIso = p.publicadoEm || new Date(Date.now() - (compData.atualizadoMin || 18) * 60000).toISOString();
+      var titulo = p.tituloPT || p.tituloOriginal || p.tituloOrig || '';
+      var linkInfo = resolveSnapshotArticleUrl(p.urlMateria || p.url || '', titulo, p.veiculo, p.tituloOriginal || p.tituloOrig || titulo);
+      return {
+        titulo: titulo,
+        resumo: p.resumo || p.enfoque || '',
+        enfoque: p.enfoque || '',
+        veiculo: p.veiculo || meta.veiculo,
+        dominio: dom,
+        vies: v,
+        pais: pais,
+        url: linkInfo.href,
+        _linkAttrs: linkInfo.attrs,
+        _isGeneric: linkInfo.isGeneric,
+        publicadoEm: pubIso,
+        imagem: null
+      };
+    }).filter(function (m) { return m.titulo && m.veiculo; });
+
+    var chosen = [];
+    var findBias = function (b, excludeName) {
+      for (var j = 0; j < mapped.length; j++) {
+        if (mapped[j].vies === b && norm(mapped[j].veiculo) !== norm(excludeName || '')) {
+          return mapped[j];
+        }
+      }
+      return null;
+    };
+    var firstE = findBias('E', '');
+    var firstD = findBias('D', firstE ? firstE.veiculo : '');
+    var firstI = findBias('I', '');
+    if (firstE && firstD) {
+      chosen = [firstE, firstD];
+    } else if (firstI && firstD) {
+      chosen = [firstI, firstD];
+    } else if (firstE && firstI) {
+      chosen = [firstE, firstI];
+    } else {
+      mapped.forEach(function (m) {
+        if (chosen.length < 2 && !chosen.some(function (x) { return norm(x.veiculo) === norm(m.veiculo); })) {
+          chosen.push(m);
+        }
+      });
+    }
+    if (chosen.length < 2) return null;
+
+    return {
+      ok: true,
+      assunto: compData.tituloFato || compData.tituloNeutro || compData.slug,
+      slug: compData.slug,
+      resumo: (compData.sinteseEnquadramento && compData.sinteseEnquadramento.todos) ? compData.sinteseEnquadramento.todos : (compData.categoria || ''),
+      consenso: Array.isArray(compData.consenso) ? compData.consenso.slice(0, 3) : [],
+      fonte: 'editorial',
+      atualizadoEm: new Date(Date.now() - (compData.atualizadoMin || 18) * 60000).toISOString(),
+      materias: chosen.slice(0, 2)
+    };
+  }
+
+  function renderCuratedSideBySide(containerEl, data, scope, onSearchTopic) {
+    if (!containerEl || !data || !Array.isArray(data.materias) || data.materias.length < 2) return;
+    var sc = String(scope || 'BR').toUpperCase();
+    var scopeMeta = getCompareHubScopeMeta(sc);
+    var assunto = String(data.assunto || 'Assunto em destaque').trim();
+    var slug = String(data.slug || '').trim();
+    var resumo = String(data.resumo || '').trim();
+    var consenso = Array.isArray(data.consenso) ? data.consenso.filter(Boolean).slice(0, 3) : [];
+    var materias = data.materias.slice(0, 2);
+    var hasCuratedSlugRoute = !!(slug && EDITORIAL && EDITORIAL.comparacoes && EDITORIAL.comparacoes[slug]);
+
+    var h = '<article class="compare-curated-sbs" data-curated-slug="' + esc(slug) + '" data-curated-scope="' + esc(sc) + '">';
+    h += '<header class="compare-curated-sbs-head">';
+    h += '<div class="compare-curated-sbs-badges">';
+    h += '<span class="compare-curated-sbs-badge">DESTAQUE CURADO DO MOMENTO</span>';
+    h += '<span class="compare-curated-sbs-scope-pill">' + esc(scopeMeta.label) + '</span>';
+    if (data.fonte && data.fonte !== 'editorial') {
+      h += '<span class="compare-curated-sbs-live-pill"><span class="comparison-live-dot" aria-hidden="true"></span> Curadoria ao vivo</span>';
+    }
+    h += '</div>';
+    h += '<h2 class="compare-curated-sbs-title">' + esc(assunto) + '</h2>';
+    if (resumo) {
+      h += '<p class="compare-curated-sbs-summary">' + esc(resumo) + '</p>';
+    }
+    if (consenso.length) {
+      h += '<div class="compare-curated-sbs-consenso">';
+      h += '<span class="compare-curated-sbs-consenso-title">📌 Consenso factual confirmado</span>';
+      h += '<ul>';
+      consenso.forEach(function (pt) {
+        h += '<li>' + esc(pt) + '</li>';
+      });
+      h += '</ul>';
+      h += '</div>';
+    }
+    h += '</header>';
+
+    h += '<div class="compare-curated-sbs-grid">';
+    materias.forEach(function (m) {
+      var viesCode = (m.vies === 'E' || m.vies === 'I' || m.vies === 'D') ? m.vies : 'I';
+      var viesLow = viesCode.toLowerCase();
+      var viesLabel = BIAS[viesCode] || 'Imparcial';
+      var dom = m.dominio || siteScope(m.url || '');
+      var paisCode = String(m.pais || (sc === 'GLOBAL' ? 'BR' : sc)).toUpperCase();
+      var flagHtml = outletFlagImg(m.veiculo, paisCode, dom);
+      var dtStr = formatSearchDate(m.publicadoEm || data.atualizadoEm || '');
+      var linkAttrs = m._linkAttrs || '';
+      var hrefUrl = m.url || '#';
+      if (!linkAttrs && (!hrefUrl || hrefUrl === '#' || isGenericOutletUrl(hrefUrl))) {
+        var resolved = resolveSnapshotArticleUrl(hrefUrl, m.titulo, m.veiculo, m.titulo);
+        hrefUrl = resolved.href;
+        linkAttrs = resolved.attrs;
+      }
+
+      h += '<article class="compare-curated-sbs-card is-bias-' + esc(viesLow) + '">';
+      h += '<div class="compare-curated-sbs-card-top">';
+      h += '<div class="compare-curated-sbs-outlet">';
+      if (dom) {
+        h += '<img class="compare-card-favicon" src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(dom) + '&sz=32" alt="" loading="lazy" width="16" height="16"> ';
+      }
+      h += flagHtml + ' <strong>' + esc(m.veiculo) + '</strong>';
+      h += '</div>';
+      h += '<div class="compare-curated-sbs-meta-right">';
+      h += '<span class="badge badge-bias badge-bias-' + esc(viesLow) + '" data-dica="vies" tabindex="0">' + esc(viesLabel) + '</span>';
+      if (dtStr) {
+        h += '<time class="compare-curated-sbs-time" datetime="' + esc(m.publicadoEm || '') + '">' + esc(dtStr) + '</time>';
+      }
+      h += '</div>';
+      h += '</div>';
+
+      h += '<h3 class="compare-curated-sbs-card-headline"><a href="' + esc(hrefUrl) + '"' + linkAttrs + ' target="_blank" rel="noopener noreferrer">' + esc(m.titulo) + '</a></h3>';
+
+      if (m.enfoque) {
+        h += '<p class="compare-curated-sbs-card-focus"><span class="compare-enfoque-label">Enfoque:</span> ' + esc(m.enfoque) + '</p>';
+      }
+      if (m.resumo && norm(m.resumo) !== norm(m.enfoque || '')) {
+        h += '<p class="compare-curated-sbs-card-summary">' + esc(m.resumo) + '</p>';
+      }
+
+      h += '<div class="compare-curated-sbs-card-foot">';
+      h += '<a class="compare-curated-sbs-read-link" href="' + esc(hrefUrl) + '"' + linkAttrs + ' target="_blank" rel="noopener noreferrer">Ler matéria em ' + esc(m.veiculo) + ' →</a>';
+      h += '</div>';
+      h += '</article>';
+    });
+    h += '</div>';
+
+    h += '<footer class="compare-curated-sbs-actions">';
+    h += '<button type="button" class="btn compare-curated-sbs-search-btn" data-curated-search-topic="' + esc(assunto) + '">Comparar cobertura completa deste assunto</button>';
+    if (hasCuratedSlugRoute) {
+      h += '<a class="compare-curated-sbs-detail-link" href="/comparar/' + esc(slug) + '" data-spa-link>Ver dossiê editorial completo →</a>';
+    }
+    h += '</footer>';
+    h += '</article>';
+
+    containerEl.innerHTML = h;
+
+    var searchTopicBtn = containerEl.querySelector('[data-curated-search-topic]');
+    if (searchTopicBtn && typeof onSearchTopic === 'function') {
+      searchTopicBtn.addEventListener('click', function () {
+        var rawTopic = searchTopicBtn.getAttribute('data-curated-search-topic') || assunto;
+        var compactTopic = rawTopic.split(/\s+/).length > 5 ? (extrairTermoAssuntoBusca(rawTopic) || rawTopic) : rawTopic;
+        onSearchTopic(compactTopic);
+      });
+    }
+
+    var genericLinks = containerEl.querySelectorAll('a[data-resolve-article="1"]');
+    if (genericLinks && genericLinks.length) {
+      var resolveIso = sc === 'GLOBAL' ? 'BR' : (sc === 'EU' ? 'GB' : sc);
+      resolverLinksGenericosNaView(
+        containerEl,
+        extrairTermoAssuntoBusca(assunto) || assunto,
+        resolveIso,
+        materias.map(function (m) { return { n: m.veiculo, u: m.url, d: m.dominio, pais: m.pais || resolveIso }; })
+      );
+    }
+  }
+
+  function scoreHubCuratedText(qNorm, qTokens, qExpanded, titleText, bodyText, scopeCountries, itemCountries) {
+    var tit = norm(titleText || '');
+    var body = norm(bodyText || '');
+    var full = (tit + ' ' + body).trim();
+    if (!full) return 0;
+
+    var score = 0;
+    var semHifen = qNorm.replace(/-/g, ' ');
+    if (qNorm && !ehTokenNumericoPuroClient(qNorm)) {
+      if (tit.indexOf(qNorm) > -1 || (semHifen && tit.indexOf(semHifen) > -1)) score += 120;
+      else if (body.indexOf(qNorm) > -1 || (semHifen && body.indexOf(semHifen) > -1)) score += 60;
+    }
+
+    var lexTokens = (qTokens || []).filter(function (tk) {
+      return tk.length >= 2 && !ehTokenNumericoPuroClient(tk) && !STOPWORDS_BUSCA[tk];
+    });
+    if (!lexTokens.length && qTokens && qTokens.length) {
+      lexTokens = qTokens.slice();
+    }
+
+    var aliasMap = {
+      selic: ['juros', 'copom', 'banco central', 'taxa basica'],
+      juros: ['selic', 'copom', 'fed', 'federal reserve', 'bce', 'taxa'],
+      fed: ['federal reserve', 'juros', 'powell', 'fomc'],
+      federal: ['fed', 'federal reserve'],
+      reserve: ['fed', 'federal reserve'],
+      tarifas: ['tarifa', 'tarifacao', 'imposto', 'comercio', 'trade', 'tariff', 'tariffs'],
+      eua: ['estados unidos', 'trump', 'washington', 'usa', 'americano', 'americans'],
+      trump: ['eua', 'casa branca', 'estados unidos', 'tarifas'],
+      ucrania: ['ukraine', 'kiev', 'kyiv', 'russia', 'zelensky', 'otan'],
+      bce: ['banco central europeu', 'ecb', 'zona do euro', 'lagarde'],
+      ia: ['inteligencia artificial', 'artificial intelligence', 'ai', 'algoritmo', 'openai', 'gemini'],
+      inteligencia: ['ia', 'artificial', 'ai'],
+      artificial: ['ia', 'inteligencia artificial', 'ai'],
+      clima: ['climatica', 'climatico', 'cop30', 'energia', 'transicao energetica', 'emissoes'],
+      imigracao: ['imigrantes', 'fronteira', 'border', 'immigration', 'refugiados'],
+      petrobras: ['petroleo', 'combustiveis', 'gasolina'],
+      wall: ['wall street', 'nyse', 'nasdaq', 'mercados', 'bolsa'],
+      street: ['wall street', 'mercados', 'bolsa'],
+      oriente: ['oriente medio', 'gaza', 'israel', 'ira', 'cessar-fogo'],
+      medio: ['oriente medio', 'gaza', 'israel', 'ira'],
+      lula: ['planalto', 'governo', 'brasilia'],
+      stf: ['supremo', 'moraes', 'fachin', 'dino'],
+      inflacao: ['ipca', 'precos', 'carestia', 'inflation']
+    };
+
+    var matchedCount = 0;
+    var matchedSpecific = false;
+    lexTokens.forEach(function (tk) {
+      var tkMatched = full.indexOf(tk) > -1;
+      if (!tkMatched && aliasMap[tk]) {
+        tkMatched = aliasMap[tk].some(function (al) { return full.indexOf(al) > -1; });
+      }
+      if (tkMatched) {
+        matchedCount++;
+        if (!POLISSEMICOS_GENERICOS_CLIENT[tk]) {
+          matchedSpecific = true;
+        }
+      }
+    });
+
+    if (lexTokens.length > 0 && matchedCount === lexTokens.length) {
+      score += 80;
+    } else if (matchedCount > 0 && (matchedSpecific || matchedCount >= 2 || lexTokens.length === 1)) {
+      score += Math.round((matchedCount / Math.max(1, lexTokens.length)) * 50);
+    }
+
+    if (score === 0 && Array.isArray(qExpanded) && qExpanded.length) {
+      for (var ei = 0; ei < qExpanded.length; ei++) {
+        var expN = norm(qExpanded[ei]);
+        if (expN && expN.length >= 3 && !POLISSEMICOS_GENERICOS_CLIENT[expN] && full.indexOf(expN) > -1) {
+          score += 30;
+          break;
+        }
+      }
+    }
+
+    if (score > 0 && Array.isArray(scopeCountries) && Array.isArray(itemCountries) && itemCountries.length) {
+      var hitsScope = itemCountries.some(function (ic) { return scopeCountries.indexOf(ic) > -1; });
+      if (hitsScope) score += 20;
+    }
+    return score;
   }
 
   function showCompareHubPage(opts) {
@@ -10762,7 +11420,7 @@
     h += '<form class="compare-hub-form" id="hub-compare-form" role="search" novalidate>';
     h += '<div class="compare-hub-input-wrap">';
     h += '<svg class="compare-hub-search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
-    h += '<input type="search" id="hub-compare-input" class="compare-hub-input" placeholder="Ex: Taxa Selic, tarifas dos EUA, reforma tributária, Ucrânia..." aria-label="Assunto para comparar cobertura" autocomplete="off" value="' + esc(hubCompareState.query) + '">';
+    h += '<input type="search" id="hub-compare-input" class="compare-hub-input" placeholder="Ex: Selic, tarifas dos EUA, reforma tributária, Ucrânia..." aria-label="Assunto para comparar cobertura" autocomplete="off" value="' + esc(hubCompareState.query) + '">';
     h += '<button type="button" id="hub-compare-clear" class="compare-hub-clear" aria-label="Limpar assunto" title="Limpar"' + (hubCompareState.query ? '' : ' hidden') + '>✕</button>';
     h += '</div>';
     h += '<button type="submit" class="btn compare-hub-submit" id="hub-compare-submit">Comparar agora</button>';
@@ -10829,21 +11487,368 @@
       } catch (e) { }
     }
 
+    function triggerCuratedTopicSearch(topicStr) {
+      var cleanTopic = String(topicStr || '').trim();
+      if (!cleanTopic) return;
+      if (inputEl) inputEl.value = cleanTopic;
+      if (clearEl) clearEl.hidden = false;
+      runHubCompareSearch(cleanTopic, { refresh: false });
+    }
+
+    function loadCuratedHighlightForHub(scope) {
+      var sc = String(scope || hubCompareState.scope || 'BR').toUpperCase();
+      if (!resultsEl || hubCompareState.query) return;
+      var mySeq = ++hubHighlightSeq;
+      var instant = hubCuratedHighlightCache[sc] || buildInstantCuratedHighlight(sc);
+      if (instant) {
+        renderCuratedSideBySide(resultsEl, instant, sc, triggerCuratedTopicSearch);
+      }
+      fetch('/api/comparar-destaque?pais=' + encodeURIComponent(sc) + '&_t=' + Date.now(), {
+        cache: 'no-store',
+        headers: { Accept: 'application/json' }
+      })
+        .then(function (r) { return r && r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (mySeq !== hubHighlightSeq) return;
+          if (state.compareSlug !== '__hub__' || hubCompareState.query || hubCompareState.scope !== sc) return;
+          if (data && data.ok && Array.isArray(data.materias) && data.materias.length === 2) {
+            hubCuratedHighlightCache[sc] = data;
+            renderCuratedSideBySide(resultsEl, data, sc, triggerCuratedTopicSearch);
+          }
+        })
+        .catch(function () { });
+    }
+
     function renderHubTrendingChips() {
       if (!trendingEl) return;
       var list = getCompareHubTrending(hubCompareState.scope);
-      trendingEl.innerHTML = list.map(function (topicTxt) {
-        var isSel = hubCompareState.query && norm(hubCompareState.query) === norm(topicTxt);
-        return '<button type="button" class="compare-trending-chip' + (isSel ? ' is-active' : '') + '" data-hub-trend="' + esc(topicTxt) + '">' + esc(topicTxt) + '</button>';
+      trendingEl.innerHTML = list.map(function (item) {
+        var lbl = typeof item === 'string' ? item : item.label;
+        var qry = typeof item === 'string' ? item : item.query;
+        var isSel = hubCompareState.query && (norm(hubCompareState.query) === norm(qry) || norm(hubCompareState.query) === norm(lbl));
+        return '<button type="button" class="compare-trending-chip' + (isSel ? ' is-active' : '') + '" data-hub-trend="' + esc(lbl) + '" data-hub-query="' + esc(qry) + '" role="listitem">' + esc(lbl) + '</button>';
       }).join('');
       trendingEl.querySelectorAll('[data-hub-trend]').forEach(function (chip) {
         chip.addEventListener('click', function () {
-          var t = chip.getAttribute('data-hub-trend') || '';
+          var t = chip.getAttribute('data-hub-query') || chip.getAttribute('data-hub-trend') || '';
           if (!t) return;
           if (inputEl) inputEl.value = t;
           if (clearEl) clearEl.hidden = false;
           runHubCompareSearch(t, { refresh: false });
         });
+      });
+    }
+
+    function runHubLocalCuratedFallback(q, scopeMeta, outlets, originalLongQuery) {
+      return loadLocalSnapshotsOnce().then(function (snap) {
+        var qNorm = norm(q);
+        var qTokens = tokenizarPreservandoHifenInterno(qNorm).filter(function (tk) {
+          return tk.length >= 2 && !STOPWORDS_BUSCA[tk];
+        });
+        var qExpanded = obterTermosExpandidosIA(q);
+        var candidates = [];
+
+        // 1) Vitrine IA (memória + snapshot)
+        var vitList = [];
+        var memVit = lerCacheVitrineIA(true);
+        if (Array.isArray(memVit) && memVit.length) vitList = vitList.concat(memVit);
+        if (Array.isArray(snap.vitrine) && snap.vitrine.length) vitList = vitList.concat(snap.vitrine);
+        vitList.forEach(function (tm) {
+          if (!tm) return;
+          var tit = tm.titulo_tema || '';
+          var kws = Array.isArray(tm.palavras_chave_busca) ? tm.palavras_chave_busca.join(' ') : '';
+          var body = [tm.resumo_pulso || '', tm.sintese_nerd || '', tm.impacto_pratico || '', kws].join(' ');
+          var sc = scoreHubCuratedText(qNorm, qTokens, qExpanded, tit, body, scopeMeta.countries, tm.paises_envolvidos || []);
+          if (sc <= 0) return;
+          var urls = Array.isArray(tm.fontes_urls) && tm.fontes_urls.length ? tm.fontes_urls : [tm.fonte_url || ''];
+          var origs = Array.isArray(tm.veiculos_origem) ? tm.veiculos_origem : [];
+          urls.forEach(function (u, idx) {
+            var vName = origs[idx] || tm.veiculo || '';
+            var meta = lookupOutletMetaByNameOrDomain(vName, u);
+            var resolved = resolveSnapshotArticleUrl(u, tit, meta.veiculo, tit);
+            candidates.push({
+              score: sc + (idx === 0 ? 5 : 0),
+              veiculo: meta.veiculo,
+              dominio: meta.dominio,
+              urlVeiculo: meta.urlVeiculo,
+              vies: meta.vies,
+              independente: meta.independente,
+              estatal: meta.estatal,
+              pais: meta.pais || (scopeMeta.countries[0] || 'BR'),
+              artigo: {
+                titulo: tit,
+                resumo: tm.resumo_pulso || tm.sintese_nerd || '',
+                enfoque: tm.impacto_pratico || '',
+                url: resolved.href,
+                veiculo: meta.veiculo,
+                publicadoEm: tm.data_publicacao || tm.atualizado_em || new Date().toISOString(),
+                imagem: isValidNewsImageUrl(tm.imagem || ''),
+                aderencia: sc >= 80 ? 'exato' : 'relacionado',
+                rel: sc
+              }
+            });
+          });
+        });
+
+        // 2) Feed Output snapshot
+        (Array.isArray(snap.feed) ? snap.feed : []).forEach(function (it) {
+          if (!it || !it.titulo) return;
+          var body = [it.resumo || '', it.analise || '', it.categoria || ''].join(' ');
+          var itemCountries = it.pais ? [String(it.pais).toUpperCase()] : [];
+          var sc = scoreHubCuratedText(qNorm, qTokens, qExpanded, it.titulo, body, scopeMeta.countries, itemCountries);
+          if (sc <= 0) return;
+          var meta = lookupOutletMetaByNameOrDomain(it.fonte_nome || '', it.fonte_url || '');
+          var resolved = resolveSnapshotArticleUrl(it.fonte_url || '', it.titulo, meta.veiculo, it.titulo);
+          candidates.push({
+            score: sc,
+            veiculo: meta.veiculo,
+            dominio: meta.dominio,
+            urlVeiculo: meta.urlVeiculo,
+            vies: meta.vies,
+            independente: meta.independente,
+            estatal: meta.estatal,
+            pais: meta.pais || (itemCountries[0] || scopeMeta.countries[0] || 'BR'),
+            artigo: {
+              titulo: it.titulo,
+              resumo: it.resumo || '',
+              enfoque: it.analise || '',
+              url: resolved.href,
+              veiculo: meta.veiculo,
+              publicadoEm: it.data_publicacao || new Date().toISOString(),
+              imagem: isValidNewsImageUrl(it.imagem || ''),
+              aderencia: sc >= 80 ? 'exato' : 'relacionado',
+              rel: sc
+            }
+          });
+        });
+
+        // 3) EDITORIAL.comparacoes + EDITORIAL.resumoDoDia
+        var comps = (EDITORIAL && EDITORIAL.comparacoes) ? Object.values(EDITORIAL.comparacoes) : [];
+        var consensoMatch = [];
+        comps.forEach(function (comp) {
+          if (!comp) return;
+          var cTit = comp.tituloFato || comp.tituloNeutro || '';
+          var cBody = [comp.categoria || '', (comp.consenso || []).join(' ')].join(' ');
+          var cScore = scoreHubCuratedText(qNorm, qTokens, qExpanded, cTit, cBody, scopeMeta.countries, comp.paisIso ? [comp.paisIso] : []);
+          var persp = Array.isArray(comp.perspectivas) ? comp.perspectivas : (Array.isArray(comp.veiculosComparados) ? comp.veiculosComparados : []);
+          persp.forEach(function (p) {
+            var artTit = p.tituloPT || p.tituloOriginal || p.tituloOrig || '';
+            var artBody = [p.enfoque || '', p.resumo || '', cTit].join(' ');
+            var pScore = scoreHubCuratedText(qNorm, qTokens, qExpanded, artTit, artBody, scopeMeta.countries, p.codigoPais || p.pais ? [String(p.codigoPais || p.pais).toUpperCase()] : []);
+            var finalScore = Math.max(pScore, cScore > 40 ? cScore - 10 : 0);
+            if (finalScore <= 0) return;
+            if (!consensoMatch.length && Array.isArray(comp.consenso)) {
+              consensoMatch = comp.consenso.slice(0, 3);
+            }
+            var meta = lookupOutletMetaByNameOrDomain(p.veiculo, p.urlMateria || p.url);
+            var viesCode = (p.vies === 'E' || p.vies === 'I' || p.vies === 'D') ? p.vies : meta.vies;
+            var resolved = resolveSnapshotArticleUrl(p.urlMateria || p.url || '', artTit, meta.veiculo, p.tituloOriginal || p.tituloOrig || artTit);
+            candidates.push({
+              score: finalScore,
+              veiculo: p.veiculo || meta.veiculo,
+              dominio: meta.dominio,
+              urlVeiculo: meta.urlVeiculo,
+              vies: viesCode,
+              independente: meta.independente,
+              estatal: meta.estatal,
+              pais: p.codigoPais || meta.pais || 'BR',
+              artigo: {
+                titulo: artTit || cTit,
+                resumo: p.resumo || p.enfoque || '',
+                enfoque: p.enfoque || '',
+                url: resolved.href,
+                veiculo: p.veiculo || meta.veiculo,
+                publicadoEm: new Date(Date.now() - (comp.atualizadoMin || 25) * 60000).toISOString(),
+                imagem: '',
+                aderencia: finalScore >= 80 ? 'exato' : 'relacionado',
+                rel: finalScore
+              }
+            });
+          });
+        });
+
+        if (EDITORIAL && Array.isArray(EDITORIAL.resumoDoDia)) {
+          EDITORIAL.resumoDoDia.forEach(function (r) {
+            if (!r || !r.titulo) return;
+            var sc = scoreHubCuratedText(qNorm, qTokens, qExpanded, r.titulo, r.resumo || r.resumoCurto || '', scopeMeta.countries, r.pais ? [String(r.pais).toUpperCase()] : []);
+            if (sc <= 0) return;
+            var meta = lookupOutletMetaByNameOrDomain(r.fonte || '', r.url || r.urlMateriaOriginal || '');
+            var resolved = resolveSnapshotArticleUrl(r.url || r.urlMateriaOriginal || '', r.titulo, meta.veiculo, r.titulo);
+            candidates.push({
+              score: sc,
+              veiculo: meta.veiculo,
+              dominio: meta.dominio,
+              urlVeiculo: meta.urlVeiculo,
+              vies: meta.vies,
+              independente: meta.independente,
+              estatal: meta.estatal,
+              pais: meta.pais || 'BR',
+              artigo: {
+                titulo: r.titulo,
+                resumo: r.resumo || r.resumoCurto || '',
+                enfoque: r.enfoque || '',
+                url: resolved.href,
+                veiculo: meta.veiculo,
+                publicadoEm: r.data || new Date().toISOString(),
+                imagem: isValidNewsImageUrl(r.imagem || ''),
+                aderencia: sc >= 80 ? 'exato' : 'relacionado',
+                rel: sc
+              }
+            });
+          });
+        }
+
+        candidates.sort(function (a, b) {
+          if (b.score !== a.score) return b.score - a.score;
+          return String(b.artigo.publicadoEm || '').localeCompare(String(a.artigo.publicadoEm || ''));
+        });
+
+        var gruposMap = {};
+        var gruposOrder = [];
+        var seenTit = {};
+        candidates.forEach(function (cnd) {
+          var vKey = norm(cnd.veiculo || 'imprensa');
+          var artKey = vKey + '|' + norm(cnd.artigo.titulo || '');
+          if (seenTit[artKey]) return;
+          seenTit[artKey] = true;
+          if (!gruposMap[vKey]) {
+            gruposMap[vKey] = {
+              veiculo: cnd.veiculo,
+              dominio: cnd.dominio,
+              urlVeiculo: cnd.urlVeiculo,
+              vies: cnd.vies,
+              independente: cnd.independente,
+              estatal: cnd.estatal,
+              pais: cnd.pais,
+              artigos: []
+            };
+            gruposOrder.push(gruposMap[vKey]);
+          }
+          if (gruposMap[vKey].artigos.length < 4) {
+            gruposMap[vKey].artigos.push(cnd.artigo);
+          }
+        });
+
+        var totalArts = gruposOrder.reduce(function (acc, g) { return acc + g.artigos.length; }, 0);
+        return {
+          termo: q,
+          termoCorrigido: '',
+          fallbackDeFraseLonga: originalLongQuery || '',
+          periodo: 'all',
+          grupos: gruposOrder,
+          totalArtigos: totalArts,
+          coberturaEspectro: computeSpectrumCoverage(gruposOrder),
+          consensoFactual: consensoMatch,
+          fallback: true,
+          modo: 'local_curado',
+          atualizadoEm: new Date().toISOString()
+        };
+      });
+    }
+
+    function runHubRssFallback(q, scopeMeta, outlets, periodo, searchOpts) {
+      var balanced = balanceOutletsByBias(outlets, 6);
+      var lang = scopeMeta.lang || 'pt';
+      var qCorrigido = corrigirTermoBusca(q);
+      var qBase = (qCorrigido && norm(qCorrigido) !== norm(q)) ? qCorrigido : q;
+      var splitToks = function (txt) {
+        return tokenizarPreservandoHifenInterno(norm(txt)).filter(function (tk) {
+          return tk.length >= 2 && !ehTokenNumericoPuroClient(tk) && !STOPWORDS_BUSCA[tk] && !IGNORAR_VERBOS_MANCHETE[tk] && !CLIENT_EN_STOPWORDS_HEADLINE[tk];
+        });
+      };
+
+      var pLang = (lang && lang !== 'pt') ? translateSingleTextGoogle(qBase, lang) : Promise.resolve(qBase);
+      var pEn = (lang !== 'en') ? translateSingleTextGoogle(qBase, 'en') : pLang;
+
+      return Promise.all([pLang, pEn]).then(function (trArr) {
+        var rawLang = trArr[0] || qBase;
+        var rawEn = trArr[1] || qBase;
+        var tokens = splitToks(qBase);
+        var tokensOrig = splitToks(q);
+        var tokensTrad = splitToks(rawLang).slice(0, 4);
+        var tokensEn = splitToks(rawEn).slice(0, 4);
+        var qEffective = tokensTrad.length ? tokensTrad.join(' ') : rawLang;
+        var qEnEffective = tokensEn.length ? tokensEn.join(' ') : rawEn;
+        var termoNorm = norm(qBase);
+        var termoOrigNorm = norm(q);
+        var termoTradNorm = norm(qEffective);
+        var termoEnNorm = norm(qEnEffective);
+        var mktNative = lang === 'pt' ? 'pt-BR' : (lang === 'es' ? 'es-ES' : (lang === 'fr' ? 'fr-FR' : 'en-US'));
+        var intervalQft = periodo === '24h' ? '&qft=interval%3d%227%22' : '&qft=interval%3d%228%22';
+
+        var promises = balanced.map(function (veic) {
+          var useEn = ehVeiculoEmInglesClient(veic, lang);
+          var qTarget = useEn ? (qEnEffective || qEffective) : qEffective;
+          var mktTarget = useEn ? 'en-US' : mktNative;
+          var rssUrl = 'https://www.bing.com/news/search?q=' + encodeURIComponent(qTarget + ' site:' + veic.d) + '&format=rss&mkt=' + encodeURIComponent(mktTarget) + intervalQft;
+          var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(rssUrl);
+          return fetch(apiUrl)
+            .then(function (r) { return r && r.ok ? r.json() : null; })
+            .then(function (j) {
+              var items = (j && Array.isArray(j.items)) ? j.items : [];
+              var mapped = items.map(function (it) {
+                var realUrl = extractRealLink(it.link || '');
+                var cleanDesc = String(it.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+                if (cleanDesc.length > 150) cleanDesc = cleanDesc.slice(0, 149).trim() + '…';
+                var dt = it.pubDate ? new Date(String(it.pubDate).replace(' ', 'T') + 'Z') : null;
+                return {
+                  titulo: String(it.title || '').trim(),
+                  resumo: cleanDesc,
+                  imagem: isValidNewsImageUrl(it.thumbnail || (it.enclosure && it.enclosure.link) || ''),
+                  url: realUrl,
+                  veiculo: veic.n,
+                  publicadoEm: (dt && !isNaN(dt.getTime())) ? dt.toISOString() : ''
+                };
+              }).filter(function (art) {
+                if (!art.titulo || !art.url) return false;
+                if (periodo !== 'all' && !withinPeriodClient(art.publicadoEm, periodo)) return false;
+                var textoAlvo = art.titulo + ' ' + (art.resumo || '');
+                return combinaTextoFuzzy(textoAlvo, termoNorm, tokens, null, { weightedRss: true }) ||
+                  combinaTextoFuzzy(textoAlvo, termoTradNorm, tokensTrad, null, { weightedRss: true }) ||
+                  combinaTextoFuzzy(textoAlvo, termoEnNorm, tokensEn, null, { weightedRss: true }) ||
+                  combinaTextoFuzzy(textoAlvo, termoOrigNorm, tokensOrig, null, { weightedRss: true });
+              }).map(function (art) {
+                art.rel = Math.max(
+                  calcularRelevanciaClient(art, termoNorm, tokens),
+                  calcularRelevanciaClient(art, termoTradNorm, tokensTrad),
+                  calcularRelevanciaClient(art, termoEnNorm, tokensEn)
+                );
+                return art;
+              }).sort(function (a, b) {
+                return (b.rel || 0) - (a.rel || 0);
+              }).slice(0, 8);
+
+              return {
+                veiculo: veic.n,
+                dominio: veic.d,
+                urlVeiculo: veic.u,
+                vies: veic.b,
+                independente: veic.ind,
+                estatal: veic.st,
+                pais: veic.pais,
+                artigos: mapped
+              };
+            })
+            .catch(function () { return null; });
+        });
+
+        return Promise.all(promises).then(function (resList) {
+          var grupos = resList.filter(function (g) { return g && g.artigos && g.artigos.length > 0; });
+          return {
+            termo: q,
+            termoCorrigido: (qCorrigido && norm(qCorrigido) !== norm(q)) ? qCorrigido : '',
+            fallbackDeFraseLonga: searchOpts.originalLongQuery || '',
+            periodo: periodo,
+            grupos: grupos,
+            totalArtigos: grupos.reduce(function (acc, g) { return acc + g.artigos.length; }, 0),
+            coberturaEspectro: computeSpectrumCoverage(grupos),
+            fallback: true,
+            modo: 'rss_client',
+            atualizadoEm: new Date().toISOString()
+          };
+        });
+      }).catch(function () {
+        return { termo: q, periodo: periodo, grupos: [], totalArtigos: 0 };
       });
     }
 
@@ -10856,9 +11861,14 @@
       syncHubUrl(q, scopeMeta.code);
       renderHubTrendingChips();
 
+      if (!q) {
+        loadCuratedHighlightForHub(scopeMeta.code);
+        return;
+      }
+
       if (q.length < 2) {
         if (resultsEl) {
-          resultsEl.innerHTML = q ? '<div class="topic-search-status empty"><p class="topic-search-empty-title">Digite pelo menos 2 caracteres para comparar.</p></div>' : '';
+          resultsEl.innerHTML = '<div class="topic-search-status empty"><p class="topic-search-empty-title">Digite pelo menos 2 caracteres para comparar.</p></div>';
         }
         return;
       }
@@ -10868,10 +11878,16 @@
       var cacheKey = ['hub', norm(q), scopeMeta.code, periodo].join('|');
 
       if (searchOpts.refresh) {
-        delete clientSearchCache[cacheKey];
+        var prefix = 'hub|' + norm(q) + '|' + scopeMeta.code + '|';
+        Object.keys(clientSearchCache).forEach(function (ck) {
+          if (ck.indexOf(prefix) === 0) delete clientSearchCache[ck];
+        });
       } else if (clientSearchCache[cacheKey] && (Date.now() - clientSearchCache[cacheKey].ts < 5 * 60 * 1000)) {
-        paintHubResults(clientSearchCache[cacheKey].data, q, scopeMeta, periodo);
-        return;
+        var cachedItem = clientSearchCache[cacheKey].data;
+        if (cachedItem && Array.isArray(cachedItem.grupos) && cachedItem.grupos.length > 0) {
+          paintHubResults(cachedItem, q, scopeMeta, cachedItem.periodo || periodo);
+          return;
+        }
       }
 
       if (hubCompareState.controller) {
@@ -10887,6 +11903,64 @@
           '<p>Comparando cobertura em <strong>' + esc(scopeMeta.name) + '</strong> (' + outlets.length + ' veículos)…</p>' +
           '</div>';
       }
+
+      var finalizeWithFallbacks = function (backendData, hadError) {
+        if (ctrl && ctrl.signal && ctrl.signal.aborted) return;
+        var hasGroups = backendData && Array.isArray(backendData.grupos) && backendData.grupos.length > 0;
+        if (hasGroups) {
+          clientSearchCache[cacheKey] = { ts: Date.now(), data: backendData };
+          paintHubResults(backendData, q, scopeMeta, backendData.periodo || periodo);
+          return;
+        }
+
+        // Estágio 2: Auto-relaxamento progressivo de período (7d -> 30d -> all) e extração de termo central
+        if (!searchOpts.manualPeriod) {
+          var nextPerMap = { '24h': '7d', '7d': '30d', '30d': 'all' };
+          var nextPer = nextPerMap[periodo];
+          if (nextPer && (!backendData || backendData.periodo !== nextPer) && !hadError) {
+            hubCompareState.period = nextPer;
+            runHubCompareSearch(q, {
+              period: nextPer,
+              refresh: searchOpts.refresh,
+              _triedShortTerm: searchOpts._triedShortTerm,
+              originalLongQuery: searchOpts.originalLongQuery
+            });
+            return;
+          }
+        }
+
+        if (!searchOpts._triedShortTerm && !hadError) {
+          var centralTerm = extrairTermoAssuntoBusca(q);
+          if (centralTerm && centralTerm.length >= 2 && norm(centralTerm) !== norm(q)) {
+            runHubCompareSearch(centralTerm, {
+              period: periodo,
+              refresh: searchOpts.refresh,
+              manualPeriod: searchOpts.manualPeriod,
+              _triedShortTerm: true,
+              originalLongQuery: q
+            });
+            return;
+          }
+        }
+
+        // Estágio 3: RSS Client-Side Balanceado (E/I/D) com pontuação ponderada
+        runHubRssFallback(q, scopeMeta, outlets, periodo, searchOpts).then(function (rssData) {
+          if (ctrl && ctrl.signal && ctrl.signal.aborted) return;
+          if (rssData && Array.isArray(rssData.grupos) && rssData.grupos.length > 0) {
+            clientSearchCache[cacheKey] = { ts: Date.now(), data: rssData };
+            paintHubResults(rssData, q, scopeMeta, rssData.periodo || periodo);
+            return;
+          }
+          // Estágio 4: Fallback Curado Local (vitrine_ia, feed_output, EDITORIAL.comparacoes, resumoDoDia)
+          runHubLocalCuratedFallback(q, scopeMeta, outlets, searchOpts.originalLongQuery).then(function (localData) {
+            if (ctrl && ctrl.signal && ctrl.signal.aborted) return;
+            if (localData && Array.isArray(localData.grupos) && localData.grupos.length > 0) {
+              clientSearchCache[cacheKey] = { ts: Date.now(), data: localData };
+            }
+            paintHubResults(localData, q, scopeMeta, (localData && localData.periodo) || periodo);
+          });
+        });
+      };
 
       aguardarExpansaoBuscaIA(q, 450).then(function (termosExp) {
         if (ctrl && ctrl.signal && ctrl.signal.aborted) return;
@@ -10937,27 +12011,21 @@
           .then(function (data) {
             if (timer) clearTimeout(timer);
             if (!data || !Array.isArray(data.grupos)) throw new Error('Invalid payload');
-            clientSearchCache[cacheKey] = { ts: Date.now(), data: data };
-            paintHubResults(data, q, scopeMeta, data.periodo || periodo);
+            if (searchOpts.originalLongQuery) data.fallbackDeFraseLonga = searchOpts.originalLongQuery;
+            finalizeWithFallbacks(data, false);
           })
           .catch(function (err) {
             if (timer) clearTimeout(timer);
-            if (err && err.name === 'AbortError') return;
-            if (resultsEl) {
-              resultsEl.innerHTML =
-                '<div class="topic-search-status empty" role="status">' +
-                '<p class="topic-search-empty-title">Não foi possível completar a comparação agora</p>' +
-                '<p class="topic-search-empty-sub">Tente novamente em instantes ou altere o escopo/período.</p>' +
-                '</div>';
-            }
+            if (err && err.name === 'AbortError' && hubCompareState.query !== q) return;
+            finalizeWithFallbacks(null, true);
           });
       });
     }
 
     function paintHubResults(data, q, scopeMeta, periodo) {
       if (!resultsEl) return;
-      var grupos = Array.isArray(data.grupos) ? data.grupos : [];
-      var termoSugerido = data.termoCorrigido || corrigirTermoBusca(q);
+      var grupos = (data && Array.isArray(data.grupos)) ? data.grupos : [];
+      var termoSugerido = (data && data.termoCorrigido) || corrigirTermoBusca(q);
       var termoEfetivo = (termoSugerido && norm(termoSugerido) !== norm(q)) ? termoSugerido : q;
       var foiCorrigido = norm(termoEfetivo) !== norm(q);
 
@@ -10972,7 +12040,7 @@
           '</div>' +
           '</div>';
         var b30 = resultsEl.querySelector('#hub-try-30d');
-        if (b30) b30.addEventListener('click', function () { runHubCompareSearch(q, { period: '30d' }); });
+        if (b30) b30.addEventListener('click', function () { runHubCompareSearch(q, { period: '30d', manualPeriod: true }); });
         var bGl = resultsEl.querySelector('#hub-try-global');
         if (bGl) bGl.addEventListener('click', function () {
           hubCompareState.scope = 'GLOBAL';
@@ -10981,6 +12049,8 @@
             sb.classList.toggle('is-active', a);
             sb.setAttribute('aria-pressed', String(a));
           });
+          renderHubTrendingChips();
+          loadCompareHubTrending('GLOBAL', renderHubTrendingChips);
           runHubCompareSearch(q, { period: periodo });
         });
         return;
@@ -10997,15 +12067,16 @@
         topic: '',
         period: periodo,
         onPeriodChange: function (per) {
-          runHubCompareSearch(q, { period: per });
+          runHubCompareSearch(q, { period: per, manualPeriod: true });
         },
         onRefresh: function () {
-          runHubCompareSearch(q, { period: periodo, refresh: true });
+          runHubCompareSearch(q, { period: periodo, manualPeriod: true, refresh: true });
         }
       });
     }
 
     renderHubTrendingChips();
+    loadCompareHubTrending(hubCompareState.scope, renderHubTrendingChips);
 
     if (inputEl) {
       inputEl.addEventListener('input', function () {
@@ -11017,9 +12088,13 @@
         inputEl.value = '';
         clearEl.hidden = true;
         hubCompareState.query = '';
-        if (resultsEl) resultsEl.innerHTML = '';
+        if (hubCompareState.controller) {
+          try { hubCompareState.controller.abort(); } catch (e) { }
+          hubCompareState.controller = null;
+        }
         syncHubUrl('', hubCompareState.scope);
         renderHubTrendingChips();
+        loadCuratedHighlightForHub(hubCompareState.scope);
         inputEl.focus();
       });
     }
@@ -11040,10 +12115,12 @@
           b.setAttribute('aria-pressed', String(a));
         });
         renderHubTrendingChips();
+        loadCompareHubTrending(nextScope, renderHubTrendingChips);
         if (hubCompareState.query && hubCompareState.query.length >= 2) {
           runHubCompareSearch(hubCompareState.query, { refresh: false });
         } else {
           syncHubUrl('', nextScope);
+          loadCuratedHighlightForHub(nextScope);
         }
       });
     });
@@ -11070,6 +12147,8 @@
 
     if (hubCompareState.query && hubCompareState.query.length >= 2) {
       runHubCompareSearch(hubCompareState.query, { refresh: false });
+    } else {
+      loadCuratedHighlightForHub(hubCompareState.scope);
     }
   }
 
@@ -11199,6 +12278,8 @@
       h += '<button type="button" class="comparison-back-btn btn-close-inline-comparison" data-close-inline-comparison>↑ Voltar para a faixa Pulsando Agora</button>';
     } else {
       h += '<a href="/" class="comparison-back-btn" data-home data-spa-link>← Voltar ao mapa</a>';
+      h += '<span class="comparison-nav-sep" aria-hidden="true">/</span>';
+      h += '<a href="/comparar" class="comparison-nav-link" data-spa-link>Comparar notícias</a>';
     }
     h += '<span class="comparison-nav-sep" aria-hidden="true">/</span>';
     h += '<a href="/resumo-do-dia" class="comparison-nav-link" data-spa-link>Resumo do dia</a>';
@@ -11219,6 +12300,26 @@
     h += '<span class="comparison-meta-bullet" aria-hidden="true">•</span>';
     h += '<span class="comparison-meta-item">Atualizado há <strong>' + esc(atualizadoMin) + ' min</strong></span>';
     h += '</div>';
+    if (!isInlineBelowMap) {
+      var slugQuickTrends = getCompareHubTrending(targetIso === 'US' ? 'US' : (targetIso === 'BR' ? 'BR' : 'GLOBAL')).slice(0, 4);
+      h += '<div class="comparison-slug-quicksearch">';
+      h += '<form class="compare-hub-form comparison-slug-search-form" id="slug-compare-search-form" role="search" novalidate>';
+      h += '<div class="compare-hub-input-wrap">';
+      h += '<svg class="compare-hub-search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
+      h += '<input type="search" id="slug-compare-search-input" class="compare-hub-input" placeholder="Buscar outro assunto para comparar..." aria-label="Buscar outro assunto para comparar" autocomplete="off">';
+      h += '</div>';
+      h += '<button type="submit" class="btn compare-hub-submit">Comparar</button>';
+      h += '</form>';
+      h += '<div class="comparison-slug-quickchips">';
+      h += '<span class="compare-hub-trending-label">Sugestões:</span>';
+      slugQuickTrends.forEach(function (st) {
+        var sl = typeof st === 'string' ? st : st.label;
+        var sq = typeof st === 'string' ? st : st.query;
+        h += '<button type="button" class="compare-trending-chip" data-slug-quick-trend="' + esc(sq) + '">' + esc(sl) + '</button>';
+      });
+      h += '</div>';
+      h += '</div>';
+    }
     h += '</header>';
 
     if (spectrumGroups.length >= 2) {
@@ -11513,6 +12614,28 @@
         else if (location.pathname !== targetUrl || location.hash) history.pushState({ compareSlug: compData.slug }, '', targetUrl);
       } catch (e) { }
     }
+
+    var slugQuickForm = compView.querySelector('#slug-compare-search-form');
+    var slugQuickInput = compView.querySelector('#slug-compare-search-input');
+    if (slugQuickForm && slugQuickInput) {
+      slugQuickForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var qVal = (slugQuickInput.value || '').trim();
+        if (!qVal) {
+          showCompareHubPage();
+          return;
+        }
+        showCompareHubPage({ searchQuery: '?q=' + encodeURIComponent(qVal) });
+      });
+    }
+    compView.querySelectorAll('[data-slug-quick-trend]').forEach(function (qChip) {
+      qChip.addEventListener('click', function () {
+        var qVal = qChip.getAttribute('data-slug-quick-trend') || '';
+        if (qVal) {
+          showCompareHubPage({ searchQuery: '?q=' + encodeURIComponent(qVal) });
+        }
+      });
+    });
 
     var closeInlineBtn = compView.querySelector('[data-close-inline-comparison]');
     if (closeInlineBtn) {

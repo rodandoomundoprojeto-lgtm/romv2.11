@@ -19,14 +19,14 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rodando o Mundo">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Rodando o Mundo — notícias de todos os continentes">
+  <meta property="og:title" content="Comparação de Cobertura Editorial | Rodando o Mundo">
   <meta property="og:description"
     content="Compare lado a lado como veículos de esquerda, centro e direita cobrem os principais fatos do dia ao redor do mundo.">
   <meta property="og:url" content="https://www.rodandoomundo.com.br/comparar">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@rodandomundoapp">
   <meta name="twitter:creator" content="@rodandomundoapp">
-  <meta name="twitter:title" content="Rodando o Mundo — notícias de todos os continentes">
+  <meta name="twitter:title" content="Comparação de Cobertura Editorial | Rodando o Mundo">
   <meta name="twitter:description"
     content="Compare lado a lado como veículos de esquerda, centro e direita cobrem os principais fatos do dia ao redor do mundo.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -35,16 +35,14 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=2.1.3-atlas">
+  <link rel="stylesheet" href="/styles.css?v=2.2.3-comparar-fix">
   <link rel="stylesheet" href="/design-system-v2_2.css">
   <script>
-    // Tema inicial: preferência salva pelo usuário ou segue o sistema
+    // Tema inicial V2.2: Dark HUD Geopolítico por padrão ou preferência salva pelo usuário
     (function () {
       var saved = null;
       try { saved = localStorage.getItem('rom_theme'); } catch (e) { }
-      var t = (saved === 'dark' || saved === 'light')
-        ? saved
-        : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      var t = (saved === 'dark' || saved === 'light') ? saved : 'dark';
       document.documentElement.setAttribute('data-theme', t);
       if ('scrollRestoration' in history) {
         try { history.scrollRestoration = 'manual'; } catch (e) { }
@@ -62,6 +60,24 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <a class="skip" href="#resumo-do-dia" data-scroll>Pular para o conteúdo principal</a>
+
+  <div class="hud-telemetry-bar" aria-label="Telemetria Geopolítica do Atlas">
+    <div class="hud-telemetry-left">
+      <span class="hud-radar-live-pill">
+        <span class="hud-radar-dot" aria-hidden="true"></span>
+        <span>RADAR GEOPOLÍTICO ATIVO</span>
+      </span>
+      <span class="hud-telemetry-clock" id="v22-edition-date">UTC / BRASÍLIA · PULSO 24H</span>
+    </div>
+    <div class="hud-telemetry-center">
+      <span class="hud-stat-chip">🌍 235 PAÍSES &amp; TERRITÓRIOS</span>
+      <span class="hud-stat-chip"><img src="/rodando-o-mundo-icones-512px/radar.png" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"> 31+ VEÍCULOS POR DOSSIÊ</span>
+      <span class="hud-stat-chip"><img src="/rodando-o-mundo-icones-512px/compare.png" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"> ESPECTRO E · I · D</span>
+    </div>
+    <div class="hud-telemetry-right">
+      <a href="/dossies" data-spa-link class="v22-impact-strip">DOSSIÊS PERMANENTES • COMPARE FONTES <img src="/rodando-o-mundo-icones-512px/dossier.png" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"></a>
+    </div>
+  </div>
 
   <header class="topbar header-single" id="main-header">
     <div class="header-container">
@@ -116,7 +132,10 @@
         <a class="header-nav-link" href="/radar" data-spa-link id="nav-radar">Radar</a>
         <a class="header-nav-link" href="/resumo-do-dia" data-spa-link id="nav-resumo-dia">Resumo do Dia</a>
         <a class="header-nav-link" href="/dossies" data-spa-link id="nav-dossies">Dossiês</a>
-        <a class="header-nav-link" href="/clube" data-spa-link id="nav-apoie">Apoie</a>
+        <a class="header-nav-link header-nav-link-apoie" href="/clube" data-spa-link id="nav-apoie">
+          <svg class="nav-apoie-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <span>Apoie</span>
+        </a>
 
         <button class="support-link fav-top-btn" id="fav-top-btn" type="button" aria-label="Meus favoritos"
           title="Meus favoritos (países, veículos e notícias)">
@@ -152,6 +171,19 @@
     </div>
   </header>
 
+  <!-- Sala de Situação: Breaking News Ticker ao Vivo -->
+  <aside class="rom-breaking-ticker" id="rom-breaking-ticker" aria-label="Notícias de Última Hora pelo Mundo">
+    <div class="rom-ticker-badge">
+      <span class="rom-ticker-dot" aria-hidden="true"></span>
+      <span>RADAR AO VIVO</span>
+    </div>
+    <div class="rom-ticker-viewport">
+      <div class="rom-ticker-track" id="rom-ticker-track" role="marquee" aria-live="off">
+        <span class="rom-ticker-item">Sintonizando frequências globais e feeds de 235 países e territórios...</span>
+      </div>
+    </div>
+  </aside>
+
   <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
   <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menu de navegação mobile" hidden>
     <div class="mobile-nav-drawer-header">
@@ -169,13 +201,18 @@
       <a class="mobile-nav-link" href="/radar" data-spa-link id="mobile-nav-radar">Radar</a>
       <a class="mobile-nav-link" href="/resumo-do-dia" data-spa-link id="mobile-nav-resumo-dia">Resumo do Dia</a>
       <a class="mobile-nav-link" href="/dossies" data-spa-link id="mobile-nav-dossies">Dossiês</a>
-      <a class="mobile-nav-link" href="/clube" data-spa-link id="mobile-nav-apoie">Apoie</a>
+      <a class="mobile-nav-link mobile-nav-link-apoie" href="/clube" data-spa-link id="mobile-nav-apoie">
+        <svg class="nav-apoie-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span>Apoie</span>
+        <span class="mobile-apoie-badge">Clube</span>
+      </a>
     </div>
   </nav>
 
   <!-- Slot Comercial 1: Cota 01 — Founding Partner (Master Global) -->
   <aside id="slot-cota-master" class="sponsor-slot sponsor-slot-master" hidden aria-label="Patrocínio Master">
     <div class="sponsor-inner">
+      <span class="sponsor-master-badge" aria-hidden="true"><img src="/rodando-o-mundo-icones-512px/partner.png" alt="" aria-hidden="true" class="rom-icon rom-icon--xs" decoding="async"> Parceiro Global</span>
       <span class="sponsor-eyebrow">Apresentado com exclusividade global por</span>
       <span class="mock-brand-logo sponsor-brand-target">Sua Marca Aqui</span>
       <a class="sponsor-cta-link" href="/parcerias" data-spa-link>Conheça as soluções de presença global →</a>
@@ -218,6 +255,12 @@
           <span id="btn-mode-radar-text">Radar</span>
         </a>
       </div>
+
+      <!-- Teleporte Global: Sorteio Interativo de Países -->
+      <button type="button" class="btn-teleporte-global" id="btn-teleporte-global" title="Descobrir um país e suas notícias aleatoriamente">
+        <span class="btn-teleporte-dice" aria-hidden="true"><img src="/rodando-o-mundo-icones-512px/dice.png?v=2" alt="" aria-hidden="true" class="rom-icon rom-icon--md" width="20" height="20" decoding="async"></span>
+        <span>Girar o Globo</span>
+      </button>
     </div>
 
     <section class="map-wrap" id="map-wrap-section" aria-label="Mapa-múndi interativo">
@@ -225,6 +268,8 @@
         <div class="map" id="mapa">
           <svg id="mapa-svg" role="img" aria-label="Mapa-múndi dividido por continentes"></svg>
           <div class="tooltip" id="tooltip" hidden></div>
+          <!-- Hover Card Flutuante com Manchete Viva -->
+          <div class="rom-map-hover-card" id="rom-map-hover-card" hidden role="tooltip" aria-hidden="true"></div>
           <button type="button" class="mobile-chip" id="mobile-chip" hidden
             aria-label="Ver veículos do país selecionado">
             <span class="mobile-chip-info">
@@ -420,6 +465,27 @@
       </section>
     </section>
 
+    <!-- Vitrine de Shorts & Stories Geopolíticos (Canal RoM YouTube + Coberturas em Pílulas) -->
+    <section class="rom-shorts-section" id="rom-shorts-section" aria-label="Pílulas e Análises em Vídeo" hidden>
+      <div class="rom-shorts-head">
+        <div class="rom-shorts-title-group">
+          <span class="rom-shorts-live-dot" aria-hidden="true"></span>
+          <h3>Pílulas &amp; Shorts Geopolíticos</h3>
+          <span class="rom-shorts-sub">Análises de 60s do canal oficial RoM</span>
+        </div>
+        <div class="rom-shorts-actions">
+          <div class="rom-shorts-nav" role="group" aria-label="Navegar pelos vídeos">
+            <button type="button" class="rom-shorts-arrow" id="rom-shorts-prev" aria-label="Vídeos anteriores" title="Voltar vídeos">&#8249;</button>
+            <button type="button" class="rom-shorts-arrow" id="rom-shorts-next" aria-label="Próximos vídeos" title="Avançar vídeos">&#8250;</button>
+          </div>
+          <a href="https://www.youtube.com/@rodando-o-mundo" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">Canal RoM <img src="/rodando-o-mundo-icones-512px/external.png" alt="" aria-hidden="true" class="rom-icon rom-icon--xs" decoding="async"></a>
+        </div>
+      </div>
+      <div class="rom-shorts-track" id="rom-shorts-track" role="list">
+        <!-- Renderizado dinamicamente via JS a partir de data/noticias_youtube.json -->
+      </div>
+    </section>
+
     <!-- ROM V2.12: Modo Feed / Explorador Rápido de Países -->
     <section class="quick-country-view" id="quick-country-view" hidden aria-label="Explorador de países e veículos">
       <div class="quick-country-header">
@@ -455,16 +521,30 @@
     <!-- Nova tela de Comparação de Cobertura Editorial (/comparar) -->
     <section class="comparison-view" id="comparison-view" hidden aria-label="Comparação de Cobertura Editorial"></section>
 
-    <!-- SUG-182: Dossiês em Foco na Home (rotação mista: tempo real + permanentes). No celular: 1 dossiê por vez com setas -->
+    <!-- SUG-182: Dossiês em Foco na Home (rotação mista: tempo real + permanentes em rotação contínua) -->
     <section id="dossies-rotativos" class="editorial-section dossies-rotativos-section" aria-label="Dossiês em foco">
       <div class="editorial-section-head">
         <div>
-          <p class="editorial-eyebrow">COBERTURA EM TEMPO REAL + PERMANENTE · DOSSIÊS</p>
+          <p class="editorial-eyebrow">● DOSSIÊ PERMANENTE • 31+ VEÍCULOS • TEMPO REAL</p>
           <h2 id="dossies-rotativos-titulo">Dossiês em Foco</h2>
-          <p class="editorial-section-sub">Dossiês ao vivo e permanentes do atlas em rotação constante. No celular a vitrine mostra um por vez, com setas para voltar ou avançar.</p>
+          <p class="editorial-section-sub">Dossiês ao vivo e permanentes do atlas em rotação constante. Navegue pelas setas ou acompanhe a alternância automática.</p>
         </div>
         <a href="/dossies" class="btn btn-secondary" data-spa-link>Ver todos os dossiês →</a>
       </div>
+
+      <!-- Faixa Tática Inspirada nos Shorts do Canal RoM -->
+      <div class="v22-shorts-showcase" id="v22-shorts-showcase" aria-label="Destaques Rápidos do Radar Geopolítico">
+        <span class="v22-shorts-showcase-label">
+          <span class="hud-radar-dot" aria-hidden="true"></span>
+          <span>PULSO DOS SHORTS RoM:</span>
+        </span>
+        <div class="v22-shorts-tags-list">
+          <a href="/guerra-ucrania" data-spa-link class="v22-impact-strip">🇺🇦 GUERRA NA UCRÂNIA • DOSSIÊ PERMANENTE ⚠️</a>
+          <a href="/economia" data-spa-link class="v22-impact-strip is-emerald">🇧🇷 ECONOMIA &amp; SUPERÁVIT • PULSO DE MERCADO 📈</a>
+          <a href="/radar" data-spa-link class="v22-impact-strip is-cyan"><img src="/rodando-o-mundo-icones-512px/dossier.png" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"> 31+ VEÍCULOS • COMPARE VIÉS E / I / D</a>
+        </div>
+      </div>
+
       <div id="dossies-rotativos-grid" class="hubs-cards-grid" aria-live="polite"></div>
       <div class="dossie-rotativo-nav" id="dossies-rotativos-nav" hidden>
         <button type="button" class="dossie-rotativo-arrow" id="dossie-rot-prev" aria-label="Ver dossiê anterior" title="Dossiê anterior">
@@ -1118,15 +1198,15 @@
 
               <div class="parceria-format-card">
                 <div class="format-card-header">
-                  <span class="format-tag">Contextual Geográfico</span>
-                  <h3>Cota 04 — Território &amp; Contexto (Geo)</h3>
+                  <span class="format-tag">Exclusividade Regional</span>
+                  <h3>Cota 04 — Território &amp; Contexto (Continentes)</h3>
                 </div>
-                <p>Card nativo integrado ao rodapé da gaveta de veículos de países estratégicos ou nos guias conceituais.</p>
+                <p>Selo de destaque no topo e card no rodapé da gaveta de todos os países do continente escolhido, além de presença garantida no Carrossel Dinâmico de Apoio Educacional na seção <code>/entenda</code>.</p>
                 <ul class="format-card-perks">
-                  <li>Presença contextual ao explorar países-chave (EUA, Europa, Japão, China, etc.)</li>
-                  <li>Box educacional de apoio nos guias didáticos da seção <code>/entenda</code></li>
-                  <li>Conexão de altíssima afinidade com o interesse imediato do leitor</li>
-                  <li><strong>Perfil:</strong> Contas globais/câmbio, seguro viagem, eSIMs, escolas de idiomas e intercâmbio.</li>
+                  <li>Apenas 6 cotas exclusivas (América do Sul, América do Norte &amp; Central, Europa, Ásia, África e Oceania)</li>
+                  <li>Presença dupla em todos os países do bloco continental (sem fragmentação por país individual)</li>
+                  <li>Inserção no Carrossel Dinâmico de Apoio Educacional em todos os guias da seção <code>/entenda</code></li>
+                  <li><strong>Perfil:</strong> Contas globais/câmbio, seguro viagem, companhias aéreas, eSIMs e logística internacional.</li>
                 </ul>
                 <button type="button" class="btn btn-sm btn-primary parceria-cota-cta" data-open-parceria-modal="1" data-cota="gaveta_contextual">Solicitar esta cota</button>
               </div>
@@ -1217,7 +1297,7 @@
                       <option value="cota_master">Cota 01 — Founding Partner (Master)</option>
                       <option value="dossie_tematico">Cota 02 — Inteligência Setorial (Dossiês)</option>
                       <option value="resumo_dia">Cota 03 — Briefing Matinal (Resumo do Dia)</option>
-                      <option value="gaveta_contextual">Cota 04 — Território &amp; Contexto (Geo)</option>
+                      <option value="gaveta_contextual">Cota 04 — Território &amp; Contexto (Continentes)</option>
                       <option value="projeto_especial">Projeto Especial / Outros</option>
                     </select>
                   </div>
@@ -1920,12 +2000,16 @@
     <span>Topo</span>
   </button>
 
+  <!-- Toast Notificação Teleporte Global -->
+  <div class="rom-teleporte-toast" id="rom-teleporte-toast" role="status" aria-live="polite"></div>
+
   <script src="/vendor/d3.min.js"></script>
   <script src="/vendor/topojson-client.min.js"></script>
   <script src="/data/world.js"></script>
   <script src="/data/data.js"></script>
   <script src="/data/editorial.js"></script>
-  <script src="/app.js?v=2.1.5-freshness"></script>
+  <script src="/app.js?v=2.2.3-comparar-fix"></script>
+  <script src="/ui-v2-2.js?v=2.2.1-radar-deeplink" defer></script>
 </body>
 
 </html>
