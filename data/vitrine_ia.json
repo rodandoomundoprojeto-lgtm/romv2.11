@@ -2,13 +2,13 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T05:54:02Z",
-  "batch_id": "20261129-0553",
+  "updatedAt": "2026-11-29T06:59:23Z",
+  "batch_id": "20261129-0659",
   "temas_ativos": [
     {
-      "slug": "espanha-eleicoes-gerais-direita-jovens",
-      "titulo_tema": "Espanha vai às urnas em eleições antecipadas com forte avanço da direita entre jovens",
-      "titulo_curto": "Espanha vai às urnas em eleições antecipadas com forte avanço da direita entre jovens",
+      "slug": "ataques-russia-dnipropetrovsk-feridos",
+      "titulo_tema": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
+      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
@@ -18,8 +18,103 @@
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 93,
+      "relevancia_score": 86,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-30T06:59:23Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "dnipropetrovsk",
+        "ataque",
+        "guerra"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "dnipropetrovsk",
+        "ataque",
+        "guerra"
+      ],
+      "gatilho_vitrine": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
+      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
+      "sintese_nerd": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "impacto_pratico": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html"
+      ],
+      "data_publicacao": "2026-11-29T06:58:00Z",
+      "updated_at": "2026-11-29T06:59:23Z"
+    },
+    {
+      "slug": "suioca-vota-regras-exportacao-armas-neutralidade",
+      "titulo_tema": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
+      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "urgencia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-30T06:59:23Z",
+      "palavras_chave_busca": [
+        "suíça",
+        "armas",
+        "neutralidade",
+        "exportação",
+        "referendo"
+      ],
+      "palavras_chave": [
+        "suíça",
+        "armas",
+        "neutralidade",
+        "exportação",
+        "referendo"
+      ],
+      "gatilho_vitrine": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "sintese_nerd": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
+      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
+      "paises_envolvidos": [
+        "CH"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
+      ],
+      "data_publicacao": "2026-11-29T05:44:12Z",
+      "updated_at": "2026-11-29T06:59:23Z"
+    },
+    {
+      "slug": "espanha-eleicoes-gerais-direita-jovens",
+      "titulo_tema": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
+      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 94,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
       "palavras_chave_busca": [
@@ -27,37 +122,36 @@
         "eleições",
         "direita",
         "jovens",
-        "parlamento"
+        "política"
       ],
       "palavras_chave": [
         "espanha",
         "eleições",
         "direita",
         "jovens",
-        "parlamento"
+        "política"
       ],
-      "gatilho_vitrine": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha realiza eleições gerais antecipadas neste domingo (29) em meio a um cenário de forte polarização. Dados preliminares apontam um crescimento inédito do apoio à direita e ao conservadorismo entre os eleitores jovens, de 18 a 29 anos.",
-      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha realiza eleições gerais antecipadas neste domingo (29) em meio a um cenário de forte polarização. Dados preliminares apontam um crescimento inédito do apoio à direita e ao conservadorismo entre os eleitores jovens, de 18 a 29 anos.",
-      "sintese_nerd": "Cidadãos e viajantes na Espanha devem atentar para possíveis aglomerações e restrições temporárias de trânsito em centros urbanos devido a atos partidários e celebrações pós-eleitorais.",
-      "impacto_pratico": "Cidadãos e viajantes na Espanha devem atentar para possíveis aglomerações e restrições temporárias de trânsito em centros urbanos devido a atos partidários e celebrações pós-eleitorais.",
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
+      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
+      "sintese_nerd": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
+      "impacto_pratico": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
       "paises_envolvidos": [
         "ES"
       ],
       "veiculos_origem": [
         "G1 Mundo",
-        "Al Jazeera English"
+        "Al Jazeera"
       ],
       "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
-        "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-antecipadas.ghtml"
       ],
       "data_publicacao": "2026-11-29T05:10:34Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "guerra-hibrida-sabotagem-russa-europa",
-      "titulo_tema": "Instituto aponta alta de 16% em atos de sabotagem russa e expansão da guerra híbrida na Europa",
-      "titulo_curto": "Instituto aponta alta de 16% em atos de sabotagem russa e expansão da guerra híbrida na Europa",
+      "titulo_tema": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
+      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
@@ -67,28 +161,28 @@
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "urgencia_score": 91,
+      "relevancia_score": 89,
+      "urgencia_score": 92,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
       "palavras_chave_busca": [
         "rússia",
         "europa",
-        "guerra híbrida",
         "sabotagem",
+        "guerra híbrida",
         "segurança"
       ],
       "palavras_chave": [
         "rússia",
         "europa",
-        "guerra híbrida",
         "sabotagem",
+        "guerra híbrida",
         "segurança"
       ],
-      "gatilho_vitrine": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas ligadas à Rússia na Europa registraram um crescimento de 16% e tornaram-se mais complexas. Autoridades de segurança intensificam o monitoramento de infraestruturas críticas e aeroportos.",
-      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas ligadas à Rússia na Europa registraram um crescimento de 16% e tornaram-se mais complexas. Autoridades de segurança intensificam o monitoramento de infraestruturas críticas e aeroportos.",
-      "sintese_nerd": "Passageiros com voos programados para hubs logísticos europeus podem enfrentar reforços repentinos em inspeções de segurança e averiguações de carga.",
-      "impacto_pratico": "Passageiros com voos programados para hubs logísticos europeus podem enfrentar reforços repentinos em inspeções de segurança e averiguações de carga.",
+      "gatilho_vitrine": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
+      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
+      "sintese_nerd": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
+      "impacto_pratico": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
       "paises_envolvidos": [
         "RU",
         "DE",
@@ -101,7 +195,7 @@
         "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml"
       ],
       "data_publicacao": "2026-11-29T05:10:27Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "reforma-judiciario-stf-congresso-2027",
@@ -215,48 +309,48 @@
     },
     {
       "slug": "paises-europeus-exigem-eleicoes-autoridade-palestina",
-      "titulo_tema": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
-      "titulo_curto": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "urgencia_score": 89,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
-      "palavras_chave_busca": [
-        "autoridade palestina",
-        "eleições",
-        "europa",
-        "oriente médio"
+      "updated_at": "2026-11-29T05:54:02Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
       ],
+      "titulo_tema": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
+      "resumo_pulso": "Segundo informações da Al Jazeera, uma coalizão de oito países europeus emitiu declaração conjunta instando a Autoridade Palestina a realizar eleições legislativas no primeiro trimestre de 2027, antecipando o cronograma inicialmente previsto por Mahmoud Abbas.",
+      "sintese_nerd": "A medida busca conferir nova legitimidade institucional à governança palestina em meio aos desdobramentos geopolíticos no Oriente Médio.",
+      "titulo_curto": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "autoridade palestina",
         "eleições",
         "europa",
         "oriente médio"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-11-29T04:40:10Z",
       "gatilho_vitrine": "Segundo informações da Al Jazeera, uma coalizão de oito países europeus emitiu declaração conjunta instando a Autoridade Palestina a realizar eleições legislativas no primeiro trimestre de 2027, antecipando o cronograma inicialmente previsto por Mahmoud Abbas.",
-      "resumo_pulso": "Segundo informações da Al Jazeera, uma coalizão de oito países europeus emitiu declaração conjunta instando a Autoridade Palestina a realizar eleições legislativas no primeiro trimestre de 2027, antecipando o cronograma inicialmente previsto por Mahmoud Abbas.",
-      "sintese_nerd": "A medida busca conferir nova legitimidade institucional à governança palestina em meio aos desdobramentos geopolíticos no Oriente Médio.",
       "impacto_pratico": "A medida busca conferir nova legitimidade institucional à governança palestina em meio aos desdobramentos geopolíticos no Oriente Médio.",
-      "paises_envolvidos": [
-        "PS"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Al Jazeera English"
       ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
+      "relevancia_score": 86,
+      "paises_envolvidos": [
+        "PS"
       ],
-      "data_publicacao": "2026-11-29T04:40:10Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "autoridade palestina",
+        "eleições",
+        "europa",
+        "oriente médio"
+      ]
     },
     {
       "slug": "taiwan-abre-caminho-retomada-energia-nuclear",
@@ -310,8 +404,8 @@
     },
     {
       "slug": "crise-brb-contratos-depositos-judiciais",
-      "titulo_tema": "G1 aponta riscos em contratos de depósitos judiciais firmados pelo Banco de Brasília",
-      "titulo_curto": "G1 aponta riscos em contratos de depósitos judiciais firmados pelo Banco de Brasília",
+      "titulo_tema": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
+      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Economia",
@@ -322,25 +416,27 @@
       ],
       "rota_editoria": "/economia",
       "relevancia_score": 89,
-      "urgencia_score": 90,
+      "urgencia_score": 91,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T05:54:02Z",
       "palavras_chave_busca": [
         "brb",
         "depósitos judiciais",
-        "banco master",
-        "tribunais"
+        "economia",
+        "justiça",
+        "distrito federal"
       ],
       "palavras_chave": [
         "brb",
         "depósitos judiciais",
-        "banco master",
-        "tribunais"
+        "economia",
+        "justiça",
+        "distrito federal"
       ],
-      "gatilho_vitrine": "Segundo apuração do G1 Política, além do escândalo envolvendo o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos de tribunais de Justiça estaduais sobre atrasos e cláusulas em contratos bilionários de administração de depósitos judiciais em estados como Maranhão, Paraíba e Bahia.",
-      "resumo_pulso": "Segundo apuração do G1 Política, além do escândalo envolvendo o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos de tribunais de Justiça estaduais sobre atrasos e cláusulas em contratos bilionários de administração de depósitos judiciais em estados como Maranhão, Paraíba e Bahia.",
-      "sintese_nerd": "A situação do banco público controlado pelo Distrito Federal acende alertas sobre a gestão de fundos estatais e a segurança jurídica de depósitos públicos.",
-      "impacto_pratico": "A situação do banco público controlado pelo Distrito Federal acende alertas sobre a gestão de fundos estatais e a segurança jurídica de depósitos públicos.",
+      "gatilho_vitrine": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
+      "sintese_nerd": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
+      "impacto_pratico": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
       "paises_envolvidos": [
         "BR"
       ],
@@ -351,7 +447,7 @@
         "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml"
       ],
       "data_publicacao": "2026-11-29T04:06:52Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "zelensky-impoe-sancoes-industria-defesa-russia",
@@ -689,55 +785,6 @@
       ]
     },
     {
-      "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T21:40:12Z",
-      "fontes_urls": [
-        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
-      ],
-      "titulo_tema": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "resumo_pulso": "Conforme novos relatórios do The Kyiv Independent e da Ukrinform, o ataque de precisão ucraniano contra a unidade de elite de drones russos 'Rubicon' em Zaporizhzhia resultou na destruição de armazéns e na morte de mais de 30 combatentes e líderes militares.",
-      "sintese_nerd": "A operação reduz a capacidade operacional de ataques aéreos russos na região ocupada e intensifica o quadro de hostilidades no leste europeu.",
-      "titulo_curto": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "ucrânia",
-        "rússia",
-        "zaporizhzhia",
-        "drones",
-        "guerra"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-11-28T18:30:00Z",
-      "gatilho_vitrine": "Conforme novos relatórios do The Kyiv Independent e da Ukrinform, o ataque de precisão ucraniano contra a unidade de elite de drones russos 'Rubicon' em Zaporizhzhia resultou na destruição de armazéns e na morte de mais de 30 combatentes e líderes militares.",
-      "impacto_pratico": "A operação reduz a capacidade operacional de ataques aéreos russos na região ocupada e intensifica o quadro de hostilidades no leste europeu.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "The Kyiv Independent",
-        "Ukrinform"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "zaporizhzhia",
-        "drones",
-        "guerra"
-      ]
-    },
-    {
       "slug": "protestos-violentos-albania-revolucao-dos-flamingos",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -828,107 +875,138 @@
         "creta",
         "resgate"
       ]
-    },
-    {
-      "slug": "terremoto-magnitude-5-atinge-litoral-california",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-california.ghtml"
-      ],
-      "titulo_tema": "Terremoto de magnitude 5 atinge o litoral de Los Angeles na Califórnia",
-      "resumo_pulso": "Conforme dados do Serviço Geológico dos Estados Unidos (USGS) repercutidos pelo G1 Mundo, um terremoto de magnitude 5 atingiu a costa da Califórnia na manhã deste sábado. O epicentro ocorreu próximo a Manhattan Beach, na região metropolitana de Los Angeles, sendo seguido por tremores secundários.",
-      "sintese_nerd": "Moradores e turistas na região de Los Angeles sentiram os tremores, mas autoridades locais não reportaram danos estruturais graves ou alertas imediatos de tsunami.",
-      "titulo_curto": "Terremoto de magnitude 5 atinge o litoral de Los Angeles na Califórnia",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "califórnia",
-        "terremoto",
-        "estados unidos",
-        "los angeles"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-11-28T18:09:03Z",
-      "gatilho_vitrine": "Conforme dados do Serviço Geológico dos Estados Unidos (USGS) repercutidos pelo G1 Mundo, um terremoto de magnitude 5 atingiu a costa da Califórnia na manhã deste sábado. O epicentro ocorreu próximo a Manhattan Beach, na região metropolitana de Los Angeles, sendo seguido por tremores secundários.",
-      "impacto_pratico": "Moradores e turistas na região de Los Angeles sentiram os tremores, mas autoridades locais não reportaram danos estruturais graves ou alertas imediatos de tsunami.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 85,
-      "paises_envolvidos": [
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "califórnia",
-        "terremoto",
-        "estados unidos",
-        "los angeles"
-      ]
     }
   ],
   "noticias_quentes": [
     {
+      "slug": "ataques-russia-dnipropetrovsk-feridos",
+      "titulo_curto": "Ataques russos na região de Dnipropetrovsk deixam feridos e geram danos estruturais",
+      "resumo_pulso": "Conforme relatórios da Ukrinform, forças russas atingiram diversos distritos na região ucraniana de Dnipropetrovsk em mais de vinte investidas desde a noite anterior, resultando em feridos, incluindo dois adolescentes. Equipes de emergência atuam nos locais afetados.",
+      "impacto_pratico": "Intensificação dos riscos humanitários e de segurança para civis em áreas afetadas pelo conflito na Ucrânia.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 86,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Dnipropetrovsk",
+        "Ataque",
+        "Guerra"
+      ],
+      "data_publicacao": "2026-11-29T06:58:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Permite acompanhar o cenário geopolítico e os impactos dos conflitos internacionais."
+        }
+      ],
+      "expires_at": "2026-11-30T06:59:23Z",
+      "updated_at": "2026-11-29T06:59:23Z"
+    },
+    {
+      "slug": "suioca-vota-regras-exportacao-armas-neutralidade",
+      "titulo_curto": "Suíça realiza votação sobre abrandamento de regras para exportação de armas",
+      "resumo_pulso": "Segundo informações da Al Jazeera, os eleitores suíços participam de votação sobre a flexibilização das restrições à exportação de armamentos. O debate divide a opinião pública entre a manutenção da tradicional neutralidade do país e as pressões do mercado de defesa.",
+      "impacto_pratico": "Possíveis mudanças na política de exportação de material bélico suíço podem alterar o fornecimento para o mercado internacional e zonas de conflito.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "CH"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 85,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
+      ],
+      "palavras_chave": [
+        "Suíça",
+        "Armas",
+        "Neutralidade",
+        "Exportação",
+        "Referendo"
+      ],
+      "data_publicacao": "2026-11-29T05:44:12Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Contextualiza restrições comerciais e regulatórias no setor de defesa e comércio internacional."
+        }
+      ],
+      "expires_at": "2026-11-30T06:59:23Z",
+      "updated_at": "2026-11-29T06:59:23Z"
+    },
+    {
       "slug": "espanha-eleicoes-gerais-direita-jovens",
-      "titulo_curto": "Espanha vai às urnas em eleições antecipadas com forte avanço da direita entre jovens",
-      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha realiza eleições gerais antecipadas neste domingo (29) em meio a um cenário de forte polarização. Dados preliminares apontam um crescimento inédito do apoio à direita e ao conservadorismo entre os eleitores jovens, de 18 a 29 anos.",
-      "impacto_pratico": "Cidadãos e viajantes na Espanha devem atentar para possíveis aglomerações e restrições temporárias de trânsito em centros urbanos devido a atos partidários e celebrações pós-eleitorais.",
+      "titulo_curto": "Espanha realiza eleições gerais antecipadas com forte avanço da direita entre os jovens",
+      "resumo_pulso": "Segundo apuração do G1 Mundo e da Al Jazeera, a Espanha vai às urnas neste domingo (29) em eleições gerais antecipadas marcadas por alta polarização. Dados preliminares e análises indicam um crescimento inédito do apoio a pautas conservadoras e de direita entre eleitores de 18 a 29 anos.",
+      "impacto_pratico": "A votação pode redesenhar o cenário político europeu e impactar políticas de imigração e relações econômicas na União Europeia.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "ES"
       ],
-      "urgencia_score": 93,
-      "relevancia_score": 90,
+      "urgencia_score": 94,
+      "relevancia_score": 91,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
       "horas_em_destaque": 12,
       "veiculos_origem": [
         "G1 Mundo",
-        "Al Jazeera English"
+        "Al Jazeera"
       ],
       "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
-        "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+        "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-antecipadas.ghtml"
       ],
       "palavras_chave": [
         "Espanha",
-        "eleições",
-        "direita",
-        "jovens",
-        "Parlamento"
+        "Eleições",
+        "Direita",
+        "Jovens",
+        "Política"
       ],
       "data_publicacao": "2026-11-29T05:10:34Z",
       "links_internos_relacionados": [
         {
           "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza a dinâmica de pleitos e sistemas de votação em democracias ocidentais."
+          "motivo_conexao": "Contextualiza as tendências eleitorais globais e o avanço de correntes conservadoras."
         }
       ],
       "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "guerra-hibrida-sabotagem-russa-europa",
-      "titulo_curto": "Instituto aponta alta de 16% em atos de sabotagem russa e expansão da guerra híbrida na Europa",
-      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas ligadas à Rússia na Europa registraram um crescimento de 16% e tornaram-se mais complexas. Autoridades de segurança intensificam o monitoramento de infraestruturas críticas e aeroportos.",
-      "impacto_pratico": "Passageiros com voos programados para hubs logísticos europeus podem enfrentar reforços repentinos em inspeções de segurança e averiguações de carga.",
+      "titulo_curto": "Instituto aponta alta de 16% em sabotagem russa e expansão de guerra híbrida na Europa",
+      "resumo_pulso": "Conforme relatórios repercutidos pelo G1 Mundo, as ações de sabotagem e operações híbridas atribuídas à Rússia registraram um aumento de 16% na Europa, tornando-se mais complexas. Autoridades de segurança intensificam o monitoramento em aeroportos e infraestruturas críticas.",
+      "impacto_pratico": "Aumento de alertas de segurança para viajantes e revisão de protocolos de proteção em redes logísticas e de transporte europeias.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "RU",
         "DE",
         "GB"
       ],
-      "urgencia_score": 91,
-      "relevancia_score": 88,
+      "urgencia_score": 92,
+      "relevancia_score": 89,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
       "horas_em_destaque": 12,
@@ -941,57 +1019,57 @@
       "palavras_chave": [
         "Rússia",
         "Europa",
-        "guerra híbrida",
-        "sabotagem",
-        "segurança"
+        "Sabotagem",
+        "Guerra Híbrida",
+        "Segurança"
       ],
       "data_publicacao": "2026-11-29T05:10:27Z",
       "links_internos_relacionados": [
         {
           "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o arcabouço de restrições geopolíticas e pressões entre potências globais."
+          "motivo_conexao": "Explica os instrumentos geopolíticos utilizados no enfrentamento a crises e conflitos na Europa."
         }
       ],
       "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "paises-europeus-exigem-eleicoes-autoridade-palestina",
-      "titulo_curto": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
-      "resumo_pulso": "Segundo informações da Al Jazeera, uma coalizão de oito países europeus emitiu declaração conjunta instando a Autoridade Palestina a realizar eleições legislativas no primeiro trimestre de 2027, antecipando o cronograma inicialmente previsto por Mahmoud Abbas.",
-      "impacto_pratico": "A medida busca conferir nova legitimidade institucional à governança palestina em meio aos desdobramentos geopolíticos no Oriente Médio.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "PS"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 86,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-11-30T05:54:02Z",
+      "updated_at": "2026-11-29T05:54:02Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo informações da Al Jazeera, uma coalizão de oito países europeus emitiu declaração conjunta instando a Autoridade Palestina a realizar eleições legislativas no primeiro trimestre de 2027, antecipando o cronograma inicialmente previsto por Mahmoud Abbas.",
+      "titulo_curto": "Oito países europeus cobram da Autoridade Palestina a realização de eleições antecipadas",
       "palavras_chave": [
         "Autoridade Palestina",
         "eleições",
         "Europa",
         "Oriente Médio"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-11-29T04:40:10Z",
+      "impacto_pratico": "A medida busca conferir nova legitimidade institucional à governança palestina em meio aos desdobramentos geopolíticos no Oriente Médio.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 86,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "PS"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Relaciona processos eleitorais internacionais e transições de poder."
+          "motivo_conexao": "Relaciona processos eleitorais internacionais e transições de poder.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      ]
     },
     {
       "slug": "taiwan-abre-caminho-retomada-energia-nuclear",
@@ -1036,14 +1114,14 @@
     },
     {
       "slug": "crise-brb-contratos-depositos-judiciais",
-      "titulo_curto": "G1 aponta riscos em contratos de depósitos judiciais firmados pelo Banco de Brasília",
-      "resumo_pulso": "Segundo apuração do G1 Política, além do escândalo envolvendo o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos de tribunais de Justiça estaduais sobre atrasos e cláusulas em contratos bilionários de administração de depósitos judiciais em estados como Maranhão, Paraíba e Bahia.",
-      "impacto_pratico": "A situação do banco público controlado pelo Distrito Federal acende alertas sobre a gestão de fundos estatais e a segurança jurídica de depósitos públicos.",
+      "titulo_curto": "G1 aponta riscos e atrasos em contratos de depósitos judiciais firmados pelo BRB",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Banco de Brasília (BRB) enfrenta contestações de tribunais de Justiça estaduais em razão de atrasos e cláusulas em contratos bilionários de depósitos judiciais. A situação amplia as pressões sobre a instituição financeira pública.",
+      "impacto_pratico": "Questionamentos jurídicos podem afetar a estabilidade de parcerias financeiras firmadas por governos estaduais com bancos públicos.",
       "categoria": "Economia_Comercio",
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 90,
+      "urgencia_score": 91,
       "relevancia_score": 89,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
@@ -1056,20 +1134,21 @@
       ],
       "palavras_chave": [
         "BRB",
-        "depósitos judiciais",
-        "Banco Master",
-        "tribunais"
+        "Depósitos Judiciais",
+        "Economia",
+        "Justiça",
+        "Distrito Federal"
       ],
       "data_publicacao": "2026-11-29T04:06:52Z",
       "links_internos_relacionados": [
         {
           "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os desdobramentos sobre o sistema financeiro nacional e contas públicas."
+          "motivo_conexao": "Acompanha os desdobramentos de instituições financeiras e o cenário econômico nacional."
         }
       ],
       "expires_at": "2026-11-30T05:54:02Z",
-      "updated_at": "2026-11-29T05:54:02Z"
+      "updated_at": "2026-11-29T06:59:23Z"
     },
     {
       "slug": "zelensky-impoe-sancoes-industria-defesa-russia",
@@ -1340,40 +1419,6 @@
       ]
     },
     {
-      "slug": "ataque-ucraniano-base-drone-russia-zaporizhzhia",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T21:40:12Z",
-      "fontes_urls": [
-        "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"
-      ],
-      "resumo_pulso": "Conforme novos relatórios do The Kyiv Independent e da Ukrinform, o ataque de precisão ucraniano contra a unidade de elite de drones russos 'Rubicon' em Zaporizhzhia resultou na destruição de armazéns e na morte de mais de 30 combatentes e líderes militares.",
-      "titulo_curto": "Forças ucranianas atingem base de drones russos em Zaporizhzhia e neutralizam comando",
-      "palavras_chave": [
-        "Ucrânia",
-        "Rússia",
-        "Zaporizhzhia",
-        "Drones",
-        "Guerra"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-11-28T18:30:00Z",
-      "impacto_pratico": "A operação reduz a capacidade operacional de ataques aéreos russos na região ocupada e intensifica o quadro de hostilidades no leste europeu.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The Kyiv Independent",
-        "Ukrinform"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
       "slug": "protestos-violentos-albania-revolucao-dos-flamingos",
       "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
@@ -1433,37 +1478,6 @@
       "horas_em_destaque": 12,
       "paises_envolvidos": [
         "GR"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
-      "slug": "terremoto-magnitude-5-atinge-litoral-california",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-29T06:42:31Z",
-      "updated_at": "2026-11-28T18:42:31Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-california.ghtml"
-      ],
-      "resumo_pulso": "Conforme dados do Serviço Geológico dos Estados Unidos (USGS) repercutidos pelo G1 Mundo, um terremoto de magnitude 5 atingiu a costa da Califórnia na manhã deste sábado. O epicentro ocorreu próximo a Manhattan Beach, na região metropolitana de Los Angeles, sendo seguido por tremores secundários.",
-      "titulo_curto": "Terremoto de magnitude 5 atinge o litoral de Los Angeles na Califórnia",
-      "palavras_chave": [
-        "Califórnia",
-        "Terremoto",
-        "Estados Unidos",
-        "Los Angeles"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-11-28T18:09:03Z",
-      "impacto_pratico": "Moradores e turistas na região de Los Angeles sentiram os tremores, mas autoridades locais não reportaram danos estruturais graves ou alertas imediatos de tsunami.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 85,
-      "horas_em_destaque": 6,
-      "paises_envolvidos": [
-        "US"
       ],
       "links_internos_relacionados": []
     },
