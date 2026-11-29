@@ -2,89 +2,119 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T22:01:12Z",
-  "batch_id": "20261129-2201",
+  "updatedAt": "2026-11-29T22:42:09Z",
+  "batch_id": "20261129-2242",
   "temas_ativos": [
     {
-      "slug": "tensao-estreito-hormuz-petroleo-geopolitica",
-      "titulo_tema": "Escalada de tensões no Estreito de Hormuz e impactos globais",
+      "slug": "valdemar-cancela-reuniao-lula-pl-base-governo",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-01T10:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Valdemar cancela reunião com Lula e afasta PL da base governista",
+      "sintese_nerd": "O recuo do presidente do PL em se reunir com o presidente Lula evidencia a rigidez nas negociações sobre pautas cruciais no Congresso, como a anistia. O distanciamento político reforça a polarização institucional e dificulta a formação de maiorias sólidas para votações fiscais e reformas.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Destacar na editoria de Política os desdobramentos do rompimento do PL com negociações do Planalto.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 93,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "valdemar costa neto",
+        "lula",
+        "pl",
+        "congresso nacional",
+        "anistia",
+        "base do governo",
+        "política brasileira"
+      ],
+      "urgencia_score": 94
+    },
+    {
+      "slug": "tensao-estreito-hormuz-ataques-petroleiros-mercado-petroleo",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Escalada militar no Estreito de Hormuz impacta frete e energia global",
+      "sintese_nerd": "O aumento das hostilidades entre EUA e Irã no Estreito de Hormuz, com explosões em petroleiros e ataques a embarcações, ameaça uma das rotas vitais do escoamento mundial de petróleo. O choque na oferta pressiona os preços internacionales da commodity, gerando risco inflacionário cascata para importadores, incluindo o Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Exibir alerta sobre o impacto dos ataques a petroleiros no Oriente Médio na inflação e nos preços globais de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T22:01:12Z",
       "palavras_chave_busca": [
         "estreito de hormuz",
         "irã",
-        "petróleo",
-        "oriente médio",
-        "segurança energética",
-        "geopolítica global"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a crise no Estreito de Hormuz e os reflexos imediatos no mercado de energia e inflação.",
-      "sintese_nerd": "O aumento das restrições e confrontos militares no Estreito de Hormuz eleva o risco de choques na oferta global de petróleo. Para o Brasil, a instabilidade na rota marítima ameaça pressionar os preços dos combustíveis e impactar as expectativas inflacionárias.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
+        "petroleiros",
+        "crise energética",
+        "geopolítica global",
+        "eua",
+        "petróleo"
+      ]
     },
     {
-      "slug": "eleicoes-espanha-direita-maioria-parlamentar",
-      "titulo_tema": "Direita conquista maioria parlamentar nas eleições na Espanha",
+      "slug": "direita-vence-eleicao-espanha-maioria-parlamentar",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Direita conquista maioria absoluta nas eleições parlamentares da Espanha",
+      "sintese_nerd": "A vitória expressiva da direita com maioria absoluta nas urnas espanholas sela o encerramento do ciclo socialista liderado por Pedro Sánchez desde 2018. O resultado consolida a guinada conservadora em democracias europeias, alterando o eixo de alianças geopolíticas e comerciais no bloco.",
+      "rota_editoria": "/eleicoes",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Cobrir a reviravolta eleitoral europeia e o fim da era Pedro Sánchez na Espanha.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Eleicoes",
       "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
+        "Geopolitica_Radar",
+        "Politica"
       ],
-      "rota_editoria": "/eleicoes",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T22:01:12Z",
       "palavras_chave_busca": [
         "espanha",
-        "eleições",
+        "eleições na europa",
         "direita",
-        "parlamento",
-        "política europeia",
-        "governo sánchez"
-      ],
-      "gatilho_vitrine": "Exibir cobertura sobre a virada à direita nas urnas espanholas e o fim da era do Partido Socialista.",
-      "sintese_nerd": "A vitória da direita nas eleições legislativas na Espanha encerra um longo ciclo político liderado pelo PSOE de Pedro Sánchez e altera o equilíbrio de forças progressistas na Europa Ocidental. O novo cenário reconfigura as prioridades diplomáticas e econômicas do país ibérico em relação à União Europeia.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
+        "parlamento espanhol",
+        "governo",
+        "democracia"
+      ]
     },
     {
-      "slug": "serpo-data-centers-reforma-tributaria",
-      "titulo_tema": "Serpo investe em data centers para suportar reforma tributária",
+      "slug": "transicao-escala-5x2-impacto-comercio-natal",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Implementação da escala 5x2 impõe desafios ao varejo no Natal",
+      "sintese_nerd": "A transição para a jornada máxima de 42 horas semanais em dezembro exige adaptação imediata do comércio em plena preparação para o Natal. A reestruturação de turnos busca equilibrar direitos trabalhistas e a necessidade de manutenção da capacidade operacional do setor.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Explicar como as novas regras trabalhistas de redução de jornada afetam o setor varejista na alta temporada de festas.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
+      "relevancia_score": 82,
+      "categoria_primaria": "Cultura",
       "categorias_cruzadas": [
         "Economia",
-        "Cultura"
+        "Politica"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-03T22:01:12Z",
       "palavras_chave_busca": [
-        "serpro",
-        "reforma tributária",
-        "data centers",
-        "soberania digital",
-        "governo federal",
-        "tecnologia"
-      ],
-      "gatilho_vitrine": "Destacar investimentos em infraestrutura tecnológica estatal para suportar as mudanças estruturais da tributação nacional.",
-      "sintese_nerd": "O plano do Serpro de construir novos data centers robustos visa processar o enorme volume de transações gerado pela reforma tributária, reforçando a soberania digital do Estado. Essa infraestrutura é essencial para garantir a segurança dos dados fiscais e a eficiência operacional das novas regras tributárias.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
+        "escala 5 por 2",
+        "fim da escala 6 por 1",
+        "comércio",
+        "natal",
+        "trabalho",
+        "economia brasileira"
+      ]
     },
     {
       "slug": "pluxee-cancela-cartoes-virtuais-incidente-seguranca",
@@ -221,52 +251,54 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
+      "titulo_tema": "Direita lidera eleições parlamentares na Espanha com possível aliança com a direita radical",
+      "titulo_curto": "Direita lidera eleições parlamentares na Espanha com possível aliança com a direita radical",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 96,
       "ttl_horas": 24,
       "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-29T21:42:24Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
-        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+      "palavras_chave_busca": [
+        "espanha",
+        "partido popular",
+        "eleições",
+        "vox",
+        "governo"
       ],
-      "titulo_tema": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "sintese_nerd": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
-      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "espanha",
-        "eleições",
         "partido popular",
-        "parlamento"
+        "eleições",
+        "vox",
+        "governo"
       ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "gatilho_vitrine": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "impacto_pratico": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
-      "origem_pipeline": "pulso",
+      "gatilho_vitrine": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita e o Vox.",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita e o Vox.",
+      "sintese_nerd": "Resultados impactam diretamente o cenário político e econômico da União Europeia, com desdobramentos nas diretrizes de imigração e parcerias comerciais.",
+      "impacto_pratico": "Resultados impactam diretamente o cenário político e econômico da União Europeia, com desdobramentos nas diretrizes de imigração e parcerias comerciais.",
+      "paises_envolvidos": [
+        "ES"
+      ],
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Mundo",
         "The New York Times - World"
       ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "ES"
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
+        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "eleições",
-        "partido popular",
-        "parlamento"
-      ]
+      "data_publicacao": "2026-11-29T18:40:00Z",
+      "updated_at": "2026-11-29T22:42:09Z"
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -829,139 +861,47 @@
         "defesa",
         "brasil"
       ]
-    },
-    {
-      "slug": "associacao-alzheimer-reage-declaracao-lula-fhc",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T11:22:26Z",
-      "updated_at": "2026-11-29T11:22:26Z",
-      "fontes_urls": [
-        "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml"
-      ],
-      "titulo_tema": "Associação Brasileira de Alzheimer emite nota sobre declaração presidencial acerca de FHC",
-      "resumo_pulso": "Segundo informações publicadas pelo G1 Política, a Associação Brasileira de Alzheimer (ABRAz) manifestou repúdio a uma declaração do presidente Luiz Inácio Lula da Silva sobre o ex-presidente Fernando Henrique Cardoso. A entidade enfatizou que pessoas diagnosticadas com demência mantêm sua dignidade, direitos e relevância histórica.",
-      "sintese_nerd": "Debate nacional sobre o respeito aos direitos e à dignidade de pacientes com doenças neurodegenerativas.",
-      "titulo_curto": "Associação Brasileira de Alzheimer emite nota sobre declaração presidencial acerca de FHC",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "alzheimer",
-        "fhc",
-        "lula",
-        "abraz",
-        "política"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-11-29T11:04:24Z",
-      "gatilho_vitrine": "Segundo informações publicadas pelo G1 Política, a Associação Brasileira de Alzheimer (ABRAz) manifestou repúdio a uma declaração do presidente Luiz Inácio Lula da Silva sobre o ex-presidente Fernando Henrique Cardoso. A entidade enfatizou que pessoas diagnosticadas com demência mantêm sua dignidade, direitos e relevância histórica.",
-      "impacto_pratico": "Debate nacional sobre o respeito aos direitos e à dignidade de pacientes com doenças neurodegenerativas.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "alzheimer",
-        "fhc",
-        "lula",
-        "abraz",
-        "política"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "tensao-estreito-hormuz-petroleo-geopolitica",
-      "titulo_tema": "Escalada de tensões no Estreito de Hormuz e impactos globais",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T22:01:12Z",
-      "palavras_chave_busca": [
-        "estreito de hormuz",
-        "irã",
-        "petróleo",
-        "oriente médio",
-        "segurança energética",
-        "geopolítica global"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a crise no Estreito de Hormuz e os reflexos imediatos no mercado de energia e inflação.",
-      "sintese_nerd": "O aumento das restrições e confrontos militares no Estreito de Hormuz eleva o risco de choques na oferta global de petróleo. Para o Brasil, a instabilidade na rota marítima ameaça pressionar os preços dos combustíveis e impactar as expectativas inflacionárias.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
-    },
-    {
-      "slug": "eleicoes-espanha-direita-maioria-parlamentar",
-      "titulo_tema": "Direita conquista maioria parlamentar nas eleições na Espanha",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/eleicoes",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T22:01:12Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "eleições",
-        "direita",
-        "parlamento",
-        "política europeia",
-        "governo sánchez"
-      ],
-      "gatilho_vitrine": "Exibir cobertura sobre a virada à direita nas urnas espanholas e o fim da era do Partido Socialista.",
-      "sintese_nerd": "A vitória da direita nas eleições legislativas na Espanha encerra um longo ciclo político liderado pelo PSOE de Pedro Sánchez e altera o equilíbrio de forças progressistas na Europa Ocidental. O novo cenário reconfigura as prioridades diplomáticas e econômicas do país ibérico em relação à União Europeia.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
-    },
-    {
-      "slug": "serpo-data-centers-reforma-tributaria",
-      "titulo_tema": "Serpo investe em data centers para suportar reforma tributária",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-03T22:01:12Z",
-      "palavras_chave_busca": [
-        "serpro",
-        "reforma tributária",
-        "data centers",
-        "soberania digital",
-        "governo federal",
-        "tecnologia"
-      ],
-      "gatilho_vitrine": "Destacar investimentos em infraestrutura tecnológica estatal para suportar as mudanças estruturais da tributação nacional.",
-      "sintese_nerd": "O plano do Serpro de construir novos data centers robustos visa processar o enorme volume de transações gerado pela reforma tributária, reforçando a soberania digital do Estado. Essa infraestrutura é essencial para garantir a segurança dos dados fiscais e a eficiência operacional das novas regras tributárias.",
-      "data_publicacao": "2026-11-29T22:01:12Z",
-      "updated_at": "2026-11-29T22:01:12Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "valdemar-cancela-reuniao-lula-pl-base",
+      "titulo_curto": "Valdemar Costa Neto cancela reunião com Lula e afasta PL da base governista",
+      "resumo_pulso": "Segundo apuração do G1 Política, o presidente nacional do PL, Valdemar Costa Neto, cancelou a reunião prevista com o presidente Luiz Inácio Lula da Silva. Em nota, o dirigente afirmou que o partido não fará parte da base do governo e criticou distorções sobre a pauta do encontro.",
+      "impacto_pratico": "A movimentação altera as projeções de articulação política no Congresso Nacional e o diálogo entre governo e oposição.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 93,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml"
+      ],
+      "palavras_chave": [
+        "Valdemar Costa Neto",
+        "Lula",
+        "PL",
+        "Congresso",
+        "Política"
+      ],
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha as relações entre Planalto e partidos da oposição."
+        }
+      ],
+      "expires_at": "2026-12-01T10:28:30Z",
+      "updated_at": "2026-11-29T22:42:09Z"
+    },
     {
       "slug": "pluxee-cancela-cartoes-virtuais-incidente-seguranca",
       "categoria": "Economia_Comercio",
@@ -1074,44 +1014,45 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
+      "titulo_curto": "Direita lidera eleições parlamentares na Espanha com possível aliança com a direita radical",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita e o Vox.",
+      "impacto_pratico": "Resultados impactam diretamente o cenário político e econômico da União Europeia, com desdobramentos nas diretrizes de imigração e parcerias comerciais.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-29T21:42:24Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
-        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
-      ],
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o Partido Popular (PP) lidera a contagem dos votos nas eleições parlamentares antecipadas na Espanha. O comparecimento registrou forte adesão popular, com indicativos de possível composição de governo envolvendo a direita.",
-      "titulo_curto": "Direita lidera apuração das eleições parlamentares antecipadas na Espanha",
-      "palavras_chave": [
-        "Espanha",
-        "Eleições",
-        "Partido Popular",
-        "Parlamento"
+      "paises_envolvidos": [
+        "ES"
       ],
       "urgencia_score": 96,
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "impacto_pratico": "Possível reconfiguração da política interna espanhola e alinhamento diplomático na União Europeia.",
+      "relevancia_score": 95,
       "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 24,
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Mundo",
         "The New York Times - World"
       ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "ES"
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
+        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
+      "palavras_chave": [
+        "Espanha",
+        "Partido Popular",
+        "Eleições",
+        "Vox",
+        "Governo"
+      ],
+      "data_publicacao": "2026-11-29T18:40:00Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza os processos eleitorais e disputas políticas na Europa e no mundo.",
-          "titulo_existente": "Eleições e Democracia no Mundo"
+          "motivo_conexao": "Contextualiza a dinâmica de pleitos parlamentares e mudanças de governos na Europa."
         }
-      ]
+      ],
+      "expires_at": "2026-11-30T18:43:53Z",
+      "updated_at": "2026-11-29T22:42:09Z"
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -1690,37 +1631,118 @@
           "titulo_existente": "Economia no Brasil"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "tensao-estreito-hormuz-ataques-petroleiros-mercado-petroleo",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Escalada militar no Estreito de Hormuz impacta frete e energia global",
+      "sintese_nerd": "O aumento das hostilidades entre EUA e Irã no Estreito de Hormuz, com explosões em petroleiros e ataques a embarcações, ameaça uma das rotas vitais do escoamento mundial de petróleo. O choque na oferta pressiona os preços internacionales da commodity, gerando risco inflacionário cascata para importadores, incluindo o Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Exibir alerta sobre o impacto dos ataques a petroleiros no Oriente Médio na inflação e nos preços globais de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "estreito de hormuz",
+        "irã",
+        "petroleiros",
+        "crise energética",
+        "geopolítica global",
+        "eua",
+        "petróleo"
+      ]
     },
     {
-      "slug": "china-desenvolve-tecnologias-essenciais-6g",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T10:26:22Z",
-      "updated_at": "2026-11-29T10:26:22Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-china/china-desenvolve-mais-de-300-tecnologias-essenciais-para-6g/"
+      "slug": "valdemar-cancela-reuniao-lula-pl-base-governo",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-01T10:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Valdemar cancela reunião com Lula e afasta PL da base governista",
+      "sintese_nerd": "O recuo do presidente do PL em se reunir com o presidente Lula evidencia a rigidez nas negociações sobre pautas cruciais no Congresso, como a anistia. O distanciamento político reforça a polarização institucional e dificulta a formação de maiorias sólidas para votações fiscais e reformas.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Destacar na editoria de Política os desdobramentos do rompimento do PL com negociações do Planalto.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Segundo dados divulgados pelo Poder360, a China contabiliza progressos em mais de 300 tecnologias centrais voltadas para a próxima geração de conectividade móvel (6G). O país, que já acumula milhões de estações-base 5G, defende a cooperação global na padronização do setor.",
-      "titulo_curto": "China avança em mais de 300 tecnologias essenciais para o desenvolvimento do 6G",
-      "palavras_chave": [
-        "China",
-        "6G",
-        "tecnologia",
-        "telecomunicações"
+      "palavras_chave_busca": [
+        "valdemar costa neto",
+        "lula",
+        "pl",
+        "congresso nacional",
+        "anistia",
+        "base do governo",
+        "política brasileira"
+      ]
+    },
+    {
+      "slug": "direita-vence-eleicao-espanha-maioria-parlamentar",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Direita conquista maioria absoluta nas eleições parlamentares da Espanha",
+      "sintese_nerd": "A vitória expressiva da direita com maioria absoluta nas urnas espanholas sela o encerramento do ciclo socialista liderado por Pedro Sánchez desde 2018. O resultado consolida a guinada conservadora em democracias europeias, alterando o eixo de alianças geopolíticas e comerciais no bloco.",
+      "rota_editoria": "/eleicoes",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Cobrir a reviravolta eleitoral europeia e o fim da era Pedro Sánchez na Espanha.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
       ],
-      "urgencia_score": 82,
-      "data_publicacao": "2026-11-29T10:20:32Z",
-      "impacto_pratico": "Avanços tecnológicos globais influenciam diretamente as cadeias de suprimento de telecomunicações e a competitividade industrial internacional.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360"
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições na europa",
+        "direita",
+        "parlamento espanhol",
+        "governo",
+        "democracia"
+      ]
+    },
+    {
+      "slug": "transicao-escala-5x2-impacto-comercio-natal",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T22:28:30Z",
+      "updated_at": "2026-11-29T22:28:30Z",
+      "titulo_tema": "Implementação da escala 5x2 impõe desafios ao varejo no Natal",
+      "sintese_nerd": "A transição para a jornada máxima de 42 horas semanais em dezembro exige adaptação imediata do comércio em plena preparação para o Natal. A reestruturação de turnos busca equilibrar direitos trabalhistas e a necessidade de manutenção da capacidade operacional do setor.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-11-29T22:28:30Z",
+      "gatilho_vitrine": "Explicar como as novas regras trabalhistas de redução de jornada afetam o setor varejista na alta temporada de festas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
       ],
-      "relevancia_score": 85,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "CN"
-      ],
-      "links_internos_relacionados": []
+      "palavras_chave_busca": [
+        "escala 5 por 2",
+        "fim da escala 6 por 1",
+        "comércio",
+        "natal",
+        "trabalho",
+        "economia brasileira"
+      ]
     }
   ]
 }
