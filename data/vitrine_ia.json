@@ -2,82 +2,156 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-29T18:43:53Z",
-  "batch_id": "20261129-1843",
+  "updatedAt": "2026-11-29T19:11:16Z",
+  "batch_id": "20261129-1911",
   "temas_ativos": [
     {
-      "slug": "fachin-chama-de-inadequada-possibilidade-indicar-nomes-stf",
-      "titulo_tema": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
-      "titulo_curto": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
+      "slug": "eleicoes-espanha-participacao-recorde-impacto-politico",
+      "titulo_tema": "Eleições parlamentares na Espanha registram alta participação popular e incerteza política",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Eleicoes",
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 92,
-      "ttl_horas": 12,
-      "expires_at": "2026-11-30T06:43:53Z",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T19:11:16Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições na espanha",
+        "pedro sánchez",
+        "parlamento europeu",
+        "crise habitacional",
+        "esquerda e direita"
+      ],
+      "gatilho_vitrine": "Destaque a cobertura das eleições espanholas e analise o avanço das correntes políticas na Europa e os reflexos econômicos locais.",
+      "sintese_nerd": "O pleito antecipado convocado pelo premiê Pedro Sánchez ocorre em meio a uma forte crise habitacional e polarização extrema. O comparecimento recorde às urnas redefine o equilíbrio de forças entre a esquerda tradicional e o avanço da direita radical na Europa.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    },
+    {
+      "slug": "opep-mantem-cotas-petroleo-2027",
+      "titulo_tema": "Opep+ decide manter cotas de produção de petróleo inalteradas para o início de 2027",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T19:11:16Z",
+      "palavras_chave_busca": [
+        "opep+",
+        "petróleo",
+        "produção de petróleo",
+        "mercado de energia",
+        "inflação global",
+        "economia internacional"
+      ],
+      "gatilho_vitrine": "Conecte a decisão da Opep+ de congelar a oferta de petróleo com os impactos diretos nos preços dos combustíveis e na inflação global.",
+      "sintese_nerd": "A decisão da Opep+ de não alterar as cotas de extração no primeiro trimestre de 2027 busca estabilizar os preços internacionais diante de uma demanda global volátil. Para o consumidor brasileiro, a medida mantém a pressão sobre os custos de importação e derivados de petróleo.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    },
+    {
+      "slug": "fachin-critica-sugestao-nomes-stf",
+      "titulo_tema": "Presidente do STF, Edson Fachin, rejeita consulta para indicação de novos ministros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-01T07:11:16Z",
       "palavras_chave_busca": [
         "edson fachin",
         "stf",
-        "indicação",
+        "indicação ao supremo",
+        "separação de poderes",
         "supremo tribunal federal",
-        "separação de poderes"
+        "governo lula"
       ],
-      "palavras_chave": [
-        "edson fachin",
-        "stf",
-        "indicação",
-        "supremo tribunal federal",
-        "separação de poderes"
-      ],
-      "gatilho_vitrine": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
-      "resumo_pulso": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
-      "sintese_nerd": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
-      "impacto_pratico": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "G1 Política",
-        "Poder360"
-      ],
+      "gatilho_vitrine": "Analise as declarações institucionais de Edson Fachin sobre a separação dos Poderes na escolha de ministros para o STF.",
+      "sintese_nerd": "As declarações do presidente do STF defendendo a independência na formação da Corte reforçam os limites institucionais entre o Judiciário e o Executivo. O debate recoloca em evidência o rito de escolha e a análise que caberá ao Senado Federal.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    },
+    {
+      "slug": "fachin-chama-de-inadequada-possibilidade-indicar-nomes-stf",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 12,
+      "expires_at": "2026-11-30T06:43:53Z",
+      "updated_at": "2026-11-29T18:43:53Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
         "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/"
       ],
+      "titulo_tema": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
+      "resumo_pulso": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
+      "sintese_nerd": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
+      "titulo_curto": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "edson fachin",
+        "stf",
+        "indicação",
+        "supremo tribunal federal",
+        "separação de poderes"
+      ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-11-29T18:40:28Z",
-      "updated_at": "2026-11-29T18:43:53Z"
-    },
-    {
-      "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
-      "titulo_tema": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
-      "titulo_curto": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
+      "impacto_pratico": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Política",
+        "Poder360"
+      ],
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 90,
+      "palavras_chave_busca": [
+        "edson fachin",
+        "stf",
+        "indicação",
+        "supremo tribunal federal",
+        "separação de poderes"
+      ]
+    },
+    {
+      "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-11-30T18:43:53Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "eleições",
-        "pedro sánchez",
-        "união europeia",
-        "política internacional"
+      "updated_at": "2026-11-29T18:43:53Z",
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
+      "titulo_tema": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
+      "resumo_pulso": "Conforme apuração da BBC News Brasil e do The New York Times, as eleições parlamentares antecipadas na Espanha registraram um comparecimento expressivo, com taxas significativamente superiores aos pleitos anteriores. O cenário coloca em risco a permanência do primeiro-ministro Pedro Sánchez frente ao avanço de blocos conservadores e de direita radical.",
+      "sintese_nerd": "Pode redesenhar o panorama político da União Europeia e alterar alianças diplomáticas e comerciais no bloco.",
+      "titulo_curto": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "espanha",
         "eleições",
@@ -85,23 +159,31 @@
         "união europeia",
         "política internacional"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-11-29T18:40:00Z",
       "gatilho_vitrine": "Conforme apuração da BBC News Brasil e do The New York Times, as eleições parlamentares antecipadas na Espanha registraram um comparecimento expressivo, com taxas significativamente superiores aos pleitos anteriores. O cenário coloca em risco a permanência do primeiro-ministro Pedro Sánchez frente ao avanço de blocos conservadores e de direita radical.",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil e do The New York Times, as eleições parlamentares antecipadas na Espanha registraram um comparecimento expressivo, com taxas significativamente superiores aos pleitos anteriores. O cenário coloca em risco a permanência do primeiro-ministro Pedro Sánchez frente ao avanço de blocos conservadores e de direita radical.",
-      "sintese_nerd": "Pode redesenhar o panorama político da União Europeia e alterar alianças diplomáticas e comerciais no bloco.",
       "impacto_pratico": "Pode redesenhar o panorama político da União Europeia e alterar alianças diplomáticas e comerciais no bloco.",
-      "paises_envolvidos": [
-        "ES"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "BBC News Brasil",
         "The New York Times - World"
       ],
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-        "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "ES"
       ],
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "updated_at": "2026-11-29T18:43:53Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições",
+        "pedro sánchez",
+        "união europeia",
+        "política internacional"
+      ]
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -151,114 +233,6 @@
         "kharkiv",
         "dnipro",
         "bombardeios"
-      ]
-    },
-    {
-      "slug": "pib-global-brics-superacao-paises-desenvolvidos",
-      "status": "novo",
-      "ttl_horas": 168,
-      "expires_at": "2026-12-06T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Economias emergentes do Brics+ devem superar o PIB dos países desenvolvidos até 2034",
-      "sintese_nerd": "Projeções macroeconômicas globais indicam que o bloco Brics+ expandirá sua fatia no PIB mundial para 40% até 2050, invertendo a hegemonia histórica do G7. Esse rearranjo altera fluxos de comércio exterior, investimentos externos diretos e a dinâmica cambial que afeta diretamente países emergentes como o Brasil.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Exibir no topo da editoria de Geopolítica e Economia como um sinal estrutural de longo prazo sobre o redesenho da ordem financeira global.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "brics",
-        "pib global",
-        "economias emergentes",
-        "mercados globais",
-        "geopolítica econômica",
-        "blocos comerciais"
-      ]
-    },
-    {
-      "slug": "eleicoes-espanha-extrema-direita-estrategia-janones",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Eleições cruciais na Espanha com avanço da extrema direita e teste de estratégias digitais",
-      "sintese_nerd": "O pleito antecipado na Espanha atrai atenção internacional pelo avanço da direita radical e pela importação de táticas de mobilização via WhatsApp testadas no Brasil. O resultado reconfigura o equilíbrio de poder político na Europa e debate os limites da polarização digital.",
-      "rota_editoria": "/eleicoes",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Destacar na seção de Eleições e Política para ilustrar o impacto de táticas de mobilização digital importadas do Brasil no cenário político europeu.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Politica",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "eleições na espanha",
-        "extrema direita",
-        "estratégia digital",
-        "política europeia",
-        "democracia",
-        "eleições antecipadas"
-      ]
-    },
-    {
-      "slug": "eleicao-equador-governo-noboa-crise-climatica",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Equador vai às urnas em eleições locais decisivas sob forte impacto de chuvas e crise política",
-      "sintese_nerd": "As eleições locais e de autoridades de controle no Equador testam a base de sustentação do governo de Daniel Noboa em meio a severos eventos climáticos adversos. A capacidade de resposta institucional do país sul-americano impacta diretamente a segurança e cooperação regional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Inserir no radar geopolítico e de eleições para monitorar a estabilidade democrática e governabilidade na região andina.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "eleições no equador",
-        "daniel noboa",
-        "governo equatoriano",
-        "américa latina",
-        "crise climática",
-        "estabilidade institucional"
-      ]
-    },
-    {
-      "slug": "taiwan-eleicoes-meta-reunificacao-china",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Pequim reitera meta de reunificação com Taiwan após novos desdobramentos eleitorais locais",
-      "sintese_nerd": "O governo chinês reafirmou a diretriz de 'uma China' e manteve a meta de reunificação com Taiwan ignorando resultados locais. A queda de braço geopolítica no estreito de Taiwan continua como um dos principais pontos de atrito tecnológico e militar global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Posicionar na editoria de Geopolítica para rastrear tensões de segurança internacional e riscos ao comércio global de semicondutores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "taiwan",
-        "china",
-        "reunificação",
-        "geopolítica asiática",
-        "estreito de taiwan",
-        "diplomacia internacional"
       ]
     },
     {
@@ -868,29 +842,103 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "eleicoes-espanha-participacao-recorde-impacto-politico",
+      "titulo_tema": "Eleições parlamentares na Espanha registram alta participação popular e incerteza política",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Eleicoes",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-01T19:11:16Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições na espanha",
+        "pedro sánchez",
+        "parlamento europeu",
+        "crise habitacional",
+        "esquerda e direita"
+      ],
+      "gatilho_vitrine": "Destaque a cobertura das eleições espanholas e analise o avanço das correntes políticas na Europa e os reflexos econômicos locais.",
+      "sintese_nerd": "O pleito antecipado convocado pelo premiê Pedro Sánchez ocorre em meio a uma forte crise habitacional e polarização extrema. O comparecimento recorde às urnas redefine o equilíbrio de forças entre a esquerda tradicional e o avanço da direita radical na Europa.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    },
+    {
+      "slug": "opep-mantem-cotas-petroleo-2027",
+      "titulo_tema": "Opep+ decide manter cotas de produção de petróleo inalteradas para o início de 2027",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-02T19:11:16Z",
+      "palavras_chave_busca": [
+        "opep+",
+        "petróleo",
+        "produção de petróleo",
+        "mercado de energia",
+        "inflação global",
+        "economia internacional"
+      ],
+      "gatilho_vitrine": "Conecte a decisão da Opep+ de congelar a oferta de petróleo com os impactos diretos nos preços dos combustíveis e na inflação global.",
+      "sintese_nerd": "A decisão da Opep+ de não alterar as cotas de extração no primeiro trimestre de 2027 busca estabilizar os preços internacionais diante de uma demanda global volátil. Para o consumidor brasileiro, a medida mantém a pressão sobre os custos de importação e derivados de petróleo.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    },
+    {
+      "slug": "fachin-critica-sugestao-nomes-stf",
+      "titulo_tema": "Presidente do STF, Edson Fachin, rejeita consulta para indicação de novos ministros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-01T07:11:16Z",
+      "palavras_chave_busca": [
+        "edson fachin",
+        "stf",
+        "indicação ao supremo",
+        "separação de poderes",
+        "supremo tribunal federal",
+        "governo lula"
+      ],
+      "gatilho_vitrine": "Analise as declarações institucionais de Edson Fachin sobre a separação dos Poderes na escolha de ministros para o STF.",
+      "sintese_nerd": "As declarações do presidente do STF defendendo a independência na formação da Corte reforçam os limites institucionais entre o Judiciário e o Executivo. O debate recoloca em evidência o rito de escolha e a análise que caberá ao Senado Federal.",
+      "data_publicacao": "2026-11-29T19:11:16Z",
+      "updated_at": "2026-11-29T19:11:16Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "fachin-chama-de-inadequada-possibilidade-indicar-nomes-stf",
-      "titulo_curto": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
-      "resumo_pulso": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
-      "impacto_pratico": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política",
-        "Poder360"
-      ],
+      "expires_at": "2026-11-30T06:43:53Z",
+      "updated_at": "2026-11-29T18:43:53Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
         "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/"
       ],
+      "resumo_pulso": "Segundo declaração do presidente do Supremo Tribunal Federal, Edson Fachin, repassada ao G1 e ao Poder360, a participação do chefe da Corte na escolha de nomes para a vaga presidencial no STF fere o princípio constitucional da separação de poderes. Fachin ressaltou que a prerrogativa é exclusiva do Executivo com subsequente análise do Senado.",
+      "titulo_curto": "Fachin classifica como inadequada sugestão de nomes para indicação ao STF",
       "palavras_chave": [
         "Edson Fachin",
         "STF",
@@ -898,39 +946,39 @@
         "Supremo Tribunal Federal",
         "Separação de Poderes"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-11-29T18:40:28Z",
+      "impacto_pratico": "Esclarece o rito institucional e afasta interferências internas do Judiciário na composição de vagas da Suprema Corte.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política",
+        "Poder360"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Complementa a discussão sobre a separação de poderes e a atuação da mais alta corte do país."
+          "motivo_conexao": "Complementa a discussão sobre a separação de poderes e a atuação da mais alta corte do país.",
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
         }
-      ],
-      "expires_at": "2026-11-30T06:43:53Z",
-      "updated_at": "2026-11-29T18:43:53Z"
+      ]
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
-      "titulo_curto": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil e do The New York Times, as eleições parlamentares antecipadas na Espanha registraram um comparecimento expressivo, com taxas significativamente superiores aos pleitos anteriores. O cenário coloca em risco a permanência do primeiro-ministro Pedro Sánchez frente ao avanço de blocos conservadores e de direita radical.",
-      "impacto_pratico": "Pode redesenhar o panorama político da União Europeia e alterar alianças diplomáticas e comerciais no bloco.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "ES"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "The New York Times - World"
-      ],
+      "expires_at": "2026-11-30T18:43:53Z",
+      "updated_at": "2026-11-29T18:43:53Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
         "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
       ],
+      "resumo_pulso": "Conforme apuração da BBC News Brasil e do The New York Times, as eleições parlamentares antecipadas na Espanha registraram um comparecimento expressivo, com taxas significativamente superiores aos pleitos anteriores. O cenário coloca em risco a permanência do primeiro-ministro Pedro Sánchez frente ao avanço de blocos conservadores e de direita radical.",
+      "titulo_curto": "Espanha registra comparecimento recorde em eleição antecipada crucial para Sánchez",
       "palavras_chave": [
         "Espanha",
         "Eleições",
@@ -938,16 +986,26 @@
         "União Europeia",
         "Política Internacional"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-11-29T18:40:00Z",
+      "impacto_pratico": "Pode redesenhar o panorama político da União Europeia e alterar alianças diplomáticas e comerciais no bloco.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "The New York Times - World"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "ES"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza os impactos de processos eleitorais internacionais e mudanças de governos na geopolítica global."
+          "motivo_conexao": "Contextualiza os impactos de processos eleitorais internacionais e mudanças de governos na geopolítica global.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-29T18:43:53Z"
+      ]
     },
     {
       "slug": "ucrania-ataques-kharkiv-dnipro",
@@ -1632,116 +1690,6 @@
           "motivo_conexao": "Relaciona parcerias bilaterais com o redesenho das cadeias globais de suprimento.",
           "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pib-global-brics-superacao-paises-desenvolvidos",
-      "status": "novo",
-      "ttl_horas": 168,
-      "expires_at": "2026-12-06T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Economias emergentes do Brics+ devem superar o PIB dos países desenvolvidos até 2034",
-      "sintese_nerd": "Projeções macroeconômicas globais indicam que o bloco Brics+ expandirá sua fatia no PIB mundial para 40% até 2050, invertendo a hegemonia histórica do G7. Esse rearranjo altera fluxos de comércio exterior, investimentos externos diretos e a dinâmica cambial que afeta diretamente países emergentes como o Brasil.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Exibir no topo da editoria de Geopolítica e Economia como um sinal estrutural de longo prazo sobre o redesenho da ordem financeira global.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "brics",
-        "pib global",
-        "economias emergentes",
-        "mercados globais",
-        "geopolítica econômica",
-        "blocos comerciais"
-      ]
-    },
-    {
-      "slug": "eleicoes-espanha-extrema-direita-estrategia-janones",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Eleições cruciais na Espanha com avanço da extrema direita e teste de estratégias digitais",
-      "sintese_nerd": "O pleito antecipado na Espanha atrai atenção internacional pelo avanço da direita radical e pela importação de táticas de mobilização via WhatsApp testadas no Brasil. O resultado reconfigura o equilíbrio de poder político na Europa e debate os limites da polarização digital.",
-      "rota_editoria": "/eleicoes",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Destacar na seção de Eleições e Política para ilustrar o impacto de táticas de mobilização digital importadas do Brasil no cenário político europeu.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Politica",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "eleições na espanha",
-        "extrema direita",
-        "estratégia digital",
-        "política europeia",
-        "democracia",
-        "eleições antecipadas"
-      ]
-    },
-    {
-      "slug": "eleicao-equador-governo-noboa-crise-climatica",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-01T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Equador vai às urnas em eleições locais decisivas sob forte impacto de chuvas e crise política",
-      "sintese_nerd": "As eleições locais e de autoridades de controle no Equador testam a base de sustentação do governo de Daniel Noboa em meio a severos eventos climáticos adversos. A capacidade de resposta institucional do país sul-americano impacta diretamente a segurança e cooperação regional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Inserir no radar geopolítico e de eleições para monitorar a estabilidade democrática e governabilidade na região andina.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "eleições no equador",
-        "daniel noboa",
-        "governo equatoriano",
-        "américa latina",
-        "crise climática",
-        "estabilidade institucional"
-      ]
-    },
-    {
-      "slug": "taiwan-eleicoes-meta-reunificacao-china",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-02T16:27:12Z",
-      "updated_at": "2026-11-29T16:27:12Z",
-      "titulo_tema": "Pequim reitera meta de reunificação com Taiwan após novos desdobramentos eleitorais locais",
-      "sintese_nerd": "O governo chinês reafirmou a diretriz de 'uma China' e manteve a meta de reunificação com Taiwan ignorando resultados locais. A queda de braço geopolítica no estreito de Taiwan continua como um dos principais pontos de atrito tecnológico e militar global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-29T16:27:12Z",
-      "gatilho_vitrine": "Posicionar na editoria de Geopolítica para rastrear tensões de segurança internacional e riscos ao comércio global de semicondutores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "taiwan",
-        "china",
-        "reunificação",
-        "geopolítica asiática",
-        "estreito de taiwan",
-        "diplomacia internacional"
       ]
     }
   ]
