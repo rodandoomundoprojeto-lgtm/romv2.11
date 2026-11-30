@@ -19743,7 +19743,17 @@
   })();
 
   /* ---------- sugestão & formulários unificados (/api/contato no Cloudflare Pages + fallback FormSubmit) ---------- */
-  var FB_ENDPOINT = 'https://formsubmit.co/ajax/contato@rodandoomundo.com.br';
+  var EMAIL_CONTATO = 'contato@rodandoomundo.com.br';
+  var EMAIL_PROJETO = 'rodandoomundoprojeto@gmail.com';
+
+  function emailDestino(payload) {
+    var canal = String(payload && payload.canal || '').toLowerCase();
+    return (canal === 'bug' || canal === 'sugestao') ? EMAIL_PROJETO : EMAIL_CONTATO;
+  }
+
+  function fbEndpointPara(payload) {
+    return 'https://formsubmit.co/ajax/' + emailDestino(payload);
+  }
 
   function enviarDadosFormulario(payload) {
     // 1º Tenta a rota /api/contato no Cloudflare Pages Functions
@@ -19763,7 +19773,7 @@
       })
       .catch(function () {
         // 2º Se a API interna falhar, tenta FormSubmit via AJAX direto
-        return fetch(FB_ENDPOINT, {
+        return fetch(fbEndpointPara(payload), {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify(payload)
@@ -19821,6 +19831,7 @@
         _subject: 'Rodando o Mundo — Sugestão',
         _template: 'table',
         _captcha: 'false',
+        canal: 'sugestao',
         Nota: fd.get('nota') ? fd.get('nota') + ' de 5' : 'não informada',
         Nome: fd.get('nome') || 'anônimo',
         'Sugestão': msgVal,
@@ -20801,6 +20812,7 @@
           _subject: 'Rodando o Mundo — Relato de Erro / Bug',
           _template: 'table',
           _captcha: 'false',
+          canal: 'bug',
           Descricao: desc,
           Email: email || 'não informado',
           Rota: window.location.pathname || '/',

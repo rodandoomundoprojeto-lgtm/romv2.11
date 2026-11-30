@@ -93,7 +93,6 @@ def admin_lite_page():
     return Response(status_code=404)
 
 
-
 def _registrar_falha_auditoria_ciclo(db_url: str, erro: str) -> None:
     """Auditoria obrigatória em falhas do ciclo editorial (pipeline nunca silencioso)."""
     if not db_url:

@@ -14,6 +14,24 @@
 
   var feedCache = null;
   var youtubeCache = null;
+  var LAST_INVALIDATION_TS = null;
+
+  function lerInvalidacaoTs() {
+    try {
+      var v = localStorage.getItem('rom_pilulas_shorts_invalidate_ts');
+      return v ? parseInt(v, 10) : 0;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  function verificarInvalidacaoPilulasShorts() {
+    var ts = lerInvalidacaoTs();
+    if (ts && ts !== LAST_INVALIDATION_TS) {
+      LAST_INVALIDATION_TS = ts;
+      initShortsCarousel();
+    }
+  }
 
   function enforceDarkHudDefault() {
     try {
@@ -901,6 +919,22 @@
     setInterval(initShortsCarousel, 900000); // Auto-refresh a cada 15 min
     initTeleporteGlobal();
     initMapHoverCard();
+
+    LAST_INVALIDATION_TS = lerInvalidacaoTs();
+
+    // Atualiza imediatamente quando o admin salva em outra aba (sinal definido em sinalizarInvalidacaoPilulasShortsPublico)
+    window.addEventListener('storage', function (e) {
+      if (e.key === 'rom_pilulas_shorts_invalidate_ts') {
+        verificarInvalidacaoPilulasShorts();
+      }
+    });
+
+    // Re-verifica invalidação ao voltar para a aba
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) {
+        verificarInvalidacaoPilulasShorts();
+      }
+    });
   }
 
   window.initShortsCarousel = initShortsCarousel;

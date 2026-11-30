@@ -50,7 +50,10 @@ export async function onRequestPost(context) {
   }
 
   const apiKey = getResendKey(env);
-  const destEmail = 'contato@rodandoomundo.com.br';
+  const EMAIL_CONTATO = 'contato@rodandoomundo.com.br';
+  const EMAIL_PROJETO = 'rodandoomundoprojeto@gmail.com';
+  const canal = String(data.canal || '').toLowerCase();
+  const destEmail = (canal === 'bug' || canal === 'sugestao') ? EMAIL_PROJETO : EMAIL_CONTATO;
   const fromEmail = env.RESEND_FROM_EMAIL || 'Rodando o Mundo <contato@rodandoomundo.com.br>';
   const userEmail = (data.email || data._replyto || data['E-mail'] || data['E-mail de Contato'] || '').trim();
   const subject = data._subject || 'Novo contato — Rodando o Mundo';
