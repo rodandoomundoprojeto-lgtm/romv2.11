@@ -2,91 +2,60 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-30T19:37:17Z",
-  "batch_id": "20261130-1937",
+  "updatedAt": "2026-11-30T20:44:08Z",
+  "batch_id": "20261130-2043",
   "temas_ativos": [
     {
-      "slug": "divida-publica-federal-cresce-impacto-juros-pib-brasil",
+      "slug": "ministerio-publico-investiga-contratos-natal-sao-paulo",
+      "titulo_tema": "Ministério Público abre inquérito civil para investigar contratos de decoração natalina em São Paulo",
+      "titulo_curto": "Ministério Público abre inquérito civil para investigar contratos de decoração natalina em São Paulo",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T19:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "Dívida pública federal atinge R$ 9,5 trilhões e endividamento sobe a 83,7% do PIB",
-      "sintese_nerd": "O aumento expressivo da dívida pública federal para R$ 9,5 trilhões e 83,7% do PIB reflete a pressão prolongada das taxas de juros elevadas e o custo de captação do Tesouro. Esse cenário restringe a margem de manobra fiscal do governo e eleva o prêmio de risco para os investimentos no país.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Destacar o avanço do endividamento público e a pressão dos juros nas contas do governo para conectar com o debate fiscal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "divida publica",
-        "tesouro nacional",
-        "pib brasileiro",
-        "juros da divida",
-        "deficit fiscal",
-        "economia brasil"
-      ]
-    },
-    {
-      "slug": "eleicoes-pressionam-juros-divida-publica-tesouro",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-02T07:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "Efeitos das eleições nos juros da dívida pública e reações do Tesouro Nacional",
-      "sintese_nerd": "A incerteza política gerada durante o período eleitoral elevou as taxas dos títulos públicos em mais de 2 pontos percentuais, forçando o Tesouro a realizar intervenções via recompras extraordinárias. Esse mecanismo evidencia a vulnerabilidade imediata dos fundamentos fiscais do país a choques de expectativa política.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Relacionar a volatilidade eleitoral com o encarecimento do custo da dívida soberana e as operações de recompra do Tesouro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Cultura",
+      "categoria": "Sociedade_Cultura",
       "categorias_cruzadas": [
         "Economia",
-        "Eleicoes"
+        "Resumo_Ultimas"
       ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 83,
+      "urgencia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T20:44:08Z",
       "palavras_chave_busca": [
-        "tesouro nacional",
-        "juros da divida",
-        "eleicoes brasil",
-        "mercado financeiro",
-        "titulos publicos"
-      ]
+        "ministério público",
+        "prefeitura de são paulo",
+        "decoração de natal",
+        "inquérito civil"
+      ],
+      "palavras_chave": [
+        "ministério público",
+        "prefeitura de são paulo",
+        "decoração de natal",
+        "inquérito civil"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil e do Poder360, o Ministério Público de São Paulo instaurou inquérito civil para apurar possíveis irregularidades no planejamento, execução e custeio dos contratos firmados pela Prefeitura de São Paulo para a decoração de Natal na capital.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do Poder360, o Ministério Público de São Paulo instaurou inquérito civil para apurar possíveis irregularidades no planejamento, execução e custeio dos contratos firmados pela Prefeitura de São Paulo para a decoração de Natal na capital.",
+      "sintese_nerd": "Investigação sobre a lisura e os custos de gastos públicos municipais voltados a eventos festivos.",
+      "impacto_pratico": "Investigação sobre a lisura e os custos de gastos públicos municipais voltados a eventos festivos.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
+        "https://www.poder360.com.br/poder-brasil/mp-abre-inquerito-para-investigar-contratos-da-decoracao-de-natal-em-sp/"
+      ],
+      "data_publicacao": "2026-11-30T20:37:55Z",
+      "updated_at": "2026-11-30T20:44:08Z"
     },
     {
-      "slug": "cvm-regulacao-mercado-preditivo-brasil",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T19:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "CVM avança para regular mercado preditivo no Brasil até o final do ano",
-      "sintese_nerd": "A iniciativa da CVM de regulamentar o segmento de mercados preditivos busca dar segurança jurídica a investidores profissionais, mantendo restrições sobre plataformas globais de apostas. A medida define novos padrões de compliance para o setor financeiro digital em expansão.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Mostrar os limites da nova regulamentação da CVM para mercados preditivos e o veto a plataformas estrangeiras.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "cvm",
-        "mercado preditivo",
-        "regulacao financeira",
-        "investidor profissional",
-        "apostas online"
-      ]
-    },
-    {
-      "slug": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
-      "titulo_tema": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
-      "titulo_curto": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
+      "slug": "senado-analisa-pec-fundo-constitucional-df",
+      "titulo_tema": "Senado inclui PEC do Fundo Constitucional do Distrito Federal na pauta do Plenário",
+      "titulo_curto": "Senado inclui PEC do Fundo Constitucional do Distrito Federal na pauta do Plenário",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
@@ -96,84 +65,254 @@
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "urgencia_score": 89,
+      "relevancia_score": 84,
+      "urgencia_score": 85,
       "ttl_horas": 24,
-      "expires_at": "2026-12-01T18:25:09Z",
+      "expires_at": "2026-12-01T20:44:08Z",
       "palavras_chave_busca": [
-        "israel",
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "política"
+        "senado federal",
+        "fundo constitucional do df",
+        "orçamento",
+        "segurança pública"
       ],
       "palavras_chave": [
-        "israel",
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "política"
+        "senado federal",
+        "fundo constitucional do df",
+        "orçamento",
+        "segurança pública"
       ],
-      "gatilho_vitrine": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
-      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
-      "sintese_nerd": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
-      "impacto_pratico": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
-      "paises_envolvidos": [
-        "IL"
-      ],
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
-        "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
-      ],
-      "data_publicacao": "2026-11-30T18:21:40Z",
-      "updated_at": "2026-11-30T19:37:17Z"
-    },
-    {
-      "slug": "caged-outubro-pior-resultado-governo-lula",
-      "titulo_tema": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
-      "titulo_curto": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "urgencia_score": 88,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T18:25:09Z",
-      "palavras_chave_busca": [
-        "caged",
-        "emprego",
-        "taxa de juros",
-        "economia"
-      ],
-      "palavras_chave": [
-        "caged",
-        "emprego",
-        "taxa de juros",
-        "economia"
-      ],
-      "gatilho_vitrine": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
-      "resumo_pulso": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
-      "sintese_nerd": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
-      "impacto_pratico": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
+      "gatilho_vitrine": "Segundo informações da Agência Senado, o Plenário da Casa incluiu na pauta de votações a Proposta de Emenda à Constituição (PEC) 1/2025, que visa garantir a correção anual dos repasses federais ao Fundo Constitucional do DF, voltado ao custeio da segurança pública distrital.",
+      "resumo_pulso": "Segundo informações da Agência Senado, o Plenário da Casa incluiu na pauta de votações a Proposta de Emenda à Constituição (PEC) 1/2025, que visa garantir a correção anual dos repasses federais ao Fundo Constitucional do DF, voltado ao custeio da segurança pública distrital.",
+      "sintese_nerd": "Possível alteração na previsibilidade orçamentária para a manutenção das forças de segurança do Distrito Federal.",
+      "impacto_pratico": "Possível alteração na previsibilidade orçamentária para a manutenção das forças de segurança do Distrito Federal.",
       "paises_envolvidos": [
         "BR"
       ],
       "veiculos_origem": [
-        "InfoMoney Mercados"
+        "Agência Senado"
       ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta"
+      ],
+      "data_publicacao": "2026-11-30T20:09:23Z",
+      "updated_at": "2026-11-30T20:44:08Z"
+    },
+    {
+      "slug": "divida-publica-federal-bate-recorde-eleicoes-juros",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T19:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Dívida pública federal atinge R$ 9,5 trilhões impulsionada por juros e pressões pós-eleitorais",
+      "sintese_nerd": "O aumento da dívida pública federal para R$ 9,5 trilhões reflete a pressão combinada de patamares elevados de juros e a volatilidade trazida pelas incertezas do ciclo eleitoral. Esse cenário comprime o espaço fiscal do governo e encarece o custo de captação, afetando diretamente as expectativas dos mercados financeiros sobre a estabilidade macroeconômica brasileira.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Exibir na home o impacto do crescimento do endividamento brasileiro e sua relação com os juros altos e o cenário eleitoral recente.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Eleicoes",
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "divida publica federal",
+        "tesouro nacional",
+        "juros da divida",
+        "impacto eleitoral economia",
+        "contas publicas",
+        "deficit fiscal"
+      ]
+    },
+    {
+      "slug": "transicao-ministerio-fazenda-trabuco-pt-politica-fiscal",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-02T07:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Negociações entre PT e equipe econômica de Trabuco buscam alinhar política fiscal e monetária",
+      "sintese_nerd": "As conversas entre lideranças do PT e o indicado para a Fazenda mostram uma tentativa de harmonizar as diretrizes de gasto público defendidas pela base política com a ortodoxia exigida pelo controle da inflação. O sucesso desse diálogo determinará a credibilidade do arcabouço fiscal nos primeiros meses de 2027.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Destacar as articulações políticas em torno da futura gestão econômica e a recepção das propostas do partido na base governista.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ministerio da fazenda",
+        "trabuco",
+        "politica fiscal e monetaria",
+        "partido dos trabalhadores",
+        "economia brasil 2027"
+      ]
+    },
+    {
+      "slug": "iran-ameaca-alvos-economicos-eua-oriente-medio",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T19:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Irã identifica ativos econômicos dos EUA no Oriente Médio em meio a crescentes tensões de segurança",
+      "sintese_nerd": "A advertência de Teheran sobre a mira em ativos econômicos e militares dos Estados Unidos eleva o risco sistêmico de um conflito prolongado na Ásia Ocidental. Isso gera instabilidade imediata nas cadeias de suprimento energético e volatilidade no preço internacional do petróleo, com ecos na inflação global.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Posicionar no radar geopolítico as ameaças iranianas a instalações e interesses econômicos norte-americanos e os reflexos nos mercados globais de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "irã eua",
+        "segurança oriente medio",
+        "alvos economicos americanos",
+        "geopolitica petroleo",
+        "conflito regional"
+      ]
+    },
+    {
+      "slug": "dino-segue-moraes-vota-mantem-passaportes-flavio-bolsonaro",
+      "titulo_tema": "STF: Flávio Dino acompanha Moraes e vota por manter passaportes de Flávio Bolsonaro suspensos",
+      "titulo_curto": "STF: Flávio Dino acompanha Moraes e vota por manter passaportes de Flávio Bolsonaro suspensos",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T20:44:08Z",
+      "palavras_chave_busca": [
+        "flávio dino",
+        "alexandre de moraes",
+        "stf",
+        "flávio bolsonaro",
+        "passaportes"
+      ],
+      "palavras_chave": [
+        "flávio dino",
+        "alexandre de moraes",
+        "stf",
+        "flávio bolsonaro",
+        "passaportes"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil, o ministro Flávio Dino votou por manter a suspensão dos passaportes do senador Flávio Bolsonaro. O magistrado seguiu integralmente o entendimento do relator Alexandre de Moraes no âmbito das investigações em curso.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Flávio Dino votou por manter a suspensão dos passaportes do senador Flávio Bolsonaro. O magistrado seguiu integralmente o entendimento do relator Alexandre de Moraes no âmbito das investigações em curso.",
+      "sintese_nerd": "Manutenção das restrições de viagem impostas a investigados por tramas golpistas no Supremo Tribunal Federal.",
+      "impacto_pratico": "Manutenção das restrições de viagem impostas a investigados por tramas golpistas no Supremo Tribunal Federal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos"
+      ],
+      "data_publicacao": "2026-11-30T19:25:00Z",
+      "updated_at": "2026-11-30T20:44:08Z"
+    },
+    {
+      "slug": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T18:25:09Z",
+      "updated_at": "2026-11-30T19:37:17Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
+        "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
+      ],
+      "titulo_tema": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
+      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
+      "sintese_nerd": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
+      "titulo_curto": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "israel",
+        "gadi eisenkot",
+        "benjamin netanyahu",
+        "política"
+      ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-11-30T18:21:40Z",
+      "gatilho_vitrine": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
+      "impacto_pratico": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "IL"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "israel",
+        "gadi eisenkot",
+        "benjamin netanyahu",
+        "política"
+      ]
+    },
+    {
+      "slug": "caged-outubro-pior-resultado-governo-lula",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T18:25:09Z",
+      "updated_at": "2026-11-30T19:37:17Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/brasil/marinho-juros-altos-impactam-volume-da-economia-e-explicam-saldo-fraco-do-caged/"
       ],
+      "titulo_tema": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
+      "resumo_pulso": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
+      "sintese_nerd": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
+      "titulo_curto": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
+      "rota_editoria": "/economia",
+      "palavras_chave": [
+        "caged",
+        "emprego",
+        "taxa de juros",
+        "economia"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-11-30T18:17:17Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      "gatilho_vitrine": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
+      "impacto_pratico": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "caged",
+        "emprego",
+        "taxa de juros",
+        "economia"
+      ]
     },
     {
       "slug": "senado-analisa-regras-descarte-armas-produtos-controlados",
@@ -222,28 +361,19 @@
     },
     {
       "slug": "estonia-fecha-fronteiras-russia-sabotagem",
-      "titulo_tema": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
-      "titulo_curto": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Mobilidade_Fronteiras",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "urgencia_score": 90,
       "ttl_horas": 24,
       "expires_at": "2026-12-01T18:25:09Z",
-      "palavras_chave_busca": [
-        "estônia",
-        "rússia",
-        "fronteira",
-        "segurança",
-        "otan"
+      "updated_at": "2026-11-30T19:37:17Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-acusacao-de-sabotagem-e-aumento-de-tensoes.ghtml"
       ],
+      "titulo_tema": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, a Estônia concretizou o fechamento de sua fronteira com a Rússia em resposta a incidentes de sabotagem atribuídos a Moscou. A medida ocorre em meio à escalada de tensões entre países membros da OTAN e o governo russo.",
+      "sintese_nerd": "Interrupção do tráfego rodoviário na fronteira e aumento dos controles de segurança regional na Europa Oriental.",
+      "titulo_curto": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "estônia",
         "rússia",
@@ -251,22 +381,31 @@
         "segurança",
         "otan"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-11-30T17:45:00Z",
       "gatilho_vitrine": "Conforme apuração do G1 Mundo, a Estônia concretizou o fechamento de sua fronteira com a Rússia em resposta a incidentes de sabotagem atribuídos a Moscou. A medida ocorre em meio à escalada de tensões entre países membros da OTAN e o governo russo.",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, a Estônia concretizou o fechamento de sua fronteira com a Rússia em resposta a incidentes de sabotagem atribuídos a Moscou. A medida ocorre em meio à escalada de tensões entre países membros da OTAN e o governo russo.",
-      "sintese_nerd": "Interrupção do tráfego rodoviário na fronteira e aumento dos controles de segurança regional na Europa Oriental.",
       "impacto_pratico": "Interrupção do tráfego rodoviário na fronteira e aumento dos controles de segurança regional na Europa Oriental.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
       "paises_envolvidos": [
         "EE",
         "RU"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-acusacao-de-sabotagem-e-aumento-de-tensoes.ghtml"
-      ],
-      "data_publicacao": "2026-11-30T17:45:00Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      "palavras_chave_busca": [
+        "estônia",
+        "rússia",
+        "fronteira",
+        "segurança",
+        "otan"
+      ]
     },
     {
       "slug": "senado-cria-campanha-nacional-prevencao-engasgos",
@@ -454,50 +593,50 @@
     },
     {
       "slug": "divida-publica-avanca-83-7-pib-outubro-bc",
-      "titulo_tema": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
-      "titulo_curto": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 93,
-      "urgencia_score": 94,
       "ttl_horas": 24,
       "expires_at": "2026-12-01T15:58:01Z",
-      "palavras_chave_busca": [
-        "dívida pública",
-        "tesouro nacional",
-        "economia",
-        "contas públicas"
+      "updated_at": "2026-11-30T19:37:17Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
+        "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml"
       ],
+      "titulo_tema": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
+      "resumo_pulso": "Segundo dados divulgados pelo Tesouro Nacional e Agência Brasil, a Dívida Pública Federal (DPF) subiu 1,25% em outubro, atingindo pela primeira vez a marca de R$ 9,501 trilhões. O impacto dos juros acumulados impulsionou o endividamento no período.",
+      "sintese_nerd": "Pressão sobre as contas públicas do governo federal e repercussão imediata nas expectativas para a taxa de juros e o câmbio.",
+      "titulo_curto": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "dívida pública",
         "tesouro nacional",
         "economia",
         "contas públicas"
       ],
+      "urgencia_score": 94,
+      "data_publicacao": "2026-11-30T15:47:09Z",
       "gatilho_vitrine": "Segundo dados divulgados pelo Tesouro Nacional e Agência Brasil, a Dívida Pública Federal (DPF) subiu 1,25% em outubro, atingindo pela primeira vez a marca de R$ 9,501 trilhões. O impacto dos juros acumulados impulsionou o endividamento no período.",
-      "resumo_pulso": "Segundo dados divulgados pelo Tesouro Nacional e Agência Brasil, a Dívida Pública Federal (DPF) subiu 1,25% em outubro, atingindo pela primeira vez a marca de R$ 9,501 trilhões. O impacto dos juros acumulados impulsionou o endividamento no período.",
-      "sintese_nerd": "Pressão sobre as contas públicas do governo federal e repercussão imediata nas expectativas para a taxa de juros e o câmbio.",
       "impacto_pratico": "Pressão sobre as contas públicas do governo federal e repercussão imediata nas expectativas para a taxa de juros e o câmbio.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)",
         "G1 Economia"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
-        "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml"
+      "relevancia_score": 93,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-11-30T15:47:09Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "dívida pública",
+        "tesouro nacional",
+        "economia",
+        "contas públicas"
+      ]
     },
     {
       "slug": "chile-prende-atletas-franceses-sitio-arqueologico",
@@ -728,220 +867,191 @@
         "estados unidos",
         "defesa civil"
       ]
-    },
-    {
-      "slug": "terremoto-magnitude-68-mexico-capital",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T14:44:49Z",
-      "updated_at": "2026-11-30T14:44:49Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-atinge-o-sul-do-mexico.ghtml"
-      ],
-      "titulo_tema": "Terremoto de magnitude 6,8 atinge sul do México e é sentido na capital",
-      "resumo_pulso": "Segundo informações do G1 Mundo e do Serviço Geológico dos Estados Unidos, um terremoto de magnitude 6,8 atingiu o estado de Chiapas, no sul do México, com tremores sentidos também na Cidade do México, provocando a evacuação preventiva de edifícios públicos e comerciais.",
-      "sintese_nerd": "Alerta equipes de defesa civil e monitoramento de riscos sísmicos na América do Norte.",
-      "titulo_curto": "Terremoto de magnitude 6,8 atinge sul do México e é sentido na capital",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "méxico",
-        "terremoto",
-        "chiapas",
-        "cidade do méxico",
-        "defesa civil"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-11-30T13:50:19Z",
-      "gatilho_vitrine": "Segundo informações do G1 Mundo e do Serviço Geológico dos Estados Unidos, um terremoto de magnitude 6,8 atingiu o estado de Chiapas, no sul do México, com tremores sentidos também na Cidade do México, provocando a evacuação preventiva de edifícios públicos e comerciais.",
-      "impacto_pratico": "Alerta equipes de defesa civil e monitoramento de riscos sísmicos na América do Norte.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "MX",
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "méxico",
-        "terremoto",
-        "chiapas",
-        "cidade do méxico",
-        "defesa civil"
-      ]
-    },
-    {
-      "slug": "stf-salomao-ney-bello-favoritos-vaga-supremo",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T14:44:49Z",
-      "updated_at": "2026-11-30T14:44:49Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/stf-salomao-ney-bello.ghtml"
-      ],
-      "titulo_tema": "Ministro Luis Felipe Salomão e Ney Bello são cotados para vaga no STF",
-      "resumo_pulso": "Segundo apuração do G1 Política, o presidente do STJ, Luis Felipe Salomão, e o desembargador Ney Bello despacham como favoritos de alas do Supremo Tribunal Federal alinhadas ao Palácio do Planalto para preencher vaga na Suprema Corte, após movimentações em torno de articulações anteriores.",
-      "sintese_nerd": "Ajusta o equilíbrio de forças na mais alta corte do Judiciário brasileiro e movimenta negociações institucionais.",
-      "titulo_curto": "Ministro Luis Felipe Salomão e Ney Bello são cotados para vaga no STF",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "stf",
-        "luis felipe salomão",
-        "ney bello",
-        "supremo tribunal federal",
-        "governo federal"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-11-30T13:48:52Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política, o presidente do STJ, Luis Felipe Salomão, e o desembargador Ney Bello despacham como favoritos de alas do Supremo Tribunal Federal alinhadas ao Palácio do Planalto para preencher vaga na Suprema Corte, após movimentações em torno de articulações anteriores.",
-      "impacto_pratico": "Ajusta o equilíbrio de forças na mais alta corte do Judiciário brasileiro e movimenta negociações institucionais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "luis felipe salomão",
-        "ney bello",
-        "supremo tribunal federal",
-        "governo federal"
-      ]
-    },
-    {
-      "slug": "projeto-estabelece-piso-salarial-engenharia-agronomia",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T11:36:37Z",
-      "updated_at": "2026-11-30T11:36:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias"
-      ],
-      "titulo_tema": "Projeto em análise no Senado estabelece piso salarial de R$ 13,7 mil para engenharia e geociências",
-      "resumo_pulso": "Segundo comunicado da Agência Senado, tramita na Casa o PL 5.346/2026, que fixa em R$ 13,7 mil o piso salarial para profissionais registrados no Sistema Confea/Crea, englobando engenheiros, agrónomos, geólogos e meteorologistas. O texto aguarda distribuição às comissões temáticas.",
-      "sintese_nerd": "Pode gerar repercussão direta nos custos de projetos de infraestrutura e contratação técnica especializada.",
-      "titulo_curto": "Projeto em análise no Senado estabelece piso salarial de R$ 13,7 mil para engenharia e geociências",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "senado",
-        "piso salarial",
-        "engenharia",
-        "confea",
-        "economia"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-11-30T11:23:22Z",
-      "gatilho_vitrine": "Segundo comunicado da Agência Senado, tramita na Casa o PL 5.346/2026, que fixa em R$ 13,7 mil o piso salarial para profissionais registrados no Sistema Confea/Crea, englobando engenheiros, agrónomos, geólogos e meteorologistas. O texto aguarda distribuição às comissões temáticas.",
-      "impacto_pratico": "Pode gerar repercussão direta nos custos de projetos de infraestrutura e contratação técnica especializada.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "senado",
-        "piso salarial",
-        "engenharia",
-        "confea",
-        "economia"
-      ]
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
-      "titulo_curto": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
-      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
-      "impacto_pratico": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
+      "slug": "ministerio-publico-investiga-contratos-natal-sao-paulo",
+      "titulo_curto": "Ministério Público abre inquérito civil para investigar contratos de decoração natalina em São Paulo",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do Poder360, o Ministério Público de São Paulo instaurou inquérito civil para apurar possíveis irregularidades no planejamento, execução e custeio dos contratos firmados pela Prefeitura de São Paulo para a decoração de Natal na capital.",
+      "impacto_pratico": "Investigação sobre a lisura e os custos de gastos públicos municipais voltados a eventos festivos.",
+      "categoria": "Sociedade_Cultura",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 82,
+      "relevancia_score": 83,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
+        "https://www.poder360.com.br/poder-brasil/mp-abre-inquerito-para-investigar-contratos-da-decoracao-de-natal-em-sp/"
+      ],
+      "palavras_chave": [
+        "Ministério Público",
+        "Prefeitura de São Paulo",
+        "Decoração de Natal",
+        "Inquérito Civil"
+      ],
+      "data_publicacao": "2026-11-30T20:37:55Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-01T20:44:08Z",
+      "updated_at": "2026-11-30T20:44:08Z"
+    },
+    {
+      "slug": "senado-analisa-pec-fundo-constitucional-df",
+      "titulo_curto": "Senado inclui PEC do Fundo Constitucional do Distrito Federal na pauta do Plenário",
+      "resumo_pulso": "Segundo informações da Agência Senado, o Plenário da Casa incluiu na pauta de votações a Proposta de Emenda à Constituição (PEC) 1/2025, que visa garantir a correção anual dos repasses federais ao Fundo Constitucional do DF, voltado ao custeio da segurança pública distrital.",
+      "impacto_pratico": "Possível alteração na previsibilidade orçamentária para a manutenção das forças de segurança do Distrito Federal.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
-        "IL"
+        "BR"
       ],
-      "urgencia_score": 89,
-      "relevancia_score": 88,
+      "urgencia_score": 85,
+      "relevancia_score": 84,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
       "horas_em_destaque": 12,
       "veiculos_origem": [
-        "Al Jazeera English",
-        "G1 Mundo"
+        "Agência Senado"
       ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta"
+      ],
+      "palavras_chave": [
+        "Senado Federal",
+        "Fundo Constitucional do DF",
+        "Orçamento",
+        "Segurança Pública"
+      ],
+      "data_publicacao": "2026-11-30T20:09:23Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é o Orçamento?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Explica a dinâmica de distribuição de recursos públicos e repasses constitucionais debatidos no Congresso."
+        }
+      ],
+      "expires_at": "2026-12-01T20:44:08Z",
+      "updated_at": "2026-11-30T20:44:08Z"
+    },
+    {
+      "slug": "dino-segue-moraes-vota-mantem-passaportes-flavio-bolsonaro",
+      "titulo_curto": "STF: Flávio Dino acompanha Moraes e vota por manter passaportes de Flávio Bolsonaro suspensos",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Flávio Dino votou por manter a suspensão dos passaportes do senador Flávio Bolsonaro. O magistrado seguiu integralmente o entendimento do relator Alexandre de Moraes no âmbito das investigações em curso.",
+      "impacto_pratico": "Manutenção das restrições de viagem impostas a investigados por tramas golpistas no Supremo Tribunal Federal.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos"
+      ],
+      "palavras_chave": [
+        "Flávio Dino",
+        "Alexandre de Moraes",
+        "STF",
+        "Flávio Bolsonaro",
+        "Passaportes"
+      ],
+      "data_publicacao": "2026-11-30T19:25:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha os desdobramentos das decisões e deliberações do Supremo Tribunal Federal envolvendo figuras políticas."
+        },
+        {
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextualiza a atuação da Suprema Corte brasileira em casos de grande repercussão institucional."
+        }
+      ],
+      "expires_at": "2026-12-01T20:44:08Z",
+      "updated_at": "2026-11-30T20:44:08Z"
+    },
+    {
+      "slug": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T18:25:09Z",
+      "updated_at": "2026-11-30T19:37:17Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
         "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
+      "titulo_curto": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
       "palavras_chave": [
         "Israel",
         "Gadi Eisenkot",
         "Benjamin Netanyahu",
         "Política"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-11-30T18:21:40Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-01T18:25:09Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      "impacto_pratico": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "IL"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "caged-outubro-pior-resultado-governo-lula",
-      "titulo_curto": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
-      "resumo_pulso": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
-      "impacto_pratico": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "InfoMoney Mercados"
-      ],
+      "expires_at": "2026-12-01T18:25:09Z",
+      "updated_at": "2026-11-30T19:37:17Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/brasil/marinho-juros-altos-impactam-volume-da-economia-e-explicam-saldo-fraco-do-caged/"
       ],
+      "resumo_pulso": "Conforme declarações do ministro do Trabalho e Emprego reportadas pela InfoMoney, o nível restritivo da taxa de juros afetou o volume da economia e explicou o saldo modesto de vagas formais registrado em outubro, ressaltando que discussões sobre a escala de trabalho não influenciaram o indicador.",
+      "titulo_curto": "Ministro aponta impacto de juros altos sobre resultado fraco do Caged em outubro",
       "palavras_chave": [
         "Caged",
         "Emprego",
         "Taxa de Juros",
         "Economia"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-11-30T18:17:17Z",
+      "impacto_pratico": "Alerta para o ritmo do mercado de trabalho formal em meio à política monetária contracionista.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Discute o comportamento do mercado de trabalho e os reflexos dos juros na atividade produtiva."
+          "motivo_conexao": "Discute o comportamento do mercado de trabalho e os reflexos dos juros na atividade produtiva.",
+          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico"
         }
-      ],
-      "expires_at": "2026-12-01T18:25:09Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      ]
     },
     {
       "slug": "senado-analisa-regras-descarte-armas-produtos-controlados",
@@ -982,25 +1092,15 @@
     },
     {
       "slug": "estonia-fecha-fronteiras-russia-sabotagem",
-      "titulo_curto": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, a Estônia concretizou o fechamento de sua fronteira com a Rússia em resposta a incidentes de sabotagem atribuídos a Moscou. A medida ocorre em meio à escalada de tensões entre países membros da OTAN e o governo russo.",
-      "impacto_pratico": "Interrupção do tráfego rodoviário na fronteira e aumento dos controles de segurança regional na Europa Oriental.",
       "categoria": "Mobilidade_Fronteiras",
-      "paises_envolvidos": [
-        "EE",
-        "RU"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-01T18:25:09Z",
+      "updated_at": "2026-11-30T19:37:17Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-acusacao-de-sabotagem-e-aumento-de-tensoes.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Mundo, a Estônia concretizou o fechamento de sua fronteira com a Rússia em resposta a incidentes de sabotagem atribuídos a Moscou. A medida ocorre em meio à escalada de tensões entre países membros da OTAN e o governo russo.",
+      "titulo_curto": "Estônia fecha passagens de fronteira com a Rússia após acusações de sabotagem",
       "palavras_chave": [
         "Estônia",
         "Rússia",
@@ -1008,16 +1108,26 @@
         "Segurança",
         "OTAN"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-11-30T17:45:00Z",
+      "impacto_pratico": "Interrupção do tráfego rodoviário na fronteira e aumento dos controles de segurança regional na Europa Oriental.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "EE",
+        "RU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o contexto de pressões geopolíticas e restrições fronteiriças entre países europeus e a Rússia."
+          "motivo_conexao": "Explica o contexto de pressões geopolíticas e restrições fronteiriças entre países europeus e a Rússia.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-01T18:25:09Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      ]
     },
     {
       "slug": "senado-cria-campanha-nacional-prevencao-engasgos",
@@ -1161,47 +1271,47 @@
     },
     {
       "slug": "divida-publica-avanca-83-7-pib-outubro-bc",
-      "titulo_curto": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
-      "resumo_pulso": "Segundo dados divulgados pelo Tesouro Nacional e Agência Brasil, a Dívida Pública Federal (DPF) subiu 1,25% em outubro, atingindo pela primeira vez a marca de R$ 9,501 trilhões. O impacto dos juros acumulados impulsionou o endividamento no período.",
-      "impacto_pratico": "Pressão sobre as contas públicas do governo federal e repercussão imediata nas expectativas para a taxa de juros e o câmbio.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 93,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-01T15:58:01Z",
+      "updated_at": "2026-11-30T19:37:17Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
         "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml"
       ],
+      "resumo_pulso": "Segundo dados divulgados pelo Tesouro Nacional e Agência Brasil, a Dívida Pública Federal (DPF) subiu 1,25% em outubro, atingindo pela primeira vez a marca de R$ 9,501 trilhões. O impacto dos juros acumulados impulsionou o endividamento no período.",
+      "titulo_curto": "Dívida pública federal cresce R$ 117 bilhões em outubro e ultrapassa R$ 9,5 trilhões",
       "palavras_chave": [
         "Dívida Pública",
         "Tesouro Nacional",
         "Economia",
         "Contas Públicas"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-11-30T15:47:09Z",
+      "impacto_pratico": "Pressão sobre as contas públicas do governo federal e repercussão imediata nas expectativas para a taxa de juros e o câmbio.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "G1 Economia"
+      ],
+      "relevancia_score": 93,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza a trajetória das contas públicas e o impacto na economia brasileira."
+          "motivo_conexao": "Contextualiza a trajetória das contas públicas e o impacto na economia brasileira.",
+          "titulo_existente": "Economia no Brasil"
         },
         {
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona o endividamento público aos indicadores macroeconômicos e metas fiscais."
+          "motivo_conexao": "Relaciona o endividamento público aos indicadores macroeconômicos e metas fiscais.",
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ],
-      "expires_at": "2026-12-01T15:58:01Z",
-      "updated_at": "2026-11-30T19:37:17Z"
+      ]
     },
     {
       "slug": "chile-prende-atletas-franceses-sitio-arqueologico",
@@ -1487,195 +1597,85 @@
           "titulo_existente": "O que é inflação?"
         }
       ]
-    },
-    {
-      "slug": "projeto-estabelece-piso-salarial-engenharia-agronomia",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T11:36:37Z",
-      "updated_at": "2026-11-30T11:36:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias"
-      ],
-      "resumo_pulso": "Segundo comunicado da Agência Senado, tramita na Casa o PL 5.346/2026, que fixa em R$ 13,7 mil o piso salarial para profissionais registrados no Sistema Confea/Crea, englobando engenheiros, agrónomos, geólogos e meteorologistas. O texto aguarda distribuição às comissões temáticas.",
-      "titulo_curto": "Projeto em análise no Senado estabelece piso salarial de R$ 13,7 mil para engenharia e geociências",
-      "palavras_chave": [
-        "Senado",
-        "piso salarial",
-        "engenharia",
-        "Confea",
-        "economia"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-11-30T11:23:22Z",
-      "impacto_pratico": "Pode gerar repercussão direta nos custos de projetos de infraestrutura e contratação técnica especializada.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 86,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha a tramitação de projetos de lei de interesse socioeconômico no Congresso.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "ataques-russos-provocam-cortes-energia-ucrania",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-30T23:36:37Z",
-      "updated_at": "2026-11-30T11:36:37Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4190021-russian-attacks-cause-power-outages-in-nine-regions-emergency-cuts-in-six.html"
-      ],
-      "resumo_pulso": "Conforme relatórios da Ukrinform e do The Kyiv Independent, novos ataques russos atingiram infraestruturas civis e industriais, provocando interrupções no fornecimento de eletricidade em nove regiões ucranianas, com cortes emergenciais aplicados em seis delas.",
-      "titulo_curto": "Ataques russos causam blecautes em nove regiões e cortes emergenciais na Ucrânia",
-      "palavras_chave": [
-        "Ucrania",
-        "Russia",
-        "energia",
-        "conflito",
-        "ataques"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-11-30T11:02:00Z",
-      "impacto_pratico": "Agrava a crise humanitária e energética no território ucraniano durante o período de baixas temperaturas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
-      "slug": "empresas-tem-ate-esta-segunda-pagar-1-parcela-decimo-terceiro",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-11-30T23:36:37Z",
-      "updated_at": "2026-11-30T11:36:37Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro"
-      ],
-      "resumo_pulso": "Segundo dados da Agência Brasil, empresas e órgãos públicos devem quitar até esta segunda-feira (30) a primeira parcela do décimo terceiro salário para cerca de 99,7 milhões de trabalhadores. A injeção financeira estimada pelo Dieese alcança R$ 399,1 bilhões na economia nacional neste ano.",
-      "titulo_curto": "Empresas e órgãos públicos têm até esta segunda-feira para pagar 1ª parcela do décimo terceiro",
-      "palavras_chave": [
-        "decimo terceiro",
-        "economia",
-        "trabalhadores",
-        "Dieese",
-        "Brasil"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-11-30T10:47:00Z",
-      "impacto_pratico": "Injeção expressiva de liquidez no comércio e na economia brasileira, movimentando o consumo de final de ano.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza o impacto do décimo terceiro salário no cenário econômico brasileiro.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
     }
   ],
   "temas_curadoria": [
     {
-      "slug": "divida-publica-federal-cresce-impacto-juros-pib-brasil",
+      "slug": "divida-publica-federal-bate-recorde-eleicoes-juros",
       "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-02T19:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "Dívida pública federal atinge R$ 9,5 trilhões e endividamento sobe a 83,7% do PIB",
-      "sintese_nerd": "O aumento expressivo da dívida pública federal para R$ 9,5 trilhões e 83,7% do PIB reflete a pressão prolongada das taxas de juros elevadas e o custo de captação do Tesouro. Esse cenário restringe a margem de manobra fiscal do governo e eleva o prêmio de risco para os investimentos no país.",
+      "expires_at": "2026-12-02T19:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Dívida pública federal atinge R$ 9,5 trilhões impulsionada por juros e pressões pós-eleitorais",
+      "sintese_nerd": "O aumento da dívida pública federal para R$ 9,5 trilhões reflete a pressão combinada de patamares elevados de juros e a volatilidade trazida pelas incertezas do ciclo eleitoral. Esse cenário comprime o espaço fiscal do governo e encarece o custo de captação, afetando diretamente as expectativas dos mercados financeiros sobre a estabilidade macroeconômica brasileira.",
       "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Destacar o avanço do endividamento público e a pressão dos juros nas contas do governo para conectar com o debate fiscal.",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Exibir na home o impacto do crescimento do endividamento brasileiro e sua relação com os juros altos e o cenário eleitoral recente.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
+      "relevancia_score": 92,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica",
+        "Eleicoes",
         "Geopolitica_Radar"
       ],
       "palavras_chave_busca": [
-        "divida publica",
+        "divida publica federal",
         "tesouro nacional",
-        "pib brasileiro",
         "juros da divida",
-        "deficit fiscal",
-        "economia brasil"
+        "impacto eleitoral economia",
+        "contas publicas",
+        "deficit fiscal"
       ]
     },
     {
-      "slug": "eleicoes-pressionam-juros-divida-publica-tesouro",
+      "slug": "transicao-ministerio-fazenda-trabuco-pt-politica-fiscal",
       "status": "novo",
       "ttl_horas": 36,
-      "expires_at": "2026-12-02T07:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "Efeitos das eleições nos juros da dívida pública e reações do Tesouro Nacional",
-      "sintese_nerd": "A incerteza política gerada durante o período eleitoral elevou as taxas dos títulos públicos em mais de 2 pontos percentuais, forçando o Tesouro a realizar intervenções via recompras extraordinárias. Esse mecanismo evidencia a vulnerabilidade imediata dos fundamentos fiscais do país a choques de expectativa política.",
+      "expires_at": "2026-12-02T07:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Negociações entre PT e equipe econômica de Trabuco buscam alinhar política fiscal e monetária",
+      "sintese_nerd": "As conversas entre lideranças do PT e o indicado para a Fazenda mostram uma tentativa de harmonizar as diretrizes de gasto público defendidas pela base política com a ortodoxia exigida pelo controle da inflação. O sucesso desse diálogo determinará a credibilidade do arcabouço fiscal nos primeiros meses de 2027.",
       "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Relacionar a volatilidade eleitoral com o encarecimento do custo da dívida soberana e as operações de recompra do Tesouro.",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Destacar as articulações políticas em torno da futura gestão econômica e a recepção das propostas do partido na base governista.",
       "origem_pipeline": "curadoria",
       "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
-        "Economia",
-        "Eleicoes"
+        "Economia"
       ],
       "palavras_chave_busca": [
-        "tesouro nacional",
-        "juros da divida",
-        "eleicoes brasil",
-        "mercado financeiro",
-        "titulos publicos"
+        "ministerio da fazenda",
+        "trabuco",
+        "politica fiscal e monetaria",
+        "partido dos trabalhadores",
+        "economia brasil 2027"
       ]
     },
     {
-      "slug": "cvm-regulacao-mercado-preditivo-brasil",
+      "slug": "iran-ameaca-alvos-economicos-eua-oriente-medio",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T19:22:33Z",
-      "updated_at": "2026-11-30T19:22:33Z",
-      "titulo_tema": "CVM avança para regular mercado preditivo no Brasil até o final do ano",
-      "sintese_nerd": "A iniciativa da CVM de regulamentar o segmento de mercados preditivos busca dar segurança jurídica a investidores profissionais, mantendo restrições sobre plataformas globais de apostas. A medida define novos padrões de compliance para o setor financeiro digital em expansão.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T19:22:33Z",
-      "gatilho_vitrine": "Mostrar os limites da nova regulamentação da CVM para mercados preditivos e o veto a plataformas estrangeiras.",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T19:46:58Z",
+      "updated_at": "2026-11-30T19:46:58Z",
+      "titulo_tema": "Irã identifica ativos econômicos dos EUA no Oriente Médio em meio a crescentes tensões de segurança",
+      "sintese_nerd": "A advertência de Teheran sobre a mira em ativos econômicos e militares dos Estados Unidos eleva o risco sistêmico de um conflito prolongado na Ásia Ocidental. Isso gera instabilidade imediata nas cadeias de suprimento energético e volatilidade no preço internacional do petróleo, com ecos na inflação global.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-30T19:46:58Z",
+      "gatilho_vitrine": "Posicionar no radar geopolítico as ameaças iranianas a instalações e interesses econômicos norte-americanos e os reflexos nos mercados globais de energia.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Cultura"
+        "Economia"
       ],
       "palavras_chave_busca": [
-        "cvm",
-        "mercado preditivo",
-        "regulacao financeira",
-        "investidor profissional",
-        "apostas online"
+        "irã eua",
+        "segurança oriente medio",
+        "alvos economicos americanos",
+        "geopolitica petroleo",
+        "conflito regional"
       ]
     }
   ]
