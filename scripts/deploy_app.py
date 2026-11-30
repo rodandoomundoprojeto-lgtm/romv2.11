@@ -727,6 +727,26 @@ class DeployApp:
         run_git(["rebase", "--abort"], cwd=cwd)
         return False, out or "Falha ao sincronizar alterações com o GitHub (rebase)."
 
+    def _rodar_build_seo_check(self, cwd: Path) -> tuple[int, str]:
+        """Verifica se os scripts canonicos (app.js / ui-v2-2.js) estao consistentes."""
+        script = cwd / "scripts" / "build_seo.py"
+        if not script.is_file():
+            return 0, ""
+        try:
+            proc = subprocess.run(
+                [sys.executable, str(script), "--check"],
+                cwd=str(cwd),
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                creationflags=_creation_flags(),
+            )
+        except Exception as exc:
+            return 1, f"Falha ao verificar scripts canonicos: {exc}"
+        return proc.returncode, (proc.stdout or "").strip()
+
     def _executar_deploy(self, cwd: Path) -> None:
         # 1. Validar estado do repositório
         git_dir = cwd / ".git"
@@ -758,6 +778,22 @@ class DeployApp:
             return
 
         self._emit("log", f"[1/4] Verificando alterações na branch '{branch}' ({cwd.name})...", "step")
+
+        # 0. Fail-safe: bloquear deploy se algum index.html tiver script divergente (bug do F5)
+        rc_seo, seo_out = self._rodar_build_seo_check(cwd)
+        if rc_seo != 0:
+            if seo_out:
+                for ln in seo_out.splitlines():
+                    if ln.strip():
+                        self._emit("log", f"  {ln}", "detail")
+            self._falhar(
+                "Consistência de scripts",
+                "",
+                "Há página(ões) com versão de script divergente (app.js / ui-v2-2.js). "
+                "Rode 'python scripts/build_seo.py' e faça o deploy novamente.",
+            )
+            return
+        self._emit("log", "Scripts canônicos (app.js / ui-v2-2.js) consistentes.", "ok")
 
         # 2. Adicionar e commitar alterações locais (se houver)
         rc_st, st_out = run_git(["status", "--porcelain"], cwd=cwd)

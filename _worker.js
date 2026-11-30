@@ -282,7 +282,7 @@ async function handleContato(request, env) {
 
   const destEmail = 'contato@rodandoomundo.com.br';
   const fromEmail = (env && env.RESEND_FROM_EMAIL) || 'Rodando o Mundo <contato@rodandoomundo.com.br>';
-  const apiKey = (env && env.RESEND_API_KEY) || 're_QpeSXWvN_2N1aagUEH3yF4cpM9hBGkJix';
+  const apiKey = env && env.RESEND_API_KEY;
   const userEmail = (data.email || data._replyto || data['E-mail'] || data['E-mail de Contato'] || '').trim();
   const subject = data._subject || 'Novo contato — Rodando o Mundo';
 
@@ -653,43 +653,43 @@ async function handleRadarHybrid(request, env) {
     const cardsYt =
       ytData && Array.isArray(ytData.items)
         ? ytData.items
-            .filter((item) => item && typeof item === 'object')
-            .map((item, idx) => {
-              const dataPub = parseTimestampIso(
-                item.data_publicacao || item.published_at || item.publicado_em || ''
-              );
-              const canalNome = item.fonte_nome || item.canal || 'YouTube';
-              const linkVideo = item.fonte_url || item.url || '/radar';
-              const resumoYt = String(item.resumo || '').trim();
-              const analiseYt = limparAnaliseRadarWorker(item.analise, resumoYt);
-              return {
-                id: item.id || `yt-${idx + 1}`,
-                video_id: item.video_id || '',
-                slug: item.slug || `yt-${idx + 1}`,
-                titulo: item.titulo_pt || item.titulo || '',
-                titulo_original: item.titulo_original || '',
-                resumo: resumoYt,
-                analise: analiseYt,
-                categoria: normalizarRadar(item.categoria || 'geopolitica') || 'geopolitica',
-                fonte_nome: canalNome,
-                canal: canalNome,
-                fonte_url: linkVideo,
-                url: linkVideo,
-                thumbnail: item.thumbnail || item.imagem_url || '',
-                imagem_url: item.imagem_url || item.thumbnail || '',
-                formato: 'video',
-                origem: 'video',
-                origem_video: true,
-                origem_manual: Boolean(item.origem_manual || item.aprovado_manualmente),
-                aprovado_manualmente: Boolean(item.aprovado_manualmente),
-                data_publicacao: dataPub,
-                origem_v2: false,
-                urgencia_score: Number(item.urgencia_score || (item.aprovado_manualmente ? 82 : 78)),
-                nivel_relevancia: Number(item.nivel_relevancia || 3),
-                paises_envolvidos: Array.isArray(item.paises_envolvidos) ? item.paises_envolvidos : ['BR'],
-                palavras_chave: Array.isArray(item.palavras_chave) ? item.palavras_chave : [canalNome, 'video', 'youtube'],
-              };
-            })
+          .filter((item) => item && typeof item === 'object')
+          .map((item, idx) => {
+            const dataPub = parseTimestampIso(
+              item.data_publicacao || item.published_at || item.publicado_em || ''
+            );
+            const canalNome = item.fonte_nome || item.canal || 'YouTube';
+            const linkVideo = item.fonte_url || item.url || '/radar';
+            const resumoYt = String(item.resumo || '').trim();
+            const analiseYt = limparAnaliseRadarWorker(item.analise, resumoYt);
+            return {
+              id: item.id || `yt-${idx + 1}`,
+              video_id: item.video_id || '',
+              slug: item.slug || `yt-${idx + 1}`,
+              titulo: item.titulo_pt || item.titulo || '',
+              titulo_original: item.titulo_original || '',
+              resumo: resumoYt,
+              analise: analiseYt,
+              categoria: normalizarRadar(item.categoria || 'geopolitica') || 'geopolitica',
+              fonte_nome: canalNome,
+              canal: canalNome,
+              fonte_url: linkVideo,
+              url: linkVideo,
+              thumbnail: item.thumbnail || item.imagem_url || '',
+              imagem_url: item.imagem_url || item.thumbnail || '',
+              formato: 'video',
+              origem: 'video',
+              origem_video: true,
+              origem_manual: Boolean(item.origem_manual || item.aprovado_manualmente),
+              aprovado_manualmente: Boolean(item.aprovado_manualmente),
+              data_publicacao: dataPub,
+              origem_v2: false,
+              urgencia_score: Number(item.urgencia_score || (item.aprovado_manualmente ? 82 : 78)),
+              nivel_relevancia: Number(item.nivel_relevancia || 3),
+              paises_envolvidos: Array.isArray(item.paises_envolvidos) ? item.paises_envolvidos : ['BR'],
+              palavras_chave: Array.isArray(item.palavras_chave) ? item.palavras_chave : [canalNome, 'video', 'youtube'],
+            };
+          })
         : [];
 
     const urlsVideosCanais = new Set(
@@ -772,44 +772,44 @@ async function handleRadarHybrid(request, env) {
 
     const cardsFeed = Array.isArray(feedOutput)
       ? feedOutput
-          .filter((card) => card && typeof card === 'object')
-          .map((card, idx) => {
-            const fUrl = card.fonte_url || card.url || '/radar';
-            const fNome = card.fonte_nome || card.canal || 'Radar Editorial';
-            const fmt = card.formato === 'video' || card.origem_video ? 'video' : detectarFormatoRadarWorker(fUrl, fNome);
-            const resumoCard = String(card.resumo || '').trim();
-            const analiseCard = limparAnaliseRadarWorker(card.analise, resumoCard);
-            return {
-              id: card.id || `feed-${idx + 1}`,
-              video_id: card.video_id || '',
-              slug: card.slug || '',
-              titulo: card.titulo_pt || card.titulo || '',
-              titulo_original: card.titulo_original || '',
-              resumo: resumoCard,
-              analise: analiseCard,
-              categoria: normalizarRadar(card.categoria || 'geopolitica') || 'geopolitica',
-              fonte_nome: fNome,
-              fonte_url: fUrl,
-              thumbnail: card.thumbnail || card.imagem_url || '',
-              imagem_url: card.imagem_url || card.thumbnail || '',
-              formato: fmt,
-              origem: fmt === 'video' ? 'video' : (card.origem || 'rss'),
-              origem_video: fmt === 'video',
-              origem_manual: Boolean(card.origem_manual || card.aprovado_manualmente),
-              aprovado_manualmente: Boolean(card.aprovado_manualmente),
-              data_publicacao: parseTimestampIso(
-                card.data_publicacao ||
-                card.created_at ||
-                card.publicado_em ||
-                card.updated_at ||
-                ''
-              ),
-              origem_v2: false,
-              urgencia_score: Number(card.urgencia_score || (fmt === 'video' ? 78 : 70)),
-              paises_envolvidos: Array.isArray(card.paises_envolvidos) ? card.paises_envolvidos : [],
-              palavras_chave: Array.isArray(card.palavras_chave) ? card.palavras_chave : [],
-            };
-          })
+        .filter((card) => card && typeof card === 'object')
+        .map((card, idx) => {
+          const fUrl = card.fonte_url || card.url || '/radar';
+          const fNome = card.fonte_nome || card.canal || 'Radar Editorial';
+          const fmt = card.formato === 'video' || card.origem_video ? 'video' : detectarFormatoRadarWorker(fUrl, fNome);
+          const resumoCard = String(card.resumo || '').trim();
+          const analiseCard = limparAnaliseRadarWorker(card.analise, resumoCard);
+          return {
+            id: card.id || `feed-${idx + 1}`,
+            video_id: card.video_id || '',
+            slug: card.slug || '',
+            titulo: card.titulo_pt || card.titulo || '',
+            titulo_original: card.titulo_original || '',
+            resumo: resumoCard,
+            analise: analiseCard,
+            categoria: normalizarRadar(card.categoria || 'geopolitica') || 'geopolitica',
+            fonte_nome: fNome,
+            fonte_url: fUrl,
+            thumbnail: card.thumbnail || card.imagem_url || '',
+            imagem_url: card.imagem_url || card.thumbnail || '',
+            formato: fmt,
+            origem: fmt === 'video' ? 'video' : (card.origem || 'rss'),
+            origem_video: fmt === 'video',
+            origem_manual: Boolean(card.origem_manual || card.aprovado_manualmente),
+            aprovado_manualmente: Boolean(card.aprovado_manualmente),
+            data_publicacao: parseTimestampIso(
+              card.data_publicacao ||
+              card.created_at ||
+              card.publicado_em ||
+              card.updated_at ||
+              ''
+            ),
+            origem_v2: false,
+            urgencia_score: Number(card.urgencia_score || (fmt === 'video' ? 78 : 70)),
+            paises_envolvidos: Array.isArray(card.paises_envolvidos) ? card.paises_envolvidos : [],
+            palavras_chave: Array.isArray(card.palavras_chave) ? card.palavras_chave : [],
+          };
+        })
       : [];
 
     // Preserva e sincroniza traduções e análises editoriais em português de feedOutput para cardsYt
