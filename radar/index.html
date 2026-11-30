@@ -418,6 +418,27 @@
       </section>
     </section>
 
+    <!-- Vitrine de Shorts & Stories Geopolíticos (Canal RoM YouTube + Coberturas em Pílulas) -->
+    <section class="rom-shorts-section" id="rom-shorts-section" aria-label="Pílulas e Análises em Vídeo" hidden>
+      <div class="rom-shorts-head">
+        <div class="rom-shorts-title-group">
+          <span class="rom-shorts-live-dot" aria-hidden="true"></span>
+          <h3>Pílulas &amp; Shorts Geopolíticos</h3>
+          <span class="rom-shorts-sub">Análises de 60s do canal oficial RoM</span>
+        </div>
+        <div class="rom-shorts-actions">
+          <div class="rom-shorts-nav" role="group" aria-label="Navegar pelos vídeos">
+            <button type="button" class="rom-shorts-arrow" id="rom-shorts-prev" aria-label="Vídeos anteriores" title="Voltar vídeos">&#8249;</button>
+            <button type="button" class="rom-shorts-arrow" id="rom-shorts-next" aria-label="Próximos vídeos" title="Avançar vídeos">&#8250;</button>
+          </div>
+          <a href="https://www.youtube.com/@rodando-o-mundo" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">Canal RoM <img src="/rodando-o-mundo-icones-512px/external.png" alt="" aria-hidden="true" class="rom-icon rom-icon--xs" decoding="async"></a>
+        </div>
+      </div>
+      <div class="rom-shorts-track" id="rom-shorts-track" role="list">
+        <!-- Renderizado dinamicamente via JS a partir de data/noticias_youtube.json -->
+      </div>
+    </section>
+
     <!-- ROM V2.12: Modo Feed / Explorador Rápido de Países -->
     <section class="quick-country-view" id="quick-country-view" hidden aria-label="Explorador de países e veículos">
       <div class="quick-country-header">
@@ -463,6 +484,20 @@
         </div>
         <a href="/dossies" class="btn btn-secondary" data-spa-link>Ver todos os dossiês →</a>
       </div>
+
+      <!-- Faixa Tática Inspirada nos Shorts do Canal RoM -->
+      <div class="v22-shorts-showcase" id="v22-shorts-showcase" aria-label="Destaques Rápidos do Radar Geopolítico">
+        <span class="v22-shorts-showcase-label">
+          <span class="hud-radar-dot" aria-hidden="true"></span>
+          <span>PULSO DOS SHORTS RoM:</span>
+        </span>
+        <div class="v22-shorts-tags-list">
+          <a href="/guerra-ucrania" data-spa-link class="v22-impact-strip">🇺🇦 GUERRA NA UCRÂNIA • DOSSIÊ PERMANENTE ⚠️</a>
+          <a href="/economia" data-spa-link class="v22-impact-strip is-emerald">🇧🇷 ECONOMIA &amp; SUPERÁVIT • PULSO DE MERCADO 📈</a>
+          <a href="/radar" data-spa-link class="v22-impact-strip is-cyan"><img src="/rodando-o-mundo-icones-512px/dossier.png" alt="" aria-hidden="true" class="rom-icon rom-icon--sm" decoding="async"> 31+ VEÍCULOS • COMPARE VIÉS E / I / D</a>
+        </div>
+      </div>
+
       <div id="dossies-rotativos-grid" class="hubs-cards-grid" aria-live="polite"></div>
       <div class="dossie-rotativo-nav" id="dossies-rotativos-nav" hidden>
         <button type="button" class="dossie-rotativo-arrow" id="dossie-rot-prev" aria-label="Ver dossiê anterior" title="Dossiê anterior">

@@ -55,3 +55,14 @@ def test_gerador_e_idempotente():
         normalized, changed = build_seo.normalize_text(text, app_js, ui_js)
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
         assert not changed, f"{rel}: divergente do bloco canonico (rode build_seo.py)"
+
+
+def test_radar_tem_markup_de_pilulas_e_shorts():
+    radar = ROOT / "radar" / "index.html"
+    text = _read(radar)
+    faltando = []
+    if 'id="rom-shorts-track"' not in text:
+        faltando.append('radar/index.html: #rom-shorts-track ausente (initShortsCarousel aborta)')
+    if 'id="v22-shorts-showcase"' not in text:
+        faltando.append('radar/index.html: #v22-shorts-showcase ausente (pilulas nao renderizam)')
+    assert not faltando, "\n".join(faltando)
