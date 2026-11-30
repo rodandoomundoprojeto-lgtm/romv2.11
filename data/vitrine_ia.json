@@ -2,145 +2,224 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-30T15:58:01Z",
-  "batch_id": "20261130-1557",
+  "updatedAt": "2026-11-30T16:20:30Z",
+  "batch_id": "20261130-1620",
   "temas_ativos": [
     {
-      "slug": "divida-publica-avanca-83-7-pib-outubro-bc",
-      "titulo_tema": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
-      "titulo_curto": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
+      "slug": "divida-publica-avanca-83-pib-outubro-impacto-mercado",
+      "titulo_tema": "Dívida pública do Brasil avança e atinge 83,7% do PIB em outubro",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Geopolitica_Radar"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "urgencia_score": 93,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T15:58:01Z",
+      "relevancia_score": 94,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T16:20:30Z",
       "palavras_chave_busca": [
         "dívida pública",
-        "pib",
+        "pib brasileiro",
         "banco central",
-        "economia brasileira"
+        "contas públicas",
+        "juros e inflação",
+        "déficit fiscal"
       ],
+      "gatilho_vitrine": "Destaque a alta da dívida pública para explicar a pressão sobre os juros futuros e o câmbio no Brasil.",
+      "sintese_nerd": "O avanço da dívida bruta para 83,7% do PIB em outubro reflete o peso dos juros elevados e das contas fiscais pressionadas. Esse cenário restringe a margem de manobra do governo e aumenta a volatilidade nos mercados financeiros e cambiais brasileiros.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    },
+    {
+      "slug": "delegações-ue-nato-kiev-seguranca-global",
+      "titulo_tema": "Altas delegações da UE e da OTAN chegam a Kiev para discutir planos pós-guerra",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-02T04:20:30Z",
+      "palavras_chave_busca": [
+        "otan",
+        "união europeia",
+        "ucrânia",
+        "segurança europeia",
+        "crise geopolítica",
+        "fundo de seguro de guerra"
+      ],
+      "gatilho_vitrine": "Conecte a visita de autoridades da OTAN e UE a Kiev com as discussões sobre fundos de reconstrução e impactos no comércio global de energia.",
+      "sintese_nerd": "A chegada de lideranças da União Europea e da OTAN a Kiev sinaliza um esforço estratégico de alinhamento para a segurança regional e planos de reconstrução. O movimento ocorre em meio aos severos ataques à infraestrutura ucraniana, afetando cadeias de suprimento e mercados internacionais.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    },
+    {
+      "slug": "eleicoes-espanha-vitoria-feijoo-impacto-america-latina",
+      "titulo_tema": "Vitória de Alberto Núñez Feijóo nas eleições da Espanha e repercussão internacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T16:20:30Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições europeias",
+        "alberto núñez feijóo",
+        "governo espanhol",
+        "diplomacia brasil-espanha"
+      ],
+      "gatilho_vitrine": "Exponha a configuração política na Espanha após as eleições e o diálogo diplomático com o governo brasileiro.",
+      "sintese_nerd": "A consolidação do cenário político liderado por Alberto Núñez Feijóo na Espanha, com articulações para a formação de governo, altera o eixo de alianças na Europa. O panorama atrai atenção diplomática global, incluindo cumprimentos oficiais do Brasil devido aos fortes laços econômicos e culturais bilaterais.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    },
+    {
+      "slug": "divida-publica-avanca-83-7-pib-outubro-bc",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T15:58:01Z",
+      "updated_at": "2026-11-30T15:58:01Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml"
+      ],
+      "titulo_tema": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
+      "resumo_pulso": "Segundo dados divulgados pelo Banco Central, a dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto (PIB) em outubro, somando R$ 11,3 trilhões. O indicador registrou alta de 0,8 ponto percentual em relação ao mês anterior, mantendo-se no patamar mais elevado dos últimos cinco anos.",
+      "sintese_nerd": "O avanço da dívida pública pressiona as expectativas do mercado financeiro em relação à sustentabilidade fiscal e aos rumos da taxa de juros.",
+      "titulo_curto": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "dívida pública",
         "pib",
         "banco central",
         "economia brasileira"
       ],
+      "urgencia_score": 93,
+      "data_publicacao": "2026-11-30T15:47:09Z",
       "gatilho_vitrine": "Segundo dados divulgados pelo Banco Central, a dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto (PIB) em outubro, somando R$ 11,3 trilhões. O indicador registrou alta de 0,8 ponto percentual em relação ao mês anterior, mantendo-se no patamar mais elevado dos últimos cinco anos.",
-      "resumo_pulso": "Segundo dados divulgados pelo Banco Central, a dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto (PIB) em outubro, somando R$ 11,3 trilhões. O indicador registrou alta de 0,8 ponto percentual em relação ao mês anterior, mantendo-se no patamar mais elevado dos últimos cinco anos.",
-      "sintese_nerd": "O avanço da dívida pública pressiona as expectativas do mercado financeiro em relação à sustentabilidade fiscal e aos rumos da taxa de juros.",
       "impacto_pratico": "O avanço da dívida pública pressiona as expectativas do mercado financeiro em relação à sustentabilidade fiscal e aos rumos da taxa de juros.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Economia",
         "Banco Central do Brasil"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml"
+      "relevancia_score": 92,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-11-30T15:47:09Z",
-      "updated_at": "2026-11-30T15:58:01Z"
-    },
-    {
-      "slug": "chile-prende-atletas-franceses-sitio-arqueologico",
-      "titulo_tema": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
-      "titulo_curto": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 86,
-      "urgencia_score": 85,
+      "palavras_chave_busca": [
+        "dívida pública",
+        "pib",
+        "banco central",
+        "economia brasileira"
+      ]
+    },
+    {
+      "slug": "chile-prende-atletas-franceses-sitio-arqueologico",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-01T15:58:01Z",
-      "palavras_chave_busca": [
-        "chile",
-        "atacama",
-        "arqueologia",
-        "turismo"
+      "updated_at": "2026-11-30T15:58:01Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/11/30/chile-prende-14-atletas-franceses-por-entrada-ilegal-em-sitio-arqueologico-no-deserto-do-atacama-em-que-esta-o-gigante-de-tarapaca.ghtml"
       ],
+      "titulo_tema": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
+      "resumo_pulso": "Segundo autoridades do Chile reportadas pelo G1 Mundo, 14 atletas franceses que participavam de uma corrida pelo deserto do Atacama foram presos após entrarem ilegalmente no sítio arqueológico do Gigante de Tarapacá. O monumento possui mais de 600 anos e conta com proteção especial de preservação.",
+      "sintese_nerd": "Turistas e atletas estrangeiros enfrentam rigor legal redobrado ao transitar por áreas de preservação histórico-cultural na América do Sul.",
+      "titulo_curto": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "chile",
         "atacama",
         "arqueologia",
         "turismo"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-11-30T15:31:30Z",
       "gatilho_vitrine": "Segundo autoridades do Chile reportadas pelo G1 Mundo, 14 atletas franceses que participavam de uma corrida pelo deserto do Atacama foram presos após entrarem ilegalmente no sítio arqueológico do Gigante de Tarapacá. O monumento possui mais de 600 anos e conta com proteção especial de preservação.",
-      "resumo_pulso": "Segundo autoridades do Chile reportadas pelo G1 Mundo, 14 atletas franceses que participavam de uma corrida pelo deserto do Atacama foram presos após entrarem ilegalmente no sítio arqueológico do Gigante de Tarapacá. O monumento possui mais de 600 anos e conta com proteção especial de preservação.",
-      "sintese_nerd": "Turistas e atletas estrangeiros enfrentam rigor legal redobrado ao transitar por áreas de preservação histórico-cultural na América do Sul.",
       "impacto_pratico": "Turistas e atletas estrangeiros enfrentam rigor legal redobrado ao transitar por áreas de preservação histórico-cultural na América do Sul.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 86,
       "paises_envolvidos": [
         "CL",
         "FR"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/30/chile-prende-14-atletas-franceses-por-entrada-ilegal-em-sitio-arqueologico-no-deserto-do-atacama-em-que-esta-o-gigante-de-tarapaca.ghtml"
-      ],
-      "data_publicacao": "2026-11-30T15:31:30Z",
-      "updated_at": "2026-11-30T15:58:01Z"
-    },
-    {
-      "slug": "china-controla-exportacao-robos-com-pernas",
-      "titulo_tema": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
-      "titulo_curto": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "categoria_primaria": "Cultura",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 89,
-      "urgencia_score": 88,
+      "palavras_chave_busca": [
+        "chile",
+        "atacama",
+        "arqueologia",
+        "turismo"
+      ]
+    },
+    {
+      "slug": "china-controla-exportacao-robos-com-pernas",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-01T15:58:01Z",
-      "palavras_chave_busca": [
-        "china",
-        "robótica",
-        "exportação",
-        "tecnologia"
+      "updated_at": "2026-11-30T15:58:01Z",
+      "fontes_urls": [
+        "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml"
       ],
+      "titulo_tema": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
+      "resumo_pulso": "Conforme informações do governo chinês reportadas pelo G1 Economia, a China passará a controlar a exportação de robôs humanóides com pernas, modelos combinados com rodas e articulações robóticas. A medida tem como objetivo proteger a segurança nacional e os interesses estratégicos do país no setor tecnológico.",
+      "sintese_nerd": "A restrição pode impactar a cadeia global de suprimentos e o comércio internacional de tecnologias avançadas de automação e robótica.",
+      "titulo_curto": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "china",
         "robótica",
         "exportação",
         "tecnologia"
       ],
+      "urgencia_score": 88,
+      "data_publicacao": "2026-11-30T15:11:11Z",
       "gatilho_vitrine": "Conforme informações do governo chinês reportadas pelo G1 Economia, a China passará a controlar a exportação de robôs humanóides com pernas, modelos combinados com rodas e articulações robóticas. A medida tem como objetivo proteger a segurança nacional e os interesses estratégicos do país no setor tecnológico.",
-      "resumo_pulso": "Conforme informações do governo chinês reportadas pelo G1 Economia, a China passará a controlar a exportação de robôs humanóides com pernas, modelos combinados com rodas e articulações robóticas. A medida tem como objetivo proteger a segurança nacional e os interesses estratégicos do país no setor tecnológico.",
-      "sintese_nerd": "A restrição pode impactar a cadeia global de suprimentos e o comércio internacional de tecnologias avançadas de automação e robótica.",
       "impacto_pratico": "A restrição pode impactar a cadeia global de suprimentos e o comércio internacional de tecnologias avançadas de automação e robótica.",
-      "paises_envolvidos": [
-        "CN"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Economia"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "CN"
       ],
-      "data_publicacao": "2026-11-30T15:11:11Z",
-      "updated_at": "2026-11-30T15:58:01Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "china",
+        "robótica",
+        "exportação",
+        "tecnologia"
+      ]
     },
     {
       "slug": "consumo-carne-suina-recorde-brasil-itau",
@@ -232,112 +311,6 @@
         "posse presidencial",
         "governo federal",
         "brasília"
-      ]
-    },
-    {
-      "slug": "bol boletim focus inflacao 2026 selic",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Boletim Focus: Mercado eleva projeção de inflação para 2026 e mantém Selic",
-      "sintese_nerd": "O Banco Central e o mercado financeiro revisaram para cima as expectativas de inflação para 2026, mantendo a taxa Selic em patamares restritivos para conter o avanço dos preços. Essa dinâmica encarece o crédito para empresas e famílias, afetando diretamente o planejamento financeiro e o consumo no país.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Destacar o impacto das projeções macroeconômicas do Boletim Focus na percepção de juros altos e custo de vida no Brasil",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "boletim focus",
-        "inflação 2026",
-        "taxa selic",
-        "banco central",
-        "copom",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "acordo-ue-mercosul-exigencias-sustentabilidade",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Acordo UE-Mercosul e as crescentes exigências europeias de sustentabilidade",
-      "sintese_nerd": "As negociações do acordo UE-Mercosul esbarram em exigências regulatórias rigorosas de sustentabilidade, como normas sanitárias e ambientais restritivas. Isso condiciona o acesso preferencial do agronegócio e da indústria sul-americana ao mercado europeu à completa conformidade normativa.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Analisar as barreiras e exigências regulatórias impostas pela União Europeia no escopo do acordo com o Mercosul",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "acordo ue-mercosul",
-        "sustentabilidade",
-        "união europeia",
-        "comércio internacional",
-        "barreiras regulatórias",
-        "agronegócio"
-      ]
-    },
-    {
-      "slug": "stf-lula-indicacao-vaga-supremo",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Articulações políticas para nova vaga no STF movimentam o Planalto",
-      "sintese_nerd": "A disputa por uma cadeira no STF ganha tração com nomes ligados ao Judiciário ganhando preferência junto à base aliada de Lula, superando alternativas políticas anteriores. A escolha moldará o perfil institucional da Corte em decisões de grande impacto constitucional e político.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Cobrir a movimentação nos bastidores de Brasília em torno dos nomes favoritos da ala governista para o Supremo Tribunal Federal",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "supremo tribunal federal",
-        "indicação stf",
-        "luis felipe salomão",
-        "ney bello",
-        "governo lula"
-      ]
-    },
-    {
-      "slug": "espanha-extrema-direita-vox-governo",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Ascensão do Vox e incertezas políticas na formação de governo na Espanha",
-      "sintese_nerd": "O fortalecimento do partido Vox e sua possível integração na coalizão governista liderada por Feijóo na Espanha refletem a guinada conservadora na política europeia. Esse arranjo redefine as alianças partidárias tradicionais e gera debates intensos sobre a estabilidade institucional do país.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Destacar a entrada da extrema-direita na configuração governamental espanhola e seus reflexos no cenário político europeu",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "vox",
-        "alberto núñez feijóo",
-        "santiago abascal",
-        "geopolítica europeia",
-        "extrema direita"
       ]
     },
     {
@@ -865,113 +838,194 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "divida-publica-avanca-83-pib-outubro-impacto-mercado",
+      "titulo_tema": "Dívida pública do Brasil avança e atinge 83,7% do PIB em outubro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T16:20:30Z",
+      "palavras_chave_busca": [
+        "dívida pública",
+        "pib brasileiro",
+        "banco central",
+        "contas públicas",
+        "juros e inflação",
+        "déficit fiscal"
+      ],
+      "gatilho_vitrine": "Destaque a alta da dívida pública para explicar a pressão sobre os juros futuros e o câmbio no Brasil.",
+      "sintese_nerd": "O avanço da dívida bruta para 83,7% do PIB em outubro reflete o peso dos juros elevados e das contas fiscais pressionadas. Esse cenário restringe a margem de manobra do governo e aumenta a volatilidade nos mercados financeiros e cambiais brasileiros.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    },
+    {
+      "slug": "delegações-ue-nato-kiev-seguranca-global",
+      "titulo_tema": "Altas delegações da UE e da OTAN chegam a Kiev para discutir planos pós-guerra",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-02T04:20:30Z",
+      "palavras_chave_busca": [
+        "otan",
+        "união europeia",
+        "ucrânia",
+        "segurança europeia",
+        "crise geopolítica",
+        "fundo de seguro de guerra"
+      ],
+      "gatilho_vitrine": "Conecte a visita de autoridades da OTAN e UE a Kiev com as discussões sobre fundos de reconstrução e impactos no comércio global de energia.",
+      "sintese_nerd": "A chegada de lideranças da União Europea e da OTAN a Kiev sinaliza um esforço estratégico de alinhamento para a segurança regional e planos de reconstrução. O movimento ocorre em meio aos severos ataques à infraestrutura ucraniana, afetando cadeias de suprimento e mercados internacionais.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    },
+    {
+      "slug": "eleicoes-espanha-vitoria-feijoo-impacto-america-latina",
+      "titulo_tema": "Vitória de Alberto Núñez Feijóo nas eleições da Espanha e repercussão internacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T16:20:30Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "eleições europeias",
+        "alberto núñez feijóo",
+        "governo espanhol",
+        "diplomacia brasil-espanha"
+      ],
+      "gatilho_vitrine": "Exponha a configuração política na Espanha após as eleições e o diálogo diplomático com o governo brasileiro.",
+      "sintese_nerd": "A consolidação do cenário político liderado por Alberto Núñez Feijóo na Espanha, com articulações para a formação de governo, altera o eixo de alianças na Europa. O panorama atrai atenção diplomática global, incluindo cumprimentos oficiais do Brasil devido aos fortes laços econômicos e culturais bilaterais.",
+      "data_publicacao": "2026-11-30T16:20:30Z",
+      "updated_at": "2026-11-30T16:20:30Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "divida-publica-avanca-83-7-pib-outubro-bc",
-      "titulo_curto": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
-      "resumo_pulso": "Segundo dados divulgados pelo Banco Central, a dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto (PIB) em outubro, somando R$ 11,3 trilhões. O indicador registrou alta de 0,8 ponto percentual em relação ao mês anterior, mantendo-se no patamar mais elevado dos últimos cinco anos.",
-      "impacto_pratico": "O avanço da dívida pública pressiona as expectativas do mercado financeiro em relação à sustentabilidade fiscal e aos rumos da taxa de juros.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia",
-        "Banco Central do Brasil"
-      ],
+      "expires_at": "2026-12-01T15:58:01Z",
+      "updated_at": "2026-11-30T15:58:01Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml"
       ],
+      "resumo_pulso": "Segundo dados divulgados pelo Banco Central, a dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto (PIB) em outubro, somando R$ 11,3 trilhões. O indicador registrou alta de 0,8 ponto percentual em relação ao mês anterior, mantendo-se no patamar mais elevado dos últimos cinco anos.",
+      "titulo_curto": "Dívida pública avança para 83,7% do PIB em outubro, maior patamar em cinco anos",
       "palavras_chave": [
         "dívida pública",
         "PIB",
         "Banco Central",
         "economia brasileira"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-11-30T15:47:09Z",
+      "impacto_pratico": "O avanço da dívida pública pressiona as expectativas do mercado financeiro em relação à sustentabilidade fiscal e aos rumos da taxa de juros.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia",
+        "Banco Central do Brasil"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a cobertura sobre o cenário fiscal e os indicadores macroeconômicos do país."
+          "motivo_conexao": "Complementa a cobertura sobre o cenário fiscal e os indicadores macroeconômicos do país.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-01T15:58:01Z",
-      "updated_at": "2026-11-30T15:58:01Z"
+      ]
     },
     {
       "slug": "chile-prende-atletas-franceses-sitio-arqueologico",
-      "titulo_curto": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
-      "resumo_pulso": "Segundo autoridades do Chile reportadas pelo G1 Mundo, 14 atletas franceses que participavam de uma corrida pelo deserto do Atacama foram presos após entrarem ilegalmente no sítio arqueológico do Gigante de Tarapacá. O monumento possui mais de 600 anos e conta com proteção especial de preservação.",
-      "impacto_pratico": "Turistas e atletas estrangeiros enfrentam rigor legal redobrado ao transitar por áreas de preservação histórico-cultural na América do Sul.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "CL",
-        "FR"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 86,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-01T15:58:01Z",
+      "updated_at": "2026-11-30T15:58:01Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/11/30/chile-prende-14-atletas-franceses-por-entrada-ilegal-em-sitio-arqueologico-no-deserto-do-atacama-em-que-esta-o-gigante-de-tarapaca.ghtml"
       ],
+      "resumo_pulso": "Segundo autoridades do Chile reportadas pelo G1 Mundo, 14 atletas franceses que participavam de uma corrida pelo deserto do Atacama foram presos após entrarem ilegalmente no sítio arqueológico do Gigante de Tarapacá. O monumento possui mais de 600 anos e conta com proteção especial de preservação.",
+      "titulo_curto": "Chile prende 14 atletas franceses por entrada ilegal em sítio arqueológico no Atacama",
       "palavras_chave": [
         "Chile",
         "Atacama",
         "arqueologia",
         "turismo"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-11-30T15:31:30Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-01T15:58:01Z",
-      "updated_at": "2026-11-30T15:58:01Z"
+      "impacto_pratico": "Turistas e atletas estrangeiros enfrentam rigor legal redobrado ao transitar por áreas de preservação histórico-cultural na América do Sul.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 86,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "CL",
+        "FR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "china-controla-exportacao-robos-com-pernas",
-      "titulo_curto": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
-      "resumo_pulso": "Conforme informações do governo chinês reportadas pelo G1 Economia, a China passará a controlar a exportação de robôs humanóides com pernas, modelos combinados com rodas e articulações robóticas. A medida tem como objetivo proteger a segurança nacional e os interesses estratégicos do país no setor tecnológico.",
-      "impacto_pratico": "A restrição pode impactar a cadeia global de suprimentos e o comércio internacional de tecnologias avançadas de automação e robótica.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "CN"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-01T15:58:01Z",
+      "updated_at": "2026-11-30T15:58:01Z",
       "fontes_urls": [
         "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml"
       ],
+      "resumo_pulso": "Conforme informações do governo chinês reportadas pelo G1 Economia, a China passará a controlar a exportação de robôs humanóides com pernas, modelos combinados com rodas e articulações robóticas. A medida tem como objetivo proteger a segurança nacional e os interesses estratégicos do país no setor tecnológico.",
+      "titulo_curto": "China impõe controle à exportação de robôs com pernas e articulações robóticas",
       "palavras_chave": [
         "China",
         "robótica",
         "exportação",
         "tecnologia"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-11-30T15:11:11Z",
+      "impacto_pratico": "A restrição pode impactar a cadeia global de suprimentos e o comércio internacional de tecnologias avançadas de automação e robótica.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza as disputas comerciais globais e o controle tecnológico entre potências."
+          "motivo_conexao": "Contextualiza as disputas comerciais globais e o controle tecnológico entre potências.",
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
-      ],
-      "expires_at": "2026-12-01T15:58:01Z",
-      "updated_at": "2026-11-30T15:58:01Z"
+      ]
     },
     {
       "slug": "consumo-carne-suina-recorde-brasil-itau",
@@ -1601,114 +1655,6 @@
         "BR"
       ],
       "links_internos_relacionados": []
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "bol boletim focus inflacao 2026 selic",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Boletim Focus: Mercado eleva projeção de inflação para 2026 e mantém Selic",
-      "sintese_nerd": "O Banco Central e o mercado financeiro revisaram para cima as expectativas de inflação para 2026, mantendo a taxa Selic em patamares restritivos para conter o avanço dos preços. Essa dinâmica encarece o crédito para empresas e famílias, afetando diretamente o planejamento financeiro e o consumo no país.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Destacar o impacto das projeções macroeconômicas do Boletim Focus na percepção de juros altos e custo de vida no Brasil",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "boletim focus",
-        "inflação 2026",
-        "taxa selic",
-        "banco central",
-        "copom",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "acordo-ue-mercosul-exigencias-sustentabilidade",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Acordo UE-Mercosul e as crescentes exigências europeias de sustentabilidade",
-      "sintese_nerd": "As negociações do acordo UE-Mercosul esbarram em exigências regulatórias rigorosas de sustentabilidade, como normas sanitárias e ambientais restritivas. Isso condiciona o acesso preferencial do agronegócio e da indústria sul-americana ao mercado europeu à completa conformidade normativa.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Analisar as barreiras e exigências regulatórias impostas pela União Europeia no escopo do acordo com o Mercosul",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "acordo ue-mercosul",
-        "sustentabilidade",
-        "união europeia",
-        "comércio internacional",
-        "barreiras regulatórias",
-        "agronegócio"
-      ]
-    },
-    {
-      "slug": "stf-lula-indicacao-vaga-supremo",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Articulações políticas para nova vaga no STF movimentam o Planalto",
-      "sintese_nerd": "A disputa por uma cadeira no STF ganha tração com nomes ligados ao Judiciário ganhando preferência junto à base aliada de Lula, superando alternativas políticas anteriores. A escolha moldará o perfil institucional da Corte em decisões de grande impacto constitucional e político.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Cobrir a movimentação nos bastidores de Brasília em torno dos nomes favoritos da ala governista para o Supremo Tribunal Federal",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "supremo tribunal federal",
-        "indicação stf",
-        "luis felipe salomão",
-        "ney bello",
-        "governo lula"
-      ]
-    },
-    {
-      "slug": "espanha-extrema-direita-vox-governo",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-03T14:03:23Z",
-      "updated_at": "2026-11-30T14:03:23Z",
-      "titulo_tema": "Ascensão do Vox e incertezas políticas na formação de governo na Espanha",
-      "sintese_nerd": "O fortalecimento do partido Vox e sua possível integração na coalizão governista liderada por Feijóo na Espanha refletem a guinada conservadora na política europeia. Esse arranjo redefine as alianças partidárias tradicionais e gera debates intensos sobre a estabilidade institucional do país.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-11-30T14:03:23Z",
-      "gatilho_vitrine": "Destacar a entrada da extrema-direita na configuração governamental espanhola e seus reflexos no cenário político europeu",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "vox",
-        "alberto núñez feijóo",
-        "santiago abascal",
-        "geopolítica europeia",
-        "extrema direita"
-      ]
     }
   ]
 }
