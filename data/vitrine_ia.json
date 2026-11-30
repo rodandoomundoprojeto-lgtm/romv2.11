@@ -2,62 +2,163 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-11-30T07:52:45Z",
-  "batch_id": "20261130-0752",
+  "updatedAt": "2026-11-30T08:40:57Z",
+  "batch_id": "20261130-0840",
   "temas_ativos": [
     {
-      "slug": "virada-a-direita-espanha-sanchez-derrota-vox",
-      "titulo_tema": "Guinada à Direita na Espanha: Pedro Sánchez reconhece derrota e abre espaço para o Vox",
+      "slug": "indicacao-luiz-carlos-trabuco-fazenda",
+      "titulo_tema": "Indicação de Luiz Carlos Trabuco para a Fazenda movimenta debates econômicos",
+      "titulo_curto": "Indicação de Luiz Carlos Trabuco para a Fazenda movimenta debates econômicos",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Eleicoes"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T07:52:45Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sanchez",
-        "vox",
-        "eleicoes na espanha",
-        "direita europeia",
-        "politica internacional"
-      ],
-      "gatilho_vitrine": "Destaque a transição de poder na Espanha e a guinada conservadora na Europa no Radar Geopolítico.",
-      "sintese_nerd": "A derrota do premiê socialista Pedro Sánchez e o avanço do partido de extrema-direita Vox redesenham o mapa político europeu e polarizam o debate institucional. O resultado impacta acordos bilaterais e reflete o descontentamento global com a condução econômica dos governos tradicionais.",
-      "data_publicacao": "2026-11-30T07:52:45Z",
-      "updated_at": "2026-11-30T07:52:45Z"
-    },
-    {
-      "slug": "escalada-guerra-ucrania-ataques-drONES-perdas",
-      "titulo_tema": "Escalada na Ucrânia: Defesa abate centenas de drones enquanto debate sobre alvos russos cresce",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-01T19:52:45Z",
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T08:40:57Z",
       "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "guerra na europa",
-        "drones",
-        "otan",
-        "conflito geopolítico"
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "economia",
+        "mercado financeiro"
       ],
-      "gatilho_vitrine": "Atualize a editoria de Geopolitica_Radar com os dados mais recentes sobre o conflito e o impacto de novas táticas de drones.",
-      "sintese_nerd": "A intensificação dos ataques de drones russos e a resposta do sistema de defesa ucraniano demonstram o desgaste prolongado do conflito e alimentam pressões na OTAN por flexibilização de ataques estratégicos. A continuidade da guerra pressiona os mercados globais de energia e suprimentos agrícolas.",
-      "data_publicacao": "2026-11-30T07:52:45Z",
-      "updated_at": "2026-11-30T07:52:45Z"
+      "palavras_chave": [
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "economia",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Conforme reportado pela InfoMoney e pela BBC News Brasil, a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda gerou comparações com episódios econômicos anteriores e passou a ditar expectativas no mercado financeiro quanto à entrega fiscal e à trajetória de juros e câmbio.",
+      "resumo_pulso": "Conforme reportado pela InfoMoney e pela BBC News Brasil, a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda gerou comparações com episódios econômicos anteriores e passou a ditar expectativas no mercado financeiro quanto à entrega fiscal e à trajetória de juros e câmbio.",
+      "sintese_nerd": "Investidores e analistas ajustam posições na bolsa e em títulos de renda fixa aguardando os detalhamentos da política fiscal do novo comando econômico.",
+      "impacto_pratico": "Investidores e analistas ajustam posições na bolsa e em títulos de renda fixa aguardando os detalhamentos da política fiscal do novo comando econômico.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+        "https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/"
+      ],
+      "data_publicacao": "2026-11-30T08:36:36Z",
+      "updated_at": "2026-11-30T08:40:57Z"
+    },
+    {
+      "slug": "eleicoes-espanha-vitoria-conservadores-avanco-vox",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Eleições na Espanha: vitória conservadora e ascensão da direita radical redefinem a política europeia",
+      "sintese_nerd": "A vitória do Partido Popular e a ascensão do Vox marcam o fim do ciclo do primeiro-ministro Pedro Sánchez, consolidando a guinada conservadora na Europa. Para o Brasil, a mudança pode endurecer regras de imigração e redefinir o ritmo de ratificação do acordo de livre comércio UE-Mercosul.",
+      "rota_editoria": "/eleicoes",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Destacar guinada à direita na Espanha e potenciais impactos na diplomacia europeia e imigração.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "eleicoes espanha",
+        "partido popular pp",
+        "vox direita radical",
+        "pedro sanchez",
+        "uniao europeia",
+        "imigracao europa"
+      ]
+    },
+    {
+      "slug": "pressao-fiscal-efeito-trabuco-juros-dolar-bolsa",
+      "status": "em_alta",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-01T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Efeito Trabuco e ruído fiscal: instabilidade eleva volatilidade no câmbio e na curva de juros",
+      "sintese_nerd": "A volatilidade nos mercados reflete o impasse entre as demandas de Brasília e a disciplina fiscal exigida pelo setor financeiro, elevando as cotações do dólar e as taxas de juros futuras. O encarecimento do crédito e as incertezas operacionais afetam diretamente o poder de compra e o financiamento das empresas no país.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Mapear reação dos mercados financeiros e expectativas de inflação e juros frente ao cenário fiscal brasileiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "mercado financeiro",
+        "efeito trabuco",
+        "taxa selic",
+        "dolar hoje",
+        "ajuste fiscal",
+        "credito rotativo"
+      ]
+    },
+    {
+      "slug": "eua-robotica-defesa-cooperacao-aliados-secao-232",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-03T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Política industrial dos EUA pressiona por cooperação aliada na cadeia global de robótica",
+      "sintese_nerd": "Investigações federais nos EUA apontam vulnerabilidade crítica na dependência externa de máquinas industriais e sistemas robóticos autônomos, exigindo alianças estratégicas globais. Essa reconfiguração industrial acirra a disputa tecnológica contra a China e impacta a transferência global de autopeças e automação.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Analisar a nova estratégia industrial americana para robótica e a disputa tecnológica global.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "robotica militar",
+        "secao 232 eua",
+        "cadeia de suprimentos",
+        "seguranca nacional",
+        "tecnologia industrial",
+        "geopolitica da ia"
+      ]
+    },
+    {
+      "slug": "projeto-regras-ongs-financiamento-estrangeiro-congresso",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Congresso avança com projeto de transparência para ONGs financiadas com recursos do exterior",
+      "sintese_nerd": "A tramitação de novas regras para entidades não governamentais financiadas do exterior busca elevar o controle de capital sobre setores estratégicos e ambientais. A proposta contrapõe defensores do rigor institucional à sociedade civil, que teme sobrecarga burocrática e restrições de atuação.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Explicar projeto de lei que disciplina prestação de contas de entidades com capital internacional no Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 77,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "regulacao ongs",
+        "financiamento externo",
+        "congresso nacional",
+        "soberania nacional",
+        "transparencia doadoras",
+        "projeto de lei"
+      ]
     },
     {
       "slug": "defesa-aerea-ucrania-neutraliza-drones-russos",
@@ -247,6 +348,51 @@
         "coreia do norte",
         "xi jinping"
       ]
+    },
+    {
+      "slug": "inscricoes-concurso-ibge-2027",
+      "titulo_tema": "Termina nesta segunda-feira o prazo de inscrições para o concurso do IBGE com 27 mil vagas",
+      "titulo_curto": "Termina nesta segunda-feira o prazo de inscrições para o concurso do IBGE com 27 mil vagas",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 86,
+      "urgencia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-11-30T20:40:57Z",
+      "palavras_chave_busca": [
+        "ibge",
+        "concurso",
+        "censo agropecuário",
+        "vagas"
+      ],
+      "palavras_chave": [
+        "ibge",
+        "concurso",
+        "censo agropecuário",
+        "vagas"
+      ],
+      "gatilho_vitrine": "Segundo dados divulgados pelo G1 Economia, encerra-se às 23h59 desta segunda-feira (30) o prazo de inscrições para o processo seletivo temporário do IBGE voltado para a contratação de profissionais para o Censo Agropecuário de 2027.",
+      "resumo_pulso": "Segundo dados divulgados pelo G1 Economia, encerra-se às 23h59 desta segunda-feira (30) o prazo de inscrições para o processo seletivo temporário do IBGE voltado para a contratação de profissionais para o Censo Agropecuário de 2027.",
+      "sintese_nerd": "Candidatos interessados em concorrer às vagas temporárias devem finalizar o procedimento no site da banca organizadora até o fim do dia.",
+      "impacto_pratico": "Candidatos interessados em concorrer às vagas temporárias devem finalizar o procedimento no site da banca organizadora até o fim do dia.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml"
+      ],
+      "data_publicacao": "2026-11-30T03:00:02Z",
+      "updated_at": "2026-11-30T08:40:57Z"
     },
     {
       "slug": "violencia-domestica-tornozeleira-senappen",
@@ -477,53 +623,53 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
+      "titulo_tema": "Pedro Sánchez convoca cúpula do PSOE após vitória da direita nas eleições da Espanha",
+      "titulo_curto": "Pedro Sánchez convoca cúpula do PSOE após vitória da direita nas eleições da Espanha",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-30T06:50:16Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titulo_tema": "Direita vence eleições na Espanha e avalia aliança com direita radical",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, G1 Mundo e Agência Brasil, o Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleições parlamentares na Espanha com alta participação popular. O resultado abre espaço para uma composição governista com o partido Vox, o que pode levar representantes da direita radical ao Executivo nacional pela primeira vez em décadas, com repercussão e comemoração de líderes internacionais.",
-      "sintese_nerd": "A possível entrada da direita radical no governo espanhol pode trazer mudanças nas políticas de imigração e repercutir nas relações diplomáticas com a União Europeia e a América Latina.",
-      "titulo_curto": "Direita vence eleições na Espanha e avalia aliança com direita radical",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "espanha",
-        "eleições",
-        "partido popular",
-        "vox",
-        "direita radical"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "gatilho_vitrine": "Segundo apuração da BBC News Brasil, G1 Mundo e Agência Brasil, o Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleições parlamentares na Espanha com alta participação popular. O resultado abre espaço para uma composição governista com o partido Vox, o que pode levar representantes da direita radical ao Executivo nacional pela primeira vez em décadas, com repercussão e comemoração de líderes internacionais.",
-      "impacto_pratico": "A possível entrada da direita radical no governo espanhol pode trazer mudanças nas políticas de imigração e repercutir nas relações diplomáticas com a União Europeia e a América Latina.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Mundo",
-        "Poder360"
-      ],
-      "relevancia_score": 96,
-      "paises_envolvidos": [
-        "ES",
-        "BR"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 96,
+      "urgencia_score": 98,
+      "ttl_horas": 24,
+      "expires_at": "2026-11-30T18:43:53Z",
       "palavras_chave_busca": [
         "espanha",
+        "pedro sánchez",
         "eleições",
         "partido popular",
-        "vox",
-        "direita radical"
-      ]
+        "vox"
+      ],
+      "palavras_chave": [
+        "espanha",
+        "pedro sánchez",
+        "eleições",
+        "partido popular",
+        "vox"
+      ],
+      "gatilho_vitrine": "Segundo apuração da BBC News Brasil e do G1 Mundo, o primeiro-ministro Pedro Sánchez convocou a cúpula do Partido Socialista para analisar a derrota nas eleições legislativas de domingo. O resultado abriu espaço para um possível governo de coalizão envolvendo o vitorioso Partido Popular e a direita radical do Vox.",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e do G1 Mundo, o primeiro-ministro Pedro Sánchez convocou a cúpula do Partido Socialista para analisar a derrota nas eleições legislativas de domingo. O resultado abriu espaço para um possível governo de coalizão envolvendo o vitorioso Partido Popular e a direita radical do Vox.",
+      "sintese_nerd": "A possibilidade de entrada da direita radical no governo espanhol gera atenções sobre futuras diretrizes de imigração e relações comerciais com o Brasil e a União Europeia.",
+      "impacto_pratico": "A possibilidade de entrada da direita radical no governo espanhol gera atenções sobre futuras diretrizes de imigração e relações comerciais com o Brasil e a União Europeia.",
+      "paises_envolvidos": [
+        "ES",
+        "BR"
+      ],
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml"
+      ],
+      "data_publicacao": "2026-11-29T18:40:00Z",
+      "updated_at": "2026-11-30T08:40:57Z"
     },
     {
       "slug": "santarem-decreta-emergencia-intoxicacao-fumaca",
@@ -710,202 +856,48 @@
         "congresso nacional",
         "lula"
       ]
-    },
-    {
-      "slug": "stj-cria-observatorio-reforma-tributaria",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T13:37:48Z",
-      "updated_at": "2026-11-29T13:37:48Z",
-      "fontes_urls": [
-        "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-cria-observatorio-para-monitorar-impactos-da-reforma-tributaria-no-judiciario"
-      ],
-      "titulo_tema": "STJ cria observatório para monitorar impactos da reforma tributária",
-      "resumo_pulso": "Conforme informações do JOTA Info, o Superior Tribunal de Justiça instituiu uma comissão consultiva dedicada a acompanhar a produção normativa e os reflexos judiciais relacionados ao IBS, CBS e imposto seletivo. A iniciativa busca prevenir litígios e conferir segurança jurídica à transição do novo sistema de impostos.",
-      "sintese_nerd": "Contribuição para a previsibilidade jurídica de empresas e contribuintes durante a regulamentação da reforma tributária.",
-      "titulo_curto": "STJ cria observatório para monitorar impactos da reforma tributária",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "stj",
-        "reforma tributária",
-        "judiciário",
-        "ibs",
-        "cbs"
-      ],
-      "urgencia_score": 86,
-      "data_publicacao": "2026-11-29T13:25:49Z",
-      "gatilho_vitrine": "Conforme informações do JOTA Info, o Superior Tribunal de Justiça instituiu uma comissão consultiva dedicada a acompanhar a produção normativa e os reflexos judiciais relacionados ao IBS, CBS e imposto seletivo. A iniciativa busca prevenir litígios e conferir segurança jurídica à transição do novo sistema de impostos.",
-      "impacto_pratico": "Contribuição para a previsibilidade jurídica de empresas e contribuintes durante a regulamentação da reforma tributária.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "stj",
-        "reforma tributária",
-        "judiciário",
-        "ibs",
-        "cbs"
-      ]
-    },
-    {
-      "slug": "stf-vota-restricao-a-pautas-bombas-em-dezembro",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T13:37:48Z",
-      "updated_at": "2026-11-29T13:37:48Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-justica/stf-vota-restricao-a-pautas-bombas-em-dezembro-e-ajuda-a-frear-gasto-publico/"
-      ],
-      "titulo_tema": "STF pauta julgamento sobre restrição a pautas-bombas para dezembro",
-      "resumo_pulso": "Conforme reportado pelo Poder360, o Supremo Tribunal Federal votará em dezembro a proposta do ministro Gilmar Mendes para instituir regras mais rígidas contra despesas sem previsão orçamentária. A medida visa impor o cálculo obrigatório de impacto financeiro por órgãos públicos, auxiliando no controle das contas fiscais.",
-      "sintese_nerd": "A restrição legislativa reduz riscos de expansão descontrolada de gastos públicos e reforça a previsibilidade fiscal.",
-      "titulo_curto": "STF pauta julgamento sobre restrição a pautas-bombas para dezembro",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "stf",
-        "pautas-bombas",
-        "orçamento",
-        "gilmar mendes"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-11-29T13:25:14Z",
-      "gatilho_vitrine": "Conforme reportado pelo Poder360, o Supremo Tribunal Federal votará em dezembro a proposta do ministro Gilmar Mendes para instituir regras mais rígidas contra despesas sem previsão orçamentária. A medida visa impor o cálculo obrigatório de impacto financeiro por órgãos públicos, auxiliando no controle das contas fiscais.",
-      "impacto_pratico": "A restrição legislativa reduz riscos de expansão descontrolada de gastos públicos e reforça a previsibilidade fiscal.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 94,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "pautas-bombas",
-        "orçamento",
-        "gilmar mendes"
-      ]
-    },
-    {
-      "slug": "tre-sp-recomenda-desaprovacao-contas-derrite",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T12:20:31Z",
-      "updated_at": "2026-11-29T12:20:31Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-eleicoes-2026/tre-sp-recomenda-desaprovacao-das-contas-de-campanha-de-derrite/"
-      ],
-      "titulo_tema": "TRE-SP recomenda reprovação das contas de campanha de Guilherme Derrite",
-      "resumo_pulso": "Segundo reporte do Poder360, o parecer técnico do Tribunal Regional Eleitoral de São Paulo (TRE-SP) recomendou a desaprovação das contas de campanha de Guilherme Derrite. O relatório cita atraso na notificação de doação de R$ 2 milhões do PP e divergências em notas fiscais.",
-      "sintese_nerd": "Pode desdobrar em contestação judicial e exigência de devolução de recursos por parte do candidato.",
-      "titulo_curto": "TRE-SP recomenda reprovação das contas de campanha de Guilherme Derrite",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "tre-sp",
-        "guilherme derrite",
-        "contas eleitorais",
-        "justiça eleitoral"
-      ],
-      "urgencia_score": 83,
-      "data_publicacao": "2026-11-29T12:07:53Z",
-      "gatilho_vitrine": "Segundo reporte do Poder360, o parecer técnico do Tribunal Regional Eleitoral de São Paulo (TRE-SP) recomendou a desaprovação das contas de campanha de Guilherme Derrite. O relatório cita atraso na notificação de doação de R$ 2 milhões do PP e divergências em notas fiscais.",
-      "impacto_pratico": "Pode desdobrar em contestação judicial e exigência de devolução de recursos por parte do candidato.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 82,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "tre-sp",
-        "guilherme derrite",
-        "contas eleitorais",
-        "justiça eleitoral"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "virada-a-direita-espanha-sanchez-derrota-vox",
-      "titulo_tema": "Guinada à Direita na Espanha: Pedro Sánchez reconhece derrota e abre espaço para o Vox",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Eleicoes"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-02T07:52:45Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sanchez",
-        "vox",
-        "eleicoes na espanha",
-        "direita europeia",
-        "politica internacional"
-      ],
-      "gatilho_vitrine": "Destaque a transição de poder na Espanha e a guinada conservadora na Europa no Radar Geopolítico.",
-      "sintese_nerd": "A derrota do premiê socialista Pedro Sánchez e o avanço do partido de extrema-direita Vox redesenham o mapa político europeu e polarizam o debate institucional. O resultado impacta acordos bilaterais e reflete o descontentamento global com a condução econômica dos governos tradicionais.",
-      "data_publicacao": "2026-11-30T07:52:45Z",
-      "updated_at": "2026-11-30T07:52:45Z"
-    },
-    {
-      "slug": "escalada-guerra-ucrania-ataques-drONES-perdas",
-      "titulo_tema": "Escalada na Ucrânia: Defesa abate centenas de drones enquanto debate sobre alvos russos cresce",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-01T19:52:45Z",
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "guerra na europa",
-        "drones",
-        "otan",
-        "conflito geopolítico"
-      ],
-      "gatilho_vitrine": "Atualize a editoria de Geopolitica_Radar com os dados mais recentes sobre o conflito e o impacto de novas táticas de drones.",
-      "sintese_nerd": "A intensificação dos ataques de drones russos e a resposta do sistema de defesa ucraniano demonstram o desgaste prolongado do conflito e alimentam pressões na OTAN por flexibilização de ataques estratégicos. A continuidade da guerra pressiona os mercados globais de energia e suprimentos agrícolas.",
-      "data_publicacao": "2026-11-30T07:52:45Z",
-      "updated_at": "2026-11-30T07:52:45Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "indicacao-luiz-carlos-trabuco-fazenda",
+      "titulo_curto": "Indicação de Luiz Carlos Trabuco para a Fazenda movimenta debates econômicos",
+      "resumo_pulso": "Conforme reportado pela InfoMoney e pela BBC News Brasil, a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda gerou comparações com episódios econômicos anteriores e passou a ditar expectativas no mercado financeiro quanto à entrega fiscal e à trajetória de juros e câmbio.",
+      "impacto_pratico": "Investidores e analistas ajustam posições na bolsa e em títulos de renda fixa aguardando os detalhamentos da política fiscal do novo comando econômico.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 93,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+        "https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/"
+      ],
+      "palavras_chave": [
+        "Luiz Carlos Trabuco",
+        "Ministério da Fazenda",
+        "Economia",
+        "Mercado Financeiro"
+      ],
+      "data_publicacao": "2026-11-30T08:36:36Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Acompanha os desdobramentos da equipe econômica e seus reflexos no mercado nacional."
+        }
+      ],
+      "expires_at": "2026-12-01T08:40:57Z",
+      "updated_at": "2026-11-30T08:40:57Z"
+    },
     {
       "slug": "defesa-aerea-ucrania-neutraliza-drones-russos",
       "categoria": "Geopolitica_Relacoes",
@@ -1059,6 +1051,37 @@
           "titulo_existente": "O que é uma sanção internacional?"
         }
       ]
+    },
+    {
+      "slug": "inscricoes-concurso-ibge-2027",
+      "titulo_curto": "Termina nesta segunda-feira o prazo de inscrições para o concurso do IBGE com 27 mil vagas",
+      "resumo_pulso": "Segundo dados divulgados pelo G1 Economia, encerra-se às 23h59 desta segunda-feira (30) o prazo de inscrições para o processo seletivo temporário do IBGE voltado para a contratação de profissionais para o Censo Agropecuário de 2027.",
+      "impacto_pratico": "Candidatos interessados em concorrer às vagas temporárias devem finalizar o procedimento no site da banca organizadora até o fim do dia.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 86,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml"
+      ],
+      "palavras_chave": [
+        "IBGE",
+        "Concurso",
+        "Censo Agropecuário",
+        "Vagas"
+      ],
+      "data_publicacao": "2026-11-30T03:00:02Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-11-30T20:40:57Z",
+      "updated_at": "2026-11-30T08:40:57Z"
     },
     {
       "slug": "violencia-domestica-tornozeleira-senappen",
@@ -1298,49 +1321,44 @@
     },
     {
       "slug": "eleicao-antecipada-espanha-comparecimento-recorde",
+      "titulo_curto": "Pedro Sánchez convoca cúpula do PSOE após vitória da direita nas eleições da Espanha",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e do G1 Mundo, o primeiro-ministro Pedro Sánchez convocou a cúpula do Partido Socialista para analisar a derrota nas eleições legislativas de domingo. O resultado abriu espaço para um possível governo de coalizão envolvendo o vitorioso Partido Popular e a direita radical do Vox.",
+      "impacto_pratico": "A possibilidade de entrada da direita radical no governo espanhol gera atenções sobre futuras diretrizes de imigração e relações comerciais com o Brasil e a União Europeia.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T18:43:53Z",
-      "updated_at": "2026-11-30T06:50:16Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss"
-      ],
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, G1 Mundo e Agência Brasil, o Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleições parlamentares na Espanha com alta participação popular. O resultado abre espaço para uma composição governista com o partido Vox, o que pode levar representantes da direita radical ao Executivo nacional pela primeira vez em décadas, com repercussão e comemoração de líderes internacionais.",
-      "titulo_curto": "Direita vence eleições na Espanha e avalia aliança com direita radical",
-      "palavras_chave": [
-        "Espanha",
-        "Eleições",
-        "Partido Popular",
-        "Vox",
-        "Direita Radical"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-11-29T18:40:00Z",
-      "impacto_pratico": "A possível entrada da direita radical no governo espanhol pode trazer mudanças nas políticas de imigração e repercutir nas relações diplomáticas com a União Europeia e a América Latina.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Mundo",
-        "Poder360"
-      ],
-      "relevancia_score": 96,
-      "horas_em_destaque": 24,
       "paises_envolvidos": [
         "ES",
         "BR"
       ],
+      "urgencia_score": 98,
+      "relevancia_score": 96,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml"
+      ],
+      "palavras_chave": [
+        "Espanha",
+        "Pedro Sánchez",
+        "Eleições",
+        "Partido Popular",
+        "Vox"
+      ],
+      "data_publicacao": "2026-11-29T18:40:00Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Complementa a cobertura sobre sistemas eleitorais e disputas políticas internacionais.",
-          "titulo_existente": "Eleições e Democracia no Mundo"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Analisa o impacto de mudanças de governo nas alianças diplomáticas globais.",
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
+          "motivo_conexao": "Contextualiza os impactos das disputas eleitorais na Europa e no cenário internacional."
         }
-      ]
+      ],
+      "expires_at": "2026-11-30T18:43:53Z",
+      "updated_at": "2026-11-30T08:40:57Z"
     },
     {
       "slug": "santarem-decreta-emergencia-intoxicacao-fumaca",
@@ -1604,85 +1622,115 @@
           "titulo_existente": "Política no Brasil"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "comissao-aprova-desconto-ir-doacoes-entidades-sociais",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-11-30T12:20:31Z",
-      "updated_at": "2026-11-29T12:20:31Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-congresso/comissao-aprova-desconto-no-ir-para-doacoes-a-entidades-sociais/"
+      "slug": "eleicoes-espanha-vitoria-conservadores-avanco-vox",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Eleições na Espanha: vitória conservadora e ascensão da direita radical redefinem a política europeia",
+      "sintese_nerd": "A vitória do Partido Popular e a ascensão do Vox marcam o fim do ciclo do primeiro-ministro Pedro Sánchez, consolidando a guinada conservadora na Europa. Para o Brasil, a mudança pode endurecer regras de imigração e redefinir o ritmo de ratificação do acordo de livre comércio UE-Mercosul.",
+      "rota_editoria": "/eleicoes",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Destacar guinada à direita na Espanha e potenciais impactos na diplomacia europeia e imigração.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
       ],
-      "resumo_pulso": "Conforme apuração do Poder360, comissão da Câmara dos Deputados aprovou projeto que autoriza desconto no Imposto de Renda para doações enviadas a instituições sociais. O texto veda a utilização simultânea do incentivo para abatimento do lucro real ou da CSLL.",
-      "titulo_curto": "Comissão aprova dedução do Imposto de Renda para doações a entidades sociais",
-      "palavras_chave": [
-        "Imposto de Renda",
-        "Câmara dos Deputados",
-        "Entidades Sociais",
-        "Doações"
-      ],
-      "urgencia_score": 81,
-      "data_publicacao": "2026-11-29T12:00:30Z",
-      "impacto_pratico": "Estimula o financiamento privado de projetos sociais de interesse público mediante incentivo fiscal direto.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 84,
-      "horas_em_destaque": 4,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Apresenta as regras de arrecadação e renúncia fiscal no planejamento orçamentário federal.",
-          "titulo_existente": "O que é o Orçamento?"
-        }
+      "palavras_chave_busca": [
+        "eleicoes espanha",
+        "partido popular pp",
+        "vox direita radical",
+        "pedro sanchez",
+        "uniao europeia",
+        "imigracao europa"
       ]
     },
     {
-      "slug": "projecao-inflacao-brasil-choques-precos",
-      "categoria": "Economia_Comercio",
+      "slug": "pressao-fiscal-efeito-trabuco-juros-dolar-bolsa",
+      "status": "em_alta",
       "ttl_horas": 24,
-      "expires_at": "2026-11-30T12:20:31Z",
-      "updated_at": "2026-11-29T12:20:31Z",
-      "fontes_urls": [
-        "https://www.infomoney.com.br/economia/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos/"
+      "expires_at": "2026-12-01T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Efeito Trabuco e ruído fiscal: instabilidade eleva volatilidade no câmbio e na curva de juros",
+      "sintese_nerd": "A volatilidade nos mercados reflete o impasse entre as demandas de Brasília e a disciplina fiscal exigida pelo setor financeiro, elevando as cotações do dólar e as taxas de juros futuras. O encarecimento do crédito e as incertezas operacionais afetam diretamente o poder de compra e o financiamento das empresas no país.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Mapear reação dos mercados financeiros e expectativas de inflação e juros frente ao cenário fiscal brasileiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Segundo análise veiculada pela InfoMoney, a economia brasileira enfrenta pressões que podem elevar o índice oficial de preços ao patamar mais alto em quatro anos. Economistas apontam o risco de um ambiente com características de estagflação.",
-      "titulo_curto": "Choques de preços em série ameaçam levar inflação no Brasil ao maior nível em 4 anos",
-      "palavras_chave": [
-        "Inflação",
-        "IPCA",
-        "Selic",
-        "Banco Central",
-        "Economia Brasileira"
+      "palavras_chave_busca": [
+        "mercado financeiro",
+        "efeito trabuco",
+        "taxa selic",
+        "dolar hoje",
+        "ajuste fiscal",
+        "credito rotativo"
+      ]
+    },
+    {
+      "slug": "eua-robotica-defesa-cooperacao-aliados-secao-232",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-03T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Política industrial dos EUA pressiona por cooperação aliada na cadeia global de robótica",
+      "sintese_nerd": "Investigações federais nos EUA apontam vulnerabilidade crítica na dependência externa de máquinas industriais e sistemas robóticos autônomos, exigindo alianças estratégicas globais. Essa reconfiguração industrial acirra a disputa tecnológica contra a China e impacta a transferência global de autopeças e automação.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Analisar a nova estratégia industrial americana para robótica e a disputa tecnológica global.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-11-29T11:51:23Z",
-      "impacto_pratico": "Poderá manter as taxas de juros elevadas por mais tempo, encarecendo o crédito para consumidores e empresas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "InfoMoney Mercados"
+      "palavras_chave_busca": [
+        "robotica militar",
+        "secao 232 eua",
+        "cadeia de suprimentos",
+        "seguranca nacional",
+        "tecnologia industrial",
+        "geopolitica da ia"
+      ]
+    },
+    {
+      "slug": "projeto-regras-ongs-financiamento-estrangeiro-congresso",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-02T08:22:10Z",
+      "updated_at": "2026-11-30T08:22:10Z",
+      "titulo_tema": "Congresso avança com projeto de transparência para ONGs financiadas com recursos do exterior",
+      "sintese_nerd": "A tramitação de novas regras para entidades não governamentais financiadas do exterior busca elevar o controle de capital sobre setores estratégicos e ambientais. A proposta contrapõe defensores do rigor institucional à sociedade civil, que teme sobrecarga burocrática e restrições de atuação.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-11-30T08:22:10Z",
+      "gatilho_vitrine": "Explicar projeto de lei que disciplina prestação de contas de entidades com capital internacional no Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 77,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
       ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 6,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Detalha como choques de oferta e custos se refletem no índice oficial de inflação.",
-          "titulo_existente": "O que é inflação?"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha as perspectivas do mercado para juros, câmbio e crescimento econômico.",
-          "titulo_existente": "Economia no Brasil"
-        }
+      "palavras_chave_busca": [
+        "regulacao ongs",
+        "financiamento externo",
+        "congresso nacional",
+        "soberania nacional",
+        "transparencia doadoras",
+        "projeto de lei"
       ]
     }
   ]
