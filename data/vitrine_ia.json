@@ -2,115 +2,183 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-01T20:20:39Z",
-  "batch_id": "20261201-2020",
+  "updatedAt": "2026-12-01T21:28:12Z",
+  "batch_id": "20261201-2128",
   "temas_ativos": [
     {
-      "slug": "trabuco-fazenda-ibovespa-mercados",
-      "titulo_tema": "Repercussão da indicação de Trabuco para a Fazenda e impactos no Ibovespa",
+      "slug": "venezuela-retorno-emigrantes-e-indulto-presos-politicos",
+      "titulo_tema": "Governo interino da Venezuela anuncia indultos e registra fluxo de retorno de venezuelanos",
+      "titulo_curto": "Governo interino da Venezuela anuncia indultos e registra fluxo de retorno de venezuelanos",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T21:28:12Z",
+      "palavras_chave_busca": [
+        "venezuela",
+        "migração",
+        "indulto",
+        "crise política"
+      ],
+      "palavras_chave": [
+        "venezuela",
+        "migração",
+        "indulto",
+        "crise política"
+      ],
+      "gatilho_vitrine": "Conforme apuração da BBC News Brasil e do G1 Mundo, a presidente interina da Venezuela anunciou a concessão de indultos a presos políticos para dezembro e apresentou um programa de governo, enquanto dados indicam que, pela primeira vez em uma década, mais venezuelanos retornaram ao país do que emigraram entre janeiro e setembro.",
+      "resumo_pulso": "Conforme apuração da BBC News Brasil e do G1 Mundo, a presidente interina da Venezuela anunciou a concessão de indultos a presos políticos para dezembro e apresentou um programa de governo, enquanto dados indicam que, pela primeira vez em uma década, mais venezuelanos retornaram ao país do que emigraram entre janeiro e setembro.",
+      "sintese_nerd": "Alterações nos fluxos migratórios fronteiriços e possíveis mudanças no cenário político institucional venezuelano.",
+      "impacto_pratico": "Alterações nos fluxos migratórios fronteiriços e possíveis mudanças no cenário político institucional venezuelano.",
+      "paises_envolvidos": [
+        "VE"
+      ],
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cmx27e8eljleo?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/01/presidente-interina-da-venezuela-anuncia-indulto-a-presos-politicos.ghtml"
+      ],
+      "data_publicacao": "2026-12-01T21:17:58Z",
+      "updated_at": "2026-12-01T21:28:12Z"
+    },
+    {
+      "slug": "pf-anuncia-forca-tarefa-sul-americana-crime-organizado",
+      "titulo_tema": "Polícia Federal anuncia força-tarefa sul-americana contra o crime organizado",
+      "titulo_curto": "Polícia Federal anuncia força-tarefa sul-americana contra o crime organizado",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T21:28:12Z",
+      "palavras_chave_busca": [
+        "polícia federal",
+        "interpol",
+        "crime organizado",
+        "segurança pública"
+      ],
+      "palavras_chave": [
+        "polícia federal",
+        "interpol",
+        "crime organizado",
+        "segurança pública"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Política baseada em informações da Assembleia-Geral da Interpol, a Polícia Federal firmou um acordo para criar uma força-tarefa conjunta na América do Sul voltada ao combate a organizações criminosas com atuação transnacional.",
+      "resumo_pulso": "Segundo apuração do G1 Política baseada em informações da Assembleia-Geral da Interpol, a Polícia Federal firmou um acordo para criar uma força-tarefa conjunta na América do Sul voltada ao combate a organizações criminosas com atuação transnacional.",
+      "sintese_nerd": "Reforço na cooperação policial regional para controle de fronteiras e desmantelamento de facções internacionais.",
+      "impacto_pratico": "Reforço na cooperação policial regional para controle de fronteiras e desmantelamento de facções internacionais.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/01/pf-anuncia-forca-tarefa-sul-americana-para-combate-ao-crime-organizado.ghtml"
+      ],
+      "data_publicacao": "2026-12-01T21:07:21Z",
+      "updated_at": "2026-12-01T21:28:12Z"
+    },
+    {
+      "slug": "trabuco-fazenda-mercados-dolar-petroleo",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Recepção a Trabuco na Fazenda e Impacto nos Mercados, Dólar e Petróleo",
+      "sintese_nerd": "A primeira fala pública de Trabuco como futuro ministro da Fazenda gerou alívio nos mercados e recepção positiva de banqueiros, mas o câmbio e a renda fixa seguem sensíveis à alta internacional de quase 5% nos preços do petróleo devido a tensões no Oriente Médio. O alinhamento entre a articulação política interna e o choque de oferta externo definirá a trajetória da inflação e dos juros no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Destacar análises sobre a transição econômica, a fala de Trabuco na Febraban e a volatilidade do dólar frente ao cenário internacional de petróleo.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Politica"
+        "Politica",
+        "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T20:20:39Z",
       "palavras_chave_busca": [
         "trabuco",
         "ministério da fazenda",
-        "ibovespa",
+        "dólar",
+        "petróleo",
         "mercado financeiro",
-        "contas públicas",
-        "política fiscal",
-        "economia brasileira"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a recepção do mercado financeiro à indicação de Trabuco para a Fazenda e a volatilidade do Ibovespa.",
-      "sintese_nerd": "A indicação de Trabuco ao Ministério da Fazenda gerou expectativas iniciais no meio financeiro, mas discursos e ajustes de expectativas provocaram volatilidade e queda de quase 2% no Ibovespa. O movimento reflete o desafio do novo comando em conciliar a credibilidade fiscal exigida pelos investidores com a articulação política do governo.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
+        "febraban",
+        "inflação"
+      ]
     },
     {
-      "slug": "pec-seguranca-publica-alckmin",
-      "titulo_tema": "Promulgação da PEC da Segurança Pública e novo ministério",
+      "slug": "crise-automotiva-global-ford-alemanha-china",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
       "ttl_horas": 72,
-      "expires_at": "2026-12-04T20:20:39Z",
-      "palavras_chave_busca": [
-        "pec da segurança pública",
-        "congresso nacional",
-        "geraldo alckmin",
-        "ministério da segurança pública",
-        "polícia federal",
-        "facções criminosas"
-      ],
-      "gatilho_vitrine": "Agrupar notícias institucionais sobre a promulgação da PEC da Segurança Pública e a estruturação da pasta sob comando de Alckmin.",
-      "sintese_nerd": "A articulação entre o Legislativo e o Executivo culminou na marcação da promulgação da PEC da Segurança Pública, que amplia as atribuições da Polícia Federal e endurece o cerco a facções criminosas. A medida ocorre paralelamente à oficialização de Geraldo Alckmin para liderar o futuro Ministério da Segurança Pública, redesenhando a arquitetura de poder e segurança do país.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
-    },
-    {
-      "slug": "investigacao-paulo-guedes-criptoativos",
-      "titulo_tema": "Investigação da Polícia Federal envolve ex-ministro Paulo Guedes",
-      "status": "novo",
+      "expires_at": "2026-12-04T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Fim da Produção da Ford na Alemanha e a Crise da Indústria Automotiva Global",
+      "sintese_nerd": "O encerramento da produção de veículos da Ford na Alemanha após 100 anos ilustra a profunda crise de competitividade da indústria europeia frente aos elevados custos locais, à transição para veículos elétricos e ao avanço agressivo das montadoras chinesas. Esse movimento reconfigura as cadeias globais de suprimentos e pressiona governos ocidentais a repensarem suas políticas industriais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Exibir o impacto estrutural da reestruturação industrial europeia e o avanço das marcas chinesas e eletrificação sobre empregos tradicionais.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
       "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T20:20:39Z",
-      "palavras_chave_busca": [
-        "paulo guedes",
-        "polícia federal",
-        "criptoativos",
-        "fraude bilionária",
-        "investigação",
-        "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Dar destaque às apurações da Polícia Federal sobre suposta participação de ex-autoridade econômica em esquema de criptoativos.",
-      "sintese_nerd": "A investida da Polícia Federal apontando indícios de coautoria do ex-ministro Paulo Guedes em um esquema bilionário de fraudes com criptoativos sacode o cenário político nacional. A investigação coloca em xeque a governança de contratos de consultoria ligados a operações de ativos digitais de alto risco.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
-    },
-    {
-      "slug": "turquia-s400-f35-trump",
-      "titulo_tema": "Negociação entre EUA e Turquia sobre sistemas russos e caças F-35",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Cultura"
       ],
+      "palavras_chave_busca": [
+        "ford",
+        "alemanha",
+        "indústria automotiva",
+        "carros elétricos",
+        "concorrência chinês",
+        "colônia",
+        "cadeia de suprimentos"
+      ]
+    },
+    {
+      "slug": "acordo-turquia-eua-s400-f35-ot",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Trump Sinaliza Acordo com Turquia sobre Mísseis S-400 e Caças F-35",
+      "sintese_nerd": "A declaração de Donald Trump sobre a possível desistência da Turquia dos sistemas de defesa russos S-400 em troca do retorno ao programa dos caças F-35 aponta para uma reconfiguração nas alianças estratégicas do Oriente Médio e da OTAN. Essa guinada diplomática afeta diretamente o equilíbrio de poder tecnológico e militar na Eurásia.",
       "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Priorizar atualizações diplomáticas e militares sobre a realinhagem de potências na OTAN e o comércio de tecnologia de defesa.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T20:20:39Z",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
       "palavras_chave_busca": [
         "turquia",
-        "estados unidos",
-        "donald trump",
-        "mísseis s-400",
-        "caças f-35",
+        "eua",
+        "f-35",
+        "s-400",
         "otan",
-        "defesa global"
-      ],
-      "gatilho_vitrine": "Destacar as movimentações diplomáticas envolvendo a OTAN, o reequipamento militar turco e a reaproximação com Washington.",
-      "sintese_nerd": "A declaração de Donald Trump sobre a possível renúncia da Turquia aos sistemas de defesa russos S-400 em troca de caças F-35 redesenha o tabuleiro geopolítico da OTAN. O realinhamento militar de Ancara afeta diretamente a balança de poder estratégico no Oriente Médio e na Europa Oriental.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
+        "defesa global",
+        "geopolítica"
+      ]
     },
     {
       "slug": "setor-carnes-mercosul-rebate-macron-carne-dopada",
@@ -306,52 +374,54 @@
     },
     {
       "slug": "trabuco-defende-ajuste-fiscal-em-primeiro-discurso-fazenda",
+      "titulo_tema": "Mercados reagem a declarações de Luiz Carlos Trabuco sobre rumos da economia",
+      "titulo_curto": "Mercados reagem a declarações de Luiz Carlos Trabuco sobre rumos da economia",
       "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T17:17:54Z",
-      "updated_at": "2026-12-01T17:17:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/ao-vivo/ao-vivo-trabuco-fala-pela-primeira-vez-apos-indicacao-para-fazenda.ghtml",
-        "https://www.poder360.com.br/poder-economia/em-1o-discurso-trabuco-cita-ajuste-fiscal-e-contencao-de-despesas/"
-      ],
-      "titulo_tema": "Gabriel Galípolo Trabuco defende ajuste fiscal e contenção de despesas em seu primeiro discurso na Fazenda",
-      "resumo_pulso": "Segundo apuração do G1 Economia e do Poder360, Gabriel Galípolo Trabuco defendeu em seu primeiro pronunciamento oficial após a indicação para comandar o Ministério da Fazenda a necessidade rigorosa de ajuste fiscal e contenção de despesas públicas. A fala ocorreu durante evento da Febraban, onde elogiou a condução econômica anterior e reafirmou o compromisso com a estabilidade das contas públicas.",
-      "sintese_nerd": "A sinalização de rigor fiscal impacta as expectativas do mercado financeiro quanto à trajetória da dívida pública, juros futuros e câmbio.",
-      "titulo_curto": "Gabriel Galípolo Trabuco defende ajuste fiscal e contenção de despesas em seu primeiro discurso na Fazenda",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "gabriel trabuco",
-        "ministério da fazenda",
-        "ajuste fiscal",
-        "economia",
-        "febraban"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-01T17:11:38Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Economia e do Poder360, Gabriel Galípolo Trabuco defendeu em seu primeiro pronunciamento oficial após a indicação para comandar o Ministério da Fazenda a necessidade rigorosa de ajuste fiscal e contenção de despesas públicas. A fala ocorreu durante evento da Febraban, onde elogiou a condução econômica anterior e reafirmou o compromisso com a estabilidade das contas públicas.",
-      "impacto_pratico": "A sinalização de rigor fiscal impacta as expectativas do mercado financeiro quanto à trajetória da dívida pública, juros futuros e câmbio.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia",
-        "Poder360"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T17:17:54Z",
       "palavras_chave_busca": [
-        "gabriel trabuco",
+        "trabuco",
         "ministério da fazenda",
-        "ajuste fiscal",
-        "economia",
+        "ibovespa",
+        "dólar",
         "febraban"
-      ]
+      ],
+      "palavras_chave": [
+        "trabuco",
+        "ministério da fazenda",
+        "ibovespa",
+        "dólar",
+        "febraban"
+      ],
+      "gatilho_vitrine": "Conforme apuração do Poder360 e da InfoMoney, o futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu a parceria entre os Poderes e o controle inflacionário durante almoço da Febraban, enquanto o Ibovespa fechou em queda de 2,08% e o dólar subiu 0,33%.",
+      "resumo_pulso": "Conforme apuração do Poder360 e da InfoMoney, o futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu a parceria entre os Poderes e o controle inflacionário durante almoço da Febraban, enquanto o Ibovespa fechou em queda de 2,08% e o dólar subiu 0,33%.",
+      "sintese_nerd": "Oscilação cambial e volatilidade na Bolsa refletem a avaliação inicial do mercado sobre as diretrizes econômicas.",
+      "impacto_pratico": "Oscilação cambial e volatilidade na Bolsa refletem a avaliação inicial do mercado sobre as diretrizes econômicas.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Poder360",
+        "InfoMoney Mercados",
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/",
+        "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais"
+      ],
+      "data_publicacao": "2026-12-01T17:11:38Z",
+      "updated_at": "2026-12-01T21:28:12Z"
     },
     {
       "slug": "idh-global-registra-menor-crescimento-historico-2025-onu",
@@ -827,166 +897,85 @@
         "comércio internacional",
         "sustentabilidade"
       ]
-    },
-    {
-      "slug": "jensen-huang-depoe-congresso-eua-chips",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T07:12:03Z",
-      "updated_at": "2026-12-01T07:12:03Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/01/jensen-huang-depoe-hoje-no-congresso-dos-eua-em-investigacao-sobre-espionagem-e-desvio-de-chips.ghtml"
-      ],
-      "titulo_tema": "Jensen Huang presta depoimento no Congresso dos EUA sobre desvio de chips",
-      "resumo_pulso": "Conforme reportado pelo G1 Mundo, o ex-CEO da Nvidia, Jensen Huang, presta depoimento a portas fechadas no Congresso dos Estados Unidos em meio a investigações sobre segurança nacional, espionagem e desvio de chips de inteligência artificial.",
-      "sintese_nerd": "Decisões de regulação tecnológica nos EUA podem impactar o comércio global de semicondutores e cadeias de suprimento de IA.",
-      "titulo_curto": "Jensen Huang presta depoimento no Congresso dos EUA sobre desvio de chips",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "jensen huang",
-        "nvidia",
-        "congresso dos eua",
-        "chips de ia",
-        "segurança nacional"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-01T06:00:00Z",
-      "gatilho_vitrine": "Conforme reportado pelo G1 Mundo, o ex-CEO da Nvidia, Jensen Huang, presta depoimento a portas fechadas no Congresso dos Estados Unidos em meio a investigações sobre segurança nacional, espionagem e desvio de chips de inteligência artificial.",
-      "impacto_pratico": "Decisões de regulação tecnológica nos EUA podem impactar o comércio global de semicondutores e cadeias de suprimento de IA.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "jensen huang",
-        "nvidia",
-        "congresso dos eua",
-        "chips de ia",
-        "segurança nacional"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "trabuco-fazenda-ibovespa-mercados",
-      "titulo_tema": "Repercussão da indicação de Trabuco para a Fazenda e impactos no Ibovespa",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T20:20:39Z",
-      "palavras_chave_busca": [
-        "trabuco",
-        "ministério da fazenda",
-        "ibovespa",
-        "mercado financeiro",
-        "contas públicas",
-        "política fiscal",
-        "economia brasileira"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a recepção do mercado financeiro à indicação de Trabuco para a Fazenda e a volatilidade do Ibovespa.",
-      "sintese_nerd": "A indicação de Trabuco ao Ministério da Fazenda gerou expectativas iniciais no meio financeiro, mas discursos e ajustes de expectativas provocaram volatilidade e queda de quase 2% no Ibovespa. O movimento reflete o desafio do novo comando em conciliar a credibilidade fiscal exigida pelos investidores com a articulação política do governo.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
-    },
-    {
-      "slug": "pec-seguranca-publica-alckmin",
-      "titulo_tema": "Promulgação da PEC da Segurança Pública e novo ministério",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T20:20:39Z",
-      "palavras_chave_busca": [
-        "pec da segurança pública",
-        "congresso nacional",
-        "geraldo alckmin",
-        "ministério da segurança pública",
-        "polícia federal",
-        "facções criminosas"
-      ],
-      "gatilho_vitrine": "Agrupar notícias institucionais sobre a promulgação da PEC da Segurança Pública e a estruturação da pasta sob comando de Alckmin.",
-      "sintese_nerd": "A articulação entre o Legislativo e o Executivo culminou na marcação da promulgação da PEC da Segurança Pública, que amplia as atribuições da Polícia Federal e endurece o cerco a facções criminosas. A medida ocorre paralelamente à oficialização de Geraldo Alckmin para liderar o futuro Ministério da Segurança Pública, redesenhando a arquitetura de poder e segurança do país.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
-    },
-    {
-      "slug": "investigacao-paulo-guedes-criptoativos",
-      "titulo_tema": "Investigação da Polícia Federal envolve ex-ministro Paulo Guedes",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T20:20:39Z",
-      "palavras_chave_busca": [
-        "paulo guedes",
-        "polícia federal",
-        "criptoativos",
-        "fraude bilionária",
-        "investigação",
-        "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Dar destaque às apurações da Polícia Federal sobre suposta participação de ex-autoridade econômica em esquema de criptoativos.",
-      "sintese_nerd": "A investida da Polícia Federal apontando indícios de coautoria do ex-ministro Paulo Guedes em um esquema bilionário de fraudes com criptoativos sacode o cenário político nacional. A investigação coloca em xeque a governança de contratos de consultoria ligados a operações de ativos digitais de alto risco.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
-    },
-    {
-      "slug": "turquia-s400-f35-trump",
-      "titulo_tema": "Negociação entre EUA e Turquia sobre sistemas russos e caças F-35",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T20:20:39Z",
-      "palavras_chave_busca": [
-        "turquia",
-        "estados unidos",
-        "donald trump",
-        "mísseis s-400",
-        "caças f-35",
-        "otan",
-        "defesa global"
-      ],
-      "gatilho_vitrine": "Destacar as movimentações diplomáticas envolvendo a OTAN, o reequipamento militar turco e a reaproximação com Washington.",
-      "sintese_nerd": "A declaração de Donald Trump sobre a possível renúncia da Turquia aos sistemas de defesa russos S-400 em troca de caças F-35 redesenha o tabuleiro geopolítico da OTAN. O realinhamento militar de Ancara afeta diretamente a balança de poder estratégico no Oriente Médio e na Europa Oriental.",
-      "data_publicacao": "2026-12-01T20:20:39Z",
-      "updated_at": "2026-12-01T20:20:39Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "venezuela-retorno-emigrantes-e-indulto-presos-politicos",
+      "titulo_curto": "Governo interino da Venezuela anuncia indultos e registra fluxo de retorno de venezuelanos",
+      "resumo_pulso": "Conforme apuração da BBC News Brasil e do G1 Mundo, a presidente interina da Venezuela anunciou a concessão de indultos a presos políticos para dezembro e apresentou um programa de governo, enquanto dados indicam que, pela primeira vez em uma década, mais venezuelanos retornaram ao país do que emigraram entre janeiro e setembro.",
+      "impacto_pratico": "Alterações nos fluxos migratórios fronteiriços e possíveis mudanças no cenário político institucional venezuelano.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "VE"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/cmx27e8eljleo?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/01/presidente-interina-da-venezuela-anuncia-indulto-a-presos-politicos.ghtml"
+      ],
+      "palavras_chave": [
+        "Venezuela",
+        "Migração",
+        "Indulto",
+        "Crise Política"
+      ],
+      "data_publicacao": "2026-12-01T21:17:58Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Analise as transições políticas e os reflexos democráticos na América Latina."
+        }
+      ],
+      "expires_at": "2026-12-02T21:28:12Z",
+      "updated_at": "2026-12-01T21:28:12Z"
+    },
+    {
+      "slug": "pf-anuncia-forca-tarefa-sul-americana-crime-organizado",
+      "titulo_curto": "Polícia Federal anuncia força-tarefa sul-americana contra o crime organizado",
+      "resumo_pulso": "Segundo apuração do G1 Política baseada em informações da Assembleia-Geral da Interpol, a Polícia Federal firmou um acordo para criar uma força-tarefa conjunta na América do Sul voltada ao combate a organizações criminosas com atuação transnacional.",
+      "impacto_pratico": "Reforço na cooperação policial regional para controle de fronteiras e desmantelamento de facções internacionais.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/01/pf-anuncia-forca-tarefa-sul-americana-para-combate-ao-crime-organizado.ghtml"
+      ],
+      "palavras_chave": [
+        "Polícia Federal",
+        "Interpol",
+        "Crime Organizado",
+        "Segurança Pública"
+      ],
+      "data_publicacao": "2026-12-01T21:07:21Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe os desdobramentos de segurança pública e articulações federais para o combate ao crime."
+        }
+      ],
+      "expires_at": "2026-12-02T21:28:12Z",
+      "updated_at": "2026-12-01T21:28:12Z"
+    },
     {
       "slug": "setor-carnes-mercosul-rebate-macron-carne-dopada",
       "categoria": "Economia_Comercio",
@@ -1139,48 +1128,50 @@
     },
     {
       "slug": "trabuco-defende-ajuste-fiscal-em-primeiro-discurso-fazenda",
+      "titulo_curto": "Mercados reagem a declarações de Luiz Carlos Trabuco sobre rumos da economia",
+      "resumo_pulso": "Conforme apuração do Poder360 e da InfoMoney, o futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu a parceria entre os Poderes e o controle inflacionário durante almoço da Febraban, enquanto o Ibovespa fechou em queda de 2,08% e o dólar subiu 0,33%.",
+      "impacto_pratico": "Oscilação cambial e volatilidade na Bolsa refletem a avaliação inicial do mercado sobre as diretrizes econômicas.",
       "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T17:17:54Z",
-      "updated_at": "2026-12-01T17:17:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/ao-vivo/ao-vivo-trabuco-fala-pela-primeira-vez-apos-indicacao-para-fazenda.ghtml",
-        "https://www.poder360.com.br/poder-economia/em-1o-discurso-trabuco-cita-ajuste-fiscal-e-contencao-de-despesas/"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Economia e do Poder360, Gabriel Galípolo Trabuco defendeu em seu primeiro pronunciamento oficial após a indicação para comandar o Ministério da Fazenda a necessidade rigorosa de ajuste fiscal e contenção de despesas públicas. A fala ocorreu durante evento da Febraban, onde elogiou a condução econômica anterior e reafirmou o compromisso com a estabilidade das contas públicas.",
-      "titulo_curto": "Gabriel Galípolo Trabuco defende ajuste fiscal e contenção de despesas em seu primeiro discurso na Fazenda",
-      "palavras_chave": [
-        "Gabriel Trabuco",
-        "Ministério da Fazenda",
-        "Ajuste fiscal",
-        "Economia",
-        "Febraban"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-01T17:11:38Z",
-      "impacto_pratico": "A sinalização de rigor fiscal impacta as expectativas do mercado financeiro quanto à trajetória da dívida pública, juros futuros e câmbio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia",
-        "Poder360"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 93,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Poder360",
+        "InfoMoney Mercados",
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-economia/dolar-sobe-033-e-fecha-a-r-5587-ibovespa-cai-208/",
+        "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais"
+      ],
+      "palavras_chave": [
+        "Trabuco",
+        "Ministério da Fazenda",
+        "Ibovespa",
+        "Dólar",
+        "Febraban"
+      ],
+      "data_publicacao": "2026-12-01T17:11:38Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza as diretrizes econômicas e as reações do mercado à equipe da Fazenda.",
-          "titulo_existente": "Economia no Brasil"
+          "motivo_conexao": "Acompanhe análises detalhadas sobre a inflação, câmbio e os rumos da economia brasileira sob o novo comando da Fazenda."
         },
         {
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona o discurso de ajuste fiscal com a meta de inflação e o cenário macroeconômico.",
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
+          "motivo_conexao": "Entenda como a inflação e as metas fiscais impactam as expectativas do mercado financeiro e a taxa Selic."
         }
-      ]
+      ],
+      "expires_at": "2026-12-02T17:17:54Z",
+      "updated_at": "2026-12-01T21:28:12Z"
     },
     {
       "slug": "idh-global-registra-menor-crescimento-historico-2025-onu",
@@ -1671,74 +1662,90 @@
           "titulo_existente": "O que é o Orçamento?"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "trabuco-fazenda-mercados-dolar-petroleo",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Recepção a Trabuco na Fazenda e Impacto nos Mercados, Dólar e Petróleo",
+      "sintese_nerd": "A primeira fala pública de Trabuco como futuro ministro da Fazenda gerou alívio nos mercados e recepção positiva de banqueiros, mas o câmbio e a renda fixa seguem sensíveis à alta internacional de quase 5% nos preços do petróleo devido a tensões no Oriente Médio. O alinhamento entre a articulação política interna e o choque de oferta externo definirá a trajetória da inflação e dos juros no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Destacar análises sobre a transição econômica, a fala de Trabuco na Febraban e a volatilidade do dólar frente ao cenário internacional de petróleo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "trabuco",
+        "ministério da fazenda",
+        "dólar",
+        "petróleo",
+        "mercado financeiro",
+        "febraban",
+        "inflação"
+      ]
     },
     {
-      "slug": "anthropic-apresenta-metodo-criptografia-pos-quantica",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T04:55:20Z",
-      "updated_at": "2026-12-01T04:55:20Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+      "slug": "crise-automotiva-global-ford-alemanha-china",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Fim da Produção da Ford na Alemanha e a Crise da Indústria Automotiva Global",
+      "sintese_nerd": "O encerramento da produção de veículos da Ford na Alemanha após 100 anos ilustra a profunda crise de competitividade da indústria europeia frente aos elevados custos locais, à transição para veículos elétricos e ao avanço agressivo das montadoras chinesas. Esse movimento reconfigura as cadeias globais de suprimentos e pressiona governos ocidentais a repensarem suas políticas industriais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Exibir o impacto estrutural da reestruturação industrial europeia e o avanço das marcas chinesas e eletrificação sobre empregos tradicionais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
       ],
-      "resumo_pulso": "Conforme reportado pela Al Jazeera e por fontes de tecnologia, a empresa Anthropic apresentou um algoritmo com capacidade teórica de quebrar sistemas de criptografia pós-quântica. A própria companhia ressaltou que a descoberta não representa ameaça imediata à segurança dos dados criptografados.",
-      "titulo_curto": "Anthropic divulga método teórico para vulnerar criptografia pós-quântica",
-      "palavras_chave": [
-        "Anthropic",
-        "Criptografia",
-        "Segurança da Informação",
-        "Inteligência Artificial"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-01T04:02:53Z",
-      "impacto_pratico": "Acende alertas no setor de segurança digital sobre a necessidade de futuros aprimoramentos nos padrões criptográficos globais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US"
-      ],
-      "links_internos_relacionados": []
+      "palavras_chave_busca": [
+        "ford",
+        "alemanha",
+        "indústria automotiva",
+        "carros elétricos",
+        "concorrência chinês",
+        "colônia",
+        "cadeia de suprimentos"
+      ]
     },
     {
-      "slug": "comitiva-ministros-para-combate-incendios",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T02:35:07Z",
-      "updated_at": "2026-12-01T02:35:07Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/comitiva-de-ministros-vai-ao-para-reforcar-combate-incendios"
+      "slug": "acordo-turquia-eua-s400-f35-ot",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:49:41Z",
+      "updated_at": "2026-12-01T20:49:41Z",
+      "titulo_tema": "Trump Sinaliza Acordo com Turquia sobre Mísseis S-400 e Caças F-35",
+      "sintese_nerd": "A declaração de Donald Trump sobre a possível desistência da Turquia dos sistemas de defesa russos S-400 em troca do retorno ao programa dos caças F-35 aponta para uma reconfiguração nas alianças estratégicas do Oriente Médio e da OTAN. Essa guinada diplomática afeta diretamente o equilíbrio de poder tecnológico e militar na Eurásia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T20:49:41Z",
+      "gatilho_vitrine": "Priorizar atualizações diplomáticas e militares sobre a realinhagem de potências na OTAN e o comércio de tecnologia de defesa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica"
       ],
-      "resumo_pulso": "Segundo nota da Agência Brasil, uma comitiva interministerial estará em Santarém (PA) para fortalecer o combate aos incêndios florestais e prestar apoio às comunidades atingidas no Amazonas, Pará e Amapá. A agenda inclui sobrevoos nas áreas afetadas e reuniões com autoridades locais.",
-      "titulo_curto": "Comitiva interministerial viaja ao Pará para reforçar combate a incêndios florestais",
-      "palavras_chave": [
-        "Incêndios florestais",
-        "Amazônia",
-        "Pará",
-        "Governo Federal",
-        "Meio ambiente"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-01T00:46:00Z",
-      "impacto_pratico": "Reforço nas operações de emergência ambiental e resposta rápida a desastres na região amazônica.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Entenda as iniciativas de preservação ambiental e as ações de resposta a emergências climáticas no Brasil.",
-          "titulo_existente": "Clima, Amazônia e Transição Energética"
-        }
+      "palavras_chave_busca": [
+        "turquia",
+        "eua",
+        "f-35",
+        "s-400",
+        "otan",
+        "defesa global",
+        "geopolítica"
       ]
     }
   ]
