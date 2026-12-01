@@ -282,7 +282,7 @@ async function handleContato(request, env) {
 
   const destEmail = 'contato@rodandoomundo.com.br';
   const fromEmail = (env && env.RESEND_FROM_EMAIL) || 'Rodando o Mundo <contato@rodandoomundo.com.br>';
-  const apiKey = env && env.RESEND_API_KEY;
+  const apiKey = (env && env.RESEND_API_KEY) || '';
   const userEmail = (data.email || data._replyto || data['E-mail'] || data['E-mail de Contato'] || '').trim();
   const subject = data._subject || 'Novo contato — Rodando o Mundo';
 

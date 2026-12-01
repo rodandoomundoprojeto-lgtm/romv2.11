@@ -4,20 +4,20 @@
    Estética: Obsidian Space + Dark Glass Rim-Light + Mapa Radar Neon + Tarjas de Impacto
    ========================================================================== */
 
-/* 1. PALETA OBSIDIAN DARK-FIRST & TOKENS TÁTICOS
+/* 1. PALETA FULL BLACK OLED & TOKENS TÁTICOS
    -------------------------------------------------------------------------- */
 :root,
 [data-theme='dark'] {
-  /* Paleta Obsidian Dark-First (Padrão Oficial V2.2) */
-  --bg: #07090E;               /* Obsidian / Espaço profundo */
-  --surface: #0E131C;          /* Painel HUD escuro */
-  --surface-2: #131A26;        /* Card Dark Glass elevado */
-  --surface-featured: #172030;
-  --surface-offset: #1A2333;
+  /* Paleta Full Black OLED (Preto Puro Neutro — Zero Tom Azulado) */
+  --bg: #000000;               /* Preto absoluto Full Black */
+  --surface: #0A0A0A;          /* Card / Painel carbono neutro */
+  --surface-2: #121212;        /* Superfície elevada neutra */
+  --surface-featured: #161616;
+  --surface-offset: #1A1A1A;
 
-  --text: #F8FAFC;             /* Branco puro de alto contraste */
-  --text-muted: #94A3B8;       /* Cinza-azulado técnico */
-  --text-faint: #64748B;
+  --text: #FFFFFF;             /* Branco puro de alto contraste */
+  --text-muted: #A1A1AA;       /* Cinza zinco neutro */
+  --text-faint: #71717A;
 
   --primary: #00B4D8;          /* Ciano HUD luminoso */
   --primary-hover: #22D3EE;
@@ -29,19 +29,19 @@
   --accent-amber: #F59E0B;
   --accent-amber-ring: rgba(245, 158, 11, 0.35);
 
-  --border: rgba(148, 163, 184, 0.16);
+  --border: rgba(255, 255, 255, 0.10);
   --border-strong: rgba(34, 211, 238, 0.38);
-  --divider: rgba(148, 163, 184, 0.14);
+  --divider: rgba(255, 255, 255, 0.08);
 
-  --glass-bg: rgba(10, 14, 22, 0.86);
-  --glass-border: rgba(34, 211, 238, 0.22);
-  --glass-blur: blur(22px) saturate(190%);
+  --glass-bg: rgba(0, 0, 0, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-blur: blur(22px) saturate(160%);
 
-  /* Cartografia Abissal & Radar Neon */
-  --ocean: #05080D;
-  --graticule: rgba(34, 211, 238, 0.08);
-  --land-stroke: rgba(15, 23, 42, 0.85);
-  --nodata: #161F2C;
+  /* Cartografia Full Black & Alto Contraste */
+  --ocean: #000000;
+  --graticule: rgba(255, 255, 255, 0.05);
+  --land-stroke: #000000;
+  --nodata: #161616;
 
   /* Raios de borda estilo Card HUD dos Shorts */
   --radius-sm: 8px;
@@ -57,8 +57,8 @@
   --font-body: 'Inter', 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
 
-  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.45);
-  --shadow-md: 0 14px 34px -8px rgba(0, 0, 0, 0.72);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.65);
+  --shadow-md: 0 14px 34px -8px rgba(0, 0, 0, 0.85);
 }
 
 /* Modo Claro Alternativo (Tech Ice / Clean Slate — Zero Bege/Papel) */
@@ -113,10 +113,14 @@ html {
 
 body {
   background-color: var(--bg);
-  background-image:
-    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(0, 180, 216, 0.12), transparent 70%);
+  background-image: none;
   color: var(--text);
   font-family: var(--font-body);
+}
+
+[data-theme='light'] body {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(0, 180, 216, 0.12), transparent 70%);
 }
 
 h1,
@@ -162,8 +166,8 @@ h3,
 /* 3. BARRA DE PREVIEW ISOLADO & TELEMETRIA HUD (.hud-telemetry-bar)
    -------------------------------------------------------------------------- */
 .v22-preview-banner {
-  background: linear-gradient(90deg, #060911 0%, #0E1A2B 50%, #060911 100%);
-  border-bottom: 1px solid rgba(34, 211, 238, 0.30);
+  background: #000000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   color: #E2E8F0;
   font-family: var(--font-mono);
   font-size: 0.71rem;
@@ -247,6 +251,11 @@ h3,
   width: 100%;
   box-sizing: border-box;
   padding: 6px clamp(0.75rem, 2vw, 1.75rem);
+  background-color: #000000;
+  border-bottom: 1px solid var(--divider);
+}
+
+[data-theme='light'] .hud-telemetry-bar {
   background-color: var(--glass-bg);
   border-bottom: 1px solid rgba(148, 163, 184, 0.14);
 }
@@ -406,10 +415,10 @@ h3,
 .header-search input#busca {
   border-radius: var(--radius-pill);
   border: 1px solid var(--border);
-  background-color: rgba(15, 23, 36, 0.85);
+  background-color: #0A0A0A;
   color: var(--text);
   font-size: var(--text-xs);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
   transition: all 0.18s ease;
 }
 
@@ -548,12 +557,9 @@ h3,
   box-shadow: 0 0 16px rgba(0, 180, 216, 0.45);
 }
 
-/* Palco do Mapa com Anéis de Radar e Brilho Geoespacial (Sem Moldura) */
+/* Palco do Mapa Full Black (Preto Puro Limpo — Sem Moldura nem Brilho Azulado) */
 .map-wrap {
-  background:
-    radial-gradient(circle at 50% 52%, rgba(34, 211, 238, 0.10) 0%, rgba(16, 185, 129, 0.05) 28%, rgba(5, 8, 13, 0.98) 70%),
-    repeating-radial-gradient(circle at 50% 52%, transparent 0, transparent 68px, rgba(34, 211, 238, 0.045) 69px, transparent 70px),
-    var(--ocean);
+  background: var(--ocean);
   border: none;
   box-shadow: none;
   border-radius: 0;
@@ -628,7 +634,7 @@ h3,
 .quick-region-pill {
   border-radius: var(--radius-pill) !important;
   border: 1px solid rgba(255, 255, 255, 0.14) !important;
-  background-color: rgba(10, 14, 22, 0.82);
+  background-color: rgba(10, 10, 10, 0.90);
   color: var(--text-muted);
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -658,18 +664,19 @@ h3,
 /* Tooltip Tático HUD */
 .map-layers-popover,
 .tooltip {
-  background: linear-gradient(165deg, rgba(19, 26, 38, 0.96) 0%, rgba(10, 14, 22, 0.98) 100%);
+  background: #0B0B0B;
   color: var(--text);
-  border: 1px solid rgba(34, 211, 238, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
   border-radius: var(--radius-lg);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 16px 36px rgba(0, 0, 0, 0.75);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 36px rgba(0, 0, 0, 0.85);
 }
 
 [data-theme='light'] .map-layers-popover,
 [data-theme='light'] .tooltip {
   background: var(--surface);
+  border-color: rgba(34, 211, 238, 0.35);
 }
 
 .tooltip-hot-news {
@@ -715,10 +722,10 @@ h3,
 
 /* Faixa "Pulsando Agora" estilo Painel HUD Inferior dos Shorts */
 .pulsando-agora-container {
-  background: linear-gradient(180deg, rgba(16, 22, 34, 0.92), rgba(10, 14, 22, 0.96));
-  border: 1px solid rgba(34, 211, 238, 0.24);
+  background: #080808;
+  border: 1px solid rgba(255, 255, 255, 0.10);
   border-radius: 14px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 10px 26px -8px rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 26px -8px rgba(0, 0, 0, 0.80);
   margin-top: 10px;
 }
 
@@ -763,9 +770,9 @@ h3,
   padding: 12px 16px;
   margin-bottom: 18px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(22, 30, 46, 0.90) 0%, rgba(11, 15, 24, 0.96) 100%);
-  border: 1px solid rgba(34, 211, 238, 0.25);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 12px 28px -10px rgba(0, 0, 0, 0.65);
+  background: #0A0A0A;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 12px 28px -10px rgba(0, 0, 0, 0.85);
 }
 
 [data-theme='light'] .v22-shorts-showcase {
@@ -794,9 +801,9 @@ h3,
 
 /* Painel Lateral do País (preserva position: absolute / fixed do styles.css) */
 .panel {
-  background: linear-gradient(165deg, rgba(16, 22, 34, 0.96) 0%, rgba(10, 14, 22, 0.98) 100%);
-  border-left: 1px solid rgba(34, 211, 238, 0.24);
-  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.72);
+  background: #080808;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.85);
 }
 
 [data-theme='light'] .panel {
@@ -822,12 +829,12 @@ h3,
 .parceria-format-card,
 .clube-plan-card,
 .hall-member-card {
-  background: linear-gradient(165deg, rgba(22, 30, 46, 0.92) 0%, rgba(12, 16, 25, 0.97) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #0A0A0A;
+  border: 1px solid rgba(255, 255, 255, 0.10);
   border-radius: 16px;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.18),
-    0 14px 34px -10px rgba(0, 0, 0, 0.72);
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 14px 34px -10px rgba(0, 0, 0, 0.85);
   position: relative;
   overflow: hidden;
   transition: transform 0.22s ease,
@@ -974,11 +981,11 @@ h3,
   border-color: var(--hud-cyan);
 }
 
-/* 8. RODAPÉ HUD MINIMALISTA
+/* 8. RODAPÉ FULL BLACK MINIMALISTA
    -------------------------------------------------------------------------- */
 .footer {
-  background-color: #05070B;
-  border-top: 1px solid rgba(34, 211, 238, 0.20);
+  background-color: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
   padding-block: var(--space-10) var(--space-8);
   color: var(--text-muted);
 }
@@ -1016,8 +1023,8 @@ h3,
 .rom-breaking-ticker {
   display: flex;
   align-items: center;
-  background: linear-gradient(90deg, rgba(7, 9, 14, 0.96) 0%, rgba(14, 19, 28, 0.92) 50%, rgba(7, 9, 14, 0.96) 100%);
-  border-bottom: 1px solid rgba(34, 211, 238, 0.22);
+  background: #000000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
   height: 42px;
   overflow: hidden;
   position: relative;
@@ -1174,11 +1181,11 @@ h3,
   z-index: 120;
   min-width: 280px;
   max-width: 320px;
-  background: rgba(14, 19, 28, 0.94);
-  border: 1px solid rgba(34, 211, 238, 0.35);
+  background: rgba(8, 8, 8, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--radius-lg);
   padding: 14px;
-  box-shadow: 0 16px 38px -8px rgba(0, 0, 0, 0.8), 0 0 20px -4px rgba(34, 211, 238, 0.25);
+  box-shadow: 0 16px 38px -8px rgba(0, 0, 0, 0.90), 0 0 18px -6px rgba(34, 211, 238, 0.18);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   pointer-events: none;
@@ -1264,9 +1271,9 @@ h3,
 /* 9.4. VITRINE DE SHORTS & STORIES GEOPOLÍTICOS */
 .rom-shorts-section {
   padding: 16px 20px;
-  background: linear-gradient(180deg, rgba(14, 19, 28, 0.6) 0%, rgba(7, 9, 14, 0.8) 100%);
-  border-top: 1px solid rgba(148, 163, 184, 0.12);
-  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  background: #000000;
+  border-top: 1px solid var(--divider);
+  border-bottom: 1px solid var(--divider);
   margin-bottom: 24px;
 }
 
@@ -1331,8 +1338,8 @@ h3,
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  border: 1px solid rgba(148, 163, 184, 0.28);
-  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #111111;
   color: var(--text);
   font-size: 1.25rem;
   line-height: 1;
@@ -1392,9 +1399,9 @@ h3,
   aspect-ratio: 9 / 14;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  background: #0A0E17;
-  border: 1px solid rgba(34, 211, 238, 0.25);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  background: #050505;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
   scroll-snap-align: start;
   text-decoration: none;
   display: flex;
@@ -1428,7 +1435,7 @@ h3,
 .rom-short-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(7, 9, 14, 0.1) 0%, rgba(7, 9, 14, 0.3) 40%, rgba(7, 9, 14, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.35) 40%, rgba(0, 0, 0, 0.95) 100%);
   pointer-events: none;
 }
 
@@ -1552,7 +1559,7 @@ h3,
   bottom: 24px;
   left: 50%;
   transform: translateX(-50%) translateY(30px);
-  background: rgba(14, 19, 28, 0.95);
+  background: rgba(10, 10, 10, 0.96);
   border: 1px solid var(--hud-cyan);
   border-radius: var(--radius-pill);
   padding: 10px 20px;
