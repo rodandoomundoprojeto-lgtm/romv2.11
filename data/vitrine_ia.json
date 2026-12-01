@@ -2,33 +2,131 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-01T19:16:19Z",
-  "batch_id": "20261201-1916",
+  "updatedAt": "2026-12-01T20:20:39Z",
+  "batch_id": "20261201-2020",
   "temas_ativos": [
     {
-      "slug": "setor-carnes-mercosul-rebate-macron-carne-dopada",
-      "titulo_tema": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
-      "titulo_curto": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
+      "slug": "trabuco-fazenda-ibovespa-mercados",
+      "titulo_tema": "Repercussão da indicação de Trabuco para a Fazenda e impactos no Ibovespa",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "urgencia_score": 90,
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:20:39Z",
+      "palavras_chave_busca": [
+        "trabuco",
+        "ministério da fazenda",
+        "ibovespa",
+        "mercado financeiro",
+        "contas públicas",
+        "política fiscal",
+        "economia brasileira"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a recepção do mercado financeiro à indicação de Trabuco para a Fazenda e a volatilidade do Ibovespa.",
+      "sintese_nerd": "A indicação de Trabuco ao Ministério da Fazenda gerou expectativas iniciais no meio financeiro, mas discursos e ajustes de expectativas provocaram volatilidade e queda de quase 2% no Ibovespa. O movimento reflete o desafio do novo comando em conciliar a credibilidade fiscal exigida pelos investidores com a articulação política do governo.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "pec-seguranca-publica-alckmin",
+      "titulo_tema": "Promulgação da PEC da Segurança Pública e novo ministério",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T20:20:39Z",
+      "palavras_chave_busca": [
+        "pec da segurança pública",
+        "congresso nacional",
+        "geraldo alckmin",
+        "ministério da segurança pública",
+        "polícia federal",
+        "facções criminosas"
+      ],
+      "gatilho_vitrine": "Agrupar notícias institucionais sobre a promulgação da PEC da Segurança Pública e a estruturação da pasta sob comando de Alckmin.",
+      "sintese_nerd": "A articulação entre o Legislativo e o Executivo culminou na marcação da promulgação da PEC da Segurança Pública, que amplia as atribuições da Polícia Federal e endurece o cerco a facções criminosas. A medida ocorre paralelamente à oficialização de Geraldo Alckmin para liderar o futuro Ministério da Segurança Pública, redesenhando a arquitetura de poder e segurança do país.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "investigacao-paulo-guedes-criptoativos",
+      "titulo_tema": "Investigação da Polícia Federal envolve ex-ministro Paulo Guedes",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:20:39Z",
+      "palavras_chave_busca": [
+        "paulo guedes",
+        "polícia federal",
+        "criptoativos",
+        "fraude bilionária",
+        "investigação",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Dar destaque às apurações da Polícia Federal sobre suposta participação de ex-autoridade econômica em esquema de criptoativos.",
+      "sintese_nerd": "A investida da Polícia Federal apontando indícios de coautoria do ex-ministro Paulo Guedes em um esquema bilionário de fraudes com criptoativos sacode o cenário político nacional. A investigação coloca em xeque a governança de contratos de consultoria ligados a operações de ativos digitais de alto risco.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "turquia-s400-f35-trump",
+      "titulo_tema": "Negociação entre EUA e Turquia sobre sistemas russos e caças F-35",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T20:20:39Z",
+      "palavras_chave_busca": [
+        "turquia",
+        "estados unidos",
+        "donald trump",
+        "mísseis s-400",
+        "caças f-35",
+        "otan",
+        "defesa global"
+      ],
+      "gatilho_vitrine": "Destacar as movimentações diplomáticas envolvendo a OTAN, o reequipamento militar turco e a reaproximação com Washington.",
+      "sintese_nerd": "A declaração de Donald Trump sobre a possível renúncia da Turquia aos sistemas de defesa russos S-400 em troca de caças F-35 redesenha o tabuleiro geopolítico da OTAN. O realinhamento militar de Ancara afeta diretamente a balança de poder estratégico no Oriente Médio e na Europa Oriental.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "setor-carnes-mercosul-rebate-macron-carne-dopada",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-02T19:16:19Z",
-      "palavras_chave_busca": [
-        "mercosul",
-        "emmanuel macron",
-        "carne bovina",
-        "exportações",
-        "comércio internacional"
+      "updated_at": "2026-12-01T19:16:19Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/01/carne-dopada-macron-setor.ghtml"
       ],
+      "titulo_tema": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
+      "resumo_pulso": "Conforme apuração do G1 Economia, entidades representativas de produtores e frigoríficos do Brasil, Argentina, Paraguai e Uruguai uniram-se no âmbito do Foro Mercosul da Carne para repudiar as falas do presidente francês, Emmanuel Macron, classificando o termo 'carne dopada' como injustificado e defendendo os padrões sanitários da produção regional.",
+      "sintese_nerd": "A controvérsia diplomática e comercial afeta as negociações de acordos de livre-comércio e o fluxo de exportações agropecuárias do bloco sul-americano para a Europa.",
+      "titulo_curto": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "mercosul",
         "emmanuel macron",
@@ -36,10 +134,15 @@
         "exportações",
         "comércio internacional"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-12-01T18:37:14Z",
       "gatilho_vitrine": "Conforme apuração do G1 Economia, entidades representativas de produtores e frigoríficos do Brasil, Argentina, Paraguai e Uruguai uniram-se no âmbito do Foro Mercosul da Carne para repudiar as falas do presidente francês, Emmanuel Macron, classificando o termo 'carne dopada' como injustificado e defendendo os padrões sanitários da produção regional.",
-      "resumo_pulso": "Conforme apuração do G1 Economia, entidades representativas de produtores e frigoríficos do Brasil, Argentina, Paraguai e Uruguai uniram-se no âmbito do Foro Mercosul da Carne para repudiar as falas do presidente francês, Emmanuel Macron, classificando o termo 'carne dopada' como injustificado e defendendo os padrões sanitários da produção regional.",
-      "sintese_nerd": "A controvérsia diplomática e comercial afeta as negociações de acordos de livre-comércio e o fluxo de exportações agropecuárias do bloco sul-americano para a Europa.",
       "impacto_pratico": "A controvérsia diplomática e comercial afeta as negociações de acordos de livre-comércio e o fluxo de exportações agropecuárias do bloco sul-americano para a Europa.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 92,
       "paises_envolvidos": [
         "BR",
         "FR",
@@ -47,262 +150,158 @@
         "PY",
         "UY"
       ],
-      "veiculos_origem": [
-        "G1 Economia"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/01/carne-dopada-macron-setor.ghtml"
-      ],
-      "data_publicacao": "2026-12-01T18:37:14Z",
-      "updated_at": "2026-12-01T19:16:19Z"
+      "palavras_chave_busca": [
+        "mercosul",
+        "emmanuel macron",
+        "carne bovina",
+        "exportações",
+        "comércio internacional"
+      ]
     },
     {
       "slug": "el-salvador-julgamento-coletivo-barrio-18",
-      "titulo_tema": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
-      "titulo_curto": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "urgencia_score": 86,
       "ttl_horas": 24,
       "expires_at": "2026-12-02T19:16:19Z",
-      "palavras_chave_busca": [
-        "el salvador",
-        "barrio 18",
-        "segurança pública",
-        "prisão perpétua",
-        "terrorismo"
-      ],
-      "palavras_chave": [
-        "el salvador",
-        "barrio 18",
-        "segurança pública",
-        "prisão perpétua",
-        "terrorismo"
-      ],
-      "gatilho_vitrine": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
-      "sintese_nerd": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
-      "impacto_pratico": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
-      "paises_envolvidos": [
-        "SV"
-      ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "updated_at": "2026-12-01T19:16:19Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/01/el-salvador-comeca-a-julgar-cerca-de-500-membros-da-gangue-barrio-18.ghtml"
       ],
+      "titulo_tema": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
+      "resumo_pulso": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
+      "sintese_nerd": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
+      "titulo_curto": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "el salvador",
+        "barrio 18",
+        "segurança pública",
+        "prisão perpétua",
+        "terrorismo"
+      ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-01T18:31:13Z",
-      "updated_at": "2026-12-01T19:16:19Z"
-    },
-    {
-      "slug": "dino-cobra-uniao-estados-punicao-responsaveis-incendios",
-      "titulo_tema": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
-      "titulo_curto": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
+      "impacto_pratico": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Ciencia_Clima",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 91,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T19:16:19Z",
-      "palavras_chave_busca": [
-        "flávio dino",
-        "stf",
-        "incêndios florestais",
-        "amazônia",
-        "pantanal"
-      ],
-      "palavras_chave": [
-        "flávio dino",
-        "stf",
-        "incêndios florestais",
-        "amazônia",
-        "pantanal"
-      ],
-      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
-      "sintese_nerd": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
-      "impacto_pratico": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais"
-      ],
-      "data_publicacao": "2026-12-01T18:29:00Z",
-      "updated_at": "2026-12-01T19:16:19Z"
-    },
-    {
-      "slug": "ex-primeira-dama-paraguai-leticia-ocampos-presa",
-      "titulo_tema": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
-      "titulo_curto": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 87,
-      "urgencia_score": 88,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T19:16:19Z",
-      "palavras_chave_busca": [
-        "paraguay",
-        "letícia ocampos",
-        "santiago peña",
-        "lavagem de dinheiro",
-        "corrupção"
-      ],
-      "palavras_chave": [
-        "paraguay",
-        "letícia ocampos",
-        "santiago peña",
-        "lavagem de dinheiro",
-        "corrupção"
-      ],
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
-      "resumo_pulso": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
-      "sintese_nerd": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
-      "impacto_pratico": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
-      "paises_envolvidos": [
-        "PY"
-      ],
       "veiculos_origem": [
         "G1 Mundo"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml"
+      "relevancia_score": 85,
+      "paises_envolvidos": [
+        "SV"
       ],
-      "data_publicacao": "2026-12-01T17:54:17Z",
-      "updated_at": "2026-12-01T19:16:19Z"
-    },
-    {
-      "slug": "trabuco-na-fazenda-ajuste-fiscal-e-harmonia-monetaria",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Trabuco assume comando da Fazenda e prioriza ajuste fiscal e harmonização monetária",
-      "sintese_nerd": "A indicação de Trabuco para o Ministério da Fazenda sinaliza ao mercado um compromisso pragmático com o equilíbrio fiscal e a harmonia entre as diretrizes monetárias e orçamentárias. Essa guinada visa destravar o caminho para a redução gradual da taxa de juros e o controle do endividamento público brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Destacar análises sobre a transição no Ministério da Fazenda, o impacto da indicação de Trabuco e as perspectivas para os juros e o controle de despesas públicas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "trabuco",
-        "ministério da fazenda",
-        "ajuste fiscal",
-        "política monetária",
-        "febraban",
-        "governo lula",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "orcamento-militar-russia-2027-geopolitica-guerra",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Putin assina orçamento recorde de gastos militares para 2027 em meio a negociações de paz",
-      "sintese_nerd": "A assinatura do orçamento russo alocando cerca de US$ 206 bilhões para a defesa em 2027 demonstra que Moscou mantém a máquina bélica em ritmo acelerado apesar das conversas de paz. Esse movimento pressiona as cadeias globais de suprimentos e obriga potências ocidentais a reestruturarem suas estratégias de investimento militar.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Priorizar conteúdos que examinam a escalada dos gastos de defesa russos e seus reflexos diplomáticos e econômicos nas negociações internacionais de paz.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "rússia",
-        "vladimir putin",
-        "orçamento militar",
-        "guerra na ucrânia",
-        "defesa global",
-        "gastos de defesa"
+        "el salvador",
+        "barrio 18",
+        "segurança pública",
+        "prisão perpétua",
+        "terrorismo"
       ]
     },
     {
-      "slug": "pacote-ajuste-fiscal-pt-privilegios-emendas",
+      "slug": "dino-cobra-uniao-estados-punicao-responsaveis-incendios",
       "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-03T05:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Bancada do PT articula pacote de ajuste de R$ 1 trilhão focado em privilégios e emendas",
-      "sintese_nerd": "A proposta do PT de estruturar um corte de R$ 1 trilhão mirando privilégios, supersalários e emendas parlamentares acirra o debate sobre a sustentabilidade fiscal do Estado brasileiro. O embate entre a necessidade de ajuste nas contas e a resistência política do Congresso definirá o ritmo da economia e dos investimentos.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Exibir artigos que detalham a articulação do Partido Trabalhista em torno de reformas estruturais e corte de gastos para equilibrar as contas públicas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
+      "categoria": "Ciencia_Clima",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais"
       ],
-      "palavras_chave_busca": [
-        "pt",
-        "pacote fiscal",
-        "corte de privilégios",
-        "emendas parlamentares",
-        "aposentadorias militares",
-        "congresso nacional"
-      ]
-    },
-    {
-      "slug": "eleicoes-espanha-direita-migrantes-autorizacoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Vitória da direita na Espanha gera temor em migrantes sobre perda de autorizações",
-      "sintese_nerd": "A vitória do Partido Popular e a influência do Vox na Espanha inauguram uma fase de maior rigor e restrição legal aos fluxos migratórios e de trabalho. Essa guinada reflete o fortalecimento da pauta conservadora na Europa, com profundas implicações sociais e econômicas para trabalhadores estrangeiros.",
+      "titulo_tema": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
+      "sintese_nerd": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
+      "titulo_curto": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Destacar panoramas sobre a guinada política na Europa e o endurecimento das leis de imigração por governos conservadores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
+      "palavras_chave": [
+        "flávio dino",
+        "stf",
+        "incêndios florestais",
+        "amazônia",
+        "pantanal"
+      ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-12-01T18:29:00Z",
+      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
+      "impacto_pratico": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Cultura",
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "espanha",
-        "partido popular",
-        "vox",
-        "imigração",
-        "direita europeia",
-        "crise migratória"
+        "flávio dino",
+        "stf",
+        "incêndios florestais",
+        "amazônia",
+        "pantanal"
+      ]
+    },
+    {
+      "slug": "ex-primeira-dama-paraguai-leticia-ocampos-presa",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml"
+      ],
+      "titulo_tema": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
+      "resumo_pulso": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
+      "sintese_nerd": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
+      "titulo_curto": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "paraguay",
+        "letícia ocampos",
+        "santiago peña",
+        "lavagem de dinheiro",
+        "corrupção"
+      ],
+      "urgencia_score": 88,
+      "data_publicacao": "2026-12-01T17:54:17Z",
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
+      "impacto_pratico": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 87,
+      "paises_envolvidos": [
+        "PY"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "paraguay",
+        "letícia ocampos",
+        "santiago peña",
+        "lavagem de dinheiro",
+        "corrupção"
       ]
     },
     {
@@ -878,31 +877,127 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "trabuco-fazenda-ibovespa-mercados",
+      "titulo_tema": "Repercussão da indicação de Trabuco para a Fazenda e impactos no Ibovespa",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:20:39Z",
+      "palavras_chave_busca": [
+        "trabuco",
+        "ministério da fazenda",
+        "ibovespa",
+        "mercado financeiro",
+        "contas públicas",
+        "política fiscal",
+        "economia brasileira"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a recepção do mercado financeiro à indicação de Trabuco para a Fazenda e a volatilidade do Ibovespa.",
+      "sintese_nerd": "A indicação de Trabuco ao Ministério da Fazenda gerou expectativas iniciais no meio financeiro, mas discursos e ajustes de expectativas provocaram volatilidade e queda de quase 2% no Ibovespa. O movimento reflete o desafio do novo comando em conciliar a credibilidade fiscal exigida pelos investidores com a articulação política do governo.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "pec-seguranca-publica-alckmin",
+      "titulo_tema": "Promulgação da PEC da Segurança Pública e novo ministério",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T20:20:39Z",
+      "palavras_chave_busca": [
+        "pec da segurança pública",
+        "congresso nacional",
+        "geraldo alckmin",
+        "ministério da segurança pública",
+        "polícia federal",
+        "facções criminosas"
+      ],
+      "gatilho_vitrine": "Agrupar notícias institucionais sobre a promulgação da PEC da Segurança Pública e a estruturação da pasta sob comando de Alckmin.",
+      "sintese_nerd": "A articulação entre o Legislativo e o Executivo culminou na marcação da promulgação da PEC da Segurança Pública, que amplia as atribuições da Polícia Federal e endurece o cerco a facções criminosas. A medida ocorre paralelamente à oficialização de Geraldo Alckmin para liderar o futuro Ministério da Segurança Pública, redesenhando a arquitetura de poder e segurança do país.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "investigacao-paulo-guedes-criptoativos",
+      "titulo_tema": "Investigação da Polícia Federal envolve ex-ministro Paulo Guedes",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T20:20:39Z",
+      "palavras_chave_busca": [
+        "paulo guedes",
+        "polícia federal",
+        "criptoativos",
+        "fraude bilionária",
+        "investigação",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Dar destaque às apurações da Polícia Federal sobre suposta participação de ex-autoridade econômica em esquema de criptoativos.",
+      "sintese_nerd": "A investida da Polícia Federal apontando indícios de coautoria do ex-ministro Paulo Guedes em um esquema bilionário de fraudes com criptoativos sacode o cenário político nacional. A investigação coloca em xeque a governança de contratos de consultoria ligados a operações de ativos digitais de alto risco.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    },
+    {
+      "slug": "turquia-s400-f35-trump",
+      "titulo_tema": "Negociação entre EUA e Turquia sobre sistemas russos e caças F-35",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T20:20:39Z",
+      "palavras_chave_busca": [
+        "turquia",
+        "estados unidos",
+        "donald trump",
+        "mísseis s-400",
+        "caças f-35",
+        "otan",
+        "defesa global"
+      ],
+      "gatilho_vitrine": "Destacar as movimentações diplomáticas envolvendo a OTAN, o reequipamento militar turco e a reaproximação com Washington.",
+      "sintese_nerd": "A declaração de Donald Trump sobre a possível renúncia da Turquia aos sistemas de defesa russos S-400 em troca de caças F-35 redesenha o tabuleiro geopolítico da OTAN. O realinhamento militar de Ancara afeta diretamente a balança de poder estratégico no Oriente Médio e na Europa Oriental.",
+      "data_publicacao": "2026-12-01T20:20:39Z",
+      "updated_at": "2026-12-01T20:20:39Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "setor-carnes-mercosul-rebate-macron-carne-dopada",
-      "titulo_curto": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
-      "resumo_pulso": "Conforme apuração do G1 Economia, entidades representativas de produtores e frigoríficos do Brasil, Argentina, Paraguai e Uruguai uniram-se no âmbito do Foro Mercosul da Carne para repudiar as falas do presidente francês, Emmanuel Macron, classificando o termo 'carne dopada' como injustificado e defendendo os padrões sanitários da produção regional.",
-      "impacto_pratico": "A controvérsia diplomática e comercial afeta as negociações de acordos de livre-comércio e o fluxo de exportações agropecuárias do bloco sul-americano para a Europa.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR",
-        "FR",
-        "AR",
-        "PY",
-        "UY"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/agronegocios/noticia/2026/12/01/carne-dopada-macron-setor.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Economia, entidades representativas de produtores e frigoríficos do Brasil, Argentina, Paraguai e Uruguai uniram-se no âmbito do Foro Mercosul da Carne para repudiar as falas do presidente francês, Emmanuel Macron, classificando o termo 'carne dopada' como injustificado e defendendo os padrões sanitários da produção regional.",
+      "titulo_curto": "Setor de carnes do Mercosul rebate declaração de Emmanuel Macron sobre 'carne dopada'",
       "palavras_chave": [
         "Mercosul",
         "Emmanuel Macron",
@@ -910,37 +1005,41 @@
         "Exportações",
         "Comércio internacional"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-01T18:37:14Z",
+      "impacto_pratico": "A controvérsia diplomática e comercial afeta as negociações de acordos de livre-comércio e o fluxo de exportações agropecuárias do bloco sul-americano para a Europa.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR",
+        "FR",
+        "AR",
+        "PY",
+        "UY"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Entenda os impactos das barreiras comerciais e do agronegócio nas contas externas e na balança comercial brasileira."
+          "motivo_conexao": "Entenda os impactos das barreiras comerciais e do agronegócio nas contas externas e na balança comercial brasileira.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-02T19:16:19Z",
-      "updated_at": "2026-12-01T19:16:19Z"
+      ]
     },
     {
       "slug": "el-salvador-julgamento-coletivo-barrio-18",
-      "titulo_curto": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
-      "impacto_pratico": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "SV"
-      ],
-      "urgencia_score": 86,
-      "relevancia_score": 85,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/01/el-salvador-comeca-a-julgar-cerca-de-500-membros-da-gangue-barrio-18.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Mundo, a Justiça de El Salvador iniciou um megajulgamento por videoconferência contra aproximadamente 500 supostos integrantes e chefes da gangue Barrio 18, com a Promotoria exigindo pena de prisão perpétua por crimes de terrorismo.",
+      "titulo_curto": "El Salvador inicia julgamento coletivo contra mais de 500 membros da gangue Barrio 18",
       "palavras_chave": [
         "El Salvador",
         "Barrio 18",
@@ -948,31 +1047,31 @@
         "Prisão perpétua",
         "Terrorismo"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-01T18:31:13Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-02T19:16:19Z",
-      "updated_at": "2026-12-01T19:16:19Z"
+      "impacto_pratico": "O processo reflete a contínua política de endurecimento penal e segurança máxima adotada no país centro-americano.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 85,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "SV"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "dino-cobra-uniao-estados-punicao-responsaveis-incendios",
-      "titulo_curto": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
-      "impacto_pratico": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais"
       ],
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a União e os estados que abrangem a Amazônia e o Pantanal apliquem sanções administrativas rigorosas, incluindo desapropriações, indenizações e multas efetivamente pagas aos responsáveis por incêndios florestais.",
+      "titulo_curto": "Ministro Flávio Dino cobra punições severas e desapropriações por incêndios na Amazônia e Pantanal",
       "palavras_chave": [
         "Flávio Dino",
         "STF",
@@ -980,37 +1079,37 @@
         "Amazônia",
         "Pantanal"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-12-01T18:29:00Z",
+      "impacto_pratico": "A cobrança judicial intensifica a fiscalização ambiental e restringe atividades de setores produtivos irregulares nas regiões afetadas pelos biomas.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Clima, Amazônia e Transição Energética",
           "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Acompanhe as diretrizes de preservação de biomas, transição ecológica e o combate a crimes ambientais no Brasil."
+          "motivo_conexao": "Acompanhe as diretrizes de preservação de biomas, transição ecológica e o combate a crimes ambientais no Brasil.",
+          "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ],
-      "expires_at": "2026-12-02T19:16:19Z",
-      "updated_at": "2026-12-01T19:16:19Z"
+      ]
     },
     {
       "slug": "ex-primeira-dama-paraguai-leticia-ocampos-presa",
-      "titulo_curto": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
-      "resumo_pulso": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
-      "impacto_pratico": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "PY"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 87,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-02T19:16:19Z",
+      "updated_at": "2026-12-01T19:16:19Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/01/ex-primeira-dama-do-paraguai-e-detida-por-suspeita-de-enriquecimento-ilicito.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Mundo baseada em informações da Promotoria paraguai, a Justiça do Paraguai determinou a prisão de Letícia Ocampos, esposa do presidente Santiago Peña, no âmbito de investigações sobre suposto enriquecimento ilícito e lavagem de dinheiro.",
+      "titulo_curto": "Justiça do Paraguai prende ex-primeira-dama Letícia Ocampos por suspeita de lavagem de dinheiro",
       "palavras_chave": [
         "Paraguay",
         "Letícia Ocampos",
@@ -1018,16 +1117,25 @@
         "Lavagem de dinheiro",
         "Corrupção"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-01T17:54:17Z",
+      "impacto_pratico": "O desdobramento judicial gera forte repercussão política no Paraguai e atrai atenção diplomática de vizinhos sul-americanos sobre o combate à corrupção.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 87,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "PY"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Analise o cenário político e institucional na América Latina e os impactos de investigações anticorrupção na região."
+          "motivo_conexao": "Analise o cenário político e institucional na América Latina e os impactos de investigações anticorrupção na região.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-12-02T19:16:19Z",
-      "updated_at": "2026-12-01T19:16:19Z"
+      ]
     },
     {
       "slug": "trabuco-defende-ajuste-fiscal-em-primeiro-discurso-fazenda",
@@ -1631,116 +1739,6 @@
           "motivo_conexao": "Entenda as iniciativas de preservação ambiental e as ações de resposta a emergências climáticas no Brasil.",
           "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "trabuco-na-fazenda-ajuste-fiscal-e-harmonia-monetaria",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Trabuco assume comando da Fazenda e prioriza ajuste fiscal e harmonização monetária",
-      "sintese_nerd": "A indicação de Trabuco para o Ministério da Fazenda sinaliza ao mercado um compromisso pragmático com o equilíbrio fiscal e a harmonia entre as diretrizes monetárias e orçamentárias. Essa guinada visa destravar o caminho para a redução gradual da taxa de juros e o controle do endividamento público brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Destacar análises sobre a transição no Ministério da Fazenda, o impacto da indicação de Trabuco e as perspectivas para os juros e o controle de despesas públicas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "trabuco",
-        "ministério da fazenda",
-        "ajuste fiscal",
-        "política monetária",
-        "febraban",
-        "governo lula",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "orcamento-militar-russia-2027-geopolitica-guerra",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Putin assina orçamento recorde de gastos militares para 2027 em meio a negociações de paz",
-      "sintese_nerd": "A assinatura do orçamento russo alocando cerca de US$ 206 bilhões para a defesa em 2027 demonstra que Moscou mantém a máquina bélica em ritmo acelerado apesar das conversas de paz. Esse movimento pressiona as cadeias globais de suprimentos e obriga potências ocidentais a reestruturarem suas estratégias de investimento militar.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Priorizar conteúdos que examinam a escalada dos gastos de defesa russos e seus reflexos diplomáticos e econômicos nas negociações internacionais de paz.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "rússia",
-        "vladimir putin",
-        "orçamento militar",
-        "guerra na ucrânia",
-        "defesa global",
-        "gastos de defesa"
-      ]
-    },
-    {
-      "slug": "pacote-ajuste-fiscal-pt-privilegios-emendas",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-03T05:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Bancada do PT articula pacote de ajuste de R$ 1 trilhão focado em privilégios e emendas",
-      "sintese_nerd": "A proposta do PT de estruturar um corte de R$ 1 trilhão mirando privilégios, supersalários e emendas parlamentares acirra o debate sobre a sustentabilidade fiscal do Estado brasileiro. O embate entre a necessidade de ajuste nas contas e a resistência política do Congresso definirá o ritmo da economia e dos investimentos.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Exibir artigos que detalham a articulação do Partido Trabalhista em torno de reformas estruturais e corte de gastos para equilibrar as contas públicas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "pt",
-        "pacote fiscal",
-        "corte de privilégios",
-        "emendas parlamentares",
-        "aposentadorias militares",
-        "congresso nacional"
-      ]
-    },
-    {
-      "slug": "eleicoes-espanha-direita-migrantes-autorizacoes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T17:30:15Z",
-      "updated_at": "2026-12-01T17:30:15Z",
-      "titulo_tema": "Vitória da direita na Espanha gera temor em migrantes sobre perda de autorizações",
-      "sintese_nerd": "A vitória do Partido Popular e a influência do Vox na Espanha inauguram uma fase de maior rigor e restrição legal aos fluxos migratórios e de trabalho. Essa guinada reflete o fortalecimento da pauta conservadora na Europa, com profundas implicações sociais e econômicas para trabalhadores estrangeiros.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T17:30:15Z",
-      "gatilho_vitrine": "Destacar panoramas sobre a guinada política na Europa e o endurecimento das leis de imigração por governos conservadores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Cultura",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "partido popular",
-        "vox",
-        "imigração",
-        "direita europeia",
-        "crise migratória"
       ]
     }
   ]
