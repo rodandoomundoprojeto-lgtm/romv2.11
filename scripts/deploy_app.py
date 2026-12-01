@@ -27,6 +27,10 @@ AUTO_GENERATED_REMOTE_WINS = {
     "data/feed_output.json",
     "data/noticias_x.json",
     "data/entenda_v2.json",
+    "data/noticias_youtube.json",
+    "data/pilulas_shorts.json",
+    "data/calibracoes_juiza_ativas.json",
+    "data/ultimo_acordao_juiza.json",
 }
 HISTORY_FILE = "data/history.json"
 CONFIG_FILE = Path.home() / ".rom_deploy_config.json"
@@ -722,6 +726,15 @@ class DeployApp:
             rc_cont, out_cont = run_git(["rebase", "--continue"], cwd=cwd)
             if rc_cont == 0:
                 return True, ""
+            if any(
+                termo in (out_cont or "").lower()
+                for termo in ("no changes", "now empty", "nothing to commit")
+            ):
+                rc_skip, out_skip = run_git(["rebase", "--skip"], cwd=cwd)
+                if rc_skip == 0:
+                    return True, ""
+                out = out_skip
+                continue
             out = out_cont
 
         run_git(["rebase", "--abort"], cwd=cwd)
