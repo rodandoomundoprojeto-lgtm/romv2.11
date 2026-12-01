@@ -2,33 +2,106 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-01T12:43:48Z",
-  "batch_id": "20261201-1243",
+  "updatedAt": "2026-12-01T14:23:08Z",
+  "batch_id": "20261201-1422",
   "temas_ativos": [
     {
-      "slug": "governo-preve-30-leiloes-infraestrutura-2027",
-      "titulo_tema": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
-      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
+      "slug": "eua-china-corrida-ia-depoimento-ceo-nvidia-congresso",
+      "titulo_tema": "CEO da Nvidia defende liderança dos EUA em IA no Congresso",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T14:23:08Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "inteligência artificial",
+        "eua e china",
+        "segurança nacional",
+        "congresso dos eua",
+        "semicondutores"
+      ],
+      "gatilho_vitrine": "Destaque a disputa tecnológica global entre superpotências e o impacto nas cadeias de suprimento de chips.",
+      "sintese_nerd": "A disputa geopolítica por semicondutores e hegemonia tecnológica entre Washington e Pequim ganha tração com o depoimento do CEO da Nvidia ao Congresso americano. Essa centralidade da inteligência artificial redefine acordos comerciais globais e dita os rumos dos mercados de tecnologia e inflação de insumos avançados.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    },
+    {
+      "slug": "pmi-industrial-brasil-retracao-novembro",
+      "titulo_tema": "Retração da indústria brasileira se aprofunda em novembro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-03T02:23:08Z",
+      "palavras_chave_busca": [
+        "pmi industrial",
+        "s&p global",
+        "economia do brasil",
+        "indústria brasileira",
+        "demanda",
+        "pib"
+      ],
+      "gatilho_vitrine": "Monitore os indicadores de atividade industrial e os reflexos diretos no custo de vida e nas projeções de juros.",
+      "sintese_nerd": "A queda acentuada do PMI industrial reflete a contração da demanda interna e os efeitos prolongados de taxas de juros restritivas sobre o setor produtivo nacional. Essa desaceleração pressiona o governo por ajustes fiscais enquanto afeta o emprego e a renda das famílias.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    },
+    {
+      "slug": "operacao-iznop-pf-paulo-guedes-sigilo",
+      "titulo_tema": "Operação da PF mira fraude em criptoativos e atinge Paulo Guedes",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 91,
-      "urgencia_score": 89,
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T14:23:08Z",
+      "palavras_chave_busca": [
+        "paulo guedes",
+        "operação iznop",
+        "polícia federal",
+        "fraude em criptomoedas",
+        "investigação",
+        "sigilo telefônico"
+      ],
+      "gatilho_vitrine": "Acompanhe os desdobramentos institucionais e judiciais da investigação sobre esquemas financeiros bilionários.",
+      "sintese_nerd": "A investida da Polícia Federal em esquema bilionário de fraudes com criptoativos atinge figuras centrais da política econômica recente do país. O desdobramento judicial traz ruídos institucionais e levanta debates regulatórios urgentes sobre o mercado de criptoativos no Brasil.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    },
+    {
+      "slug": "governo-preve-30-leiloes-infraestrutura-2027",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-02T12:43:48Z",
-      "palavras_chave_busca": [
-        "infraestrutura",
-        "leilões",
-        "bndes",
-        "investimentos",
-        "2027"
+      "updated_at": "2026-12-01T12:43:48Z",
+      "fontes_urls": [
+        "https://www.infomoney.com.br/onde-investir/governo-preve-30-leiloes-de-infraestrutura-em-2027-e-bndes-prepara-fundo-do-setor/"
       ],
+      "titulo_tema": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
+      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
+      "sintese_nerd": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
+      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "infraestrutura",
         "leilões",
@@ -36,150 +109,46 @@
         "investimentos",
         "2027"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-12-01T12:41:42Z",
       "gatilho_vitrine": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
-      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
-      "sintese_nerd": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
       "impacto_pratico": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "InfoMoney"
       ],
-      "fontes_urls": [
-        "https://www.infomoney.com.br/onde-investir/governo-preve-30-leiloes-de-infraestrutura-em-2027-e-bndes-prepara-fundo-do-setor/"
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-01T12:41:42Z",
-      "updated_at": "2026-12-01T12:43:48Z"
-    },
-    {
-      "slug": "kim-jong-un-visita-china-diplomacia-eua",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Kim Jong Un realiza visita oficial a Pequim para encontro com Xi Jinping",
-      "sintese_nerd": "A viagem surpresa de Kim Jong Un a Pequim busca realinhar estratégias diplomáticas com a China e pavimentar canais de negociação indireta com Washington. Esse movimento altera o eixo de tensões na Ásia e impacta a estabilidade dos mercados globais de commodities e tecnologia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Analise o impacto estratégico da cúpula entre Pequim e Pyongyang para o redesenho das alianças globais e a pressão sobre os Estados Unidos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
-        "Politica"
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "kim jong un",
-        "xi jinping",
-        "china",
-        "coreia do norte",
-        "diplomacia",
-        "eua"
-      ]
-    },
-    {
-      "slug": "mercado-petroleo-excedente-2027-rystad",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Mercado global de petróleo corre risco de grande excedente em 2027",
-      "sintese_nerd": "Projeções da consultoria Rystad indicam um excedente estrutural de até 5 milhões de barris por dia em 2027, empurrando a média do Brent para a casa dos US$ 80. A queda na cotação internacional alivia pressões inflacionárias globais, mas exige cautela de petroleiras e do setor sucroenergético brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Monitore as projeções de superávit na oferta de petróleo para 2027 e suas consequências diretas na inflação e nos preços dos combustíveis no Brasil.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "petróleo",
-        "brent",
-        "rystad",
-        "oferta",
-        "opep",
-        "energia"
-      ]
-    },
-    {
-      "slug": "ford-encerra-producao-carros-alemanha-2028",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Ford anuncia fim da produção de veículos na Alemanha após quase 100 anos",
-      "sintese_nerd": "O encerramento das operações produtivas da Ford em Colônia até 2028 reflete a perda de competitividade da indústria europeia face aos veículos elétricos chineses e aos elevados custos fabris locais. O caso evidencia a reestruturação profunda do setor automotivo global e o redesenho das cadeias de suprimentos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Explore a crise da indústria automobilística tradicional europeia frente ao avanço agressivo das montadoras chinesas e aos altos custos locais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 87,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "ford",
-        "alemanha",
-        "indústria automotiva",
-        "carros elétricos",
-        "concorrência chinesa"
-      ]
-    },
-    {
-      "slug": "governo-detalha-contencao-orcamento-2026",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-02T23:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Governo federal detalha contenção de R$ 12,6 bilhões no Orçamento",
-      "sintese_nerd": "A publicação da programação orçamentária detalha o bloqueio bilionário capitaneado pelo Ministério da Defesa, buscando equilibrar as contas públicas sob o novo marco fiscal. A medida testa a articulação do Executivo com o Congresso em meio a debates sobre o ajuste nas despesas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Acompanhe o detalhamento dos cortes orçamentários do governo federal e o impacto político e administrativo nas pastas afetadas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "orçamento",
-        "contenção de gastos",
-        "ajuste fiscal",
-        "ministério da defesa",
-        "governo federal"
+        "infraestrutura",
+        "leilões",
+        "bndes",
+        "investimentos",
+        "2027"
       ]
     },
     {
       "slug": "pesca-camarao-proibida-nordeste-leste",
-      "titulo_tema": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
-      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Ciencia_Clima",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 84,
-      "urgencia_score": 85,
       "ttl_horas": 24,
       "expires_at": "2026-12-02T12:43:48Z",
-      "palavras_chave_busca": [
-        "pesca",
-        "camarão",
-        "defeso",
-        "meio ambiente",
-        "nordeste"
+      "updated_at": "2026-12-01T12:43:48Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-nos-estados-de-pernambuco-alagoas-e-bahia"
       ],
+      "titulo_tema": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
+      "sintese_nerd": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
+      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "pesca",
         "camarão",
@@ -187,21 +156,30 @@
         "meio ambiente",
         "nordeste"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-01T11:48:00Z",
       "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
-      "sintese_nerd": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
       "impacto_pratico": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-nos-estados-de-pernambuco-alagoas-e-bahia"
+      "relevancia_score": 84,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-01T11:48:00Z",
-      "updated_at": "2026-12-01T12:43:48Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pesca",
+        "camarão",
+        "defeso",
+        "meio ambiente",
+        "nordeste"
+      ]
     },
     {
       "slug": "venda-ingressos-copa-do-mundo-feminina-2027-brasil",
@@ -867,27 +845,102 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "eua-china-corrida-ia-depoimento-ceo-nvidia-congresso",
+      "titulo_tema": "CEO da Nvidia defende liderança dos EUA em IA no Congresso",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T14:23:08Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "inteligência artificial",
+        "eua e china",
+        "segurança nacional",
+        "congresso dos eua",
+        "semicondutores"
+      ],
+      "gatilho_vitrine": "Destaque a disputa tecnológica global entre superpotências e o impacto nas cadeias de suprimento de chips.",
+      "sintese_nerd": "A disputa geopolítica por semicondutores e hegemonia tecnológica entre Washington e Pequim ganha tração com o depoimento do CEO da Nvidia ao Congresso americano. Essa centralidade da inteligência artificial redefine acordos comerciais globais e dita os rumos dos mercados de tecnologia e inflação de insumos avançados.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    },
+    {
+      "slug": "pmi-industrial-brasil-retracao-novembro",
+      "titulo_tema": "Retração da indústria brasileira se aprofunda em novembro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-03T02:23:08Z",
+      "palavras_chave_busca": [
+        "pmi industrial",
+        "s&p global",
+        "economia do brasil",
+        "indústria brasileira",
+        "demanda",
+        "pib"
+      ],
+      "gatilho_vitrine": "Monitore os indicadores de atividade industrial e os reflexos diretos no custo de vida e nas projeções de juros.",
+      "sintese_nerd": "A queda acentuada do PMI industrial reflete a contração da demanda interna e os efeitos prolongados de taxas de juros restritivas sobre o setor produtivo nacional. Essa desaceleração pressiona o governo por ajustes fiscais enquanto afeta o emprego e a renda das famílias.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    },
+    {
+      "slug": "operacao-iznop-pf-paulo-guedes-sigilo",
+      "titulo_tema": "Operação da PF mira fraude em criptoativos e atinge Paulo Guedes",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T14:23:08Z",
+      "palavras_chave_busca": [
+        "paulo guedes",
+        "operação iznop",
+        "polícia federal",
+        "fraude em criptomoedas",
+        "investigação",
+        "sigilo telefônico"
+      ],
+      "gatilho_vitrine": "Acompanhe os desdobramentos institucionais e judiciais da investigação sobre esquemas financeiros bilionários.",
+      "sintese_nerd": "A investida da Polícia Federal em esquema bilionário de fraudes com criptoativos atinge figuras centrais da política econômica recente do país. O desdobramento judicial traz ruídos institucionais e levanta debates regulatórios urgentes sobre o mercado de criptoativos no Brasil.",
+      "data_publicacao": "2026-12-01T14:23:08Z",
+      "updated_at": "2026-12-01T14:23:08Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "governo-preve-30-leiloes-infraestrutura-2027",
-      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
-      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
-      "impacto_pratico": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "InfoMoney"
-      ],
+      "expires_at": "2026-12-02T12:43:48Z",
+      "updated_at": "2026-12-01T12:43:48Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/onde-investir/governo-preve-30-leiloes-de-infraestrutura-em-2027-e-bndes-prepara-fundo-do-setor/"
       ],
+      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
+      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
       "palavras_chave": [
         "infraestrutura",
         "leilões",
@@ -895,37 +948,37 @@
         "investimentos",
         "2027"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-01T12:41:42Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Economia no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Relaciona o plano de concessões com o panorama macroeconômico brasileiro e investimentos produtivos."
-        }
+      "impacto_pratico": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney"
       ],
-      "expires_at": "2026-12-02T12:43:48Z",
-      "updated_at": "2026-12-01T12:43:48Z"
-    },
-    {
-      "slug": "pesca-camarao-proibida-nordeste-leste",
-      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
-      "impacto_pratico": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
-      "categoria": "Ciencia_Clima",
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 85,
-      "relevancia_score": 84,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Relaciona o plano de concessões com o panorama macroeconômico brasileiro e investimentos produtivos.",
+          "titulo_existente": "Economia no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "pesca-camarao-proibida-nordeste-leste",
+      "categoria": "Ciencia_Clima",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-02T12:43:48Z",
+      "updated_at": "2026-12-01T12:43:48Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-nos-estados-de-pernambuco-alagoas-e-bahia"
       ],
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
+      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
       "palavras_chave": [
         "pesca",
         "camarão",
@@ -933,16 +986,25 @@
         "meio ambiente",
         "Nordeste"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-01T11:48:00Z",
+      "impacto_pratico": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 84,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Clima, Amazônia e Transição Energética",
           "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Acompanha as normativas de proteção ambiental e sustentabilidade dos recursos naturais no país."
+          "motivo_conexao": "Acompanha as normativas de proteção ambiental e sustentabilidade dos recursos naturais no país.",
+          "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ],
-      "expires_at": "2026-12-02T12:43:48Z",
-      "updated_at": "2026-12-01T12:43:48Z"
+      ]
     },
     {
       "slug": "venda-ingressos-copa-do-mundo-feminina-2027-brasil",
@@ -1606,112 +1668,6 @@
           "motivo_conexao": "Explica a dinâmica de distribuição de recursos públicos e repasses constitucionais debatidos no Congresso.",
           "titulo_existente": "O que é o Orçamento?"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "kim-jong-un-visita-china-diplomacia-eua",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Kim Jong Un realiza visita oficial a Pequim para encontro com Xi Jinping",
-      "sintese_nerd": "A viagem surpresa de Kim Jong Un a Pequim busca realinhar estratégias diplomáticas com a China e pavimentar canais de negociação indireta com Washington. Esse movimento altera o eixo de tensões na Ásia e impacta a estabilidade dos mercados globais de commodities e tecnologia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Analise o impacto estratégico da cúpula entre Pequim e Pyongyang para o redesenho das alianças globais e a pressão sobre os Estados Unidos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "kim jong un",
-        "xi jinping",
-        "china",
-        "coreia do norte",
-        "diplomacia",
-        "eua"
-      ]
-    },
-    {
-      "slug": "mercado-petroleo-excedente-2027-rystad",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Mercado global de petróleo corre risco de grande excedente em 2027",
-      "sintese_nerd": "Projeções da consultoria Rystad indicam um excedente estrutural de até 5 milhões de barris por dia em 2027, empurrando a média do Brent para a casa dos US$ 80. A queda na cotação internacional alivia pressões inflacionárias globais, mas exige cautela de petroleiras e do setor sucroenergético brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Monitore as projeções de superávit na oferta de petróleo para 2027 e suas consequências diretas na inflação e nos preços dos combustíveis no Brasil.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "petróleo",
-        "brent",
-        "rystad",
-        "oferta",
-        "opep",
-        "energia"
-      ]
-    },
-    {
-      "slug": "ford-encerra-producao-carros-alemanha-2028",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Ford anuncia fim da produção de veículos na Alemanha após quase 100 anos",
-      "sintese_nerd": "O encerramento das operações produtivas da Ford em Colônia até 2028 reflete a perda de competitividade da indústria europeia face aos veículos elétricos chineses e aos elevados custos fabris locais. O caso evidencia a reestruturação profunda do setor automotivo global e o redesenho das cadeias de suprimentos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Explore a crise da indústria automobilística tradicional europeia frente ao avanço agressivo das montadoras chinesas e aos altos custos locais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 87,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "ford",
-        "alemanha",
-        "indústria automotiva",
-        "carros elétricos",
-        "concorrência chinesa"
-      ]
-    },
-    {
-      "slug": "governo-detalha-contencao-orcamento-2026",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-02T23:54:23Z",
-      "updated_at": "2026-12-01T11:54:23Z",
-      "titulo_tema": "Governo federal detalha contenção de R$ 12,6 bilhões no Orçamento",
-      "sintese_nerd": "A publicação da programação orçamentária detalha o bloqueio bilionário capitaneado pelo Ministério da Defesa, buscando equilibrar as contas públicas sob o novo marco fiscal. A medida testa a articulação do Executivo com o Congresso em meio a debates sobre o ajuste nas despesas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-01T11:54:23Z",
-      "gatilho_vitrine": "Acompanhe o detalhamento dos cortes orçamentários do governo federal e o impacto político e administrativo nas pastas afetadas.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "orçamento",
-        "contenção de gastos",
-        "ajuste fiscal",
-        "ministério da defesa",
-        "governo federal"
       ]
     }
   ]
