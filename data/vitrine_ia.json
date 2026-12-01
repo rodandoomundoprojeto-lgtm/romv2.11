@@ -2,86 +2,206 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-01T11:28:12Z",
-  "batch_id": "20261201-1127",
+  "updatedAt": "2026-12-01T12:43:48Z",
+  "batch_id": "20261201-1243",
   "temas_ativos": [
     {
-      "slug": "trabuco-na-fazenda-repercussao-mercado-e-ajuste-fiscal",
-      "titulo_tema": "Indicação de Luiz Carlos Trabuco para a Fazenda no governo Lula 4 repercute nos mercados",
+      "slug": "governo-preve-30-leiloes-infraestrutura-2027",
+      "titulo_tema": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
+      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 91,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T12:43:48Z",
+      "palavras_chave_busca": [
+        "infraestrutura",
+        "leilões",
+        "bndes",
+        "investimentos",
+        "2027"
+      ],
+      "palavras_chave": [
+        "infraestrutura",
+        "leilões",
+        "bndes",
+        "investimentos",
+        "2027"
+      ],
+      "gatilho_vitrine": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
+      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
+      "sintese_nerd": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
+      "impacto_pratico": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/onde-investir/governo-preve-30-leiloes-de-infraestrutura-em-2027-e-bndes-prepara-fundo-do-setor/"
+      ],
+      "data_publicacao": "2026-12-01T12:41:42Z",
+      "updated_at": "2026-12-01T12:43:48Z"
+    },
+    {
+      "slug": "kim-jong-un-visita-china-diplomacia-eua",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Kim Jong Un realiza visita oficial a Pequim para encontro com Xi Jinping",
+      "sintese_nerd": "A viagem surpresa de Kim Jong Un a Pequim busca realinhar estratégias diplomáticas com a China e pavimentar canais de negociação indireta com Washington. Esse movimento altera o eixo de tensões na Ásia e impacta a estabilidade dos mercados globais de commodities e tecnologia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Analise o impacto estratégico da cúpula entre Pequim e Pyongyang para o redesenho das alianças globais e a pressão sobre os Estados Unidos.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "kim jong un",
+        "xi jinping",
+        "china",
+        "coreia do norte",
+        "diplomacia",
+        "eua"
+      ]
+    },
+    {
+      "slug": "mercado-petroleo-excedente-2027-rystad",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Mercado global de petróleo corre risco de grande excedente em 2027",
+      "sintese_nerd": "Projeções da consultoria Rystad indicam um excedente estrutural de até 5 milhões de barris por dia em 2027, empurrando a média do Brent para a casa dos US$ 80. A queda na cotação internacional alivia pressões inflacionárias globais, mas exige cautela de petroleiras e do setor sucroenergético brasileiro.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Monitore as projeções de superávit na oferta de petróleo para 2027 e suas consequências diretas na inflação e nos preços dos combustíveis no Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 89,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "petróleo",
+        "brent",
+        "rystad",
+        "oferta",
+        "opep",
+        "energia"
+      ]
+    },
+    {
+      "slug": "ford-encerra-producao-carros-alemanha-2028",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Ford anuncia fim da produção de veículos na Alemanha após quase 100 anos",
+      "sintese_nerd": "O encerramento das operações produtivas da Ford em Colônia até 2028 reflete a perda de competitividade da indústria europeia face aos veículos elétricos chineses e aos elevados custos fabris locais. O caso evidencia a reestruturação profunda do setor automotivo global e o redesenho das cadeias de suprimentos.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Explore a crise da indústria automobilística tradicional europeia frente ao avanço agressivo das montadoras chinesas e aos altos custos locais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "ford",
+        "alemanha",
+        "indústria automotiva",
+        "carros elétricos",
+        "concorrência chinesa"
+      ]
+    },
+    {
+      "slug": "governo-detalha-contencao-orcamento-2026",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-02T23:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Governo federal detalha contenção de R$ 12,6 bilhões no Orçamento",
+      "sintese_nerd": "A publicação da programação orçamentária detalha o bloqueio bilionário capitaneado pelo Ministério da Defesa, buscando equilibrar as contas públicas sob o novo marco fiscal. A medida testa a articulação do Executivo com o Congresso em meio a debates sobre o ajuste nas despesas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Acompanhe o detalhamento dos cortes orçamentários do governo federal e o impacto político e administrativo nas pastas afetadas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:28:12Z",
       "palavras_chave_busca": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "governo lula",
-        "política fiscal",
-        "mercado financeiro",
-        "campos neto"
-      ],
-      "gatilho_vitrine": "Destacar a recepção do mercado financeiro à escolha de Trabuco e os primeiros sinais sobre ajuste fiscal na Febraban.",
-      "sintese_nerd": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda gerou otimismo entre analistas e ex-autoridades monetárias, reduzindo temores de medidas heterodoxas. O movimento sinaliza um compromisso com o pragmatismo econômico e a busca por um ajuste fiscal mais célere.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
+        "orçamento",
+        "contenção de gastos",
+        "ajuste fiscal",
+        "ministério da defesa",
+        "governo federal"
+      ]
     },
     {
-      "slug": "brasil-sobe-ranking-idh-onu-desenvolvimento-humano",
-      "titulo_tema": "Brasil avança no ranking global de Desenvolvimento Humano da ONU",
+      "slug": "pesca-camarao-proibida-nordeste-leste",
+      "titulo_tema": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
+      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T11:28:12Z",
-      "palavras_chave_busca": [
-        "idh brasil",
-        "onu",
-        "desenvolvimento humano",
-        "pnud",
-        "economia brasileira",
-        "desigualdade"
-      ],
-      "gatilho_vitrine": "Exibir a melhora do IDH brasileiro e contextualizar a proximidade do país com o patamar de desenvolvimento muito alto.",
-      "sintese_nerd": "A alta do IDH brasileiro para 0,798 reflete avanços socioeconômicos recentes captados pelo PNUD, aproximando o país do bloco de desenvolvimento muito alto. No entanto, o desafio estrutural de combate à desigualdade permanece central para a consolidação de ganhos sustentáveis a longo prazo.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
-    },
-    {
-      "slug": "pmi-industrial-zona-do-euro-e-china-divergencia-global",
-      "titulo_tema": "PMIs industriais mostram recuperação na Zona do Euro e desaceleração na China",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:28:12Z",
+      "relevancia_score": 84,
+      "urgencia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-02T12:43:48Z",
       "palavras_chave_busca": [
-        "pmi industrial",
-        "zona do euro",
-        "china",
-        "economia global",
-        "inflação europa",
-        "comércio internacional"
+        "pesca",
+        "camarão",
+        "defeso",
+        "meio ambiente",
+        "nordeste"
       ],
-      "gatilho_vitrine": "Cruzar os dados divergentes da indústria europeia e chinesa para avaliar os reflexos no comércio global e nas commodities.",
-      "sintese_nerd": "Enquanto a atividade industrial na Zona do Euro atingiu a máxima em 54 meses com inflação ainda pressionando decisões do BCE, a China registrou crescimento no ritmo mais lento em três meses. Essa desincronização afeta diretamente a demanda externa por commodities e altera as perspectivas de exportadores globais.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
+      "palavras_chave": [
+        "pesca",
+        "camarão",
+        "defeso",
+        "meio ambiente",
+        "nordeste"
+      ],
+      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
+      "sintese_nerd": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
+      "impacto_pratico": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-nos-estados-de-pernambuco-alagoas-e-bahia"
+      ],
+      "data_publicacao": "2026-12-01T11:48:00Z",
+      "updated_at": "2026-12-01T12:43:48Z"
     },
     {
       "slug": "venda-ingressos-copa-do-mundo-feminina-2027-brasil",
@@ -745,183 +865,85 @@
         "extrema-direita",
         "vox"
       ]
-    },
-    {
-      "slug": "lucas-pinheiro-vence-etapa-copa-mundo-esqui",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T00:20:49Z",
-      "updated_at": "2026-12-01T00:20:49Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/lucas-pinheiro-fatura-mais-uma-etapa-da-copa-do-mundo-de-esqui-alpino"
-      ],
-      "titulo_tema": "Brasileiro Lucas Pinheiro conquista nova etapa e lidera Copa do Mundo de esqui alpino",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, o esquiador Lucas Pinheiro Braathen venceu a etapa de Cooper Mountain (EUA) e somou sua terceira vitória em quatro provas da Copa do Mundo de esqui alpino, consolidando a liderança no ranking geral da modalidade.",
-      "sintese_nerd": "Projeta o esporte de inverno brasileiro no cenário internacional com o desempenho histórico de seu principal atleta.",
-      "titulo_curto": "Brasileiro Lucas Pinheiro conquista nova etapa e lidera Copa do Mundo de esqui alpino",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "lucas pinheiro braathen",
-        "esqui alpino",
-        "copa do mundo",
-        "esportes de inverno"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-11-30T22:49:00Z",
-      "gatilho_vitrine": "Conforme apuração da Agência Brasil, o esquiador Lucas Pinheiro Braathen venceu a etapa de Cooper Mountain (EUA) e somou sua terceira vitória em quatro provas da Copa do Mundo de esqui alpino, consolidando a liderança no ranking geral da modalidade.",
-      "impacto_pratico": "Projeta o esporte de inverno brasileiro no cenário internacional com o desempenho histórico de seu principal atleta.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR",
-        "US"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lucas pinheiro braathen",
-        "esqui alpino",
-        "copa do mundo",
-        "esportes de inverno"
-      ]
-    },
-    {
-      "slug": "governo-lula-discute-divida-venezuela",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T21:52:00Z",
-      "updated_at": "2026-11-30T21:52:00Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-internacional/governo-lula-discute-divida-com-venezuela-para-retomar-cooperacao/"
-      ],
-      "titulo_tema": "Governo brasileiro negocia pagamento de dívida com a Venezuela para retomar cooperação",
-      "resumo_pulso": "Segundo apuração do Poder360, o ministro das Relações Exteriores, Mauro Vieira, reuniu-se com um representante venezuelano para discutir a quitação de débitos pendentes junto ao BNDES e avaliar novas oportunidades comerciais entre os países.",
-      "sintese_nerd": "Pode destravar fluxos de financiamento externo e reatar laços diplomáticos e comerciais na América do Sul.",
-      "titulo_curto": "Governo brasileiro negocia pagamento de dívida com a Venezuela para retomar cooperação",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "venezuela",
-        "mauro vieira",
-        "bndes",
-        "diplomacia",
-        "comércio exterior"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-11-30T21:49:20Z",
-      "gatilho_vitrine": "Segundo apuração do Poder360, o ministro das Relações Exteriores, Mauro Vieira, reuniu-se com um representante venezuelano para discutir a quitação de débitos pendentes junto ao BNDES e avaliar novas oportunidades comerciais entre os países.",
-      "impacto_pratico": "Pode destravar fluxos de financiamento externo e reatar laços diplomáticos e comerciais na América do Sul.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "BR",
-        "VE"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "venezuela",
-        "mauro vieira",
-        "bndes",
-        "diplomacia",
-        "comércio exterior"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "trabuco-na-fazenda-repercussao-mercado-e-ajuste-fiscal",
-      "titulo_tema": "Indicação de Luiz Carlos Trabuco para a Fazenda no governo Lula 4 repercute nos mercados",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:28:12Z",
-      "palavras_chave_busca": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "governo lula",
-        "política fiscal",
-        "mercado financeiro",
-        "campos neto"
-      ],
-      "gatilho_vitrine": "Destacar a recepção do mercado financeiro à escolha de Trabuco e os primeiros sinais sobre ajuste fiscal na Febraban.",
-      "sintese_nerd": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda gerou otimismo entre analistas e ex-autoridades monetárias, reduzindo temores de medidas heterodoxas. O movimento sinaliza um compromisso com o pragmatismo econômico e a busca por um ajuste fiscal mais célere.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
-    },
-    {
-      "slug": "brasil-sobe-ranking-idh-onu-desenvolvimento-humano",
-      "titulo_tema": "Brasil avança no ranking global de Desenvolvimento Humano da ONU",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-04T11:28:12Z",
-      "palavras_chave_busca": [
-        "idh brasil",
-        "onu",
-        "desenvolvimento humano",
-        "pnud",
-        "economia brasileira",
-        "desigualdade"
-      ],
-      "gatilho_vitrine": "Exibir a melhora do IDH brasileiro e contextualizar a proximidade do país com o patamar de desenvolvimento muito alto.",
-      "sintese_nerd": "A alta do IDH brasileiro para 0,798 reflete avanços socioeconômicos recentes captados pelo PNUD, aproximando o país do bloco de desenvolvimento muito alto. No entanto, o desafio estrutural de combate à desigualdade permanece central para a consolidação de ganhos sustentáveis a longo prazo.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
-    },
-    {
-      "slug": "pmi-industrial-zona-do-euro-e-china-divergencia-global",
-      "titulo_tema": "PMIs industriais mostram recuperação na Zona do Euro e desaceleração na China",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-03T11:28:12Z",
-      "palavras_chave_busca": [
-        "pmi industrial",
-        "zona do euro",
-        "china",
-        "economia global",
-        "inflação europa",
-        "comércio internacional"
-      ],
-      "gatilho_vitrine": "Cruzar os dados divergentes da indústria europeia e chinesa para avaliar os reflexos no comércio global e nas commodities.",
-      "sintese_nerd": "Enquanto a atividade industrial na Zona do Euro atingiu a máxima em 54 meses com inflação ainda pressionando decisões do BCE, a China registrou crescimento no ritmo mais lento em três meses. Essa desincronização afeta diretamente a demanda externa por commodities e altera as perspectivas de exportadores globais.",
-      "data_publicacao": "2026-12-01T11:28:12Z",
-      "updated_at": "2026-12-01T11:28:12Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "governo-preve-30-leiloes-infraestrutura-2027",
+      "titulo_curto": "Governo planeja 30 leilões de infraestrutura para 2027 e BNDES articula novo fundo",
+      "resumo_pulso": "Conforme levantamento da InfoMoney, o governo federal projeta realizar 30 leilões de concessão de infraestrutura em 2027, estimando aportes expressivos em ferrovias e rodovias, enquanto o BNDES prepara o lançamento de um fundo generalista para o setor no primeiro semestre.",
+      "impacto_pratico": "Atrai investimentos estrangeiros e nacionais, fomentando o mercado de capitais e obras públicas no Brasil.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/onde-investir/governo-preve-30-leiloes-de-infraestrutura-em-2027-e-bndes-prepara-fundo-do-setor/"
+      ],
+      "palavras_chave": [
+        "infraestrutura",
+        "leilões",
+        "BNDES",
+        "investimentos",
+        "2027"
+      ],
+      "data_publicacao": "2026-12-01T12:41:42Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Relaciona o plano de concessões com o panorama macroeconômico brasileiro e investimentos produtivos."
+        }
+      ],
+      "expires_at": "2026-12-02T12:43:48Z",
+      "updated_at": "2026-12-01T12:43:48Z"
+    },
+    {
+      "slug": "pesca-camarao-proibida-nordeste-leste",
+      "titulo_curto": "Inicia-se período de defeso do camarão em estados do Nordeste e divisa",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, entrou em vigor a proibição da pesca do camarão marinho em áreas de Pernambuco, Alagoas e Bahia até março de 2027, visando à preservação ambiental e recomposição dos estoques naturais.",
+      "impacto_pratico": "Afeta diretamente pescadores artesanais, o setor pesquivo regional e o abastecimento de frutos do mar no mercado interno.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 84,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesca-do-camarao-e-proibida-nos-estados-de-pernambuco-alagoas-e-bahia"
+      ],
+      "palavras_chave": [
+        "pesca",
+        "camarão",
+        "defeso",
+        "meio ambiente",
+        "Nordeste"
+      ],
+      "data_publicacao": "2026-12-01T11:48:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Clima, Amazônia e Transição Energética",
+          "url_existente": "https://www.rodandoomundo.com.br/clima",
+          "motivo_conexao": "Acompanha as normativas de proteção ambiental e sustentabilidade dos recursos naturais no país."
+        }
+      ],
+      "expires_at": "2026-12-02T12:43:48Z",
+      "updated_at": "2026-12-01T12:43:48Z"
+    },
     {
       "slug": "venda-ingressos-copa-do-mundo-feminina-2027-brasil",
       "categoria": "Sociedade_Cultura",
@@ -1585,77 +1607,112 @@
           "titulo_existente": "O que é o Orçamento?"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "dino-segue-moraes-vota-mantem-passaportes-flavio-bolsonaro",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T20:44:08Z",
-      "updated_at": "2026-11-30T21:52:00Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-passaportes-de-flavio-cancelados/"
+      "slug": "kim-jong-un-visita-china-diplomacia-eua",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Kim Jong Un realiza visita oficial a Pequim para encontro com Xi Jinping",
+      "sintese_nerd": "A viagem surpresa de Kim Jong Un a Pequim busca realinhar estratégias diplomáticas com a China e pavimentar canais de negociação indireta com Washington. Esse movimento altera o eixo de tensões na Ásia e impacta a estabilidade dos mercados globais de commodities e tecnologia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Analise o impacto estratégico da cúpula entre Pequim e Pyongyang para o redesenho das alianças globais e a pressão sobre os Estados Unidos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
       ],
-      "resumo_pulso": "Segundo apuração do Poder360, a Primeira Turma do Supremo Tribunal Federal formou maioria para manter a suspensão dos passaportes do senador Flávio Bolsonaro. Os ministros Flávio Dino e Cármen Lúcia acompanharam o voto do relator Alexandre de Moraes, rejeitando o pedido de revogação das restrições.",
-      "titulo_curto": "STF forma maioria para manter passaportes de Flávio Bolsonaro suspensos",
-      "palavras_chave": [
-        "STF",
-        "Flávio Bolsonaro",
-        "Alexandre de Moraes",
-        "Flávio Dino",
-        "passaportes"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-11-30T19:25:00Z",
-      "impacto_pratico": "Mantém restrições de viagem internacional ao senador investigado no âmbito das apurações do STF.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a atuação da Suprema Corte em investigações e medidas cautelares envolvendo parlamentares.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
+      "palavras_chave_busca": [
+        "kim jong un",
+        "xi jinping",
+        "china",
+        "coreia do norte",
+        "diplomacia",
+        "eua"
       ]
     },
     {
-      "slug": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-01T18:25:09Z",
-      "updated_at": "2026-11-30T19:37:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
-        "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
+      "slug": "mercado-petroleo-excedente-2027-rystad",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-04T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Mercado global de petróleo corre risco de grande excedente em 2027",
+      "sintese_nerd": "Projeções da consultoria Rystad indicam um excedente estrutural de até 5 milhões de barris por dia em 2027, empurrando a média do Brent para a casa dos US$ 80. A queda na cotação internacional alivia pressões inflacionárias globais, mas exige cautela de petroleiras e do setor sucroenergético brasileiro.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Monitore as projeções de superávit na oferta de petróleo para 2027 e suas consequências diretas na inflação e nos preços dos combustíveis no Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 89,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, o líder da oposição Gadi Eisenkot confirmou o rompimento das tratativas para compor um governo de unidade com o primeiro-ministro em exercício Benjamin Netanyahu, a poucos dias do prazo limite.",
-      "titulo_curto": "Negociações para formação de governo em Israel com Netanyahu seguem rompidas",
-      "palavras_chave": [
-        "Israel",
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu",
-        "Política"
+      "palavras_chave_busca": [
+        "petróleo",
+        "brent",
+        "rystad",
+        "oferta",
+        "opep",
+        "energia"
+      ]
+    },
+    {
+      "slug": "ford-encerra-producao-carros-alemanha-2028",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-03T11:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Ford anuncia fim da produção de veículos na Alemanha após quase 100 anos",
+      "sintese_nerd": "O encerramento das operações produtivas da Ford em Colônia até 2028 reflete a perda de competitividade da indústria europeia face aos veículos elétricos chineses e aos elevados custos fabris locais. O caso evidencia a reestruturação profunda do setor automotivo global e o redesenho das cadeias de suprimentos.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Explore a crise da indústria automobilística tradicional europeia frente ao avanço agressivo das montadoras chinesas e aos altos custos locais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-11-30T18:21:40Z",
-      "impacto_pratico": "Aprofundamento da crise política em Israel e incerteza sobre a governabilidade no curto prazo.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "G1 Mundo"
+      "palavras_chave_busca": [
+        "ford",
+        "alemanha",
+        "indústria automotiva",
+        "carros elétricos",
+        "concorrência chinesa"
+      ]
+    },
+    {
+      "slug": "governo-detalha-contencao-orcamento-2026",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-02T23:54:23Z",
+      "updated_at": "2026-12-01T11:54:23Z",
+      "titulo_tema": "Governo federal detalha contenção de R$ 12,6 bilhões no Orçamento",
+      "sintese_nerd": "A publicação da programação orçamentária detalha o bloqueio bilionário capitaneado pelo Ministério da Defesa, buscando equilibrar as contas públicas sob o novo marco fiscal. A medida testa a articulação do Executivo com o Congresso em meio a debates sobre o ajuste nas despesas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-01T11:54:23Z",
+      "gatilho_vitrine": "Acompanhe o detalhamento dos cortes orçamentários do governo federal e o impacto político e administrativo nas pastas afetadas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
       ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "IL"
-      ],
-      "links_internos_relacionados": []
+      "palavras_chave_busca": [
+        "orçamento",
+        "contenção de gastos",
+        "ajuste fiscal",
+        "ministério da defesa",
+        "governo federal"
+      ]
     }
   ]
 }
