@@ -1,60 +1,53 @@
 {
-  "batch_data": "2026-11-29",
-  "gerado_em": "2026-11-29T07:51:00.712400+00:00",
-  "modelo_juiza": "gemini-3.8-flash",
+  "batch_data": "2026-12-01",
+  "gerado_em": "2026-12-01T09:09:30.224025+00:00",
+  "modelo_juiza": "gemini-3.5-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro Geopolítico e Descarte Hiperlocal",
-      "instrucao_prompt": "Rejeitar sumariamente fatos de trânsito urbano municipal ou panes isoladas de metrô/ônibus (como a Linha 17 de SP) a menos que impliquem interrupção de aeroportos internacionais ou desastres civis de magnitude global.",
+      "titulo_regra": "Filtro de Relevância Internacional Obrigatório",
+      "instrucao_prompt": "Descarte propostas de notícias sobre trâmites legislativos corporativos locais (ex: piso salarial regional, datas comemorativas, portarias municipais) a menos que haja nexo direto com investimento estrangeiro, turismo ou câmbio.",
       "prioridade": 5
-    },
-    {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Adjetivações Melodramáticas em Slugs",
-      "instrucao_prompt": "Proibir expressamente a atribuição de estados emotivos não declarados (como 'musk-furioso' ou 'em pânico') em títulos, resumos e slugs; adotar verbos de declaração neutros e precisos.",
-      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Ancoragem Prática do Impacto Cambial e Fronteiriço",
-      "instrucao_prompt": "Sempre que cobrir movimentações fiscais de grande porte (como transições na Fazenda ou cortes de juros), converta a análise macroeconômica em impacto objetivo para o custo de vida, turismo internacional e cotações das principais divisas.",
+      "titulo_regra": "Sobriedade em Adjetivos Políticos",
+      "instrucao_prompt": "Ao noticiar movimentações partidárias (como na Espanha ou Alemanha), evite rotulagens sumárias. Utilize a terminologia oficial e contextualize os desdobramentos de política pública e estabilidade de fronteiras.",
       "prioridade": 4
     },
     {
       "alvo_agente": "pesquisador_factual",
       "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Consolidação e Desduplicação de Sufrágios Estrangeiros",
-      "instrucao_prompt": "Evitar criar múltiplos pulsos fragmentados sobre a mesma eleição (ex: eleições gerais na Espanha) em intervalo inferior a 6 horas; unificar análises prévias de boca de urna em uma síntese densa.",
-      "prioridade": 3
+      "titulo_regra": "Prioridade Absoluta a Incidentes em Estreitos Marítimos",
+      "instrucao_prompt": "Monitorar ativamente qualquer evento disruptivo nas artérias do comércio mundial (Estreito de Ormuz, Canal de Suez, Estreito de Malaca). Fatos que envolvam minas navais ou ações militares nesses pontos têm prioridade máxima de apuração.",
+      "prioridade": 5
     }
   ],
   "pautas_ouro_dia": [
-    "Janela Cambial: A queda expressiva do dólar frente ao real e as estratégias práticas de hedge para despesas e viagens em 2027",
-    "Guerra Híbrida e Espaço Aéreo: Os novos alertas de sabotagem e a revisão das rotas e procedimentos de segurança na Europa",
-    "Taiwan pós-referendo: A retomada da energia nuclear e o equilíbrio geopolítico na cadeia de chips estratégicos",
-    "Reavaliação Psiquiátrica na Suécia: O laboratório europeu que investiga o excesso de diagnósticos de TDAH e autismo"
+    "Escalada no Estreito de Ormuz: explosão de petroleiros e os reflexos imediatos no preço do barril de petróleo e passagens aéreas",
+    "Alemanha e o 'cordão sanitário': como a flexibilização política em Berlim altera a governabilidade da União Europeia",
+    "Ataque naval no Caribe: EUA intensificam operações militares no mar e pressionam a geopolítica regional",
+    "Banco Central Russo trava criptoativos para estrangeiros: as alternativas para expatriados e investidores afetados"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Pesquisadores mapeiam espécie rara de café gigante com notas sensoriais no Pará",
-      "categoria": "Agronegócio e Botânica Global",
-      "nota_isencao": 97,
-      "texto_exemplo": "Pesquisadores no Nordeste do Pará estão investigando o cultivo da espécie Coffea liberica, conhecida localmente como café beirão. A planta desenvolve árvores de até 11 metros de altura e produz frutos com sabor que remete ao chá-verde, representando cerca de 0,01% da produção global da bebida.",
-      "justificativa_excelencia": "Demonstra exata sinergia com o leitor explorador do portal: curiosidade científica rigorosa, dados agronômicos específicos, geografia regional e relevância para o mercado gastronômico internacional sem qualquer sensacionalismo."
+      "titulo": "Alcolumbre parabeniza Alckmin por indicação ao Ministério da Segurança Pública",
+      "categoria": "Geopolítica / Governança",
+      "nota_isencao": 95,
+      "texto_exemplo": "Segundo apuração da Agência Senado, do G1 Política e da BBC News Brasil, o presidente do Congresso, Davi Alcolumbre, cumprimentou o vice-presidente Geraldo Alckmin pela indicação ao futuro Ministério da Segurança Pública. A criação da nova pasta, prevista para 2027, decorre da tramitação da PEC da Segurança no Congresso e visa integrar ações federais e estaduais.",
+      "justificativa_excelencia": "Demonstra síntese perfeita entre múltiplas fontes primárias e veículos globais (BBC, Agência Senado), mantendo tom neutro e preciso sem margem para especulações."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Terremoto de magnitude 5 atinge o litoral de Los Angeles na Califórnia",
-      "categoria": "Geociências e Segurança em Viagem",
-      "nota_isencao": 98,
-      "texto_exemplo": "Conforme dados do Serviço Geológico dos Estados Unidos (USGS) repercutidos pelo G1 Mundo, um terremoto de magnitude 5 atingiu a costa da Califórnia na manhã deste sábado. O epicentro ocorreu próximo a Manhattan Beach, na região metropolitana de Los Angeles, sendo seguido por tremores secundários.",
-      "justificativa_excelencia": "Modelo irrepreensível de brevidade, precisão sísmica baseada em autoridade técnica (USGS) e utilidade imediata para circulação internacional na Costa Oeste norte-americana."
+      "titulo": "Banco Central da Rússia suspende operações com criptomoedas para investidores estrangeiros",
+      "categoria": "Economia Global",
+      "nota_isencao": 92,
+      "texto_exemplo": "Segundo informações do The Moscow Times, o Banco Central da Rússia determinou a suspensão temporária de transações com criptoativos para pessoas físicas e jurídicas de países considerados 'inempenhadamente hostiles', incluindo Estados Unidos, Reino Unido, União Europeia e Ucrânia.",
+      "justificativa_excelencia": "Conecta perfeitamente decisões de políticas regulatórias de governos autoritários com o impacto direto na vida financeira e digital de expatriados e investidores."
     }
   ]
 }
