@@ -2,162 +2,106 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-02T09:02:36Z",
-  "batch_id": "20261202-0901",
+  "updatedAt": "2026-12-02T11:30:31Z",
+  "batch_id": "20261202-1130",
   "temas_ativos": [
     {
-      "slug": "senado-vota-fim-quarentena-agencias-reguladoras",
-      "titulo_tema": "Senado vota na quarta-feira projeto para reduzir quarentena de diretores de agências reguladoras",
-      "titulo_curto": "Senado vota na quarta-feira projeto para reduzir quarentena de diretores de agências reguladoras",
+      "slug": "escandalo-nvidia-conferencia-chips-china-eua",
+      "titulo_tema": "CEO da Nvidia admite desvio de chips para a China em depoimento nos EUA",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 90,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "palavras_chave_busca": [
-        "senado",
-        "quarentena",
-        "agências reguladoras",
-        "nomeações",
-        "governo federal"
-      ],
-      "palavras_chave": [
-        "senado",
-        "quarentena",
-        "agências reguladoras",
-        "nomeações",
-        "governo federal"
-      ],
-      "gatilho_vitrine": "Segundo apuração do Poder360, o Senado Federal pautou para esta quarta-feira a votação de projeto apoiado pelo Executivo que reduz de três anos para 30 dias o prazo de quarentena exigido para a nomeação de políticos e ex-dirigentes partidários para cargos em agências reguladoras.",
-      "resumo_pulso": "Segundo apuração do Poder360, o Senado Federal pautou para esta quarta-feira a votação de projeto apoiado pelo Executivo que reduz de três anos para 30 dias o prazo de quarentena exigido para a nomeação de políticos e ex-dirigentes partidários para cargos em agências reguladoras.",
-      "sintese_nerd": "A mudança pode alterar o perfil de governança técnica das principais agências reguladoras federais ao facilitar a indicação de quadros com trajetória político-partidária recente.",
-      "impacto_pratico": "A mudança pode alterar o perfil de governança técnica das principais agências reguladoras federais ao facilitar a indicação de quadros com trajetória político-partidária recente.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "fontes_urls": [
-        "https://www.poder360.com.br/?p=2656465"
-      ],
-      "data_publicacao": "2026-12-02T09:00:22Z",
-      "updated_at": "2026-12-02T09:02:36Z"
-    },
-    {
-      "slug": "escandalo-nvidia-seguranca-nacional-eua",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T08:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Escândalo da Nvidia e os Riscos de Segurança Tecnológica Global",
-      "sintese_nerd": "Investigações sobre laços de executivos da Nvidia com redes de inteligência estrangeiras expõem a vulnerabilidade extrema da cadeia de suprimento de semicondutores avançados. A pressão regulatória em Washington deve acirrar a guerra tecnológica global e redefinir o acesso a chips de IA.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Destacar conexões entre cadeias globais de semicondutores, espionagem industrial e o impacto na economia digital e nos mercados.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
-        "Politica"
+        "Cultura"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T11:30:31Z",
       "palavras_chave_busca": [
         "nvidia",
         "jensen huang",
-        "inteligencia artificial",
-        "seguranca nacional",
         "chips",
         "china",
+        "estados unidos",
+        "semicondutores",
         "geopolitica tecnologica"
-      ]
+      ],
+      "gatilho_vitrine": "Destacar a guerra tecnológica e o impacto das restrições de semicondutores na economia global",
+      "sintese_nerd": "O depoimento do CEO da Nvidia expõe as vulnerabilidades nas sanções comerciais americanas contra o avanço tecnológico chinês. Esse desvio de semicondutores acirra a disputa geopolítica global por hegemonia em inteligência artificial e cadeias de suprimento.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
     },
     {
-      "slug": "efeito-trabuco-desafios-fiscais-brasil",
+      "slug": "disputa-vaga-stf-transicao-governo-lula",
+      "titulo_tema": "Disputa por vaga no STF racha ministros e pressiona transição de governo",
       "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-03T20:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Efeito Trabuco e os Desafios Fiscais e de Mercado no Brasil",
-      "sintese_nerd": "A recepção positiva inicial ao nome de Luiz Carlos Trabuco para a condução econômica gerou alívio temporário nos ativos domésticos, mas analistas alertam para a exaustão do rali sem entregas concretas no campo fiscal. O desafio central permanece em conciliar a sustentabilidade das contas públicas com as expectativas de juros e inflação.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Analisar o fôlego inicial do mercado financeiro frente à indicação de lideranças tradicionais e a exigência por reformas fiscais estruturais.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-05T11:30:31Z",
+      "palavras_chave_busca": [
+        "stf",
+        "luís felipe salomão",
+        "senado",
+        "ccj",
+        "governo lula",
+        "judiciário",
+        "transição política"
+      ],
+      "gatilho_vitrine": "Monitorar a articulação política em torno das indicações institucionais de peso no Congresso",
+      "sintese_nerd": "A forte articulação em torno de Luís Felipe Salomão para o Supremo Tribunal Federal evidencia o atrito entre o Judiciário e o Executivo em um momento de transição administrativa. A pressa do Senado em acelerar a sabatina expõe o tabuleiro de forças do poder legislativo nacional.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
+    },
+    {
+      "slug": "transicao-ministerio-fazenda-trabuco-durigan",
+      "titulo_tema": "Futuro ministro da Fazenda Luiz Trabuco inicia transição com foco fiscal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "palavras_chave_busca": [
-        "trabuco",
-        "fazenda",
-        "mercado financeiro",
-        "bolsa",
-        "cambio",
-        "agenda fiscal",
-        "reformas estruturais"
-      ]
-    },
-    {
-      "slug": "conflito-ucrania-esforcos-paz-e-impacto-energetico",
-      "status": "novo",
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
       "ttl_horas": 48,
-      "expires_at": "2026-12-04T08:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Esforços Diplomáticos para a Ucrânia e Perspectivas de Fim de Conflito",
-      "sintese_nerd": "Enviados especiais de Donald Trump intensificaram briefings no Congresso americano sobre propostas para encerrar o conflito no Leste Europeu. O redesenhar das alianças geopolíticas e as negociações de paz influenciam diretamente os preços globais de commodities e energia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Monitorar as tratativas de bastidores em Washington e o impacto humanitário e estratégico das frentes de batalha na Europa.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
+      "expires_at": "2026-12-04T11:30:31Z",
       "palavras_chave_busca": [
-        "ucrania",
-        "russia",
-        "donald trump",
-        "steve witkoff",
-        "jared kushner",
-        "acordo de paz",
-        "energia"
-      ]
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "dario durigan",
+        "responsabilidade fiscal",
+        "economia brasileira",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Analisar as diretrizes econômicas da nova equipe ministerial e os impactos nos mercados brasileiros",
+      "sintese_nerd": "A transição no comando da Fazenda com Luiz Trabuco reforça a prioridade na responsabilidade fiscal para assegurar a sustentabilidade do crescimento econômico brasileiro. A condução dessas diretrizes é vital para calibrar as expectativas do mercado financeiro e o controle inflacionário.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "titulo_tema": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
-      "titulo_curto": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 89,
       "ttl_horas": 24,
       "expires_at": "2026-12-03T09:02:36Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "estados unidos",
-        "segurança nacional",
-        "semicondutores",
-        "inteligência artificial"
+      "updated_at": "2026-12-02T09:02:36Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
       ],
+      "titulo_tema": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
+      "resumo_pulso": "Conforme reportagem da Al Jazeera English e análises do setor de defesa, legisladores norte-americanos criticaram severamente Jensen Huang, CEO da Nvidia, apontando negligência quanto a riscos de segurança nacional e conexões de fornecimento com redes tecnológicas na Ásia.",
+      "sintese_nerd": "A polêmica acirra o controle regulatório sobre semicondutores e cadeias globais de inteligência artificial, afetando fornecedores e o mercado tecnológico internacional.",
+      "titulo_curto": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "nvidia",
         "estados unidos",
@@ -165,49 +109,49 @@
         "semicondutores",
         "inteligência artificial"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-12-02T08:10:37Z",
       "gatilho_vitrine": "Conforme reportagem da Al Jazeera English e análises do setor de defesa, legisladores norte-americanos criticaram severamente Jensen Huang, CEO da Nvidia, apontando negligência quanto a riscos de segurança nacional e conexões de fornecimento com redes tecnológicas na Ásia.",
-      "resumo_pulso": "Conforme reportagem da Al Jazeera English e análises do setor de defesa, legisladores norte-americanos criticaram severamente Jensen Huang, CEO da Nvidia, apontando negligência quanto a riscos de segurança nacional e conexões de fornecimento com redes tecnológicas na Ásia.",
-      "sintese_nerd": "A polêmica acirra o controle regulatório sobre semicondutores e cadeias globais de inteligência artificial, afetando fornecedores e o mercado tecnológico internacional.",
       "impacto_pratico": "A polêmica acirra o controle regulatório sobre semicondutores e cadeias globais de inteligência artificial, afetando fornecedores e o mercado tecnológico internacional.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "War on the Rocks"
+      ],
+      "relevancia_score": 90,
       "paises_envolvidos": [
         "US",
         "SG",
         "CN"
       ],
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "War on the Rocks"
-      ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
-      ],
-      "data_publicacao": "2026-12-02T08:10:37Z",
-      "updated_at": "2026-12-02T09:02:36Z"
-    },
-    {
-      "slug": "diretor-anvisa-violencia-domestica-processo",
-      "titulo_tema": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
-      "titulo_curto": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 89,
-      "urgencia_score": 88,
+      "palavras_chave_busca": [
+        "nvidia",
+        "estados unidos",
+        "segurança nacional",
+        "semicondutores",
+        "inteligência artificial"
+      ]
+    },
+    {
+      "slug": "diretor-anvisa-violencia-domestica-processo",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-03T09:02:36Z",
-      "palavras_chave_busca": [
-        "anvisa",
-        "violência doméstica",
-        "justiça",
-        "governo federal",
-        "distrito federal"
+      "updated_at": "2026-12-02T09:02:36Z",
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
       ],
+      "titulo_tema": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
+      "resumo_pulso": "Segundo apuração do G1 Política, o diretor da Agência Nacional de Vigilância Sanitária (Anvisa) Daniel Meirelles Fernandes Pereira é alvo de processo no Tribunal de Justiça do Distrito Federal por suposta agressão contra uma mulher, tendo recebido ordens judiciais de restrição de proximidade.",
+      "sintese_nerd": "A situação jurídica do dirigente amplia o escrutínio público sobre a composição e a integridade de órgãos reguladores federais.",
+      "titulo_curto": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "anvisa",
         "violência doméstica",
@@ -215,21 +159,30 @@
         "governo federal",
         "distrito federal"
       ],
+      "urgencia_score": 88,
+      "data_publicacao": "2026-12-02T06:00:01Z",
       "gatilho_vitrine": "Segundo apuração do G1 Política, o diretor da Agência Nacional de Vigilância Sanitária (Anvisa) Daniel Meirelles Fernandes Pereira é alvo de processo no Tribunal de Justiça do Distrito Federal por suposta agressão contra uma mulher, tendo recebido ordens judiciais de restrição de proximidade.",
-      "resumo_pulso": "Segundo apuração do G1 Política, o diretor da Agência Nacional de Vigilância Sanitária (Anvisa) Daniel Meirelles Fernandes Pereira é alvo de processo no Tribunal de Justiça do Distrito Federal por suposta agressão contra uma mulher, tendo recebido ordens judiciais de restrição de proximidade.",
-      "sintese_nerd": "A situação jurídica do dirigente amplia o escrutínio público sobre a composição e a integridade de órgãos reguladores federais.",
       "impacto_pratico": "A situação jurídica do dirigente amplia o escrutínio público sobre a composição e a integridade de órgãos reguladores federais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-02T06:00:01Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "anvisa",
+        "violência doméstica",
+        "justiça",
+        "governo federal",
+        "distrito federal"
+      ]
     },
     {
       "slug": "drone-iraniano-dribla-defesa-eua-mata-soldados-kuwait",
@@ -518,28 +471,20 @@
     },
     {
       "slug": "morte-warren-buffett-investidor-legendario-berkshire",
-      "titulo_tema": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
-      "titulo_curto": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 92,
       "ttl_horas": 24,
       "expires_at": "2026-12-03T00:58:02Z",
-      "palavras_chave_busca": [
-        "warren buffett",
-        "berkshire hathaway",
-        "filantropia",
-        "mercado financeiro",
-        "fortuna"
+      "updated_at": "2026-12-02T09:02:36Z",
+      "fontes_urls": [
+        "https://www.infomoney.com.br/onde-investir/quem-fica-com-a-fortuna-de-warren-buffett-filhos-terao-ate-2034-para-doar-us-160-bi/",
+        "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml"
       ],
+      "titulo_tema": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
+      "resumo_pulso": "Conforme apuração do InfoMoney e da G1 Economia, o plano de doação revisado do megainvestidor Warren Buffett determina que seus filhos distribuam o restante de suas ações na Berkshire Hathaway para quatro fundações familiares até o final de 2034, sem a participação prévia da Fundação Gates.",
+      "sintese_nerd": "A destinação em larga escala de ativos financeiros movimenta o setor filantrópico global e redefine estratégias de doação corporativa e patrimonial nos Estados Unidos.",
+      "titulo_curto": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "warren buffett",
         "berkshire hathaway",
@@ -547,24 +492,32 @@
         "mercado financeiro",
         "fortuna"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-12-02T00:37:07Z",
       "gatilho_vitrine": "Conforme apuração do InfoMoney e da G1 Economia, o plano de doação revisado do megainvestidor Warren Buffett determina que seus filhos distribuam o restante de suas ações na Berkshire Hathaway para quatro fundações familiares até o final de 2034, sem a participação prévia da Fundação Gates.",
-      "resumo_pulso": "Conforme apuração do InfoMoney e da G1 Economia, o plano de doação revisado do megainvestidor Warren Buffett determina que seus filhos distribuam o restante de suas ações na Berkshire Hathaway para quatro fundações familiares até o final de 2034, sem a participação prévia da Fundação Gates.",
-      "sintese_nerd": "A destinação em larga escala de ativos financeiros movimenta o setor filantrópico global e redefine estratégias de doação corporativa e patrimonial nos Estados Unidos.",
       "impacto_pratico": "A destinação em larga escala de ativos financeiros movimenta o setor filantrópico global e redefine estratégias de doação corporativa e patrimonial nos Estados Unidos.",
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "InfoMoney Mercados",
         "G1 Economia"
       ],
-      "fontes_urls": [
-        "https://www.infomoney.com.br/onde-investir/quem-fica-com-a-fortuna-de-warren-buffett-filhos-terao-ate-2034-para-doar-us-160-bi/",
-        "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml"
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "US",
+        "BR"
       ],
-      "data_publicacao": "2026-12-02T00:37:07Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "warren buffett",
+        "berkshire hathaway",
+        "filantropia",
+        "mercado financeiro",
+        "fortuna"
+      ]
     },
     {
       "slug": "onu-assembleia-geral-resolucao-fim-ocupacao-israel",
@@ -896,27 +849,102 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "escandalo-nvidia-conferencia-chips-china-eua",
+      "titulo_tema": "CEO da Nvidia admite desvio de chips para a China em depoimento nos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T11:30:31Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "chips",
+        "china",
+        "estados unidos",
+        "semicondutores",
+        "geopolitica tecnologica"
+      ],
+      "gatilho_vitrine": "Destacar a guerra tecnológica e o impacto das restrições de semicondutores na economia global",
+      "sintese_nerd": "O depoimento do CEO da Nvidia expõe as vulnerabilidades nas sanções comerciais americanas contra o avanço tecnológico chinês. Esse desvio de semicondutores acirra a disputa geopolítica global por hegemonia em inteligência artificial e cadeias de suprimento.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
+    },
+    {
+      "slug": "disputa-vaga-stf-transicao-governo-lula",
+      "titulo_tema": "Disputa por vaga no STF racha ministros e pressiona transição de governo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-05T11:30:31Z",
+      "palavras_chave_busca": [
+        "stf",
+        "luís felipe salomão",
+        "senado",
+        "ccj",
+        "governo lula",
+        "judiciário",
+        "transição política"
+      ],
+      "gatilho_vitrine": "Monitorar a articulação política em torno das indicações institucionais de peso no Congresso",
+      "sintese_nerd": "A forte articulação em torno de Luís Felipe Salomão para o Supremo Tribunal Federal evidencia o atrito entre o Judiciário e o Executivo em um momento de transição administrativa. A pressa do Senado em acelerar a sabatina expõe o tabuleiro de forças do poder legislativo nacional.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
+    },
+    {
+      "slug": "transicao-ministerio-fazenda-trabuco-durigan",
+      "titulo_tema": "Futuro ministro da Fazenda Luiz Trabuco inicia transição com foco fiscal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T11:30:31Z",
+      "palavras_chave_busca": [
+        "luiz carlos trabuco",
+        "ministério da fazenda",
+        "dario durigan",
+        "responsabilidade fiscal",
+        "economia brasileira",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Analisar as diretrizes econômicas da nova equipe ministerial e os impactos nos mercados brasileiros",
+      "sintese_nerd": "A transição no comando da Fazenda com Luiz Trabuco reforça a prioridade na responsabilidade fiscal para assegurar a sustentabilidade do crescimento econômico brasileiro. A condução dessas diretrizes é vital para calibrar as expectativas do mercado financeiro e o controle inflacionário.",
+      "data_publicacao": "2026-12-02T11:30:31Z",
+      "updated_at": "2026-12-02T11:30:31Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "senado-vota-fim-quarentena-agencias-reguladoras",
-      "titulo_curto": "Senado vota na quarta-feira projeto para reduzir quarentena de diretores de agências reguladoras",
-      "resumo_pulso": "Segundo apuração do Poder360, o Senado Federal pautou para esta quarta-feira a votação de projeto apoiado pelo Executivo que reduz de três anos para 30 dias o prazo de quarentena exigido para a nomeação de políticos e ex-dirigentes partidários para cargos em agências reguladoras.",
-      "impacto_pratico": "A mudança pode alterar o perfil de governança técnica das principais agências reguladoras federais ao facilitar a indicação de quadros com trajetória político-partidária recente.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-02T09:02:36Z",
       "fontes_urls": [
         "https://www.poder360.com.br/?p=2656465"
       ],
+      "resumo_pulso": "Segundo apuração do Poder360, o Senado Federal pautou para esta quarta-feira a votação de projeto apoiado pelo Executivo que reduz de três anos para 30 dias o prazo de quarentena exigido para a nomeação de políticos e ex-dirigentes partidários para cargos em agências reguladoras.",
+      "titulo_curto": "Senado vota na quarta-feira projeto para reduzir quarentena de diretores de agências reguladoras",
       "palavras_chave": [
         "Senado",
         "quarentena",
@@ -924,40 +952,37 @@
         "nomeações",
         "governo federal"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-02T09:00:22Z",
+      "impacto_pratico": "A mudança pode alterar o perfil de governança técnica das principais agências reguladoras federais ao facilitar a indicação de quadros com trajetória político-partidária recente.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza as articulações do Congresso e do Planalto em torno de pautas institucionais e regulatórias."
+          "motivo_conexao": "Contextualiza as articulações do Congresso e do Planalto em torno de pautas institucionais e regulatórias.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      ]
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "titulo_curto": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
-      "resumo_pulso": "Conforme reportagem da Al Jazeera English e análises do setor de defesa, legisladores norte-americanos criticaram severamente Jensen Huang, CEO da Nvidia, apontando negligência quanto a riscos de segurança nacional e conexões de fornecimento com redes tecnológicas na Ásia.",
-      "impacto_pratico": "A polêmica acirra o controle regulatório sobre semicondutores e cadeias globais de inteligência artificial, afetando fornecedores e o mercado tecnológico internacional.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "SG",
-        "CN"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "War on the Rocks"
-      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-02T09:02:36Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
       ],
+      "resumo_pulso": "Conforme reportagem da Al Jazeera English e análises do setor de defesa, legisladores norte-americanos criticaram severamente Jensen Huang, CEO da Nvidia, apontando negligência quanto a riscos de segurança nacional e conexões de fornecimento com redes tecnológicas na Ásia.",
+      "titulo_curto": "Congresso dos EUA critica executivo da Nvidia por supostos vínculos de inteligência",
       "palavras_chave": [
         "Nvidia",
         "Estados Unidos",
@@ -965,37 +990,40 @@
         "semicondutores",
         "inteligência artificial"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-02T08:10:37Z",
+      "impacto_pratico": "A polêmica acirra o controle regulatório sobre semicondutores e cadeias globais de inteligência artificial, afetando fornecedores e o mercado tecnológico internacional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "War on the Rocks"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "SG",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Detalha os embates políticos e as discussões de segurança nacional no Capitólio."
+          "motivo_conexao": "Detalha os embates políticos e as discussões de segurança nacional no Capitólio.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      ]
     },
     {
       "slug": "diretor-anvisa-violencia-domestica-processo",
-      "titulo_curto": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
-      "resumo_pulso": "Segundo apuração do G1 Política, o diretor da Agência Nacional de Vigilância Sanitária (Anvisa) Daniel Meirelles Fernandes Pereira é alvo de processo no Tribunal de Justiça do Distrito Federal por suposta agressão contra uma mulher, tendo recebido ordens judiciais de restrição de proximidade.",
-      "impacto_pratico": "A situação jurídica do dirigente amplia o escrutínio público sobre a composição e a integridade de órgãos reguladores federais.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-02T09:02:36Z",
       "fontes_urls": [
         "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Política, o diretor da Agência Nacional de Vigilância Sanitária (Anvisa) Daniel Meirelles Fernandes Pereira é alvo de processo no Tribunal de Justiça do Distrito Federal por suposta agressão contra uma mulher, tendo recebido ordens judiciais de restrição de proximidade.",
+      "titulo_curto": "Diretor da Anvisa enfrenta processo por violência doméstica e medidas protetivas",
       "palavras_chave": [
         "Anvisa",
         "violência doméstica",
@@ -1003,16 +1031,25 @@
         "governo federal",
         "Distrito Federal"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-02T06:00:01Z",
+      "impacto_pratico": "A situação jurídica do dirigente amplia o escrutínio público sobre a composição e a integridade de órgãos reguladores federais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza desdobramentos de conduta envolvendo autoridades da administração pública federal."
+          "motivo_conexao": "Contextualiza desdobramentos de conduta envolvendo autoridades da administração pública federal.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      ]
     },
     {
       "slug": "pf-investiga-esquema-fraudes-insumos-canetas-emagrecedoras",
@@ -1320,27 +1357,16 @@
     },
     {
       "slug": "morte-warren-buffett-investidor-legendario-berkshire",
-      "titulo_curto": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
-      "resumo_pulso": "Conforme apuração do InfoMoney e da G1 Economia, o plano de doação revisado do megainvestidor Warren Buffett determina que seus filhos distribuam o restante de suas ações na Berkshire Hathaway para quatro fundações familiares até o final de 2034, sem a participação prévia da Fundação Gates.",
-      "impacto_pratico": "A destinação em larga escala de ativos financeiros movimenta o setor filantrópico global e redefine estratégias de doação corporativa e patrimonial nos Estados Unidos.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "InfoMoney Mercados",
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-03T00:58:02Z",
+      "updated_at": "2026-12-02T09:02:36Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/onde-investir/quem-fica-com-a-fortuna-de-warren-buffett-filhos-terao-ate-2034-para-doar-us-160-bi/",
         "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do InfoMoney e da G1 Economia, o plano de doação revisado do megainvestidor Warren Buffett determina que seus filhos distribuam o restante de suas ações na Berkshire Hathaway para quatro fundações familiares até o final de 2034, sem a participação prévia da Fundação Gates.",
+      "titulo_curto": "Filhos de Warren Buffett terão até 2034 para destinar US$ 160 bilhões à filantropia",
       "palavras_chave": [
         "Warren Buffett",
         "Berkshire Hathaway",
@@ -1348,16 +1374,27 @@
         "mercado financeiro",
         "fortuna"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-12-02T00:37:07Z",
+      "impacto_pratico": "A destinação em larga escala de ativos financeiros movimenta o setor filantrópico global e redefine estratégias de doação corporativa e patrimonial nos Estados Unidos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "G1 Economia"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Permite avaliar o impacto de grandes movimentações financeiras globais e do mercado de capitais."
+          "motivo_conexao": "Permite avaliar o impacto de grandes movimentações financeiras globais e do mercado de capitais.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-03T00:58:02Z",
-      "updated_at": "2026-12-02T09:02:36Z"
+      ]
     },
     {
       "slug": "onu-assembleia-geral-resolucao-fim-ocupacao-israel",
@@ -1669,90 +1706,6 @@
           "motivo_conexao": "Aborda impactos regulatórios e judiciais nas relações de consumo e no mercado nacional.",
           "titulo_existente": "Economia no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "escandalo-nvidia-seguranca-nacional-eua",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T08:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Escândalo da Nvidia e os Riscos de Segurança Tecnológica Global",
-      "sintese_nerd": "Investigações sobre laços de executivos da Nvidia com redes de inteligência estrangeiras expõem a vulnerabilidade extrema da cadeia de suprimento de semicondutores avançados. A pressão regulatória em Washington deve acirrar a guerra tecnológica global e redefinir o acesso a chips de IA.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Destacar conexões entre cadeias globais de semicondutores, espionagem industrial e o impacto na economia digital e nos mercados.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "inteligencia artificial",
-        "seguranca nacional",
-        "chips",
-        "china",
-        "geopolitica tecnologica"
-      ]
-    },
-    {
-      "slug": "efeito-trabuco-desafios-fiscais-brasil",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-03T20:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Efeito Trabuco e os Desafios Fiscais e de Mercado no Brasil",
-      "sintese_nerd": "A recepção positiva inicial ao nome de Luiz Carlos Trabuco para a condução econômica gerou alívio temporário nos ativos domésticos, mas analistas alertam para a exaustão do rali sem entregas concretas no campo fiscal. O desafio central permanece em conciliar a sustentabilidade das contas públicas com as expectativas de juros e inflação.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Analisar o fôlego inicial do mercado financeiro frente à indicação de lideranças tradicionais e a exigência por reformas fiscais estruturais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "trabuco",
-        "fazenda",
-        "mercado financeiro",
-        "bolsa",
-        "cambio",
-        "agenda fiscal",
-        "reformas estruturais"
-      ]
-    },
-    {
-      "slug": "conflito-ucrania-esforcos-paz-e-impacto-energetico",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T08:45:03Z",
-      "updated_at": "2026-12-02T08:45:03Z",
-      "titulo_tema": "Esforços Diplomáticos para a Ucrânia e Perspectivas de Fim de Conflito",
-      "sintese_nerd": "Enviados especiais de Donald Trump intensificaram briefings no Congresso americano sobre propostas para encerrar o conflito no Leste Europeu. O redesenhar das alianças geopolíticas e as negociações de paz influenciam diretamente os preços globais de commodities e energia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T08:45:03Z",
-      "gatilho_vitrine": "Monitorar as tratativas de bastidores em Washington e o impacto humanitário e estratégico das frentes de batalha na Europa.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ucrania",
-        "russia",
-        "donald trump",
-        "steve witkoff",
-        "jared kushner",
-        "acordo de paz",
-        "energia"
       ]
     }
   ]
