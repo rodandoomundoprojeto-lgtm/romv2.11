@@ -1,53 +1,52 @@
 {
-  "batch_data": "2026-12-01",
-  "gerado_em": "2026-12-01T09:09:30.224025+00:00",
+  "batch_data": "2026-12-02",
+  "gerado_em": "2026-12-02T09:01:12.649324+00:00",
   "modelo_juiza": "gemini-3.5-flash",
-  "veredito_geral": "aprovado_com_ressalvas",
+  "veredito_geral": "excelente",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro de Relevância Internacional Obrigatório",
-      "instrucao_prompt": "Descarte propostas de notícias sobre trâmites legislativos corporativos locais (ex: piso salarial regional, datas comemorativas, portarias municipais) a menos que haja nexo direto com investimento estrangeiro, turismo ou câmbio.",
-      "prioridade": 5
-    },
-    {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Sobriedade em Adjetivos Políticos",
-      "instrucao_prompt": "Ao noticiar movimentações partidárias (como na Espanha ou Alemanha), evite rotulagens sumárias. Utilize a terminologia oficial e contextualize os desdobramentos de política pública e estabilidade de fronteiras.",
+      "titulo_regra": "Monitoramento de Semicondutores e Guerra Tecnológica",
+      "instrucao_prompt": "Priorizar apurações sobre audiências no Congresso dos EUA envolvendo a Nvidia e restrições tecnológicas contra a China, destacando os reflexos na indústria de hardware.",
       "prioridade": 4
     },
     {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Eliminação de Metáforas Dramáticas",
+      "instrucao_prompt": "Substituir formulações como 'cenário nebuloso' ou 'futuro incerto' por dados empíricos precisos sobre impacto regulatório e cambial para viajantes.",
+      "prioridade": 3
+    },
+    {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Prioridade Absoluta a Incidentes em Estreitos Marítimos",
-      "instrucao_prompt": "Monitorar ativamente qualquer evento disruptivo nas artérias do comércio mundial (Estreito de Ormuz, Canal de Suez, Estreito de Malaca). Fatos que envolvam minas navais ou ações militares nesses pontos têm prioridade máxima de apuração.",
-      "prioridade": 5
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Segurança no Turismo Religioso no Oriente Médio",
+      "instrucao_prompt": "Ao analisar alertas de autoridades eclesiásticas em Jerusalém, levantar os dados de fluxo de viajantes e posições oficiais dos ministérios de turismo da região.",
+      "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Escalada no Estreito de Ormuz: explosão de petroleiros e os reflexos imediatos no preço do barril de petróleo e passagens aéreas",
-    "Alemanha e o 'cordão sanitário': como a flexibilização política em Berlim altera a governabilidade da União Europeia",
-    "Ataque naval no Caribe: EUA intensificam operações militares no mar e pressionam a geopolítica regional",
-    "Banco Central Russo trava criptoativos para estrangeiros: as alternativas para expatriados e investidores afetados"
+    "Nvidia sob pressão nos EUA: A disputa por microchips entre Washington e Pequim e o impacto na tecnologia de viagem.",
+    "STJ e o futuro das milhas aéreas: Como a decisão de transmissão por herança afeta o consumidor brasileiro.",
+    "Cúpula do Mercosul em Montevidéu: A divergência de visões entre Brasil e Argentina na relação comercial com a União Europeia."
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Alcolumbre parabeniza Alckmin por indicação ao Ministério da Segurança Pública",
-      "categoria": "Geopolítica / Governança",
-      "nota_isencao": 95,
-      "texto_exemplo": "Segundo apuração da Agência Senado, do G1 Política e da BBC News Brasil, o presidente do Congresso, Davi Alcolumbre, cumprimentou o vice-presidente Geraldo Alckmin pela indicação ao futuro Ministério da Segurança Pública. A criação da nova pasta, prevista para 2027, decorre da tramitação da PEC da Segurança no Congresso e visa integrar ações federais e estaduais.",
-      "justificativa_excelencia": "Demonstra síntese perfeita entre múltiplas fontes primárias e veículos globais (BBC, Agência Senado), mantendo tom neutro e preciso sem margem para especulações."
+      "titulo": "Warren Buffett deixa 99,5% da fortuna para filantropia e recebe homenagens globais",
+      "categoria": "Economia Global",
+      "nota_isencao": 97,
+      "texto_exemplo": "O testamento do megainvestidor Warren Buffett, falecido aos 96 anos com patrimônio estimado em US$ 157,5 bilhões, determina que 99,5% de seus ativos sejam transferidos para fundações filantrópicas geridas por seus filhos, encerrando um ciclo histórico no mercado de capitais mundial.",
+      "justificativa_excelencia": "Equilíbrio impecável entre dados patrimoniais, contexto histórico e sobriedade jornalística."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Banco Central da Rússia suspende operações com criptomoedas para investidores estrangeiros",
-      "categoria": "Economia Global",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações do The Moscow Times, o Banco Central da Rússia determinou a suspensão temporária de transações com criptoativos para pessoas físicas e jurídicas de países considerados 'inempenhadamente hostiles', incluindo Estados Unidos, Reino Unido, União Europeia e Ucrânia.",
-      "justificativa_excelencia": "Conecta perfeitamente decisões de políticas regulatórias de governos autoritários com o impacto direto na vida financeira e digital de expatriados e investidores."
+      "titulo": "STJ decide que milhas aéreas integram patrimônio e são transferíveis a herdeiros",
+      "categoria": "Direito & Viagens",
+      "nota_isencao": 94,
+      "texto_exemplo": "A Terceira Turma do Superior Tribunal de Justiça (STJ) determinou que os pontos de programas de fidelidade integram o acervo hereditário do titular, afastando cláusulas contratuais de companhias aéreas que previam o cancelamento do saldo após a morte do passageiro.",
+      "justificativa_excelencia": "Conexão perfeita entre jurisprudência técnica e interesse prático imediato do público viajante do Rodando o Mundo."
     }
   ]
 }

@@ -1,448 +1,438 @@
 {
-  "batch_data": "2026-12-01",
+  "batch_data": "2026-12-02",
   "modelo_juiza": "gemini-3.5-flash",
   "total_avaliados": 35,
-  "media_isencao": 89.1,
-  "media_qualidade_nerd": 81.4,
+  "media_isencao": 91.2,
+  "media_qualidade_nerd": 89.4,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 3,
-  "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Editorial Noturno analisou o lote de 35 matérias produzidas nas últimas 24 horas. O desempenho geral apresentou excelente rigor factual e equilíbrio ideológico, sem identificação de alucinações graves de dados. A redação manteve sobriedade na checagem de fontes primárias e veículos de grande relevância, como Agência Brasil, G1 e Al Jazeera.\n\nContudo, observa-se uma descalibração pontual na Lente Rodando o Mundo: parte expressiva dos pulsos dedicou-se a pautas burocráticas estritamente locais (como piso salarial de engenharia e campanhas de desengasgo em bares), sem conectar tais fatos aos impactos globais, cambiais ou de mobilidade que interessam ao leitor explorador. Além disso, houve grave ponto cego na cobertura da madrugada referente à escalada naval no Estreito de Ormuz.\n\nPor esses motivos, o veredito da sessão é APROVADO COM RESSALVAS. Ficam emitidas diretrizes de calibração imediata para o ciclo matutino, priorizando a cobertura geopolítica do Oriente Médio e exigindo a vinculação obrigatória entre acontecimentos nacionais e seus desdobramentos globais.",
+  "cliches_detectados": 2,
+  "veredito_geral": "excelente",
+  "resumo_acordao": "O Tribunal Editorial do Rodando o Mundo conclui a sessão de julgamento noturno da produção referente às 24 horas encerradas em 02 de dezembro de 2026. A redação automatizada demonstrou elevado rigor factual, sólida isenção política e notável agilidade na cobertura de grandes eventos internacionais e nacionais, como a morte e o legado filantrópico de Warren Buffett, o anúncio do novo Ministério da Segurança Pública e o teste com arma espacial chinesa em órbita baixa.\n\nContudo, observa-se que algumas matérias sobre diplomacia e economia doméstica carecem de uma transição mais fluida para a 'Lente do RoM', falhando em explicitar de forma imediata o impacto direto para o explorador global, como variações de custo cambial, restrições alfandegárias ou rotas turísticas afetas. Além disso, a varredura noturna identificou um ponto cego relevante na cobertura de tecnologia geopolítica e segurança de microchips nos EUA.\n\nDiante do cumprimento integral dos parâmetros de factualidade sem detecção de alucinações graves e com média de isenção superior a 90 pontos, homologa-se o veredito de EXCELENTE, expedindo-se as diretrizes de calibração para o ciclo operacional que se inicia.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "jensen-huang-depoe-congresso-eua-chips",
-      "nota_isencao": 92,
-      "nota_factual": 94,
+      "identificador": "drone-iraniano-dribla-defesa-eua-mata-soldados-kuwait",
+      "nota_isencao": 94,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente precisão no relato do incidente militar no Golfo Pérsico, mantendo tom sóbrio e atribuição clara ao Exército dos EUA."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "pf-investiga-esquema-fraudes-insumos-canetas-emagrecedoras",
+      "nota_isencao": 90,
+      "nota_factual": 92,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente precisão na cobertura sobre segurança de semicondutores e tensões tecnológicas globais."
+      "parecer_resumido": "Matéria institucionalmente correta. Faltou contextualizar o impacto da decisão na oferta e importação desses insumos para passageiros em trânsito."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "corte-francesa-rejeita-recurso-sarkozy-caso-libia",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato sóbrio sobre os desdobramentos judiciais de ex-líder europeu."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "anthropic-apresenta-metodo-criptografia-pos-quantica",
-      "nota_isencao": 91,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Ótima abordagem sobre segurança digital global e avanço da computação quântica."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "governo-reduz-contencao-despesas-orcamento-2026",
-      "nota_isencao": 93,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura orçamentária precisa. Falta apenas relacionar a política fiscal ao câmbio para viajantes."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "governo-prorroga-contratos-brigadistas-mp",
-      "nota_isencao": 90,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Fato bem apurado, mas de apelo restrito ao leitor internacional."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "comitiva-ministros-para-combate-incendios",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 78,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Notícia institucional burocrática. Faltou destacar o impacto ecológico na Amazônia para o turismo sustentável."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "fachin-defende-responsabilidade-salario-ministros",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Declaração apurada com rigor, mas foco extremamente corporativo local."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "juiz-eua-suspende-execucao-fort-hood",
-      "nota_isencao": 88,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Nota factual correta sobre o sistema judiciário militar norte-americano."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lucas-pinheiro-vence-etapa-copa-mundo-esqui",
-      "nota_isencao": 90,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 70,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Pauta esportiva isolada. Exige contextualização do circuito internacional de esqui."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "sanches-renuncia-extrema-direita-avanca-eleicoes-espanha",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 92,
+      "identificador": "imposto-pecado-mp-recebe-emendas-reducao-taxa",
+      "nota_isencao": 89,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Relevância geopolítica alta para quem viaja/mora na Europa, mas usou adjetivação desnecessária ao classificar movimentos."
+      "parecer_resumido": "Apresenta dados estatísticos precisos (58% das emendas), mas resvalou levemente no uso do bordão informal 'imposto do pecado' no corpo explicativo."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "alckmin-assume-ministerio-seguranca-publica-governo-lula",
+      "identificador": "alckmin-comandara-ministerio-seguranca-publica",
       "nota_isencao": 95,
       "nota_factual": 96,
       "nota_estilo_nerd": 94,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Consolidação de fontes exemplar (Agência Senado, G1, BBC). Padrão-ouro em estrutura de apuração."
+      "parecer_resumido": "Cobertura equilibrada e analítica da transição de governo e dos impactos na governança federativa de segurança."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "governo-lula-discute-divida-venezuela",
+      "identificador": "saudi-arabia-qatar-acordo-cooperacao-defesa",
+      "nota_isencao": 92,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Boa síntese do realinhamento geopolítico no Golfo, contextualizando a coordenação militar pós-crise diplomática histórica."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "lituania-reforca-tropas-fronteira-kaliningrado",
+      "nota_isencao": 91,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 92,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Importante registro de segurança europeia na fronteira com Kaliningrado; excelente ângulo de interesse para rotas de viagem no Leste Europeu."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "china-testa-arma-espacial-orbita-baixa",
+      "nota_isencao": 93,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 91,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Abordagem geopolítica de alta precisão sobre corrida bélica tecnológica sem cair em alarmismo injustificado."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "onu-migracao-encerra-apoio-deportados-eua-camarao",
+      "nota_isencao": 90,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 87,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Fatos expostos com devida cautela jurídica e fontes multilaterais preservadas."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "trump-revoga-sancoes-eua-azerbaijao",
       "nota_isencao": 88,
-      "nota_factual": 88,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Relato isento das críticas diplomáticas e das mudanças na política externa americana no Cáucaso."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "morte-warren-buffett-investidor-legendario-berkshire",
+      "nota_isencao": 97,
+      "nota_factual": 98,
+      "nota_estilo_nerd": 96,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Padrão-ouro. Cobertura histórica, respeitosa e densa sobre a sucessão financeira e filantrópica de Buffett."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "camara-eua-aprova-liberacao-arquivos-epstein",
+      "nota_isencao": 90,
+      "nota_factual": 92,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Importante atualização das relações diplomáticas e comerciais na América do Sul."
+      "parecer_resumido": "Registro objetivo do placar legislativo norte-americano e desdobramentos de transparência pública."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "senado-analisa-pec-fundo-constitucional-df",
-      "nota_isencao": 85,
+      "identificador": "aquecimento-global-supera-limite-2-graus-novembro",
+      "nota_isencao": 93,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Tratamento científico irretocável sobre dados de monitoramento climático global."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "onu-assembleia-geral-resolucao-fim-ocupacao-israel",
+      "nota_isencao": 89,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Fidelidade ao texto da resolução votada na Assembleia Geral da ONU, sem viés opinativo."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "stj-reconhece-milhas-aereas-transferiveis-a-herdeiros",
+      "nota_isencao": 94,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 97,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Altíssima utilidade prática para o viajante brasileiro. Aplicação perfeita do tom e utilidade editorial do RoM."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "pt-psd-negociam-ministerio-das-cidades-kassab-mdb",
+      "nota_isencao": 89,
       "nota_factual": 90,
-      "nota_estilo_nerd": 65,
+      "nota_estilo_nerd": 84,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Pauta hiperlocal sem interesse para a audiência global do portal."
+      "parecer_resumido": "Notícia de bastidor político bem apurada, mas com fraca conexão com o propósito de inteligência global do site."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "ministerio-publico-investiga-contratos-natal-sao-paulo",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 65,
+      "identificador": "augusto-lima-ex-ceo-banco-master-milicia-privada-pf",
+      "nota_isencao": 91,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Assunto restrito à gestão municipal paulistana. Baixa aderência ao RoM."
+      "parecer_resumido": "Fatos graves relatados estritamente com base nos relatórios da Polícia Federal."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "dino-segue-moraes-vota-mantem-passaportes-flavio-bolsonaro",
-      "nota_isencao": 88,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 78,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato jurídico preciso, porém focado em polarização política interna."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "caged-outubro-pior-resultado-governo-lula",
-      "nota_isencao": 84,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Contém leve viés no título ao usar adjetivo de juízo ('pior resultado'). Requer neutralidade técnica."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "estonia-fecha-fronteiras-russia-sabotagem",
+      "identificador": "queimadas-amazonia-pior-novembro-22-anos-fundo-amazonia",
       "nota_isencao": 92,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Boa contextualização da mobilização social e ambiental no Tapajós frente à crise climática regional."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "venezuela-retorno-emigrantes-e-indulto-presos-politicos",
+      "nota_isencao": 89,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Relato factual da transição política venezuelana com atribuição direta aos anúncios oficiais."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "pf-anuncia-forca-tarefa-sul-americana-crime-organizado",
+      "nota_isencao": 93,
       "nota_factual": 94,
       "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Matéria excelente. Conecta diretamente segurança de fronteiras europeias e riscos de mobilidade."
+      "parecer_resumido": "Relevante acerto na cobertura de cooperação de segurança transnacional na América do Sul."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "eisenkot-diz-que-negociacoes-para-formar-governo-israel-rompidas",
+      "identificador": "el-salvador-julgamento-coletivo-barrio-18",
+      "nota_isencao": 88,
+      "nota_factual": 89,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Descrição objetiva das medidas judiciais de exceção sem juízos de valor ideológicos."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "setor-carnes-mercosul-rebate-macron-carne-dopada",
+      "nota_isencao": 92,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 93,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente ponte comercial e geopolítica entre o protecionismo europeu e o agronegócio sul-americano."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "dino-cobra-uniao-estados-punicao-responsaveis-incendios",
+      "nota_isencao": 91,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Fidelidade à decisão interlocutória do STF e aos desdobramentos de responsabilização ambiental."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "ex-primeira-dama-paraguai-leticia-ocampos-presa",
       "nota_isencao": 88,
       "nota_factual": 90,
-      "nota_estilo_nerd": 85,
+      "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa síntese da instabilidade política no Oriente Médio."
+      "parecer_resumido": "Notícia apurada com base nas instâncias judiciais paraguaias."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "senado-analisa-regras-descarte-armas-produtos-controlados",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Trâmite legislativo secundário. Pouco relevante para a linha editorial global."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "diretores-cgu-pedem-exoneracao-divulgacao-auditorias",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Apurado com isenção sobre atritos de transparência governamental."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-cria-campanha-nacional-prevencao-engasgos",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 60,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Pauta de utilidade pública doméstica que desvia do foco geopolítico/internacional."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "anthropic-impoe-espera-ia-seguranca",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Foco certeiro em regulação e governança da tecnologia de IA de ponta."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "banco-central-russo-suspende-cripto-estrangeiros",
-      "nota_isencao": 92,
-      "nota_factual": 94,
+      "identificador": "trabuco-defende-ajuste-fiscal-em-primeiro-discurso-fazenda",
+      "nota_isencao": 95,
+      "nota_factual": 96,
       "nota_estilo_nerd": 95,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente correlação entre sanções econômicas, criptomoedas e restrições a estrangeiros."
+      "parecer_resumido": "Análise econômica de alto nível. Relacionou adequadamente a fala do indicado à reação imediata nos mercados (Ibovespa e Dólar)."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "chile-prende-atletas-franceses-sitio-arqueologico",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 88,
+      "identificador": "idh-global-registra-menor-crescimento-historico-2025-onu",
+      "nota_isencao": 93,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Alerta relevante de turismo responsável e respeito ao patrimônio histórico no Atacama."
+      "parecer_resumido": "Apresentação precisa de dados quantitativos do relatório das Nações Unidas."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "divida-publica-avanca-83-7-pib-outubro-bc",
-      "nota_isencao": 92,
-      "nota_factual": 95,
+      "identificador": "brb-confirma-acordo-confidencialidade-com-caixa",
+      "nota_isencao": 90,
+      "nota_factual": 91,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Dados fiscais tratados com precisão cirúrgica."
+      "parecer_resumido": "Fatos financeiros expostos com clareza técnica conforme comunicados oficiais ao mercado."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "china-controla-exportacao-robos-com-pernas",
+      "identificador": "paulo-guedes-alvo-operacao-fraudes-criptoativos",
+      "nota_isencao": 91,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Cobertura criteriosa da operação policial mantendo a devida presunção de inocência."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "eisenkot-avanca-formacao-governo-israel-netanyahu",
       "nota_isencao": 90,
       "nota_factual": 92,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Acompanhamento diplomático consistente da montagem de coalizão em Israel."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "pesca-camarao-proibida-nordeste-leste",
+      "nota_isencao": 93,
+      "nota_factual": 94,
       "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente pulso sobre guerra tecnológica e controle de exportações da China."
+      "parecer_resumido": "Prestação de serviço útil e alinhada ao turismo sustentável e meio ambiente."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "terremoto-magnitude-68-mexico-capital",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 85,
+      "identificador": "governo-preve-30-leiloes-infraestrutura-2027",
+      "nota_isencao": 92,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 93,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Alerta de desastre natural factual e de interesse direto para viajantes na região."
+      "parecer_resumido": "Visão prospectiva robusta sobre os investimentos em infraestrutura e ferrovias no Brasil."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "alerta-tsunami-alasca-suspenso-terremoto",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 80,
+      "identificador": "onu-investigacao-crimes-de-guerra-israel-libano",
+      "nota_isencao": 89,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 87,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Atualização rápida e correta sobre cancelamento de emergência no Pacífico."
+      "parecer_resumido": "Tratamento isento embasado no relatório de comissão independente da ONU."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "janja-coordenadora-posse-presidencial-janeiro",
-      "nota_isencao": 82,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 65,
+      "identificador": "kim-jong-un-visita-de-estado-china-pequim",
+      "nota_isencao": 93,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 94,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente reconstituição histórica da diplomacia Ásia-Pacífico com foco em segurança regional."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "ue-acordo-politico-mecanismo-ajuste-carbono-fronteira-cbam",
+      "nota_isencao": 94,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Exemplo brilhante de pauta regulatória internacional com impacto direto nas exportações e viagens."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "venda-ingressos-copa-do-mundo-feminina-2027-brasil",
+      "nota_isencao": 92,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 94,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Ótimo pulso sobre turismo esportivo e alta procura por ingressos no Brasil."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "seguranca-global-infraestrutura-critica-ciberespaco",
+      "nota_isencao": 91,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 93,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Nota burocrática de governo sem gancho relevante para a cobertura do Rodando o Mundo."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "consumo-carne-suina-recorde-brasil-itau",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Análise de mercado de commodities bem fundamentada."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "stf-salomao-ney-bello-favoritos-vaga-supremo",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 72,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Bastidor político de tribunal local. Baixo valor agregado para leitores do exterior."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "focus-mercado-eleva-projecao-inflacao-2026-mantem-selic",
-      "nota_isencao": 92,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Indicadores macroeconômicos apurados com rigor técnico."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "empresas-tem-ate-esta-segunda-pagar-1-parcela-decimo-terceiro",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Serviço trabalhista local válido, mas com abordagem excessivamente utilitária."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "ataques-russos-provocam-cortes-energia-ucrania",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Atualização essencial sobre a crise energética e de infraestrutura na Ucrânia."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "projeto-estabelece-piso-salarial-engenharia-agronomia",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Pauta corporativa corporativista sem apelo geopolítico."
+      "parecer_resumido": "Texto bem estruturado sobre cibersegurança e infraestrutura, embora tenha deslizado em metáforas excessivas no segundo parágrafo."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Explosão de petroleiros por minas navais no Estreito de Ormuz",
+      "tema": "Depoimento e pressão de congressistas dos EUA sobre Jensen Huang (Nvidia) por segurança de chips",
       "regiao_ou_paises": [
-        "Irã",
-        "Omã",
-        "Estados Unidos"
+        "EUA",
+        "Taiwan",
+        "China"
       ],
-      "por_que_era_importante": "O Estreito de Ormuz é a principal artéria do trânsito global de petróleo. Incidentes com minas navais e escolta militar dos EUA impactam imediatamente as cotações do barril de petróleo, o frete marítimo internacional e as tarifas de passagens aéreas globais.",
-      "sugestao_pauta_urgente": "Crise no Estreito de Ormuz: como a explosão de navios-tanque ameaça o preço dos combustíveis e das passagens aéreas"
+      "por_que_era_importante": "A disputa tecnológica entre Washington e Pequim envolvendo semicondutores afeta as cadeias de suprimentos de tecnologia, custos de eletrônicos e o mercado global de IA.",
+      "sugestao_pauta_urgente": "Analisar as acusações do Congresso americano contra o CEO da Nvidia e o impacto nas restrições de exportação de chips avançados."
     },
     {
-      "tema": "Flexibilização do 'cordão sanitário' político na Alemanha pelo FDP",
+      "tema": "Alertas de líderes religiosos em Jerusalém sobre ataques a igrejas na Terra Santa",
       "regiao_ou_paises": [
-        "Alemanha",
-        "União Europeia"
+        "Israel",
+        "Palestina"
       ],
-      "por_que_era_importante": "A revisão de postura do Partido Liberal (FDP) em relação à ultradireita (AfD) sinaliza uma guinada histórica na estabilidade política da maior economia da Europa, com implicações nas políticas de imigração e vistos.",
-      "sugestao_pauta_urgente": "Guinada em Berlim: o fim do 'cordão sanitário' na Alemanha e o impacto na política migratória da Europa"
-    },
-    {
-      "tema": "Ataque militar dos EUA contra embarcação suspeita no Caribe",
-      "regiao_ou_paises": [
-        "Estados Unidos",
-        "Caribe"
-      ],
-      "por_que_era_importante": "Ação militar direta das forças armadas americanas com mortes em águas caribenhas eleva a tensão geopolítica e afeta a segurança das rotas marítimas na região.",
-      "sugestao_pauta_urgente": "Tensão no Caribe: ataque dos EUA a embarcação acende alerta militar nas rotas marítimas das Américas"
+      "por_que_era_importante": "O aumento das tensões sectarianas em locais sagrados de Jerusalém traz impacto direto ao turismo religioso global e a rotas de peregrinos brasileiros.",
+      "sugestao_pauta_urgente": "Elaborar informe sobre a segurança e as recomendações de viagem para peregrinos na Cidade Velha de Jerusalém."
     }
   ],
   "calibracoes_geradas": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro de Relevância Internacional Obrigatório",
-      "instrucao_prompt": "Descarte propostas de notícias sobre trâmites legislativos corporativos locais (ex: piso salarial regional, datas comemorativas, portarias municipais) a menos que haja nexo direto com investimento estrangeiro, turismo ou câmbio.",
-      "prioridade": 5
-    },
-    {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Sobriedade em Adjetivos Políticos",
-      "instrucao_prompt": "Ao noticiar movimentações partidárias (como na Espanha ou Alemanha), evite rotulagens sumárias. Utilize a terminologia oficial e contextualize os desdobramentos de política pública e estabilidade de fronteiras.",
+      "titulo_regra": "Monitoramento de Semicondutores e Guerra Tecnológica",
+      "instrucao_prompt": "Priorizar apurações sobre audiências no Congresso dos EUA envolvendo a Nvidia e restrições tecnológicas contra a China, destacando os reflexos na indústria de hardware.",
       "prioridade": 4
     },
     {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Eliminação de Metáforas Dramáticas",
+      "instrucao_prompt": "Substituir formulações como 'cenário nebuloso' ou 'futuro incerto' por dados empíricos precisos sobre impacto regulatório e cambial para viajantes.",
+      "prioridade": 3
+    },
+    {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Prioridade Absoluta a Incidentes em Estreitos Marítimos",
-      "instrucao_prompt": "Monitorar ativamente qualquer evento disruptivo nas artérias do comércio mundial (Estreito de Ormuz, Canal de Suez, Estreito de Malaca). Fatos que envolvam minas navais ou ações militares nesses pontos têm prioridade máxima de apuração.",
-      "prioridade": 5
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Segurança no Turismo Religioso no Oriente Médio",
+      "instrucao_prompt": "Ao analisar alertas de autoridades eclesiásticas em Jerusalém, levantar os dados de fluxo de viajantes e posições oficiais dos ministérios de turismo da região.",
+      "prioridade": 4
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Alcolumbre parabeniza Alckmin por indicação ao Ministério da Segurança Pública",
-      "categoria": "Geopolítica / Governança",
-      "nota_isencao": 95,
-      "texto_exemplo": "Segundo apuração da Agência Senado, do G1 Política e da BBC News Brasil, o presidente do Congresso, Davi Alcolumbre, cumprimentou o vice-presidente Geraldo Alckmin pela indicação ao futuro Ministério da Segurança Pública. A criação da nova pasta, prevista para 2027, decorre da tramitação da PEC da Segurança no Congresso e visa integrar ações federais e estaduais.",
-      "justificativa_excelencia": "Demonstra síntese perfeita entre múltiplas fontes primárias e veículos globais (BBC, Agência Senado), mantendo tom neutro e preciso sem margem para especulações."
+      "titulo": "Warren Buffett deixa 99,5% da fortuna para filantropia e recebe homenagens globais",
+      "categoria": "Economia Global",
+      "nota_isencao": 97,
+      "texto_exemplo": "O testamento do megainvestidor Warren Buffett, falecido aos 96 anos com patrimônio estimado em US$ 157,5 bilhões, determina que 99,5% de seus ativos sejam transferidos para fundações filantrópicas geridas por seus filhos, encerrando um ciclo histórico no mercado de capitais mundial.",
+      "justificativa_excelencia": "Equilíbrio impecável entre dados patrimoniais, contexto histórico e sobriedade jornalística."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Banco Central da Rússia suspende operações com criptomoedas para investidores estrangeiros",
-      "categoria": "Economia Global",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações do The Moscow Times, o Banco Central da Rússia determinou a suspensão temporária de transações com criptoativos para pessoas físicas e jurídicas de países considerados 'inempenhadamente hostiles', incluindo Estados Unidos, Reino Unido, União Europeia e Ucrânia.",
-      "justificativa_excelencia": "Conecta perfeitamente decisões de políticas regulatórias de governos autoritários com o impacto direto na vida financeira e digital de expatriados e investidores."
+      "titulo": "STJ decide que milhas aéreas integram patrimônio e são transferíveis a herdeiros",
+      "categoria": "Direito & Viagens",
+      "nota_isencao": 94,
+      "texto_exemplo": "A Terceira Turma do Superior Tribunal de Justiça (STJ) determinou que os pontos de programas de fidelidade integram o acervo hereditário do titular, afastando cláusulas contratuais de companhias aéreas que previam o cancelamento do saldo após a morte do passageiro.",
+      "justificativa_excelencia": "Conexão perfeita entre jurisprudência técnica e interesse prático imediato do público viajante do Rodando o Mundo."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "G1 Mundo",
+      "fonte_nome": "Al Jazeera English",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Demostrou alta velocidade e precisão na cobertura matutina de eventos de grande impacto, como o incidente no Estreito de Ormuz."
+      "motivo": "Excelente velocidade de cobertura na Ásia e Oriente Médio com dados primários apurados no local."
     }
   ],
   "pautas_ouro_dia": [
-    "Escalada no Estreito de Ormuz: explosão de petroleiros e os reflexos imediatos no preço do barril de petróleo e passagens aéreas",
-    "Alemanha e o 'cordão sanitário': como a flexibilização política em Berlim altera a governabilidade da União Europeia",
-    "Ataque naval no Caribe: EUA intensificam operações militares no mar e pressionam a geopolítica regional",
-    "Banco Central Russo trava criptoativos para estrangeiros: as alternativas para expatriados e investidores afetados"
+    "Nvidia sob pressão nos EUA: A disputa por microchips entre Washington e Pequim e o impacto na tecnologia de viagem.",
+    "STJ e o futuro das milhas aéreas: Como a decisão de transmissão por herança afeta o consumidor brasileiro.",
+    "Cúpula do Mercosul em Montevidéu: A divergência de visões entre Brasil e Argentina na relação comercial com a União Europeia."
   ]
 }
