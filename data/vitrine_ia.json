@@ -2,23 +2,119 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-02T20:12:11Z",
-  "batch_id": "20261202-2012",
+  "updatedAt": "2026-12-02T20:35:12Z",
+  "batch_id": "20261202-2035",
   "temas_ativos": [
     {
-      "slug": "pib-recua-terceiro-trimestre-desafios-governo-lula",
-      "titulo_tema": "Retração do PIB no 3º Trimestre e Desafios para a Economia Brasileira",
+      "slug": "davi-indica-stf-2027",
+      "titulo_tema": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
+      "titulo_curto": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 94,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T08:35:12Z",
+      "palavras_chave_busca": [
+        "stf",
+        "senado",
+        "davi alcolumbre",
+        "lula",
+        "indicação"
+      ],
+      "palavras_chave": [
+        "stf",
+        "senado",
+        "davi alcolumbre",
+        "lula",
+        "indicação"
+      ],
+      "gatilho_vitrine": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
+      "sintese_nerd": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
+      "impacto_pratico": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/02/davi-indicacao-para-o-stf-fica-para-2027"
+      ],
+      "data_publicacao": "2026-12-02T20:26:55Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "jorge-oliveira-eleito-presidente-tcu",
+      "titulo_tema": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
+      "titulo_curto": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 90,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T08:35:12Z",
+      "palavras_chave_busca": [
+        "tcu",
+        "jorge oliveira",
+        "antonio anastasia",
+        "tribunal de contas da união"
+      ],
+      "palavras_chave": [
+        "tcu",
+        "jorge oliveira",
+        "antonio anastasia",
+        "tribunal de contas da união"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
+      "resumo_pulso": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
+      "sintese_nerd": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
+      "impacto_pratico": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml"
+      ],
+      "data_publicacao": "2026-12-02T20:12:17Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "pib-recua-terceiro-trimestre-desafios-governo-lula",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T20:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Retração do PIB no 3º Trimestre e Desafios para a Economia Brasileira",
+      "sintese_nerd": "A economia brasileira registrou queda de 0,4% no terceiro trimestre de 2026, marcando a primeira retração desde 2021 e impondo pressões imediatas sobre a condução fiscal e a transição na Fazenda. O cenário eleva a cautela de investidores quanto ao ritmo de crescimento e força revisões nas projeções de juros e inflação para o próximo período.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Destacar análises sobre o impacto da queda do PIB nas diretrizes econômicas e na transição ministerial da Fazenda",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica",
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T20:12:11Z",
       "palavras_chave_busca": [
         "pib 2026",
         "economia brasileira",
@@ -27,26 +123,26 @@
         "luiz carlos trabuco",
         "ibge",
         "ajuste fiscal"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre o impacto da queda do PIB nas diretrizes econômicas e na transição ministerial da Fazenda",
-      "sintese_nerd": "A economia brasileira registrou queda de 0,4% no terceiro trimestre de 2026, marcando a primeira retração desde 2021 e impondo pressões imediatas sobre a condução fiscal e a transição na Fazenda. O cenário eleva a cautela de investidores quanto ao ritmo de crescimento e força revisões nas projeções de juros e inflação para o próximo período.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
+      ]
     },
     {
       "slug": "pacote-antifaccao-governo-lula-alckmin",
-      "titulo_tema": "Governo Apresenta Pacote Antifacção e Asfixia Financeira do Crime Organizado",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T08:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Governo Apresenta Pacote Antifacção e Asfixia Financeira do Crime Organizado",
+      "sintese_nerd": "O governo federal enviou projetos para criar procedimentos administrativos específicos que visam bloquear a atuação e contratos de facções criminosas na estrutura pública. A medida marca a estreia política do vice-presidente na pauta de segurança, buscando blindar recursos estatais contra o avanço do crime organizado.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Conectar a estreia de Geraldo Alckmin na pauta de segurança com as novas medidas para barrar infiltrações de organizações criminosas no Estado",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia",
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-04T08:12:11Z",
       "palavras_chave_busca": [
         "segurança pública",
         "geraldo alckmin",
@@ -54,26 +150,26 @@
         "contratos públicos",
         "combate à corrupção",
         "congresso nacional"
-      ],
-      "gatilho_vitrine": "Conectar a estreia de Geraldo Alckmin na pauta de segurança com as novas medidas para barrar infiltrações de organizações criminosas no Estado",
-      "sintese_nerd": "O governo federal enviou projetos para criar procedimentos administrativos específicos que visam bloquear a atuação e contratos de facções criminosas na estrutura pública. A medida marca a estreia política do vice-presidente na pauta de segurança, buscando blindar recursos estatais contra o avanço do crime organizado.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
+      ]
     },
     {
       "slug": "montadoras-chinesas-pressionam-locadoras-bolsa",
-      "titulo_tema": "Avanço de Montadoras Chinesas e Impacto nas Locadoras na Bolsa",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-03T20:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Avanço de Montadoras Chinesas e Impacto nas Locadoras na Bolsa",
+      "sintese_nerd": "A forte entrada de veículos de montadoras chinesas no mercado brasileiro e a consequente desvalorização dos carros usados têm comprimido as margens de lucro de gigantes da locação como Localiza e Movida na Bolsa. Esse movimento reflete uma mudança estrutural na cadeia automotiva nacional impulsionada por acordos e fluxos comerciais globais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Exibir o impacto da concorrência internacional no mercado de automóveis usado e na rentabilidade das grandes locadoras brasileiras",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar",
         "Cultura"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T20:12:11Z",
       "palavras_chave_busca": [
         "montadoras chinesas",
         "localiza",
@@ -82,26 +178,26 @@
         "b3",
         "setor de locação",
         "comércio exterior"
-      ],
-      "gatilho_vitrine": "Exibir o impacto da concorrência internacional no mercado de automóveis usado e na rentabilidade das grandes locadoras brasileiras",
-      "sintese_nerd": "A forte entrada de veículos de montadoras chinesas no mercado brasileiro e a consequente desvalorização dos carros usados têm comprimido as margens de lucro de gigantes da locação como Localiza e Movida na Bolsa. Esse movimento reflete uma mudança estrutural na cadeia automotiva nacional impulsionada por acordos e fluxos comerciais globais.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
+      ]
     },
     {
       "slug": "stf-escala-trabalho-5-por-2-dino",
-      "titulo_tema": "STF Analisa Acordos Coletivos e Debate sobre Escala de Trabalho 5x2",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T08:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "STF Analisa Acordos Coletivos e Debate sobre Escala de Trabalho 5x2",
+      "sintese_nerd": "O ministro Flávio Dino solicitou informações detalhadas sobre acordos coletivos para pavimentar a submissão das discussões sobre a escala de trabalho ao plenário do STF. O debate jurídico opõe preceitos constitucionais de flexibilização de jornadas e a proteção de direitos sociais consolidados.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Reunir o andamento das discussões jurídicas no STF sobre as mudanças nas regras trabalhistas e jornadas de trabalho",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia",
         "Cultura"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-04T08:12:11Z",
       "palavras_chave_busca": [
         "escala 5x2",
         "flávio dino",
@@ -109,11 +205,144 @@
         "direitos trabalhistas",
         "acordos coletivos",
         "emenda constitucional"
+      ]
+    },
+    {
+      "slug": "lula-envia-pl-antifaccao-congresso",
+      "titulo_tema": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
+      "titulo_curto": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "gatilho_vitrine": "Reunir o andamento das discussões jurídicas no STF sobre as mudanças nas regras trabalhistas e jornadas de trabalho",
-      "sintese_nerd": "O ministro Flávio Dino solicitou informações detalhadas sobre acordos coletivos para pavimentar a submissão das discussões sobre a escala de trabalho ao plenário do STF. O debate jurídico opõe preceitos constitucionais de flexibilização de jornadas e a proteção de direitos sociais consolidados.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 93,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T08:35:12Z",
+      "palavras_chave_busca": [
+        "lula",
+        "congresso",
+        "crime organizado",
+        "facções",
+        "licitações"
+      ],
+      "palavras_chave": [
+        "lula",
+        "congresso",
+        "crime organizado",
+        "facções",
+        "licitações"
+      ],
+      "gatilho_vitrine": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
+      "resumo_pulso": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
+      "sintese_nerd": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
+      "impacto_pratico": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Gov (Planalto)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas"
+      ],
+      "data_publicacao": "2026-12-02T20:10:00Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "fazenda-mantem-pib-19-viés-baixa",
+      "titulo_tema": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
+      "titulo_curto": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "urgencia_score": 92,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T08:35:12Z",
+      "palavras_chave_busca": [
+        "pib",
+        "ministério da fazenda",
+        "economia",
+        "crescimento"
+      ],
+      "palavras_chave": [
+        "pib",
+        "ministério da fazenda",
+        "economia",
+        "crescimento"
+      ],
+      "gatilho_vitrine": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
+      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
+      "sintese_nerd": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
+      "impacto_pratico": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda"
+      ],
+      "data_publicacao": "2026-12-02T19:46:00Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "receita-federal-isentara-multas-erros-boa-fe-reforma",
+      "titulo_tema": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
+      "titulo_curto": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "urgencia_score": 90,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T08:35:12Z",
+      "palavras_chave_busca": [
+        "receita federal",
+        "reforma tributária",
+        "multas",
+        "pnct"
+      ],
+      "palavras_chave": [
+        "receita federal",
+        "reforma tributária",
+        "multas",
+        "pnct"
+      ],
+      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
+      "sintese_nerd": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
+      "impacto_pratico": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita"
+      ],
+      "data_publicacao": "2026-12-02T19:41:00Z",
+      "updated_at": "2026-12-02T20:35:12Z"
     },
     {
       "slug": "ccj-senado-aprova-proposta-protege-biblia-sagrada",
@@ -491,51 +720,53 @@
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T16:19:10Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/feed/"
-      ],
       "titulo_tema": "Congresso dos EUA intensifica investigações e restrições sobre a Nvidia e o mercado de chips",
-      "resumo_pulso": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
-      "sintese_nerd": "Afeta diretamente a cadeia global de suprimento de hardware, o mercado de semicondutores e as ações de grandes empresas de tecnologia.",
       "titulo_curto": "Congresso dos EUA intensifica investigações e restrições sobre a Nvidia e o mercado de chips",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "nvidia",
-        "chips",
-        "eua",
-        "china",
-        "tecnologia"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-12-02T08:10:37Z",
-      "gatilho_vitrine": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
-      "impacto_pratico": "Afeta diretamente a cadeia global de suprimento de hardware, o mercado de semicondutores e as ações de grandes empresas de tecnologia.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 97,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 97,
+      "urgencia_score": 96,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-03T09:02:36Z",
       "palavras_chave_busca": [
         "nvidia",
-        "chips",
-        "eua",
         "china",
-        "tecnologia"
-      ]
+        "eua",
+        "congresso",
+        "semicondutores",
+        "chips"
+      ],
+      "palavras_chave": [
+        "nvidia",
+        "china",
+        "eua",
+        "congresso",
+        "semicondutores",
+        "chips"
+      ],
+      "gatilho_vitrine": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
+      "resumo_pulso": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
+      "sintese_nerd": "Afeta diretamente a cadeia global de suprimentos de semicondutores e o posicionamento de gigantes de hardware frente às sanções comerciais.",
+      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de semicondutores e o posicionamento de gigantes de hardware frente às sanções comerciais.",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/feed/"
+      ],
+      "data_publicacao": "2026-12-02T08:10:37Z",
+      "updated_at": "2026-12-02T20:35:12Z"
     },
     {
       "slug": "diretor-anvisa-violencia-domestica-processo",
@@ -630,359 +861,196 @@
         "irã",
         "conflito oriente médio"
       ]
-    },
-    {
-      "slug": "imposto-pecado-mp-recebe-emendas-reducao-taxa",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/imposto-do-pecado-58percent-das-emendas-a-mp-pedem-reducao-de-taxa-sobre-produtos-que-fazem-mal-a-saude-ou-ao-meio-ambiente.ghtml"
-      ],
-      "titulo_tema": "Maioria das emendas à MP do 'Imposto do Pecado' pede redução de taxas sobre produtos nocivos",
-      "resumo_pulso": "Segundo levantamento do G1 e da TV Globo, cerca de 58% das 177 emendas apresentadas à Medida Provisória do Imposto Seletivo — o chamado 'imposto do pecado' — buscam isentar ou reduzir tributos sobre produtos como bebidas alcoólicas e aeronaves antes mesmo do início dos debates oficiais no Congresso.",
-      "sintese_nerd": "Indica forte resistência de setores industriais e econômicos à taxação de produtos com externalidades negativas, impactando a arrecadação fiscal planejada.",
-      "titulo_curto": "Maioria das emendas à MP do 'Imposto do Pecado' pede redução de taxas sobre produtos nocivos",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "imposto do pecado",
-        "imposto seletivo",
-        "congresso nacional",
-        "economia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-02T03:00:02Z",
-      "gatilho_vitrine": "Segundo levantamento do G1 e da TV Globo, cerca de 58% das 177 emendas apresentadas à Medida Provisória do Imposto Seletivo — o chamado 'imposto do pecado' — buscam isentar ou reduzir tributos sobre produtos como bebidas alcoólicas e aeronaves antes mesmo do início dos debates oficiais no Congresso.",
-      "impacto_pratico": "Indica forte resistência de setores industriais e econômicos à taxação de produtos com externalidades negativas, impactando a arrecadação fiscal planejada.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política",
-        "TV Globo"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "imposto do pecado",
-        "imposto seletivo",
-        "congresso nacional",
-        "economia"
-      ]
-    },
-    {
-      "slug": "china-testa-arma-espacial-orbita-baixa",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/02/missao-inedita-e-misseis-no-espaco-o-que-se-sabe-sobre-a-nova-arma-espacial-testada-pela-china.ghtml"
-      ],
-      "titulo_tema": "China realiza teste com arma espacial em órbita baixa e alarma autoridades dos EUA",
-      "resumo_pulso": "Conforme reportagem do G1 Mundo baseada em apuração da Reuters, a China executou um teste com uma nova arma espacial em órbita terrestre baixa nas últimas semanas. O movimento gerou forte preocupação e alertas entre autoridades governamentais e de segurança nacional dos Estados Unidos.",
-      "sintese_nerd": "Eleva as tensões geopolíticas globais e o escrutínio sobre a militarização do espaço sideral e a segurança de satélites.",
-      "titulo_curto": "China realiza teste com arma espacial em órbita baixa e alarma autoridades dos EUA",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "china",
-        "espaço",
-        "arma espacial",
-        "estados unidos",
-        "geopolítica"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T03:00:00Z",
-      "gatilho_vitrine": "Conforme reportagem do G1 Mundo baseada em apuração da Reuters, a China executou um teste com uma nova arma espacial em órbita terrestre baixa nas últimas semanas. O movimento gerou forte preocupação e alertas entre autoridades governamentais e de segurança nacional dos Estados Unidos.",
-      "impacto_pratico": "Eleva as tensões geopolíticas globais e o escrutínio sobre a militarização do espaço sideral e a segurança de satélites.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Reuters"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "CN",
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "china",
-        "espaço",
-        "arma espacial",
-        "estados unidos",
-        "geopolítica"
-      ]
-    },
-    {
-      "slug": "lituania-reforca-tropas-fronteira-kaliningrado",
-      "status": "novo",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
-      ],
-      "titulo_tema": "Lituânia reforça tropas na fronteira com enclave russo de Kaliningrado após alertas de sabotagem",
-      "resumo_pulso": "Conforme apuração do The Kyiv Independent, a Lituânia anunciou o envio de reforços militares para a sua fronteira com o enclave russo de Kaliningrado. A medida ocorre após a Estônia fechar cruzamentos rodoviários devido a uma campanha crescente de sabotagem atribuída a atores russos na Europa.",
-      "sintese_nerd": "Aumenta o estado de alerta de segurança e restrições fronteiriças no flanco oriental da OTAN e da União Europeia.",
-      "titulo_curto": "Lituânia reforça tropas na fronteira com enclave russo de Kaliningrado após alertas de sabotagem",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "lituânia",
-        "kaliningrado",
-        "rússia",
-        "fronteira",
-        "segurança"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T02:56:58Z",
-      "gatilho_vitrine": "Conforme apuração do The Kyiv Independent, a Lituânia anunciou o envio de reforços militares para a sua fronteira com o enclave russo de Kaliningrado. A medida ocorre após a Estônia fechar cruzamentos rodoviários devido a uma campanha crescente de sabotagem atribuída a atores russos na Europa.",
-      "impacto_pratico": "Aumenta o estado de alerta de segurança e restrições fronteiriças no flanco oriental da OTAN e da União Europeia.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "LT",
-        "RU",
-        "EE"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lituânia",
-        "kaliningrado",
-        "rússia",
-        "fronteira",
-        "segurança"
-      ]
-    },
-    {
-      "slug": "saudi-arabia-qatar-acordo-cooperacao-defesa",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss"
-      ],
-      "titulo_tema": "Arábia Saudita e Catar firmam novo acordo estratégico de cooperação em defesa",
-      "resumo_pulso": "Segundo informações da Al Jazeera English, a Arábia Saudita e o Catar assinaram um pacto oficial de cooperação em defesa. Ministros locais destacaram que o acordo consolida uma parceria militar mais estreita e amplia a coordenação conjunta de segurança no Golfo Pérsico.",
-      "sintese_nerd": "Modifica o alinhamento estratégico de segurança na região do Golfo e fomenta a estabilidade geopolítica multilateral no Oriente Médio.",
-      "titulo_curto": "Arábia Saudita e Catar firmam novo acordo estratégico de cooperação em defesa",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "arábia saudita",
-        "catar",
-        "defesa",
-        "geopolítica",
-        "oriente médio"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-02T02:52:13Z",
-      "gatilho_vitrine": "Segundo informações da Al Jazeera English, a Arábia Saudita e o Catar assinaram um pacto oficial de cooperação em defesa. Ministros locais destacaram que o acordo consolida uma parceria militar mais estreita e amplia a coordenação conjunta de segurança no Golfo Pérsico.",
-      "impacto_pratico": "Modifica o alinhamento estratégico de segurança na região do Golfo e fomenta a estabilidade geopolítica multilateral no Oriente Médio.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 87,
-      "paises_envolvidos": [
-        "SA",
-        "QA"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "arábia saudita",
-        "catar",
-        "defesa",
-        "geopolítica",
-        "oriente médio"
-      ]
-    },
-    {
-      "slug": "onu-migracao-encerra-apoio-deportados-eua-camarao",
-      "status": "novo",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T01:08:44Z",
-      "updated_at": "2026-12-02T01:08:44Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss"
-      ],
-      "titulo_tema": "Agência da ONU encerra apoio a deportados pelos EUA enviados para Camarões",
-      "resumo_pulso": "De acordo com informações da Al Jazeera English, a Organização Internacional para as Migrações (OIM) suspendeu o suporte a pessoas deportadas pelos Estados Unidos para Camarões. A decisão ocorreu após o governo camaronês falhar em garantir direitos e condições básicas aos repatriados.",
-      "sintese_nerd": "Afeta diretamente rotas de deportação e políticas migratórias internacionais conduzidas por Washington.",
-      "titulo_curto": "Agência da ONU encerra apoio a deportados pelos EUA enviados para Camarões",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "oim",
-        "deportação",
-        "estados unidos",
-        "camarões"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-02T01:04:56Z",
-      "gatilho_vitrine": "De acordo com informações da Al Jazeera English, a Organização Internacional para as Migrações (OIM) suspendeu o suporte a pessoas deportadas pelos Estados Unidos para Camarões. A decisão ocorreu após o governo camaronês falhar em garantir direitos e condições básicas aos repatriados.",
-      "impacto_pratico": "Afeta diretamente rotas de deportação e políticas migratórias internacionais conduzidas por Washington.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "US",
-        "CM"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "oim",
-        "deportação",
-        "estados unidos",
-        "camarões"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pib-recua-terceiro-trimestre-desafios-governo-lula",
-      "titulo_tema": "Retração do PIB no 3º Trimestre e Desafios para a Economia Brasileira",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T20:12:11Z",
-      "palavras_chave_busca": [
-        "pib 2026",
-        "economia brasileira",
-        "retração econômica",
-        "ministério da fazenda",
-        "luiz carlos trabuco",
-        "ibge",
-        "ajuste fiscal"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre o impacto da queda do PIB nas diretrizes econômicas e na transição ministerial da Fazenda",
-      "sintese_nerd": "A economia brasileira registrou queda de 0,4% no terceiro trimestre de 2026, marcando a primeira retração desde 2021 e impondo pressões imediatas sobre a condução fiscal e a transição na Fazenda. O cenário eleva a cautela de investidores quanto ao ritmo de crescimento e força revisões nas projeções de juros e inflação para o próximo período.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
-    },
-    {
-      "slug": "pacote-antifaccao-governo-lula-alckmin",
-      "titulo_tema": "Governo Apresenta Pacote Antifacção e Asfixia Financeira do Crime Organizado",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-04T08:12:11Z",
-      "palavras_chave_busca": [
-        "segurança pública",
-        "geraldo alckmin",
-        "facções criminosas",
-        "contratos públicos",
-        "combate à corrupção",
-        "congresso nacional"
-      ],
-      "gatilho_vitrine": "Conectar a estreia de Geraldo Alckmin na pauta de segurança com as novas medidas para barrar infiltrações de organizações criminosas no Estado",
-      "sintese_nerd": "O governo federal enviou projetos para criar procedimentos administrativos específicos que visam bloquear a atuação e contratos de facções criminosas na estrutura pública. A medida marca a estreia política do vice-presidente na pauta de segurança, buscando blindar recursos estatais contra o avanço do crime organizado.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
-    },
-    {
-      "slug": "montadoras-chinesas-pressionam-locadoras-bolsa",
-      "titulo_tema": "Avanço de Montadoras Chinesas e Impacto nas Locadoras na Bolsa",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T20:12:11Z",
-      "palavras_chave_busca": [
-        "montadoras chinesas",
-        "localiza",
-        "movida",
-        "mercado de automotivos",
-        "b3",
-        "setor de locação",
-        "comércio exterior"
-      ],
-      "gatilho_vitrine": "Exibir o impacto da concorrência internacional no mercado de automóveis usado e na rentabilidade das grandes locadoras brasileiras",
-      "sintese_nerd": "A forte entrada de veículos de montadoras chinesas no mercado brasileiro e a consequente desvalorização dos carros usados têm comprimido as margens de lucro de gigantes da locação como Localiza e Movida na Bolsa. Esse movimento reflete uma mudança estrutural na cadeia automotiva nacional impulsionada por acordos e fluxos comerciais globais.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
-    },
-    {
-      "slug": "stf-escala-trabalho-5-por-2-dino",
-      "titulo_tema": "STF Analisa Acordos Coletivos e Debate sobre Escala de Trabalho 5x2",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-04T08:12:11Z",
-      "palavras_chave_busca": [
-        "escala 5x2",
-        "flávio dino",
-        "supremo tribunal federal",
-        "direitos trabalhistas",
-        "acordos coletivos",
-        "emenda constitucional"
-      ],
-      "gatilho_vitrine": "Reunir o andamento das discussões jurídicas no STF sobre as mudanças nas regras trabalhistas e jornadas de trabalho",
-      "sintese_nerd": "O ministro Flávio Dino solicitou informações detalhadas sobre acordos coletivos para pavimentar a submissão das discussões sobre a escala de trabalho ao plenário do STF. O debate jurídico opõe preceitos constitucionais de flexibilização de jornadas e a proteção de direitos sociais consolidados.",
-      "data_publicacao": "2026-12-02T20:12:11Z",
-      "updated_at": "2026-12-02T20:12:11Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "davi-indica-stf-2027",
+      "titulo_curto": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
+      "impacto_pratico": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/02/davi-indicacao-para-o-stf-fica-para-2027"
+      ],
+      "palavras_chave": [
+        "STF",
+        "Senado",
+        "Davi Alcolumbre",
+        "Lula",
+        "indicação"
+      ],
+      "data_publicacao": "2026-12-02T20:26:55Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextualiza a relação institucional entre o Congresso e o Supremo Tribunal Federal."
+        }
+      ],
+      "expires_at": "2026-12-03T08:35:12Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "jorge-oliveira-eleito-presidente-tcu",
+      "titulo_curto": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
+      "resumo_pulso": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
+      "impacto_pratico": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml"
+      ],
+      "palavras_chave": [
+        "TCU",
+        "Jorge Oliveira",
+        "Antonio Anastasia",
+        "Tribunal de Contas da União"
+      ],
+      "data_publicacao": "2026-12-02T20:12:17Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha as movimentações nas instâncias de poder e órgãos de controle do país."
+        }
+      ],
+      "expires_at": "2026-12-03T08:35:12Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "lula-envia-pl-antifaccao-congresso",
+      "titulo_curto": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
+      "resumo_pulso": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
+      "impacto_pratico": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 93,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Gov (Planalto)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas"
+      ],
+      "palavras_chave": [
+        "Lula",
+        "Congresso",
+        "crime organizado",
+        "facções",
+        "licitações"
+      ],
+      "data_publicacao": "2026-12-02T20:10:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Detalha a relação de propostas enviadas pelo Executivo ao Congresso Nacional."
+        }
+      ],
+      "expires_at": "2026-12-03T08:35:12Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "fazenda-mantem-pib-19-viés-baixa",
+      "titulo_curto": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
+      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
+      "impacto_pratico": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 92,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda"
+      ],
+      "palavras_chave": [
+        "PIB",
+        "Ministério da Fazenda",
+        "economia",
+        "crescimento"
+      ],
+      "data_publicacao": "2026-12-02T19:46:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Analisa o desempenho das contas nacionais, inflação e perspectivas para o crescimento econômico."
+        }
+      ],
+      "expires_at": "2026-12-03T08:35:12Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
+    {
+      "slug": "receita-federal-isentara-multas-erros-boa-fe-reforma",
+      "titulo_curto": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
+      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
+      "impacto_pratico": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita"
+      ],
+      "palavras_chave": [
+        "Receita Federal",
+        "reforma tributária",
+        "multas",
+        "PNCT"
+      ],
+      "data_publicacao": "2026-12-02T19:41:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Complementa a discussão sobre os impactos regulatórios e operacionais da nova tributação."
+        }
+      ],
+      "expires_at": "2026-12-03T08:35:12Z",
+      "updated_at": "2026-12-02T20:35:12Z"
+    },
     {
       "slug": "ccj-senado-aprova-proposta-protege-biblia-sagrada",
       "categoria": "Sociedade_Cultura",
@@ -1321,42 +1389,48 @@
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T16:19:10Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/feed/"
-      ],
-      "resumo_pulso": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
       "titulo_curto": "Congresso dos EUA intensifica investigações e restrições sobre a Nvidia e o mercado de chips",
-      "palavras_chave": [
-        "Nvidia",
-        "Chips",
-        "EUA",
-        "China",
-        "Tecnologia"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-12-02T08:10:37Z",
-      "impacto_pratico": "Afeta diretamente a cadeia global de suprimento de hardware, o mercado de semicondutores e as ações de grandes empresas de tecnologia.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 97,
-      "horas_em_destaque": 24,
+      "resumo_pulso": "Conforme apuração do Poder360 e debates no ecossistema de tecnologia, o Congresso americano ampliou a pressão regulatória e o monitoramento sobre a Nvidia após declarações sobre o desvio de chips avançados para a China, refletindo a rigidez na política tecnológica.",
+      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de semicondutores e o posicionamento de gigantes de hardware frente às sanções comerciais.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "US",
         "CN"
       ],
+      "urgencia_score": 96,
+      "relevancia_score": 97,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 24,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/feed/"
+      ],
+      "palavras_chave": [
+        "Nvidia",
+        "China",
+        "EUA",
+        "Congresso",
+        "semicondutores",
+        "chips"
+      ],
+      "data_publicacao": "2026-12-02T08:10:37Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Explica o contexto de restrições comerciais e tecnológicas utilizadas como instrumento de pressão geopolítica."
+        },
+        {
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Relaciona o impacto das diretrizes tecnológicas e comerciais norte-americanas sobre parceiros globais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
+          "motivo_conexao": "Relaciona as diretrizes comerciais de Washington com o impacto global nas cadeias industriais."
         }
-      ]
+      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-02T20:35:12Z"
     },
     {
       "slug": "diretor-anvisa-violencia-domestica-processo",
@@ -1548,198 +1622,117 @@
           "titulo_existente": "O que é inflação?"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "china-testa-arma-espacial-orbita-baixa",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/02/missao-inedita-e-misseis-no-espaco-o-que-se-sabe-sobre-a-nova-arma-espacial-testada-pela-china.ghtml"
-      ],
-      "resumo_pulso": "Conforme reportagem do G1 Mundo baseada em apuração da Reuters, a China executou um teste com uma nova arma espacial em órbita terrestre baixa nas últimas semanas. O movimento gerou forte preocupação e alertas entre autoridades governamentais e de segurança nacional dos Estados Unidos.",
-      "titulo_curto": "China realiza teste com arma espacial em órbita baixa e alarma autoridades dos EUA",
-      "palavras_chave": [
-        "China",
-        "Espaço",
-        "Arma Espacial",
-        "Estados Unidos",
-        "Geopolítica"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T03:00:00Z",
-      "impacto_pratico": "Eleva as tensões geopolíticas globais e o escrutínio sobre a militarização do espaço sideral e a segurança de satélites.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Reuters"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "CN",
-        "US"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Relaciona-se com as diretrizes de segurança nacional e política externa dos Estados Unidos diante de potências rivais.",
-          "titulo_existente": "Política nos Estados Unidos"
-        }
-      ]
-    },
-    {
-      "slug": "lituania-reforca-tropas-fronteira-kaliningrado",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
-      ],
-      "resumo_pulso": "Conforme apuração do The Kyiv Independent, a Lituânia anunciou o envio de reforços militares para a sua fronteira com o enclave russo de Kaliningrado. A medida ocorre após a Estônia fechar cruzamentos rodoviários devido a uma campanha crescente de sabotagem atribuída a atores russos na Europa.",
-      "titulo_curto": "Lituânia reforça tropas na fronteira com enclave russo de Kaliningrado após alertas de sabotagem",
-      "palavras_chave": [
-        "Lituânia",
-        "Kaliningrado",
-        "Rússia",
-        "Fronteira",
-        "Segurança"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T02:56:58Z",
-      "impacto_pratico": "Aumenta o estado de alerta de segurança e restrições fronteiriças no flanco oriental da OTAN e da União Europeia.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 10,
-      "paises_envolvidos": [
-        "LT",
-        "RU",
-        "EE"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextreza as medidas de pressão e o isolamento diplomático-militar envolvendo a Rússia.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
-      ]
-    },
-    {
-      "slug": "saudi-arabia-qatar-acordo-cooperacao-defesa",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T03:49:00Z",
-      "updated_at": "2026-12-02T03:49:00Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss"
-      ],
-      "resumo_pulso": "Segundo informações da Al Jazeera English, a Arábia Saudita e o Catar assinaram um pacto oficial de cooperação em defesa. Ministros locais destacaram que o acordo consolida uma parceria militar mais estreita e amplia a coordenação conjunta de segurança no Golfo Pérsico.",
-      "titulo_curto": "Arábia Saudita e Catar firmam novo acordo estratégico de cooperação em defesa",
-      "palavras_chave": [
-        "Arábia Saudita",
-        "Catar",
-        "Defesa",
-        "Geopolítica",
-        "Oriente Médio"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-02T02:52:13Z",
-      "impacto_pratico": "Modifica o alinhamento estratégico de segurança na região do Golfo e fomenta a estabilidade geopolítica multilateral no Oriente Médio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 87,
-      "horas_em_destaque": 10,
-      "paises_envolvidos": [
-        "SA",
-        "QA"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
-      "slug": "onu-migracao-encerra-apoio-deportados-eua-camarao",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T01:08:44Z",
-      "updated_at": "2026-12-02T01:08:44Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss"
-      ],
-      "resumo_pulso": "De acordo com informações da Al Jazeera English, a Organização Internacional para as Migrações (OIM) suspendeu o suporte a pessoas deportadas pelos Estados Unidos para Camarões. A decisão ocorreu após o governo camaronês falhar em garantir direitos e condições básicas aos repatriados.",
-      "titulo_curto": "Agência da ONU encerra apoio a deportados pelos EUA enviados para Camarões",
-      "palavras_chave": [
-        "OIM",
-        "Deportação",
-        "Estados Unidos",
-        "Camarões"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-02T01:04:56Z",
-      "impacto_pratico": "Afeta diretamente rotas de deportação e políticas migratórias internacionais conduzidas por Washington.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US",
-        "CM"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Relaciona as diretrizes de imigração e repatriação do governo norte-americano com o cenário global.",
-          "titulo_existente": "Casa Branca anuncia novos nomes para o gabinete e detalha prioridades em imigração e comércio"
-        }
-      ]
-    },
-    {
-      "slug": "morte-warren-buffett-investidor-legendario-berkshire",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T00:58:02Z",
-      "updated_at": "2026-12-02T11:45:54Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/economia/noticia/2026/12/02/curiosidades-buffett.ghtml",
-        "https://www.youtube.com/watch?v=fLMxxvs7-Ww"
-      ],
-      "resumo_pulso": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
-      "titulo_curto": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
-      "palavras_chave": [
-        "Warren Buffett",
-        "Berkshire Hathaway",
-        "mercado financeiro",
-        "investimentos"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-02T00:37:07Z",
-      "impacto_pratico": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Economia",
-        "José Kobori"
-      ],
+      "slug": "pib-recua-terceiro-trimestre-desafios-governo-lula",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T20:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Retração do PIB no 3º Trimestre e Desafios para a Economia Brasileira",
+      "sintese_nerd": "A economia brasileira registrou queda de 0,4% no terceiro trimestre de 2026, marcando a primeira retração desde 2021 e impondo pressões imediatas sobre a condução fiscal e a transição na Fazenda. O cenário eleva a cautela de investidores quanto ao ritmo de crescimento e força revisões nas projeções de juros e inflação para o próximo período.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Destacar análises sobre o impacto da queda do PIB nas diretrizes econômicas e na transição ministerial da Fazenda",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 95,
-      "horas_em_destaque": 24,
-      "paises_envolvidos": [
-        "US",
-        "BR"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona-se com análises profundas de macrodados e comportamento dos mercados financeiros globais.",
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
-        }
+      "palavras_chave_busca": [
+        "pib 2026",
+        "economia brasileira",
+        "retração econômica",
+        "ministério da fazenda",
+        "luiz carlos trabuco",
+        "ibge",
+        "ajuste fiscal"
+      ]
+    },
+    {
+      "slug": "pacote-antifaccao-governo-lula-alckmin",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T08:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Governo Apresenta Pacote Antifacção e Asfixia Financeira do Crime Organizado",
+      "sintese_nerd": "O governo federal enviou projetos para criar procedimentos administrativos específicos que visam bloquear a atuação e contratos de facções criminosas na estrutura pública. A medida marca a estreia política do vice-presidente na pauta de segurança, buscando blindar recursos estatais contra o avanço do crime organizado.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Conectar a estreia de Geraldo Alckmin na pauta de segurança com as novas medidas para barrar infiltrações de organizações criminosas no Estado",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "segurança pública",
+        "geraldo alckmin",
+        "facções criminosas",
+        "contratos públicos",
+        "combate à corrupção",
+        "congresso nacional"
+      ]
+    },
+    {
+      "slug": "montadoras-chinesas-pressionam-locadoras-bolsa",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-03T20:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "Avanço de Montadoras Chinesas e Impacto nas Locadoras na Bolsa",
+      "sintese_nerd": "A forte entrada de veículos de montadoras chinesas no mercado brasileiro e a consequente desvalorização dos carros usados têm comprimido as margens de lucro de gigantes da locação como Localiza e Movida na Bolsa. Esse movimento reflete uma mudança estrutural na cadeia automotiva nacional impulsionada por acordos e fluxos comerciais globais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Exibir o impacto da concorrência internacional no mercado de automóveis usado e na rentabilidade das grandes locadoras brasileiras",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "montadoras chinesas",
+        "localiza",
+        "movida",
+        "mercado de automotivos",
+        "b3",
+        "setor de locação",
+        "comércio exterior"
+      ]
+    },
+    {
+      "slug": "stf-escala-trabalho-5-por-2-dino",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T08:12:11Z",
+      "updated_at": "2026-12-02T20:12:11Z",
+      "titulo_tema": "STF Analisa Acordos Coletivos e Debate sobre Escala de Trabalho 5x2",
+      "sintese_nerd": "O ministro Flávio Dino solicitou informações detalhadas sobre acordos coletivos para pavimentar a submissão das discussões sobre a escala de trabalho ao plenário do STF. O debate jurídico opõe preceitos constitucionais de flexibilização de jornadas e a proteção de direitos sociais consolidados.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-02T20:12:11Z",
+      "gatilho_vitrine": "Reunir o andamento das discussões jurídicas no STF sobre as mudanças nas regras trabalhistas e jornadas de trabalho",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "escala 5x2",
+        "flávio dino",
+        "supremo tribunal federal",
+        "direitos trabalhistas",
+        "acordos coletivos",
+        "emenda constitucional"
       ]
     }
   ]
