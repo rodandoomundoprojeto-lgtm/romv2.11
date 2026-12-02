@@ -2,95 +2,140 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-02T11:45:54Z",
-  "batch_id": "20261202-1145",
+  "updatedAt": "2026-12-02T13:59:41Z",
+  "batch_id": "20261202-1359",
   "temas_ativos": [
     {
-      "slug": "escandalo-nvidia-conferencia-chips-china-eua",
+      "slug": "pib-brasileiro-recua-no-terceiro-trimestre-de-2026",
+      "titulo_tema": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
+      "titulo_curto": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "CEO da Nvidia admite desvio de chips para a China em depoimento nos EUA",
-      "sintese_nerd": "O depoimento do CEO da Nvidia expõe as vulnerabilidades nas sanções comerciais americanas contra o avanço tecnológico chinês. Esse desvio de semicondutores acirra a disputa geopolítica global por hegemonia em inteligência artificial e cadeias de suprimento.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Destacar a guerra tecnológica e o impacto das restrições de semicondutores na economia global",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-03T13:59:41Z",
+      "palavras_chave_busca": [
+        "pib",
+        "ibge",
+        "economia",
+        "brasil",
+        "crescimento"
+      ],
+      "palavras_chave": [
+        "pib",
+        "ibge",
+        "economia",
+        "brasil",
+        "crescimento"
+      ],
+      "gatilho_vitrine": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
+      "resumo_pulso": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
+      "sintese_nerd": "Revisão de expectativas de crescimento por analistas financeiros e reflexos diretos nas projeções de juros e câmbio.",
+      "impacto_pratico": "Revisão de expectativas de crescimento por analistas financeiros e reflexos diretos nas projeções de juros e câmbio.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/02/pib-economistas.ghtml"
+      ],
+      "data_publicacao": "2026-12-02T13:24:00Z",
+      "updated_at": "2026-12-02T13:59:41Z"
+    },
+    {
+      "slug": "legado-de-warren-buffett-e-o-futuro-da-berkshire-hathaway",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-05T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Legado de Warren Buffett e o Futuro da Berkshire Hathaway",
+      "sintese_nerd": "O falecimento de Warren Buffett aos 96 anos encerra uma era dourada do investimento focado em valor e longo prazo, passando oficialmente o bastão definitivo para a gestão de Greg Abel. Para o investidor brasileiro, o momento serve de reflexão sobre a resiliência de carteiras defensivas diante de cenários macroeconômicos voláteis.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Destaque análises sobre o impacto duradouro das estratégias de longo prazo de Warren Buffett nos mercados globais e na sucessão corporativa da Berkshire Hathaway.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
         "Cultura"
       ],
       "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "chips",
-        "china",
-        "estados unidos",
-        "semicondutores",
-        "geopolitica tecnologica"
+        "warren buffett",
+        "berkshire hathaway",
+        "greg abel",
+        "investimentos de longo prazo",
+        "mercado financeiro",
+        "bolsa de valores"
       ]
     },
     {
-      "slug": "disputa-vaga-stf-transicao-governo-lula",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-05T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "Disputa por vaga no STF racha ministros e pressiona transição de governo",
-      "sintese_nerd": "A forte articulação em torno de Luís Felipe Salomão para o Supremo Tribunal Federal evidencia o atrito entre o Judiciário e o Executivo em um momento de transição administrativa. A pressa do Senado em acelerar a sabatina expõe o tabuleiro de forças do poder legislativo nacional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Monitorar a articulação política em torno das indicações institucionais de peso no Congresso",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "luís felipe salomão",
-        "senado",
-        "ccj",
-        "governo lula",
-        "judiciário",
-        "transição política"
-      ]
-    },
-    {
-      "slug": "transicao-ministerio-fazenda-trabuco-durigan",
+      "slug": "banco-central-alerta-sobre-endividamento-e-renda-das-familias",
       "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-04T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "Futuro ministro da Fazenda Luiz Trabuco inicia transição com foco fiscal",
-      "sintese_nerd": "A transição no comando da Fazenda com Luiz Trabuco reforça a prioridade na responsabilidade fiscal para assegurar a sustentabilidade do crescimento econômico brasileiro. A condução dessas diretrizes é vital para calibrar as expectativas do mercado financeiro e o controle inflacionário.",
+      "expires_at": "2026-12-04T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Banco Central Alerta sobre Pressão na Situação Financeira das Famílias",
+      "sintese_nerd": "O endividamento das famílias atingiu novas máximas históricas segundo dados do Banco Central, pressionado por um ambiente prolongado de custos de crédito elevados. Esse cenário restringe o consumo interno e eleva o risco de inadimplência, afetando diretamente a dinâmica da atividade econômica brasileira.",
       "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Analisar as diretrizes econômicas da nova equipe ministerial e os impactos nos mercados brasileiros",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Conecte os dados recentes de endividamento divulgados pelo Banco Central com o impacto direto no bolso dos consumidores brasileiros e no cenário macroeconômico.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
+      "relevancia_score": 90,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
       "palavras_chave_busca": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "dario durigan",
-        "responsabilidade fiscal",
-        "economia brasileira",
-        "governo federal"
+        "banco central",
+        "endividamento das familias",
+        "comprometimento de renda",
+        "economia domestica",
+        "inflacao",
+        "taxa selic"
+      ]
+    },
+    {
+      "slug": "escalada-da-guerra-na-ucrania-e-busca-por-defesa-aerea",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Escalada de Ataques na Ucrânia e Busca Europeia por Defesa Aérea",
+      "sintese_nerd": "A intensificação dos ataques russos a centros logísticos e de infraestrutura na Ucrânia levou a União Europeia, através de sua diplomacia, a buscar urgentemente sistemas adicionais de defesa aérea em países terceiros. O conflito prolongado continua a gerar instabilidade nos mercados globais de commodities e energia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Priorize a cobertura sobre a intensificação dos bombardeios russos em infraestrutura civil ucraniana e a mobilização diplomática da União Europeia por sistemas de defesa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "união europeia",
+        "kaja kallas",
+        "defesa aérea",
+        "guerra na europa",
+        "geopolítica"
       ]
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "titulo_tema": "Congresso dos EUA pressiona Nvidia sobre riscos de segurança e conexões na Ásia",
-      "titulo_curto": "Congresso dos EUA pressiona Nvidia sobre riscos de segurança e conexões na Ásia",
+      "titulo_tema": "Deputado afirma que CEO da Nvidia admitiu desvio de chips restritos para a China em audiência",
+      "titulo_curto": "Deputado afirma que CEO da Nvidia admitiu desvio de chips restritos para a China em audiência",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
@@ -100,41 +145,41 @@
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 93,
-      "urgencia_score": 92,
+      "relevancia_score": 96,
+      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-03T09:02:36Z",
       "palavras_chave_busca": [
         "nvidia",
         "semicondutores",
-        "congresso dos eua",
-        "segurança nacional",
-        "inteligência artificial"
+        "eua",
+        "china",
+        "tecnologia"
       ],
       "palavras_chave": [
         "nvidia",
         "semicondutores",
-        "congresso dos eua",
-        "segurança nacional",
-        "inteligência artificial"
+        "eua",
+        "china",
+        "tecnologia"
       ],
-      "gatilho_vitrine": "Segundo análises setoriais e apurações da imprensa especializada como o Market Makers, o Congresso dos EUA intensificou o escrutínio sobre a governança e o comando da Nvidia, cobrando explicações rigorosas sobre laços de fornecimento e riscos de segurança nacional na indústria de semicondutores.",
-      "resumo_pulso": "Segundo análises setoriais e apurações da imprensa especializada como o Market Makers, o Congresso dos EUA intensificou o escrutínio sobre a governança e o comando da Nvidia, cobrando explicações rigorosas sobre laços de fornecimento e riscos de segurança nacional na indústria de semicondutores.",
-      "sintese_nerd": "Aumento da volatilidade nas ações de tecnologia e repercussões nas cadeias globais de suprimento de hardware e inteligência artificial.",
-      "impacto_pratico": "Aumento da volatilidade nas ações de tecnologia e repercussões nas cadeias globais de suprimento de hardware e inteligência artificial.",
+      "gatilho_vitrine": "Conforme apuração do Poder360 e análises do ecossistema de tecnologia, o Congresso dos EUA aprofundou as investigações sobre a Nvidia após um deputado declarar que o executivo-chefe Jensen Huang admitiu o desvio de chips avançados para o mercado chinês, contradizendo declarações anteriores e elevando a pressão regulatória.",
+      "resumo_pulso": "Conforme apuração do Poder360 e análises do ecossistema de tecnologia, o Congresso dos EUA aprofundou as investigações sobre a Nvidia após um deputado declarar que o executivo-chefe Jensen Huang admitiu o desvio de chips avançados para o mercado chinês, contradizendo declarações anteriores e elevando a pressão regulatória.",
+      "sintese_nerd": "Aumento das restrições de exportação de hardware e impacto direto nas cadeias globais de suprimento de semicondutores.",
+      "impacto_pratico": "Aumento das restrições de exportação de hardware e impacto direto nas cadeias globais de suprimento de semicondutores.",
       "paises_envolvidos": [
         "US",
         "CN"
       ],
       "veiculos_origem": [
-        "Market Makers",
-        "Al Jazeera English"
+        "Poder360",
+        "Market Makers"
       ],
       "fontes_urls": [
-        "https://www.youtube.com/watch?v=T1RSvtvEnN4"
+        "https://www.poder360.com.br/poder-internacional/huang-admitiu-desvio-de-chips-da-nvidia-para-china-diz-deputado/"
       ],
       "data_publicacao": "2026-12-02T08:10:37Z",
-      "updated_at": "2026-12-02T11:45:54Z"
+      "updated_at": "2026-12-02T13:59:41Z"
     },
     {
       "slug": "diretor-anvisa-violencia-domestica-processo",
@@ -470,53 +515,53 @@
     },
     {
       "slug": "morte-warren-buffett-investidor-legendario-berkshire",
-      "titulo_tema": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
-      "titulo_curto": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "urgencia_score": 93,
       "ttl_horas": 24,
       "expires_at": "2026-12-03T00:58:02Z",
-      "palavras_chave_busca": [
-        "warren buffett",
-        "berkshire hathaway",
-        "mercado financeiro",
-        "investimentos"
+      "updated_at": "2026-12-02T11:45:54Z",
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/economia/noticia/2026/12/02/curiosidades-buffett.ghtml",
+        "https://www.youtube.com/watch?v=fLMxxvs7-Ww"
       ],
+      "titulo_tema": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
+      "resumo_pulso": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
+      "sintese_nerd": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
+      "titulo_curto": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "warren buffett",
         "berkshire hathaway",
         "mercado financeiro",
         "investimentos"
       ],
+      "urgencia_score": 93,
+      "data_publicacao": "2026-12-02T00:37:07Z",
       "gatilho_vitrine": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
-      "resumo_pulso": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
-      "sintese_nerd": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
       "impacto_pratico": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Economia",
         "José Kobori"
       ],
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/economia/noticia/2026/12/02/curiosidades-buffett.ghtml",
-        "https://www.youtube.com/watch?v=fLMxxvs7-Ww"
+      "relevancia_score": 95,
+      "paises_envolvidos": [
+        "US",
+        "BR"
       ],
-      "data_publicacao": "2026-12-02T00:37:07Z",
-      "updated_at": "2026-12-02T11:45:54Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "warren buffett",
+        "berkshire hathaway",
+        "mercado financeiro",
+        "investimentos"
+      ]
     },
     {
       "slug": "onu-assembleia-geral-resolucao-fim-ocupacao-israel",
@@ -846,54 +891,53 @@
         "consumidor",
         "gol"
       ]
-    },
-    {
-      "slug": "trabuco-defende-ajuste-fiscal-em-primeiro-discurso-fazenda",
-      "titulo_tema": "Futuro ministro da Fazenda, Luiz Carlos Trabuco, reúne-se com equipe econômica",
-      "titulo_curto": "Futuro ministro da Fazenda, Luiz Carlos Trabuco, reúne-se com equipe econômica",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 91,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T11:45:54Z",
-      "palavras_chave_busca": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "responsabilidade fiscal",
-        "transição de governo"
-      ],
-      "palavras_chave": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "responsabilidade fiscal",
-        "transição de governo"
-      ],
-      "gatilho_vitrine": "Segundo apuração do G1 Política, o futuro ministro da Fazenda, Luiz Carlos Trabuco, iniciou sua agenda oficial de transição encontrando-se com o atual titular da pasta, Dario Durigan, reforçando o compromisso com a responsabilidade fiscal para o crescimento sustentável a partir de 2027.",
-      "resumo_pulso": "Segundo apuração do G1 Política, o futuro ministro da Fazenda, Luiz Carlos Trabuco, iniciou sua agenda oficial de transição encontrando-se com o atual titular da pasta, Dario Durigan, reforçando o compromisso com a responsabilidade fiscal para o crescimento sustentável a partir de 2027.",
-      "sintese_nerd": "Sinaliza aos mercados a continuidade de diretrizes voltadas ao controle de contas públicas e estabilidade econômica.",
-      "impacto_pratico": "Sinaliza aos mercados a continuidade de diretrizes voltadas ao controle de contas públicas e estabilidade econômica.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/02/futuro-ministro-da-fazenda-luiz-trabuco-se-reune-com-atual-ministro-dario-durigan-nesta-terca.ghtml"
-      ],
-      "data_publicacao": "2026-12-01T17:17:52.706767+00:00",
-      "updated_at": "2026-12-02T11:45:54Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "pib-brasileiro-recua-no-terceiro-trimestre-de-2026",
+      "titulo_curto": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
+      "resumo_pulso": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
+      "impacto_pratico": "Revisão de expectativas de crescimento por analistas financeiros e reflexos diretos nas projeções de juros e câmbio.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/02/pib-economistas.ghtml"
+      ],
+      "palavras_chave": [
+        "PIB",
+        "IBGE",
+        "Economia",
+        "Brasil",
+        "Crescimento"
+      ],
+      "data_publicacao": "2026-12-02T13:24:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Aprofunda a cobertura sobre atividade econômica, inflação e contas públicas no Brasil."
+        },
+        {
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
+          "motivo_conexao": "Conecta os resultados do PIB às decisões de política monetária e controle inflacionário."
+        }
+      ],
+      "expires_at": "2026-12-03T13:59:41Z",
+      "updated_at": "2026-12-02T13:59:41Z"
+    },
     {
       "slug": "senado-vota-fim-quarentena-agencias-reguladoras",
       "categoria": "Geopolitica_Relacoes",
@@ -934,43 +978,48 @@
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "titulo_curto": "Congresso dos EUA pressiona Nvidia sobre riscos de segurança e conexões na Ásia",
-      "resumo_pulso": "Segundo análises setoriais e apurações da imprensa especializada como o Market Makers, o Congresso dos EUA intensificou o escrutínio sobre a governança e o comando da Nvidia, cobrando explicações rigorosas sobre laços de fornecimento e riscos de segurança nacional na indústria de semicondutores.",
-      "impacto_pratico": "Aumento da volatilidade nas ações de tecnologia e repercussões nas cadeias globais de suprimento de hardware e inteligência artificial.",
+      "titulo_curto": "Deputado afirma que CEO da Nvidia admitiu desvio de chips restritos para a China em audiência",
+      "resumo_pulso": "Conforme apuração do Poder360 e análises do ecossistema de tecnologia, o Congresso dos EUA aprofundou as investigações sobre a Nvidia após um deputado declarar que o executivo-chefe Jensen Huang admitiu o desvio de chips avançados para o mercado chinês, contradizendo declarações anteriores e elevando a pressão regulatória.",
+      "impacto_pratico": "Aumento das restrições de exportação de hardware e impacto direto nas cadeias globais de suprimento de semicondutores.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "US",
         "CN"
       ],
-      "urgencia_score": 92,
-      "relevancia_score": 93,
+      "urgencia_score": 95,
+      "relevancia_score": 96,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
       "horas_em_destaque": 12,
       "veiculos_origem": [
-        "Market Makers",
-        "Al Jazeera English"
+        "Poder360",
+        "Market Makers"
       ],
       "fontes_urls": [
-        "https://www.youtube.com/watch?v=T1RSvtvEnN4"
+        "https://www.poder360.com.br/poder-internacional/huang-admitiu-desvio-de-chips-da-nvidia-para-china-diz-deputado/"
       ],
       "palavras_chave": [
         "Nvidia",
-        "semicondutores",
-        "Congresso dos EUA",
-        "segurança nacional",
-        "inteligência artificial"
+        "Semicondutores",
+        "EUA",
+        "China",
+        "Tecnologia"
       ],
       "data_publicacao": "2026-12-02T08:10:37Z",
       "links_internos_relacionados": [
         {
           "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa o impacto das diretrizes tecnológicas e comerciais dos EUA sobre parceiros globais."
+          "motivo_conexao": "Relaciona as restrições tecnológicas impostas pelos EUA ao panorama global de comércio."
+        },
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Explica o uso de barreiras comerciais e tecnológicas como instrumentos de geopolítica."
         }
       ],
       "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T11:45:54Z"
+      "updated_at": "2026-12-02T13:59:41Z"
     },
     {
       "slug": "diretor-anvisa-violencia-domestica-processo",
@@ -1316,45 +1365,45 @@
     },
     {
       "slug": "morte-warren-buffett-investidor-legendario-berkshire",
-      "titulo_curto": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
-      "resumo_pulso": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
-      "impacto_pratico": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Economia",
-        "José Kobori"
-      ],
+      "expires_at": "2026-12-03T00:58:02Z",
+      "updated_at": "2026-12-02T11:45:54Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
         "https://g1.globo.com/economia/noticia/2026/12/02/curiosidades-buffett.ghtml",
         "https://www.youtube.com/watch?v=fLMxxvs7-Ww"
       ],
+      "resumo_pulso": "Conforme cobertura da BBC News Brasil, do G1 Economia e de analistas de mercado como José Kobori, o falecimento do megainvestidor Warren Buffett aos 96 anos gerou ampla repercussão sobre seus princípios de alocação de longo prazo e sua trajetória de mais de meio século à frente da Berkshire Hathaway.",
+      "titulo_curto": "Legado de Warren Buffett é celebrado por analistas financeiros após falecimento aos 96 anos",
       "palavras_chave": [
         "Warren Buffett",
         "Berkshire Hathaway",
         "mercado financeiro",
         "investimentos"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-02T00:37:07Z",
+      "impacto_pratico": "Reavaliação de estratégias de investimento de longo prazo nos mercados globais e reorganização na destinação de participações bilionárias.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Economia",
+        "José Kobori"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "US",
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona-se com análises profundas de macrodados e comportamento dos mercados financeiros globais."
+          "motivo_conexao": "Relaciona-se com análises profundas de macrodados e comportamento dos mercados financeiros globais.",
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ],
-      "expires_at": "2026-12-03T00:58:02Z",
-      "updated_at": "2026-12-02T11:45:54Z"
+      ]
     },
     {
       "slug": "onu-assembleia-geral-resolucao-fim-ocupacao-israel",
@@ -1629,127 +1678,86 @@
           "titulo_existente": "Política no Brasil"
         }
       ]
-    },
-    {
-      "slug": "stj-reconhece-milhas-aereas-transferiveis-a-herdeiros",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-02T23:13:51Z",
-      "updated_at": "2026-12-01T23:13:51Z",
-      "fontes_urls": [
-        "https://www.jota.info/justica/gol-perde-recurso-e-stj-reconhece-que-milhas-sao-transferiveis-a-herdeiros"
-      ],
-      "resumo_pulso": "Segundo apuração do JOTA Info, o Superior Tribunal de Justiça (STJ) negou recurso da Gol e determinou que os pontos e milhas acumulados por passageiros integram o patrimônio do titular, podendo ser transferidos aos herdeiros em caso de falecimento, e não constituem mera liberalidade da empresa.",
-      "titulo_curto": "STJ decide que milhas aéreas integram patrimônio e são transferíveis a herdeiros",
-      "palavras_chave": [
-        "STJ",
-        "Milhas aéreas",
-        "Herdeiros",
-        "Consumidor",
-        "Gol"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-01T21:52:34Z",
-      "impacto_pratico": "Garante novos direitos aos consumidores e herdeiros na gestão de programas de fidelidade de companhias aéreas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Aborda impactos regulatórios e judiciais nas relações de consumo e no mercado nacional.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
     }
   ],
   "temas_curadoria": [
     {
-      "slug": "escandalo-nvidia-conferencia-chips-china-eua",
+      "slug": "legado-de-warren-buffett-e-o-futuro-da-berkshire-hathaway",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-04T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "CEO da Nvidia admite desvio de chips para a China em depoimento nos EUA",
-      "sintese_nerd": "O depoimento do CEO da Nvidia expõe as vulnerabilidades nas sanções comerciais americanas contra o avanço tecnológico chinês. Esse desvio de semicondutores acirra a disputa geopolítica global por hegemonia em inteligência artificial e cadeias de suprimento.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Destacar a guerra tecnológica e o impacto das restrições de semicondutores na economia global",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-05T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Legado de Warren Buffett e o Futuro da Berkshire Hathaway",
+      "sintese_nerd": "O falecimento de Warren Buffett aos 96 anos encerra uma era dourada do investimento focado em valor e longo prazo, passando oficialmente o bastão definitivo para a gestão de Greg Abel. Para o investidor brasileiro, o momento serve de reflexão sobre a resiliência de carteiras defensivas diante de cenários macroeconômicos voláteis.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Destaque análises sobre o impacto duradouro das estratégias de longo prazo de Warren Buffett nos mercados globais e na sucessão corporativa da Berkshire Hathaway.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Geopolitica_Radar",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
         "Cultura"
       ],
       "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "chips",
-        "china",
-        "estados unidos",
-        "semicondutores",
-        "geopolitica tecnologica"
+        "warren buffett",
+        "berkshire hathaway",
+        "greg abel",
+        "investimentos de longo prazo",
+        "mercado financeiro",
+        "bolsa de valores"
       ]
     },
     {
-      "slug": "disputa-vaga-stf-transicao-governo-lula",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-05T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "Disputa por vaga no STF racha ministros e pressiona transição de governo",
-      "sintese_nerd": "A forte articulação em torno de Luís Felipe Salomão para o Supremo Tribunal Federal evidencia o atrito entre o Judiciário e o Executivo em um momento de transição administrativa. A pressa do Senado em acelerar a sabatina expõe o tabuleiro de forças do poder legislativo nacional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Monitorar a articulação política em torno das indicações institucionais de peso no Congresso",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "luís felipe salomão",
-        "senado",
-        "ccj",
-        "governo lula",
-        "judiciário",
-        "transição política"
-      ]
-    },
-    {
-      "slug": "transicao-ministerio-fazenda-trabuco-durigan",
+      "slug": "banco-central-alerta-sobre-endividamento-e-renda-das-familias",
       "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-04T11:30:31Z",
-      "updated_at": "2026-12-02T11:30:31Z",
-      "titulo_tema": "Futuro ministro da Fazenda Luiz Trabuco inicia transição com foco fiscal",
-      "sintese_nerd": "A transição no comando da Fazenda com Luiz Trabuco reforça a prioridade na responsabilidade fiscal para assegurar a sustentabilidade do crescimento econômico brasileiro. A condução dessas diretrizes é vital para calibrar as expectativas do mercado financeiro e o controle inflacionário.",
+      "expires_at": "2026-12-04T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Banco Central Alerta sobre Pressão na Situação Financeira das Famílias",
+      "sintese_nerd": "O endividamento das famílias atingiu novas máximas históricas segundo dados do Banco Central, pressionado por um ambiente prolongado de custos de crédito elevados. Esse cenário restringe o consumo interno e eleva o risco de inadimplência, afetando diretamente a dinâmica da atividade econômica brasileira.",
       "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-02T11:30:31Z",
-      "gatilho_vitrine": "Analisar as diretrizes econômicas da nova equipe ministerial e os impactos nos mercados brasileiros",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Conecte os dados recentes de endividamento divulgados pelo Banco Central com o impacto direto no bolso dos consumidores brasileiros e no cenário macroeconômico.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
+      "relevancia_score": 90,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
       "palavras_chave_busca": [
-        "luiz carlos trabuco",
-        "ministério da fazenda",
-        "dario durigan",
-        "responsabilidade fiscal",
-        "economia brasileira",
-        "governo federal"
+        "banco central",
+        "endividamento das familias",
+        "comprometimento de renda",
+        "economia domestica",
+        "inflacao",
+        "taxa selic"
+      ]
+    },
+    {
+      "slug": "escalada-da-guerra-na-ucrania-e-busca-por-defesa-aerea",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-04T11:56:21Z",
+      "updated_at": "2026-12-02T11:56:21Z",
+      "titulo_tema": "Escalada de Ataques na Ucrânia e Busca Europeia por Defesa Aérea",
+      "sintese_nerd": "A intensificação dos ataques russos a centros logísticos e de infraestrutura na Ucrânia levou a União Europeia, através de sua diplomacia, a buscar urgentemente sistemas adicionais de defesa aérea em países terceiros. O conflito prolongado continua a gerar instabilidade nos mercados globais de commodities e energia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-02T11:56:21Z",
+      "gatilho_vitrine": "Priorize a cobertura sobre a intensificação dos bombardeios russos em infraestrutura civil ucraniana e a mobilização diplomática da União Europeia por sistemas de defesa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "união europeia",
+        "kaja kallas",
+        "defesa aérea",
+        "guerra na europa",
+        "geopolítica"
       ]
     }
   ]
