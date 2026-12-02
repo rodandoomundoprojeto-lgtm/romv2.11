@@ -68,7 +68,7 @@ function getResendKey(env = {}) {
     if (k.startsWith('re_')) return k;
     if (typeof v === 'string' && v.startsWith('re_')) return v;
   }
-  return 're_QpeSXWvN_2N1aagUEH3yF4cpM9hBGkJix';
+  return null;
 }
 
 async function handleTesteEnvio(request, env, url) {
