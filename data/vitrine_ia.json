@@ -2,23 +2,77 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T08:52:12Z",
-  "batch_id": "20261203-0851",
+  "updatedAt": "2026-12-03T09:12:10Z",
+  "batch_id": "20261203-0911",
   "temas_ativos": [
     {
-      "slug": "efeito-trabuco-pib-mercados-brasil",
-      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
+      "slug": "ataque-russo-centro-comercial-kiev-vitimas",
+      "titulo_tema": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
+      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 94,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T21:12:10Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "kiev",
+        "ataque de drones",
+        "guerra na europa"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "kiev",
+        "ataque de drones",
+        "guerra na europa"
+      ],
+      "gatilho_vitrine": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "sintese_nerd": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
+      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html",
+        "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+      ],
+      "data_publicacao": "2026-12-03T08:58:00Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "efeito-trabuco-pib-mercados-brasil",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
+      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T08:52:12Z",
       "palavras_chave_busca": [
         "luiz trabuco",
         "ministério da fazenda",
@@ -26,26 +80,26 @@
         "ibovespa",
         "política fiscal",
         "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
-      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
+      ]
     },
     {
       "slug": "jensen-huang-senado-eua-dependencia-ia",
-      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
+      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 89,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Cultura"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
       "palavras_chave_busca": [
         "jensen huang",
         "nvidia",
@@ -53,27 +107,27 @@
         "inteligência artificial",
         "segurança nacional",
         "exportação de chips"
-      ],
-      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
-      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
+      ]
     },
     {
       "slug": "virada-direita-espanha-impacto-energia-lula",
-      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
+      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Politica",
         "Economia",
         "Eleicoes"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
       "palavras_chave_busca": [
         "espanha",
         "pedro sánchez",
@@ -81,56 +135,196 @@
         "transição energética",
         "política externa",
         "governo lula"
-      ],
-      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
-      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
+      ]
     },
     {
-      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
+      "titulo_tema": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
+      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T06:13:08Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
-      ],
-      "titulo_tema": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
-      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "sintese_nerd": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
-      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "congresso nacional",
-        "ministério da segurança"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-03T03:00:00Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T09:12:10Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "senado dos eua",
+        "inteligência artificial",
+        "china",
+        "semicondutores"
+      ],
+      "palavras_chave": [
+        "nvidia",
+        "jensen huang",
+        "senado dos eua",
+        "inteligência artificial",
+        "china",
+        "semicondutores"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
+      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
+      "sintese_nerd": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "impacto_pratico": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+      ],
+      "data_publicacao": "2026-12-03T08:49:53Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
+      "titulo_tema": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
+      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T09:12:10Z",
+      "palavras_chave_busca": [
+        "tse",
+        "eleições 2026",
+        "justificativa eleitoral",
+        "e-título"
+      ],
+      "palavras_chave": [
+        "tse",
+        "eleições 2026",
+        "justificativa eleitoral",
+        "e-título"
+      ],
+      "gatilho_vitrine": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "sintese_nerd": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/03/justificar-ausencia-1-turno-prazo.ghtml"
+      ],
+      "data_publicacao": "2026-12-03T03:00:01Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "titulo_tema": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
+      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 96,
+      "urgencia_score": 96,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T15:31:46Z",
       "palavras_chave_busca": [
         "pec da segurança",
         "geraldo alckmin",
-        "congresso nacional",
-        "ministério da segurança"
-      ]
+        "senado",
+        "lula",
+        "ministério da segurança pública"
+      ],
+      "palavras_chave": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "senado",
+        "lula",
+        "ministério da segurança pública"
+      ],
+      "gatilho_vitrine": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "sintese_nerd": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
+      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/?p=2657936"
+      ],
+      "data_publicacao": "2026-12-03T03:00:00Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
+      "titulo_tema": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
+      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Cultura",
+      "categoria": "Sociedade_Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 88,
+      "urgencia_score": 86,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T09:12:10Z",
+      "palavras_chave_busca": [
+        "câmara dos deputados",
+        "bndes",
+        "enem",
+        "inovação",
+        "transporte público"
+      ],
+      "palavras_chave": [
+        "câmara dos deputados",
+        "bndes",
+        "enem",
+        "inovação",
+        "transporte público"
+      ],
+      "gatilho_vitrine": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
+      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
+      "sintese_nerd": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
+      "impacto_pratico": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Câmara dos Deputados"
+      ],
+      "fontes_urls": [
+        "https://www.youtube.com/watch?v=ZSVzKUxl0sA"
+      ],
+      "data_publicacao": "2026-12-03T02:57:04Z",
+      "updated_at": "2026-12-03T09:12:10Z"
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -413,127 +607,194 @@
       ]
     }
   ],
-  "temas_curadoria": [
-    {
-      "slug": "efeito-trabuco-pib-mercados-brasil",
-      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T08:52:12Z",
-      "palavras_chave_busca": [
-        "luiz trabuco",
-        "ministério da fazenda",
-        "pib brasileiro",
-        "ibovespa",
-        "política fiscal",
-        "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
-      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
-    },
-    {
-      "slug": "jensen-huang-senado-eua-dependencia-ia",
-      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "palavras_chave_busca": [
-        "jensen huang",
-        "nvidia",
-        "senado dos eua",
-        "inteligência artificial",
-        "segurança nacional",
-        "exportação de chips"
-      ],
-      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
-      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
-    },
-    {
-      "slug": "virada-direita-espanha-impacto-energia-lula",
-      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia",
-        "Eleicoes"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sánchez",
-        "psoe",
-        "transição energética",
-        "política externa",
-        "governo lula"
-      ],
-      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
-      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z"
-    }
-  ],
   "noticias_quentes": [
     {
-      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "slug": "ataque-russo-centro-comercial-kiev-vitimas",
+      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T06:13:08Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
+      "paises_envolvidos": [
+        "UA",
+        "RU"
       ],
-      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "urgencia_score": 94,
+      "relevancia_score": 92,
+      "nivel_confianca": "preliminar",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html",
+        "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+      ],
       "palavras_chave": [
-        "PEC da Segurança",
-        "Geraldo Alckmin",
-        "Congresso Nacional",
-        "Ministério da Segurança"
+        "Ucrânia",
+        "Rússia",
+        "Kiev",
+        "Ataque de drones",
+        "Guerra na Europa"
+      ],
+      "data_publicacao": "2026-12-03T08:58:00Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-03T21:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
+      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
+      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
+      "impacto_pratico": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "US",
+        "CN"
       ],
       "urgencia_score": 95,
-      "data_publicacao": "2026-12-03T03:00:00Z",
-      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
       "relevancia_score": 95,
-      "horas_em_destaque": 12,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+      ],
+      "palavras_chave": [
+        "Nvidia",
+        "Jensen Huang",
+        "Senado dos EUA",
+        "Inteligência Artificial",
+        "China",
+        "Semicondutores"
+      ],
+      "data_publicacao": "2026-12-03T08:49:53Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Entenda como restrições comerciais e tecnológicas são aplicadas por superpotências no contexto da geopolítica global."
+        }
+      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
+      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
+      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "categoria": "Mobilidade_Fronteiras",
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 88,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/03/justificar-ausencia-1-turno-prazo.ghtml"
+      ],
+      "palavras_chave": [
+        "TSE",
+        "Eleições 2026",
+        "Justificativa eleitoral",
+        "e-Título"
+      ],
+      "data_publicacao": "2026-12-03T03:00:01Z",
       "links_internos_relacionados": [
         {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as principais articulações institucionais e decisões do Planalto e do Congresso.",
-          "titulo_existente": "Política no Brasil"
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Consulte orientações sobre o processo eleitoral, prazos e obrigações cívicas no Brasil."
         }
-      ]
+      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
+      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 96,
+      "relevancia_score": 96,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/?p=2657936"
+      ],
+      "palavras_chave": [
+        "PEC da Segurança",
+        "Geraldo Alckmin",
+        "Senado",
+        "Lula",
+        "Ministério da Segurança Pública"
+      ],
+      "data_publicacao": "2026-12-03T03:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe as repercussões das decisões institucionais do Planalto e do Congresso no cenário político brasileiro."
+        }
+      ],
+      "expires_at": "2026-12-03T15:31:46Z",
+      "updated_at": "2026-12-03T09:12:10Z"
+    },
+    {
+      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
+      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
+      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
+      "impacto_pratico": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
+      "categoria": "Sociedade_Cultura",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 86,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Câmara dos Deputados"
+      ],
+      "fontes_urls": [
+        "https://www.youtube.com/watch?v=ZSVzKUxl0sA"
+      ],
+      "palavras_chave": [
+        "Câmara dos Deputados",
+        "BNDES",
+        "Enem",
+        "Inovação",
+        "Transporte público"
+      ],
+      "data_publicacao": "2026-12-03T02:57:04Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe as principais tramitações legislativas e deliberações do Congresso Nacional."
+        }
+      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z"
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -857,87 +1118,89 @@
           "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "senado-vota-fim-quarentena-agencias-reguladoras",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-02T22:44:20Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/senado-adia-votacao-de-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Política, o Senado Federal adiou para esta quinta-feira (3) a votação do projeto de lei que reduz de três anos para 30 dias o prazo de quarentena exigido para políticos e ex-dirigentes partidários assumirem cargos de direção em agências reguladoras.",
-      "titulo_curto": "Senado adia para quinta-feira votação de projeto que flexibiliza quarentena para agências reguladoras",
-      "palavras_chave": [
-        "Senado",
-        "agências reguladoras",
-        "quarentena",
-        "política",
-        "legislação"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-02T09:00:22Z",
-      "impacto_pratico": "Altera as regras de governança e indicação técnica para agências reguladoras federais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "slug": "efeito-trabuco-pib-mercados-brasil",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
+      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as articulações e votações em curso no Congresso Nacional.",
-          "titulo_existente": "Política no Brasil"
-        }
+      "palavras_chave_busca": [
+        "luiz trabuco",
+        "ministério da fazenda",
+        "pib brasileiro",
+        "ibovespa",
+        "política fiscal",
+        "mercado financeiro"
       ]
     },
     {
-      "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-03T06:13:08Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html"
+      "slug": "jensen-huang-senado-eua-dependencia-ia",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
+      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 89,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
       ],
-      "resumo_pulso": "Conforme apuração do New York Times e cobertura internacional, o Congresso dos Estados Unidos intensifica o escrutínio sobre o mercado de semicondutores e a eficácia das barreiras tecnológicas contra a China, acompanhando de perto o cumprimento de regras de exportação de hardware por gigantes como a Nvidia.",
-      "titulo_curto": "Audiência no Congresso dos EUA debate restrições e conformidade de chips de IA da Nvidia",
-      "palavras_chave": [
-        "Nvidia",
-        "Inteligência Artificial",
-        "China",
-        "Estados Unidos",
-        "Semicondutores"
+      "palavras_chave_busca": [
+        "jensen huang",
+        "nvidia",
+        "senado dos eua",
+        "inteligência artificial",
+        "segurança nacional",
+        "exportação de chips"
+      ]
+    },
+    {
+      "slug": "virada-direita-espanha-impacto-energia-lula",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z",
+      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
+      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia",
+        "Eleicoes"
       ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-02T08:10:37Z",
-      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de tecnologia e o ritmo de desenvolvimento de inteligência artificial nos mercados ocidental e asiático.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
-      "relevancia_score": 98,
-      "horas_em_destaque": 24,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o uso de restrições tecnológicas e comerciais como instrumentos de pressão geopolítica.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa os reflexos de diretrizes econômicas e comerciais dos EUA nas cadeias industriais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
-        }
+      "palavras_chave_busca": [
+        "espanha",
+        "pedro sánchez",
+        "psoe",
+        "transição energética",
+        "política externa",
+        "governo lula"
       ]
     }
   ]
