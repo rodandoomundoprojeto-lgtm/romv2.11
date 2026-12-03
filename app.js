@@ -11495,7 +11495,187 @@
       runHubCompareSearch(cleanTopic, { refresh: false });
     }
 
+    /* ===== COMPARAR CURADO (banco) — contrato COMPARAR-CURADO-BANCO.md ===== */
+    var hubCuratedSeq = 0;
+    var hubCuratedState = { eventos: [], q: '' };
+
     function loadCuratedHighlightForHub(scope) {
+      if (scope) hubCompareState.scope = String(scope).toUpperCase();
+      runHubCuratedSearch(hubCompareState.query || '');
+    }
+
+    function runHubCompareSearch(rawQ, searchOpts) {
+      var q = String(rawQ || '').trim();
+      hubCompareState.query = q;
+      var scopeMeta = getCompareHubScopeMeta(hubCompareState.scope);
+      syncHubUrl(q, scopeMeta.code);
+      renderHubTrendingChips();
+      if (q && q.length < 2) {
+        if (resultsEl) {
+          resultsEl.innerHTML = '<div class="topic-search-status empty"><p class="topic-search-empty-title">Digite pelo menos 2 caracteres para comparar.</p></div>';
+        }
+        return;
+      }
+      runHubCuratedSearch(q);
+    }
+
+    function runHubCuratedSearch(q) {
+      if (!resultsEl) return;
+      var scopeMeta = getCompareHubScopeMeta(hubCompareState.scope);
+      var mySeq = ++hubCuratedSeq;
+      resultsEl.innerHTML =
+        '<div class="topic-search-status loading" role="status">' +
+        '<span class="topic-search-spinner" aria-hidden="true"></span>' +
+        '<p>Buscando assuntos já apurados e curados em <strong>' + esc(scopeMeta.name) + '</strong>…</p>' +
+        '</div>';
+      var url = '/v2/comparar-curados?pais=' + encodeURIComponent(scopeMeta.code) + '&limit=20' +
+        (q ? '&q=' + encodeURIComponent(q) : '') + '&_t=' + Date.now();
+      fetch(url, { cache: 'no-store', headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(function (data) {
+          if (mySeq !== hubCuratedSeq) return;
+          paintCuratedHub(data, q, scopeMeta, false);
+        })
+        .catch(function () {
+          if (mySeq !== hubCuratedSeq) return;
+          paintCuratedHub({ eventos: [] }, q, scopeMeta, true);
+        });
+    }
+
+    function paintCuratedHub(data, q, scopeMeta, hadError) {
+      var eventos = Array.isArray(data && data.eventos) ? data.eventos : [];
+      hubCuratedState.eventos = eventos;
+      hubCuratedState.q = q;
+      var h = '';
+      if (!eventos.length) {
+        h += '<div class="topic-search-status empty" role="status">';
+        h += '<p class="topic-search-empty-title">' + (q
+          ? 'Ainda não há cobertura curada com 2+ veículos para “' + esc(q) + '”'
+          : 'Nenhum assunto curado com 2+ veículos disponível agora em ' + esc(scopeMeta.name)) + '</p>';
+        h += '<p class="topic-search-empty-sub">' + (hadError
+          ? 'Não foi possível consultar o banco curado agora. '
+          : 'Só comparamos assuntos já apurados com mais de um veículo cobrindo o mesmo fato. ') +
+          (q ? 'Você pode ver os assuntos curados disponíveis ou buscar ao vivo nos feeds.' : '') + '</p>';
+        h += '<div class="topic-search-empty-actions" style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">';
+        if (q) h += '<button type="button" class="btn btn-sm btn-secondary" id="hub-curated-clear">Ver assuntos curados</button>';
+        if (q) h += '<button type="button" class="btn btn-sm btn-outline" id="hub-live-search">Buscar ao vivo nos feeds RSS</button>';
+        if (scopeMeta.code !== 'GLOBAL') h += '<button type="button" class="btn btn-sm btn-outline" id="hub-curated-global">Tentar no Global Multi-país</button>';
+        h += '</div></div>';
+        resultsEl.innerHTML = h;
+        bindCuratedEmptyActions(q);
+        return;
+      }
+
+      h += '<section class="compare-curated-db" aria-label="Assuntos curados no banco">';
+      h += '<div class="compare-curated-db-head"><div>';
+      h += '<h2>' + (q ? 'Assuntos curados sobre “' + esc(q) + '”' : 'Assuntos apurados e curados') + '</h2>';
+      h += '<p>' + eventos.length + (eventos.length === 1 ? ' assunto' : ' assuntos') + ' com 2+ veículos · ' + esc(scopeMeta.name) + '</p>';
+      h += '</div>';
+      if (q) h += '<button type="button" class="btn btn-sm btn-outline" id="hub-live-search">Buscar ao vivo nos feeds RSS</button>';
+      h += '</div>';
+      h += '<div class="compare-curated-db-list" role="list">';
+      eventos.forEach(function (ev, i) {
+        h += '<button type="button" role="listitem" class="compare-curated-db-card' + (i === 0 ? ' is-active' : '') + '" data-curated-idx="' + i + '">';
+        h += '<span class="compare-curated-cat">' + esc(String(ev.categoria || 'Assunto').replace(/_/g, ' ')) + '</span>';
+        h += '<span class="compare-curated-title">' + esc(ev.titulo || '') + '</span>';
+        h += '<span class="compare-curated-meta">' + esc(String(ev.totalVeiculos || (ev.grupos || []).length)) + ' veículos</span>';
+        h += '</button>';
+      });
+      h += '</div></section>';
+      h += '<div class="compare-curated-db-panel is-curated-compare" id="hub-curated-panel" aria-live="polite"></div>';
+      resultsEl.innerHTML = h;
+
+      resultsEl.querySelectorAll('[data-curated-idx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectCuratedEvent(parseInt(btn.getAttribute('data-curated-idx'), 10) || 0, true);
+        });
+      });
+      bindCuratedEmptyActions(q);
+      selectCuratedEvent(0, false);
+    }
+
+    function bindCuratedEmptyActions(q) {
+      var live = resultsEl.querySelector('#hub-live-search');
+      if (live) live.addEventListener('click', function () { runHubLiveSearch(q, { refresh: true }); });
+      var clr = resultsEl.querySelector('#hub-curated-clear');
+      if (clr) clr.addEventListener('click', function () {
+        if (inputEl) inputEl.value = '';
+        if (clearEl) clearEl.hidden = true;
+        hubCompareState.query = '';
+        syncHubUrl('', hubCompareState.scope);
+        renderHubTrendingChips();
+        runHubCuratedSearch('');
+      });
+      var gl = resultsEl.querySelector('#hub-curated-global');
+      if (gl) gl.addEventListener('click', function () {
+        hubCompareState.scope = 'GLOBAL';
+        compView.querySelectorAll('[data-compare-scope]').forEach(function (sb) {
+          var a = sb.getAttribute('data-compare-scope') === 'GLOBAL';
+          sb.classList.toggle('is-active', a);
+          sb.setAttribute('aria-pressed', String(a));
+        });
+        syncHubUrl(q, 'GLOBAL');
+        renderHubTrendingChips();
+        loadCompareHubTrending('GLOBAL', renderHubTrendingChips);
+        runHubCuratedSearch(q);
+      });
+    }
+
+    function selectCuratedEvent(idx, doScroll) {
+      var ev = hubCuratedState.eventos[idx];
+      var panel = resultsEl.querySelector('#hub-curated-panel');
+      if (!ev || !panel) return;
+      resultsEl.querySelectorAll('[data-curated-idx]').forEach(function (b) {
+        b.classList.toggle('is-active', parseInt(b.getAttribute('data-curated-idx'), 10) === idx);
+      });
+      var scopeMeta = getCompareHubScopeMeta(hubCompareState.scope);
+      var grupos = (Array.isArray(ev.grupos) ? ev.grupos : []).map(function (g) {
+        var meta = lookupOutletMetaByNameOrDomain(g.veiculo, g.dominio || g.urlVeiculo);
+        return Object.assign({}, g, {
+          vies: meta.vies,
+          independente: meta.independente,
+          estatal: meta.estatal,
+          pais: g.pais || meta.pais,
+          dominio: meta.dominio || g.dominio,
+          urlVeiculo: meta.urlVeiculo || g.urlVeiculo
+        });
+      });
+      var resumo = String(ev.resumo || '');
+      if (resumo.length > 520) resumo = resumo.slice(0, 517).replace(/\s+\S*$/, '') + '…';
+      var upd = '';
+      try { if (ev.atualizado_em) upd = new Date(ev.atualizado_em).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { }
+      panel.innerHTML =
+        '<header class="compare-curated-db-summary">' +
+        '<span class="comparison-tag">Assunto curado · ' + esc(String(ev.totalVeiculos || grupos.length)) + ' veículos' + (upd ? ' · atualizado ' + esc(upd) : '') + '</span>' +
+        '<h3>' + esc(ev.titulo || '') + '</h3>' +
+        (resumo && resumo !== ev.titulo ? '<p>' + esc(resumo) + '</p>' : '') +
+        '</header><div class="compare-curated-db-results"></div>';
+      var resEl = panel.querySelector('.compare-curated-db-results');
+      renderComparisonResultsUI(resEl, {
+        termo: ev.titulo,
+        periodo: '7d',
+        grupos: grupos,
+        consensoFactual: Array.isArray(ev.consensoFactual) ? ev.consensoFactual : []
+      }, {
+        query: hubCuratedState.q || ev.titulo,
+        termoEfetivo: ev.titulo,
+        foiCorrigido: false,
+        fromHotCompare: true,
+        contextLabel: scopeMeta.name,
+        countryCode: scopeMeta.code,
+        cont: scopeMeta.cont,
+        topic: '',
+        period: '7d'
+      });
+      if (doScroll && panel.scrollIntoView) {
+        try { panel.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { }
+      }
+    }
+
+    function loadCuratedHighlightLegacy(scope) {
       var sc = String(scope || hubCompareState.scope || 'BR').toUpperCase();
       if (!resultsEl || hubCompareState.query) return;
       var mySeq = ++hubHighlightSeq;
@@ -11852,7 +12032,7 @@
       });
     }
 
-    function runHubCompareSearch(rawQ, searchOpts) {
+    function runHubLiveSearch(rawQ, searchOpts) {
       searchOpts = searchOpts || {};
       var q = String(rawQ || '').trim();
       hubCompareState.query = q;
@@ -11919,7 +12099,7 @@
           var nextPer = nextPerMap[periodo];
           if (nextPer && (!backendData || backendData.periodo !== nextPer) && !hadError) {
             hubCompareState.period = nextPer;
-            runHubCompareSearch(q, {
+            runHubLiveSearch(q, {
               period: nextPer,
               refresh: searchOpts.refresh,
               _triedShortTerm: searchOpts._triedShortTerm,
@@ -11932,7 +12112,7 @@
         if (!searchOpts._triedShortTerm && !hadError) {
           var centralTerm = extrairTermoAssuntoBusca(q);
           if (centralTerm && centralTerm.length >= 2 && norm(centralTerm) !== norm(q)) {
-            runHubCompareSearch(centralTerm, {
+            runHubLiveSearch(centralTerm, {
               period: periodo,
               refresh: searchOpts.refresh,
               manualPeriod: searchOpts.manualPeriod,
@@ -12040,7 +12220,7 @@
           '</div>' +
           '</div>';
         var b30 = resultsEl.querySelector('#hub-try-30d');
-        if (b30) b30.addEventListener('click', function () { runHubCompareSearch(q, { period: '30d', manualPeriod: true }); });
+        if (b30) b30.addEventListener('click', function () { runHubLiveSearch(q, { period: '30d', manualPeriod: true }); });
         var bGl = resultsEl.querySelector('#hub-try-global');
         if (bGl) bGl.addEventListener('click', function () {
           hubCompareState.scope = 'GLOBAL';
@@ -12051,7 +12231,7 @@
           });
           renderHubTrendingChips();
           loadCompareHubTrending('GLOBAL', renderHubTrendingChips);
-          runHubCompareSearch(q, { period: periodo });
+          runHubLiveSearch(q, { period: periodo });
         });
         return;
       }
@@ -12067,10 +12247,10 @@
         topic: '',
         period: periodo,
         onPeriodChange: function (per) {
-          runHubCompareSearch(q, { period: per, manualPeriod: true });
+          runHubLiveSearch(q, { period: per, manualPeriod: true });
         },
         onRefresh: function () {
-          runHubCompareSearch(q, { period: periodo, manualPeriod: true, refresh: true });
+          runHubLiveSearch(q, { period: periodo, manualPeriod: true, refresh: true });
         }
       });
     }

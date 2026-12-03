@@ -175,11 +175,30 @@ def carregar_shorts_automaticos(limite: int = 10) -> List[Dict[str, Any]]:
     candidatos_shorts.sort(key=_chave_ordem, reverse=True)
     candidatos_videos.sort(key=_chave_ordem, reverse=True)
 
-    # Prioriza shorts comprovados e completa com vídeos recentes
-    selecionados = candidatos_shorts[:limite]
-    if len(selecionados) < limite:
-        restante = limite - len(selecionados)
-        selecionados.extend(candidatos_videos[:restante])
+    # Prioriza shorts comprovados e completa com vídeos recentes,
+    # garantindo no máximo 1 vídeo por canal enquanto houver diversidade suficiente.
+    pool_ordenado = candidatos_shorts + candidatos_videos
+    selecionados: List[Dict[str, Any]] = []
+    sobras: List[Dict[str, Any]] = []
+    canais_vistos: Set[str] = set()
+
+    for item in pool_ordenado:
+        canal_norm = str(item.get("canal") or "").strip().lower()
+        if canal_norm and canal_norm in canais_vistos:
+            sobras.append(item)
+            continue
+        if canal_norm:
+            canais_vistos.add(canal_norm)
+        selecionados.append(item)
+        if len(selecionados) >= limite:
+            break
+
+    # Só completa com vídeos de canais repetidos caso não existam canais distintos suficientes
+    if len(selecionados) < limite and sobras:
+        for item in sobras:
+            selecionados.append(item)
+            if len(selecionados) >= limite:
+                break
 
     # Reatribuir a ordem sequencial 1..N
     resultado: List[Dict[str, Any]] = []

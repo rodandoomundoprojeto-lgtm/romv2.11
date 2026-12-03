@@ -70,6 +70,33 @@ async function fetchJsonAsset(path, request, env) {
   return null;
 }
 
+function diversificarShortsPorCanal(shorts, maxItems = null, minItens = 6) {
+  const unicos = [];
+  const sobras = [];
+  const canaisVistos = new Set();
+
+  for (const item of Array.isArray(shorts) ? shorts : []) {
+    if (!item || typeof item !== 'object') continue;
+    const canalNorm = String(item.canal || item.fonte_nome || '').trim().toLowerCase();
+    if (canalNorm && canaisVistos.has(canalNorm)) {
+      sobras.push(item);
+      continue;
+    }
+    if (canalNorm) canaisVistos.add(canalNorm);
+    unicos.push(item);
+    if (maxItems && unicos.length >= maxItems) break;
+  }
+
+  const alvoMin = maxItems || minItens;
+  if (unicos.length < alvoMin && sobras.length > 0) {
+    for (const item of sobras) {
+      unicos.push(item);
+      if (unicos.length >= alvoMin) break;
+    }
+  }
+  return unicos;
+}
+
 export async function carregarDadosPilulasShorts(request, env) {
   // 1. Tentar ler do backend FastAPI se configurado
   const backendUrl = String((env && env.CURADORIA_BACKEND_URL) || '').trim().replace(/\/+$/, '');
@@ -92,12 +119,14 @@ export async function carregarDadosPilulasShorts(request, env) {
   if (dadosArq && typeof dadosArq === 'object') {
     const config = { ...DEFAULT_CONFIG, ...(dadosArq.config || {}) };
     let shorts = Array.isArray(dadosArq.shorts) ? dadosArq.shorts : [];
-    const shortsAtivos = shorts.filter((s) => s && s.ativo !== false);
+    const shortsAtivos = diversificarShortsPorCanal(
+      shorts.filter((s) => s && s.ativo !== false),
+    );
 
     if (shortsAtivos.length === 0 && config.usar_fallback_youtube !== false) {
       const ytArq = await fetchJsonAsset('/data/noticias_youtube.json', request, env);
       const ytItems = ytArq && Array.isArray(ytArq.items) ? ytArq.items : [];
-      shorts = ytItems.slice(0, 8).map((it, idx) => {
+      shorts = diversificarShortsPorCanal(ytItems, 8).map((it, idx) => {
         const vid = String(it.video_id || '').trim();
         return {
           id: `ps-${vid || idx + 1}`,
@@ -112,6 +141,8 @@ export async function carregarDadosPilulasShorts(request, env) {
           ativo: true,
         };
       });
+    } else {
+      shorts = shortsAtivos;
     }
 
     return {
@@ -129,7 +160,7 @@ export async function carregarDadosPilulasShorts(request, env) {
   // 3. Fallback final a partir de data/noticias_youtube.json
   const ytArq = await fetchJsonAsset('/data/noticias_youtube.json', request, env);
   const ytItems = ytArq && Array.isArray(ytArq.items) ? ytArq.items : [];
-  const shortsFallback = ytItems.slice(0, 6).map((it, idx) => {
+  const shortsFallback = diversificarShortsPorCanal(ytItems, 6).map((it, idx) => {
     const vid = String(it.video_id || '').trim();
     return {
       id: `ps-${vid || idx + 1}`,

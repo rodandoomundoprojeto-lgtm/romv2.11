@@ -40,12 +40,17 @@ class TestPilulasShortsAutomacao(unittest.TestCase):
         self.assertGreaterEqual(len(payload["shorts"]), 5)
         self.assertGreaterEqual(len(payload["pilulas_faixa"]), 4)
 
-        # Testa se os shorts possuem campos essenciais
+        # Testa se os shorts possuem campos essenciais e não repetem canal
+        canais = []
         for s in payload["shorts"]:
             self.assertTrue(s["video_id"], f"Short sem video_id: {s}")
             self.assertTrue(s["titulo"], f"Short sem título: {s}")
             self.assertTrue(s["url"].startswith("http"), f"URL inválida: {s}")
             self.assertTrue(s["thumbnail"].startswith("http"), f"Thumbnail inválida: {s}")
+            canal_norm = str(s.get("canal") or "").strip().lower()
+            if canal_norm:
+                canais.append(canal_norm)
+        self.assertEqual(len(canais), len(set(canais)), f"Canais repetidos nos shorts: {canais}")
 
     def test_pilulas_faixa_rotas_validas_regra_11(self):
         """Testa se todas as pílulas geradas apontam para rotas internas comprovadamente válidas (Regra 11)."""
@@ -76,6 +81,12 @@ class TestPilulasShortsAutomacao(unittest.TestCase):
         self.assertIn("shorts", dados)
         self.assertIn("pilulas_faixa", dados)
         self.assertGreaterEqual(len(dados["shorts"]), 5)
+        canais = [
+            str(s.get("canal") or "").strip().lower()
+            for s in dados["shorts"]
+            if str(s.get("canal") or "").strip()
+        ]
+        self.assertEqual(len(canais), len(set(canais)), f"Canais repetidos em /v2/pilulas-shorts: {canais}")
 
     def test_paridade_html_shorts(self):
         """Verifica a paridade de elementos de pílulas e shorts entre index.html e 200.html."""

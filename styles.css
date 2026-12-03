@@ -17229,3 +17229,18 @@ body.dark .dossie-impact-card.aud-empresas .dossie-impact-badge {
     text-align: center;
   }
 }
+
+/* ===== Comparar curado (banco) ===== */
+.compare-curated-db { margin: 20px 0 14px; }
+.compare-curated-db-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.compare-curated-db-head h2 { margin: 0 0 4px; font-size: 1.15rem; }
+.compare-curated-db-head p { margin: 0; opacity: .75; font-size: .9rem; }
+.compare-curated-db-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.compare-curated-db-card { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line, rgba(128,128,128,.3)); background: var(--surface, rgba(128,128,128,.06)); color: inherit; cursor: pointer; font: inherit; }
+.compare-curated-db-card:hover, .compare-curated-db-card:focus-visible { border-color: var(--accent, #3b82f6); }
+.compare-curated-db-card.is-active { border-color: var(--accent, #3b82f6); box-shadow: 0 0 0 2px rgba(59,130,246,.25); }
+.compare-curated-db-card .compare-curated-title { font-weight: 600; line-height: 1.3; }
+.compare-curated-db-summary { margin: 18px 0 8px; }
+.compare-curated-db-summary h3 { margin: 8px 0 6px; font-size: 1.25rem; }
+.compare-curated-db-summary p { margin: 0; opacity: .85; line-height: 1.5; }
+.is-curated-compare .compare-period-group { display: none; }

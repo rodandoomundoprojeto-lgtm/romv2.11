@@ -510,6 +510,34 @@
     return tryNext(0);
   }
 
+  function diversificarShortsPorCanal(items, maxItems) {
+    var lista = Array.isArray(items) ? items : [];
+    var unicos = [];
+    var sobras = [];
+    var canaisVistos = new Set();
+
+    lista.forEach(function (item) {
+      if (!item) return;
+      var canalNorm = String(item.canal || item.fonte_nome || '').trim().toLowerCase();
+      if (canalNorm && canaisVistos.has(canalNorm)) {
+        sobras.push(item);
+        return;
+      }
+      if (canalNorm) canaisVistos.add(canalNorm);
+      if (!maxItems || unicos.length < maxItems) {
+        unicos.push(item);
+      }
+    });
+
+    var alvoMin = maxItems || 6;
+    if (unicos.length < alvoMin && sobras.length > 0) {
+      for (var i = 0; i < sobras.length && unicos.length < alvoMin; i++) {
+        unicos.push(sobras[i]);
+      }
+    }
+    return unicos;
+  }
+
   function carregarFallbackYoutubeShorts(section) {
     return fetch('/data/noticias_youtube.json?_t=' + Date.now())
       .then(function (res) { return res.json(); })
@@ -525,7 +553,7 @@
 
         youtubeCache = items;
         if (section) section.dataset.hasItems = '1';
-        var topItems = items.slice(0, 10);
+        var topItems = diversificarShortsPorCanal(items, 10);
         garantirTitulosShortsEmPortugues(topItems, function (traduzidos) {
           renderShortsItems(traduzidos);
         });
@@ -569,7 +597,7 @@
           }
 
           var rawShorts = Array.isArray(psData.shorts) ? psData.shorts : [];
-          var activeShorts = rawShorts
+          var sortedShorts = rawShorts
             .filter(function (s) { return s && s.ativo !== false && (s.url || s.video_id); })
             .slice()
             .sort(function (a, b) {
@@ -578,6 +606,7 @@
               if (db !== da) return db - da;
               return (Number(a.ordem) || 999) - (Number(b.ordem) || 999);
             });
+          var activeShorts = diversificarShortsPorCanal(sortedShorts);
 
           if (activeShorts.length > 0) {
             youtubeCache = activeShorts;
@@ -589,23 +618,36 @@
             setupShortsCarouselControls();
             syncShortsVisibility();
 
-            // Se houver menos de 8 itens e fallback ativo, complementa com vídeos recentes
+            // Se houver menos de 8 itens e fallback ativo, complementa com vídeos recentes de canais ainda não exibidos
             if (activeShorts.length < 8 && cfg.usar_fallback_youtube !== false) {
               fetch('/data/noticias_youtube.json?_t=' + Date.now())
                 .then(function (res) { return res.json(); })
                 .then(function (ytData) {
                   var extras = (ytData && Array.isArray(ytData.items)) ? ytData.items : [];
                   var vidsExistentes = new Set(activeShorts.map(function (s) { return s.video_id; }));
+                  var canaisExistentes = new Set(
+                    activeShorts
+                      .map(function (s) { return String(s.canal || s.fonte_nome || '').trim().toLowerCase(); })
+                      .filter(Boolean)
+                  );
                   var adicionados = 0;
                   extras.forEach(function (ex) {
                     var vid = String(ex.video_id || '').trim();
-                    if (vid && !vidsExistentes.has(vid) && activeShorts.length < 10) {
+                    var canalNome = String(ex.canal || ex.fonte_nome || 'Canal RoM').trim();
+                    var canalNorm = canalNome.toLowerCase();
+                    if (
+                      vid &&
+                      !vidsExistentes.has(vid) &&
+                      (!canalNorm || !canaisExistentes.has(canalNorm)) &&
+                      activeShorts.length < 10
+                    ) {
                       vidsExistentes.add(vid);
+                      if (canalNorm) canaisExistentes.add(canalNorm);
                       activeShorts.push({
                         id: 'ps-' + vid,
                         video_id: vid,
                         titulo: String(ex.titulo || '').trim(),
-                        canal: String(ex.canal || ex.fonte_nome || 'Canal RoM').trim(),
+                        canal: canalNome,
                         categoria: String(ex.categoria || 'GEOPOLÍTICA').trim().toUpperCase(),
                         url: String(ex.url || ex.fonte_url || 'https://www.youtube.com/shorts/' + vid).trim(),
                         thumbnail: String(ex.thumbnail || ex.imagem_url || 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg').trim(),

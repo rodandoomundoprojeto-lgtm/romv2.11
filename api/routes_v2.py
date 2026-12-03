@@ -5922,6 +5922,259 @@ def listar_artigos_por_assunto(
 
 
 # ============================================================================
+# COMPARAR CURADO (contrato .agents/contracts/COMPARAR-CURADO-BANCO.md)
+# ============================================================================
+
+_COMPARAR_PAISES_EU = [
+    "EU", "FR", "DE", "ES", "IT", "PT", "GB", "UK", "NL", "BE", "PL", "SE", "NO",
+    "DK", "FI", "IE", "AT", "CH", "GR", "CZ", "HU", "RO", "BG", "HR", "SK", "SI",
+    "LT", "LV", "EE", "UA", "MD", "LU",
+]
+_COMPARAR_STATUS = ["ativo", "publicado", "aguardando_revisao"]
+_COMPARAR_STOPWORDS = {
+    "de", "da", "do", "das", "dos", "e", "em", "no", "na", "nos", "nas", "o", "a", "os", "as",
+    "para", "com", "por", "que", "um", "uma", "sobre", "the", "of", "and", "in", "on",
+}
+
+
+def _comparar_norm(texto: Any) -> str:
+    s = unicodedata.normalize("NFD", str(texto or ""))
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return re.sub(r"\s+", " ", s.lower()).strip()
+
+
+def _comparar_dominio(url: str) -> str:
+    m = re.match(r"^https?://([^/\s?#]+)", url or "", re.IGNORECASE)
+    return re.sub(r"^www\.", "", m.group(1).lower()) if m else ""
+
+
+def _comparar_url_valida(url: Any) -> str:
+    u = str(url or "").strip()
+    return u if re.match(r"^https?://[^\s]+$", u, re.IGNORECASE) else ""
+
+
+def _comparar_pontuar(q_norm: str, tokens: List[str], titulo: str, corpo: str, n_veic: int) -> int:
+    """Pontuação ponderada: frase exata > todos os termos > termos parciais > nº de veículos."""
+    if not q_norm:
+        return 10 + n_veic
+    t_norm, c_norm = _comparar_norm(titulo), _comparar_norm(corpo)
+    score = 0
+    frase = re.compile(r"(?<![a-z0-9])" + re.escape(q_norm))
+    if frase.search(t_norm):
+        score += 100
+    elif frase.search(c_norm):
+        score += 70
+    achados = 0
+    for tk in tokens:
+        padrao = re.compile(r"(?<![a-z0-9])" + re.escape(tk))
+        em_titulo = bool(padrao.search(t_norm))
+        em_corpo = bool(padrao.search(c_norm))
+        if em_titulo:
+            score += 20
+        elif em_corpo:
+            score += 8
+        if em_titulo or em_corpo:
+            achados += 1
+    if tokens and achados == len(tokens):
+        score += 60
+    if score <= 0:
+        return 0
+    return score + 5 * n_veic
+
+
+def _comparar_filtro_pais(pais: str, params: List[Any]) -> str:
+    if pais == "GLOBAL":
+        return ""
+    if pais == "EU":
+        params.append(_COMPARAR_PAISES_EU)
+        return " AND paises_envolvidos && %s::text[]"
+    params.append(pais)
+    return " AND %s = ANY(paises_envolvidos)"
+
+
+def _comparar_montar_grupos(itens: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    grupos: Dict[str, Dict[str, Any]] = {}
+    for it in itens:
+        url = _comparar_url_valida(it.get("url"))
+        nome = str(it.get("veiculo") or "").strip()
+        if not url or not nome:
+            continue
+        chave = _comparar_norm(nome)
+        dom = _comparar_dominio(url)
+        g = grupos.setdefault(chave, {
+            "veiculo": nome, "dominio": dom, "urlVeiculo": f"https://{dom}/" if dom else "",
+            "vies": "I", "independente": False, "estatal": False,
+            "pais": str(it.get("pais") or "")[:2].upper(), "artigos": [],
+        })
+        g["artigos"].append({
+            "titulo": str(it.get("titulo") or "").strip(),
+            "resumo": str(it.get("resumo") or "").strip(),
+            "enfoque": str(it.get("enfoque") or "").strip(),
+            "url": url,
+            "publicadoEm": it.get("publicadoEm"),
+            "aderencia": "exato",
+        })
+    return [g for g in grupos.values() if g["artigos"]]
+
+
+@router.get("/v2/comparar-curados")
+def listar_comparar_curados(
+    response: Response,
+    q: Optional[str] = Query(None, description="Termo de busca (opcional)"),
+    pais: str = Query("BR", description="BR | US | EU | GLOBAL (ou ISO-2)"),
+    limit: int = Query(20, ge=1, le=50),
+    _t: Optional[str] = Query(None, description="Timestamp de cache-busting"),
+    conn: Any = Depends(get_db),
+) -> Dict[str, Any]:
+    """Eventos/notícias já apurados e curados no banco com >= 2 veículos distintos."""
+    aplicar_no_cache_headers(response)
+    pais_n = (pais or "BR").strip().upper() or "BR"
+    termo = (q or "").strip()
+    q_norm = _comparar_norm(termo)
+    tokens = [t for t in re.split(r"[^a-z0-9\-]+", q_norm) if len(t) >= 2 and t not in _COMPARAR_STOPWORDS]
+    base = {"ok": True, "fonte": "banco_curado", "query": termo, "pais": pais_n, "totalEventos": 0, "eventos": []}
+    if conn is None:
+        return base
+
+    candidatos: List[Dict[str, Any]] = []
+    try:
+        with _obter_cursor(conn) as cur:
+            # --- 1) ai_eventos + coberturas ---
+            params: List[Any] = [_COMPARAR_STATUS]
+            filtro = _comparar_filtro_pais(pais_n, params)
+            cur.execute(
+                f"""
+                SELECT id, slug, titulo_evento, categoria, paises_envolvidos, updated_at,
+                    (SELECT cg.payload_json->>'sintese_com_ressalvas' FROM ai_conteudos_gerados cg
+                     WHERE cg.event_id = ai_eventos.id ORDER BY cg.versao DESC LIMIT 1) AS sintese
+                FROM ai_eventos
+                WHERE status = ANY(%s){filtro}
+                ORDER BY updated_at DESC
+                LIMIT 300;
+                """,
+                tuple(params),
+            )
+            eventos = cur.fetchall()
+            ids = [e["id"] for e in eventos]
+            cob_por_ev: Dict[int, List[Dict[str, Any]]] = {}
+            evid_por_ev: Dict[int, List[str]] = {}
+            if ids:
+                cur.execute(
+                    """
+                    SELECT c.event_id, c.veiculo_nome, c.pais_veiculo, c.manchete_original,
+                           c.enfoque_identificado, c.url_original, c.published_at,
+                           COALESCE(f.exibicao_permitida, 'sintese_e_link') AS exibicao_permitida
+                    FROM ai_coberturas_por_veiculo c
+                    LEFT JOIN ai_documentos_coletados d ON d.id = c.documento_id
+                    LEFT JOIN ai_fontes_referencia f ON f.id = d.source_id
+                    WHERE c.event_id = ANY(%s)
+                    ORDER BY c.peso_confianca DESC, c.published_at DESC NULLS LAST;
+                    """,
+                    (ids,),
+                )
+                for r in cur.fetchall():
+                    cob_por_ev.setdefault(r["event_id"], []).append(r)
+                try:
+                    cur.execute(
+                        "SELECT event_id, afirmacao_publicada FROM ai_evidencias "
+                        "WHERE event_id = ANY(%s) AND tipo_evidencia = 'fato_confirmado';",
+                        (ids,),
+                    )
+                    for r in cur.fetchall():
+                        evid_por_ev.setdefault(r["event_id"], []).append(str(r["afirmacao_publicada"]))
+                except Exception:  # noqa: BLE001
+                    conn.rollback()
+
+            for ev in eventos:
+                itens = []
+                enfoques = []
+                for c in cob_por_ev.get(ev["id"], []):
+                    manchete_ok = c.get("exibicao_permitida") == "manchete_sintese_e_link"
+                    enfoque = str(c.get("enfoque_identificado") or "")
+                    enfoques.append(enfoque)
+                    itens.append({
+                        "veiculo": c.get("veiculo_nome"), "pais": c.get("pais_veiculo"),
+                        "titulo": (c.get("manchete_original") if manchete_ok and c.get("manchete_original") else enfoque),
+                        "resumo": enfoque, "enfoque": enfoque, "url": c.get("url_original"),
+                        "publicadoEm": _serializar_valor_temporal(c.get("published_at")),
+                    })
+                grupos = _comparar_montar_grupos(itens)
+                if len(grupos) < 2:
+                    continue
+                titulo = ev["titulo_evento"]
+                resumo = ev.get("sintese") or titulo
+                score = _comparar_pontuar(q_norm, tokens, titulo, f"{resumo} {' '.join(enfoques)}", len(grupos))
+                if score <= 0:
+                    continue
+                candidatos.append({
+                    "slug": ev["slug"], "titulo": titulo, "resumo": resumo, "categoria": ev["categoria"],
+                    "paises_envolvidos": list(ev.get("paises_envolvidos") or []),
+                    "atualizado_em": _serializar_valor_temporal(ev.get("updated_at")),
+                    "origem_tabela": "ai_eventos", "totalVeiculos": len(grupos), "relevancia": score,
+                    "consensoFactual": evid_por_ev.get(ev["id"], [])[:3], "grupos": grupos,
+                    "_ts": _serializar_valor_temporal(ev.get("updated_at")) or "",
+                })
+
+            # --- 2) ai_noticias_quentes com >= 2 veículos ---
+            params = [_COMPARAR_STATUS]
+            filtro = _comparar_filtro_pais(pais_n, params)
+            cur.execute(
+                f"""
+                SELECT slug, titulo_curto, resumo_pulso, impacto_pratico, categoria, paises_envolvidos,
+                       veiculos_origem, fontes_urls, palavras_chave, updated_at
+                FROM ai_noticias_quentes
+                WHERE status = ANY(%s){filtro}
+                  AND COALESCE(array_length(veiculos_origem, 1), 0) >= 2
+                ORDER BY updated_at DESC
+                LIMIT 300;
+                """,
+                tuple(params),
+            )
+            ja = {_comparar_norm(c["titulo"]) for c in candidatos} | {c["slug"] for c in candidatos}
+            for r in cur.fetchall():
+                if r["slug"] in ja or _comparar_norm(r["titulo_curto"]) in ja:
+                    continue
+                veic = list(r.get("veiculos_origem") or [])
+                urls = list(r.get("fontes_urls") or [])
+                ts = _serializar_valor_temporal(r.get("updated_at"))
+                itens = [
+                    {"veiculo": v, "pais": "", "titulo": r["titulo_curto"], "resumo": r["resumo_pulso"],
+                     "enfoque": "", "url": urls[i] if i < len(urls) else "", "publicadoEm": ts}
+                    for i, v in enumerate(veic)
+                ]
+                grupos = _comparar_montar_grupos(itens)
+                if len(grupos) < 2:
+                    continue
+                corpo = f"{r['resumo_pulso']} {r.get('impacto_pratico') or ''} {' '.join(r.get('palavras_chave') or [])}"
+                score = _comparar_pontuar(q_norm, tokens, r["titulo_curto"], corpo, len(grupos))
+                if score <= 0:
+                    continue
+                candidatos.append({
+                    "slug": r["slug"], "titulo": r["titulo_curto"], "resumo": r["resumo_pulso"],
+                    "categoria": r["categoria"], "paises_envolvidos": list(r.get("paises_envolvidos") or []),
+                    "atualizado_em": ts, "origem_tabela": "ai_noticias_quentes",
+                    "totalVeiculos": len(grupos), "relevancia": score,
+                    "consensoFactual": [x for x in [r.get("impacto_pratico")] if x][:1],
+                    "grupos": grupos, "_ts": ts or "",
+                })
+    except Exception as e:  # noqa: BLE001
+        try:
+            conn.rollback()
+        except Exception:  # noqa: BLE001
+            pass
+        print(f"[Aviso] Erro em /v2/comparar-curados: {e}")
+        return base
+
+    candidatos.sort(key=lambda c: (c["relevancia"], c["totalVeiculos"], c["_ts"]), reverse=True)
+    saida = candidatos[:limit]
+    for c in saida:
+        c.pop("_ts", None)
+    base["eventos"] = saida
+    base["totalEventos"] = len(saida)
+    return base
+
+
+# ============================================================================
 # 11. ENDPOINTS ATLAS VIVO (CONTRATO ATLAS-VIVO.md — PARTES 1, 2 E 4)
 # ============================================================================
 
@@ -6976,6 +7229,39 @@ def _pilulas_faixa_padrao() -> List[Dict[str, Any]]:
     ]
 
 
+def _diversificar_shorts_por_canal(
+    shorts: List[Dict[str, Any]],
+    limite: Optional[int] = None,
+    min_itens: int = 6,
+) -> List[Dict[str, Any]]:
+    """Evita exibir múltiplos vídeos do mesmo canal na vitrine de Shorts & Pílulas."""
+    unicos: List[Dict[str, Any]] = []
+    sobras: List[Dict[str, Any]] = []
+    canais_vistos = set()
+
+    for item in shorts:
+        if not isinstance(item, dict):
+            continue
+        canal_norm = str(item.get("canal") or item.get("fonte_nome") or "").strip().lower()
+        if canal_norm and canal_norm in canais_vistos:
+            sobras.append(item)
+            continue
+        if canal_norm:
+            canais_vistos.add(canal_norm)
+        unicos.append(item)
+        if limite is not None and len(unicos) >= limite:
+            break
+
+    alvo_min = limite if limite is not None else min_itens
+    if len(unicos) < alvo_min and sobras:
+        for item in sobras:
+            unicos.append(item)
+            if len(unicos) >= alvo_min:
+                break
+
+    return unicos
+
+
 def _carregar_sugestoes_youtube(limit: int = 20) -> List[Dict[str, Any]]:
     """Lê os vídeos recentes de data/noticias_youtube.json para importação rápida ou fallback."""
     arq = Path(__file__).resolve().parent.parent / "data" / "noticias_youtube.json"
@@ -7115,14 +7401,32 @@ def obter_pilulas_shorts_publico(
     shorts = list(dados.get("shorts") or [])
 
     shorts_ativos = [s for s in shorts if isinstance(s, dict) and s.get("ativo", True)]
+    shorts_ativos.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
+    shorts_ativos = _diversificar_shorts_por_canal(shorts_ativos)
+
     if len(shorts_ativos) < 8 and config.get("usar_fallback_youtube", True):
         vids_existentes = {str(s.get("video_id") or "").strip() for s in shorts_ativos}
-        sugestoes = _carregar_sugestoes_youtube(limit=12)
+        canais_existentes = {
+            str(s.get("canal") or s.get("fonte_nome") or "").strip().lower()
+            for s in shorts_ativos
+            if str(s.get("canal") or s.get("fonte_nome") or "").strip()
+        }
+        sugestoes = _diversificar_shorts_por_canal(_carregar_sugestoes_youtube(limit=40), limite=20)
         for sug in sugestoes:
             vid = str(sug.get("video_id") or "").strip()
-            if vid and vid not in vids_existentes and len(shorts_ativos) < 10:
+            canal_norm = str(sug.get("canal") or sug.get("fonte_nome") or "").strip().lower()
+            if (
+                vid
+                and vid not in vids_existentes
+                and (not canal_norm or canal_norm not in canais_existentes)
+                and len(shorts_ativos) < 10
+            ):
                 vids_existentes.add(vid)
+                if canal_norm:
+                    canais_existentes.add(canal_norm)
                 shorts_ativos.append(sug)
+        shorts = shorts_ativos
+    else:
         shorts = shorts_ativos
 
     shorts.sort(key=lambda s: (not bool(s.get("destaque")), int(s.get("ordem") or 999)))
