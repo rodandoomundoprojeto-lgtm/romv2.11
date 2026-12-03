@@ -2,160 +2,186 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T05:30:00Z",
-  "batch_id": "20261203-0529",
+  "updatedAt": "2026-12-03T06:13:08Z",
+  "batch_id": "20261203-0613",
   "temas_ativos": [
     {
-      "slug": "cupula-mercosul-desgaste-argentina-integracao",
-      "titulo_tema": "Cúpula do Mercosul no Uruguai e Tensões Regionais com a Argentina",
+      "slug": "pec-seguranca-publica-alckmin-ministerio",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Promulgação da PEC da Segurança e Alckmin no novo Ministério",
+      "sintese_nerd": "A articulação política do governo Lula culminou na criação de uma nova pasta e na promulgação da PEC da Segurança pelo Congresso, redesenhando as diretrizes de segurança pública nacional sob a gestão de Geraldo Alckmin. A mudança institucional altera o pacto federativo e exige cooperação estreita entre estados e União no combate ao crime organizado.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Destacar análises sobre a reestruturação da segurança pública federal e a nomeação de Alckmin.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
       "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:30:00Z",
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "argentina",
-        "montevideu",
-        "integracao regional",
-        "comercio exterior"
-      ],
-      "gatilho_vitrine": "Acompanhe os desdobramentos diplomáticos e econômicos da Cúpula do Mercosul diante do isolamento e atritos comerciais entre Brasil e Argentina.",
-      "sintese_nerd": "O encontro dos líderes do Mercosul em Montevidéu ocorre sob forte tensão política entre os governos de Brasil e Argentina, ameaçando o avanço de pautas comerciais integradas do bloco. Para o Brasil, a coesão regional é vital para negociar acordos internacionais em bloco e blindar o comércio exterior contra volatilidades globais.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "risco-fiscal-projetos-congresso-orcamento",
-      "titulo_tema": "Avanço do Risco Fiscal e Propostas de Aumento de Gastos no Congresso",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
+      "categoria_primaria": "Politica",
       "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T05:30:00Z",
-      "palavras_chave_busca": [
-        "risco fiscal",
-        "congress nacional",
-        "gastos publicos",
-        "orcamento 2026",
-        "politica fiscal",
-        "insper"
-      ],
-      "gatilho_vitrine": "Entenda como o volume de projetos com viés de alta de gastos no Congresso pressiona o teto fiscal e afeta diretamente as expectativas de juros e inflação.",
-      "sintese_nerd": "Monitoramentos recentes indicam que um terço dos projetos em tramitação no Legislativo brasileiro em 2026 carrega riscos de expansão dos gastos públicos. Essa pressão sobre o arcabouço fiscal compromete a credibilidade macroeconômica do país, encarecendo o crédito e afetando o custo de vida dos cidadãos.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "eua-polemica-exportacao-chips-nvidia-congresso",
-      "titulo_tema": "Escrutínio do Congresso dos EUA sobre Exportação de Semicondutores da Nvidia",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:30:00Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "chips",
-        "semicondutores",
-        "estados unidos",
-        "china",
-        "geopolitica tecnologica"
-      ],
-      "gatilho_vitrine": "Veja os desdobramentos das investigações do Congresso americano sobre a exportação de tecnologia de ponta e semicondutores para a China.",
-      "sintese_nerd": "Depoimentos contraditórios de executivos da Nvidia perante legisladores americanos evidenciam a intensa disputa geopolítica pelo domínio tecnológico global. Restrições severas ao comércio de semicondutores redefinem as cadeias globais de suprimento de inteligência artificial e tecnologia.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "tributacao-renda-era-digital-ocde",
-      "titulo_tema": "Tributação da Renda na Era Digital e os Desafios dos Dois Pilares da OCDE",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 85,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-07T05:30:00Z",
-      "palavras_chave_busca": [
-        "tributacao digital",
-        "ocde",
-        "dois pilares",
-        "nexo fisico",
-        "reforma tributaria",
-        "economia digital"
-      ],
-      "gatilho_vitrine": "Explore as transformações jurídicas e fiscais na cobrança de impostos de grandes multinacionais de tecnologia na era digital.",
-      "sintese_nerd": "A obsolescência do conceito físico de tributação corporativa força governos a adotarem as diretrizes globais dos Dois Pilares da OCDE. Essa reestruturação fiscal altera a arrecadação de países emergentes como o Brasil frente aos gigantes globais da tecnologia.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T03:31:46Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
-      ],
-      "titulo_tema": "Congresso Nacional promulga PEC da Segurança Pública e Alckmin assumirá nova pasta",
-      "resumo_pulso": "Conforme apuração do G1 Política, o Congresso Nacional realiza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública nesta quinta-feira, logo após o anúncio de que o vice-presidente Geraldo Alckmin comandará o recriado Ministério da Segurança Pública.",
-      "sintese_nerd": "Redesenha a arquitetura de segurança pública e a articulação federativa do governo federal a partir de Brasília.",
-      "titulo_curto": "Congresso Nacional promulga PEC da Segurança Pública e Alckmin assumirá nova pasta",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "congresso nacional",
-        "ministério da segurança pública"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-03T03:00:00Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Política, o Congresso Nacional realiza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública nesta quinta-feira, logo após o anúncio de que o vice-presidente Geraldo Alckmin comandará o recriado Ministério da Segurança Pública.",
-      "impacto_pratico": "Redesenha a arquitetura de segurança pública e a articulação federativa do governo federal a partir de Brasília.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
         "pec da segurança",
         "geraldo alckmin",
+        "ministério da segurança pública",
         "congresso nacional",
-        "ministério da segurança pública"
+        "davi alcolumbre",
+        "governo lula"
       ]
+    },
+    {
+      "slug": "cupula-mercosul-brasil-uruguai-argentina",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Cúpula do Mercosul em Montevidéu e tensões regionais",
+      "sintese_nerd": "O desembarque do presidente Lula em Montevidéu para a cúpula do Mercosul ocorre em meio a fortes desgastes diplomáticos com a Argentina e impasses comerciais na transição da presidência rotativa do bloco. A coesão das negociações em bloco é posta à prova diante de interesses unilaterais e divergências macroeconômicas entre os países membros.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Focar nos desafios diplomáticos do Brasil e nos impasses comerciais durante a cúpula do bloco sul-americano.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "mercosul",
+        "luiz inácio lula da silva",
+        "montevidéu",
+        "argentina",
+        "uruguai",
+        "comércio exterior",
+        "integração regional"
+      ]
+    },
+    {
+      "slug": "risco-fiscal-projetos-congresso-2026",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Risco fiscal impacta um terço dos projetos no Congresso em 2026",
+      "sintese_nerd": "Um terço das propostas legislativas em tramitação no Congresso em 2026 apresenta forte viés de alta nos gastos públicos, acendendo o sinal amarelo para o equilíbrio fiscal do país. O avanço de pautas expansionistas sem a devida contrapartida de receitas pressiona as contas públicas e desafia a credibilidade da âncora fiscal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Exibir o monitoramento do Insper sobre a pressão de gastos nas propostas legislativas em tramitação.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "risco fiscal",
+        "congresso nacional",
+        "contas públicas",
+        "insper",
+        "gastos públicos",
+        "orçamento"
+      ]
+    },
+    {
+      "slug": "eua-posicao-russia-ucrania-misseis",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "EUA sinalizam abertura para Polônia interceptar mísseis russos",
+      "sintese_nerd": "A declaração de Marco Rubio sinalizando apoio à proposta polonesa de interceptar mísseis russos sobre o espaço aéreo ucraniano eleva o patamar de envolvimento da OTAN no conflito. A escalada militar ocorre em meio a intensos bombardeios contra infraestruturas energéticas e residenciais na Ucrânia, acirrando as tensões geopolíticas globais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Noticiar a declaração de autoridades americanas sobre a defesa aérea ucraniana e o envolvimento de aliados da OTAN.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "marco rubio",
+        "ucrânia",
+        "polônia",
+        "otan",
+        "mísseis russos",
+        "zaporizhzhia",
+        "conflito europeu"
+      ]
+    },
+    {
+      "slug": "cbf-perda-patrocinios-bets-cortes",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Fim de patrocínios de apostas gera rombo bilionário na CBF",
+      "sintese_nerd": "A retração nos patrocínios de empresas de apostas esportivas provocou uma perda estimada em centenas de milhões de reais no orçamento da CBF para 2027, forçando cortes operacionais na seleção brasileira. O enxugamento financeiro evidencia a dependência recente do esporte em relação a este setor regulado de receitas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Contextou o impacto financeiro da proibição ou retração de contratos de bets no orçamento do futebol brasileiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "cbf",
+        "apostas esportivas",
+        "bets",
+        "futebol brasileiro",
+        "finanças do esporte",
+        "carlo ancelotti"
+      ]
+    },
+    {
+      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "titulo_tema": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 95,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T15:31:46Z",
+      "palavras_chave_busca": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "congresso nacional",
+        "ministério da segurança"
+      ],
+      "palavras_chave": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "congresso nacional",
+        "ministério da segurança"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
+      "sintese_nerd": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
+      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
+      ],
+      "data_publicacao": "2026-12-03T03:00:00Z",
+      "updated_at": "2026-12-03T06:13:08Z"
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -802,200 +828,45 @@
         "guerra",
         "drones"
       ]
-    },
-    {
-      "slug": "uniao-europeia-proibe-ia-nudez-nao-consensual",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T16:19:10Z",
-      "updated_at": "2026-12-02T16:19:10Z",
-      "fontes_urls": [
-        "https://g1.globo.com/tecnologia/noticia/2026/12/02/uniao-europeia-proibi-ia-que-cria-imagens-sexualizadas.ghtml"
-      ],
-      "titulo_tema": "União Europeia proíbe inteligência artificial de nudez não consensual e cobra gigantes tecnológicas",
-      "resumo_pulso": "Conforme apuração do G1 Economia, entrou em vigor nesta quarta-feira a proibição da União Europeia contra sistemas de IA geradores de imagens sexualizadas sem consentimento, enquanto a Comissão Europeia solicitou explicações à Apple, Google e Meta.",
-      "sintese_nerd": "Modifica as diretrizes de moderação de conteúdo e segurança digital para grandes plataformas de tecnologia que operam na Europa e globalmente.",
-      "titulo_curto": "União Europeia proíbe inteligência artificial de nudez não consensual e cobra gigantes tecnológicas",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "inteligência artificial",
-        "união europeia",
-        "regulação",
-        "big techs"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-02T16:02:00Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Economia, entrou em vigor nesta quarta-feira a proibição da União Europeia contra sistemas de IA geradores de imagens sexualizadas sem consentimento, enquanto a Comissão Europeia solicitou explicações à Apple, Google e Meta.",
-      "impacto_pratico": "Modifica as diretrizes de moderação de conteúdo e segurança digital para grandes plataformas de tecnologia que operam na Europa e globalmente.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "EU",
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "inteligência artificial",
-        "união europeia",
-        "regulação",
-        "big techs"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "cupula-mercosul-desgaste-argentina-integracao",
-      "titulo_tema": "Cúpula do Mercosul no Uruguai e Tensões Regionais com a Argentina",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:30:00Z",
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "argentina",
-        "montevideu",
-        "integracao regional",
-        "comercio exterior"
-      ],
-      "gatilho_vitrine": "Acompanhe os desdobramentos diplomáticos e econômicos da Cúpula do Mercosul diante do isolamento e atritos comerciais entre Brasil e Argentina.",
-      "sintese_nerd": "O encontro dos líderes do Mercosul em Montevidéu ocorre sob forte tensão política entre os governos de Brasil e Argentina, ameaçando o avanço de pautas comerciais integradas do bloco. Para o Brasil, a coesão regional é vital para negociar acordos internacionais em bloco e blindar o comércio exterior contra volatilidades globais.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "risco-fiscal-projetos-congresso-orcamento",
-      "titulo_tema": "Avanço do Risco Fiscal e Propostas de Aumento de Gastos no Congresso",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T05:30:00Z",
-      "palavras_chave_busca": [
-        "risco fiscal",
-        "congress nacional",
-        "gastos publicos",
-        "orcamento 2026",
-        "politica fiscal",
-        "insper"
-      ],
-      "gatilho_vitrine": "Entenda como o volume de projetos com viés de alta de gastos no Congresso pressiona o teto fiscal e afeta diretamente as expectativas de juros e inflação.",
-      "sintese_nerd": "Monitoramentos recentes indicam que um terço dos projetos em tramitação no Legislativo brasileiro em 2026 carrega riscos de expansão dos gastos públicos. Essa pressão sobre o arcabouço fiscal compromete a credibilidade macroeconômica do país, encarecendo o crédito e afetando o custo de vida dos cidadãos.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "eua-polemica-exportacao-chips-nvidia-congresso",
-      "titulo_tema": "Escrutínio do Congresso dos EUA sobre Exportação de Semicondutores da Nvidia",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:30:00Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "chips",
-        "semicondutores",
-        "estados unidos",
-        "china",
-        "geopolitica tecnologica"
-      ],
-      "gatilho_vitrine": "Veja os desdobramentos das investigações do Congresso americano sobre a exportação de tecnologia de ponta e semicondutores para a China.",
-      "sintese_nerd": "Depoimentos contraditórios de executivos da Nvidia perante legisladores americanos evidenciam a intensa disputa geopolítica pelo domínio tecnológico global. Restrições severas ao comércio de semicondutores redefinem as cadeias globais de suprimento de inteligência artificial e tecnologia.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
-    },
-    {
-      "slug": "tributacao-renda-era-digital-ocde",
-      "titulo_tema": "Tributação da Renda na Era Digital e os Desafios dos Dois Pilares da OCDE",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 85,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-07T05:30:00Z",
-      "palavras_chave_busca": [
-        "tributacao digital",
-        "ocde",
-        "dois pilares",
-        "nexo fisico",
-        "reforma tributaria",
-        "economia digital"
-      ],
-      "gatilho_vitrine": "Explore as transformações jurídicas e fiscais na cobrança de impostos de grandes multinacionais de tecnologia na era digital.",
-      "sintese_nerd": "A obsolescência do conceito físico de tributação corporativa força governos a adotarem as diretrizes globais dos Dois Pilares da OCDE. Essa reestruturação fiscal altera a arrecadação de países emergentes como o Brasil frente aos gigantes globais da tecnologia.",
-      "data_publicacao": "2026-12-03T05:30:00Z",
-      "updated_at": "2026-12-03T05:30:00Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
+      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
       "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T03:31:46Z",
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
       "fontes_urls": [
         "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
       ],
-      "resumo_pulso": "Conforme apuração do G1 Política, o Congresso Nacional realiza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública nesta quinta-feira, logo após o anúncio de que o vice-presidente Geraldo Alckmin comandará o recriado Ministério da Segurança Pública.",
-      "titulo_curto": "Congresso Nacional promulga PEC da Segurança Pública e Alckmin assumirá nova pasta",
       "palavras_chave": [
         "PEC da Segurança",
         "Geraldo Alckmin",
         "Congresso Nacional",
-        "Ministério da Segurança Pública"
+        "Ministério da Segurança"
       ],
-      "urgencia_score": 95,
       "data_publicacao": "2026-12-03T03:00:00Z",
-      "impacto_pratico": "Redesenha a arquitetura de segurança pública e a articulação federativa do governo federal a partir de Brasília.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as articulações do Planalto e do Congresso em torno de reformas e pastas ministeriais.",
-          "titulo_existente": "Política no Brasil"
+          "motivo_conexao": "Acompanha as principais articulações institucionais e decisões do Planalto e do Congresso."
         }
-      ]
+      ],
+      "expires_at": "2026-12-03T15:31:46Z",
+      "updated_at": "2026-12-03T06:13:08Z"
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -1659,49 +1530,181 @@
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
+      "titulo_curto": "Audiência no Congresso dos EUA debate restrições e conformidade de chips de IA da Nvidia",
+      "resumo_pulso": "Conforme apuração do New York Times e cobertura internacional, o Congresso dos Estados Unidos intensifica o escrutínio sobre o mercado de semicondutores e a eficácia das barreiras tecnológicas contra a China, acompanhando de perto o cumprimento de regras de exportação de hardware por gigantes como a Nvidia.",
+      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de tecnologia e o ritmo de desenvolvimento de inteligência artificial nos mercados ocidental e asiático.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-03T03:31:46Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/03/em-depoimento-ao-senado-ceo-da-nvidia-vai-dizer-que-empresa-nao-vendeu-chips-a-clientes-que-poderiam-desvia-los-para-a-china.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Mundo, o CEO da Nvidia, Jensen Huang, declarou em depoimento ao Congresso dos Estados Unidos que a companhia não comercializou chips com restrições a clientes suspeitos de desviar os equipamentos para o mercado chinês, reforçando o rigor nas regras de exportação de hardware.",
-      "titulo_curto": "Em depoimento ao Senado, CEO da Nvidia garante conformidade nas vendas de chips de IA",
-      "palavras_chave": [
-        "Nvidia",
-        "Jensen Huang",
-        "Congresso dos EUA",
-        "China",
-        "Chips",
-        "Inteligência Artificial"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-02T08:10:37Z",
-      "impacto_pratico": "Aumenta o escrutínio regulatório sobre a cadeia global de suprimentos de semicondutores e inteligência artificial, afetando mercados parceiros.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Los Angeles Times"
-      ],
-      "relevancia_score": 98,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "US",
-        "CN",
-        "BR"
+        "CN"
       ],
+      "urgencia_score": 98,
+      "relevancia_score": 98,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 24,
+      "veiculos_origem": [
+        "The New York Times - World"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html"
+      ],
+      "palavras_chave": [
+        "Nvidia",
+        "Inteligência Artificial",
+        "China",
+        "Estados Unidos",
+        "Semicondutores"
+      ],
+      "data_publicacao": "2026-12-02T08:10:37Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica como restrições tecnológicas e comerciais são utilizadas como ferramentas de pressão geopolítica.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Explica o uso de restrições tecnológicas e comerciais como instrumentos de pressão geopolítica."
         },
         {
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Relaciona as decisões de Washington com o reflexo nas cadeias industriais globais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
+          "motivo_conexao": "Analisa os reflexos de diretrizes econômicas e comerciais dos EUA nas cadeias industriais."
         }
+      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-03T06:13:08Z"
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "pec-seguranca-publica-alckmin-ministerio",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Promulgação da PEC da Segurança e Alckmin no novo Ministério",
+      "sintese_nerd": "A articulação política do governo Lula culminou na criação de uma nova pasta e na promulgação da PEC da Segurança pelo Congresso, redesenhando as diretrizes de segurança pública nacional sob a gestão de Geraldo Alckmin. A mudança institucional altera o pacto federativo e exige cooperação estreita entre estados e União no combate ao crime organizado.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Destacar análises sobre a reestruturação da segurança pública federal e a nomeação de Alckmin.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "ministério da segurança pública",
+        "congresso nacional",
+        "davi alcolumbre",
+        "governo lula"
+      ]
+    },
+    {
+      "slug": "cupula-mercosul-brasil-uruguai-argentina",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Cúpula do Mercosul em Montevidéu e tensões regionais",
+      "sintese_nerd": "O desembarque do presidente Lula em Montevidéu para a cúpula do Mercosul ocorre em meio a fortes desgastes diplomáticos com a Argentina e impasses comerciais na transição da presidência rotativa do bloco. A coesão das negociações em bloco é posta à prova diante de interesses unilaterais e divergências macroeconômicas entre os países membros.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Focar nos desafios diplomáticos do Brasil e nos impasses comerciais durante a cúpula do bloco sul-americano.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "mercosul",
+        "luiz inácio lula da silva",
+        "montevidéu",
+        "argentina",
+        "uruguai",
+        "comércio exterior",
+        "integração regional"
+      ]
+    },
+    {
+      "slug": "risco-fiscal-projetos-congresso-2026",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Risco fiscal impacta um terço dos projetos no Congresso em 2026",
+      "sintese_nerd": "Um terço das propostas legislativas em tramitação no Congresso em 2026 apresenta forte viés de alta nos gastos públicos, acendendo o sinal amarelo para o equilíbrio fiscal do país. O avanço de pautas expansionistas sem a devida contrapartida de receitas pressiona as contas públicas e desafia a credibilidade da âncora fiscal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Exibir o monitoramento do Insper sobre a pressão de gastos nas propostas legislativas em tramitação.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "risco fiscal",
+        "congresso nacional",
+        "contas públicas",
+        "insper",
+        "gastos públicos",
+        "orçamento"
+      ]
+    },
+    {
+      "slug": "eua-posicao-russia-ucrania-misseis",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "EUA sinalizam abertura para Polônia interceptar mísseis russos",
+      "sintese_nerd": "A declaração de Marco Rubio sinalizando apoio à proposta polonesa de interceptar mísseis russos sobre o espaço aéreo ucraniano eleva o patamar de envolvimento da OTAN no conflito. A escalada militar ocorre em meio a intensos bombardeios contra infraestruturas energéticas e residenciais na Ucrânia, acirrando as tensões geopolíticas globais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Noticiar a declaração de autoridades americanas sobre a defesa aérea ucraniana e o envolvimento de aliados da OTAN.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "marco rubio",
+        "ucrânia",
+        "polônia",
+        "otan",
+        "mísseis russos",
+        "zaporizhzhia",
+        "conflito europeu"
+      ]
+    },
+    {
+      "slug": "cbf-perda-patrocinios-bets-cortes",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T05:58:55Z",
+      "updated_at": "2026-12-03T05:58:55Z",
+      "titulo_tema": "Fim de patrocínios de apostas gera rombo bilionário na CBF",
+      "sintese_nerd": "A retração nos patrocínios de empresas de apostas esportivas provocou uma perda estimada em centenas de milhões de reais no orçamento da CBF para 2027, forçando cortes operacionais na seleção brasileira. O enxugamento financeiro evidencia a dependência recente do esporte em relação a este setor regulado de receitas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T05:58:55Z",
+      "gatilho_vitrine": "Contextou o impacto financeiro da proibição ou retração de contratos de bets no orçamento do futebol brasileiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "cbf",
+        "apostas esportivas",
+        "bets",
+        "futebol brasileiro",
+        "finanças do esporte",
+        "carlo ancelotti"
       ]
     }
   ]
