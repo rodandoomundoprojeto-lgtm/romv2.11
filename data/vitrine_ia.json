@@ -2,166 +2,184 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T09:12:10Z",
-  "batch_id": "20261203-0911",
+  "updatedAt": "2026-12-03T11:37:23Z",
+  "batch_id": "20261203-1137",
   "temas_ativos": [
     {
-      "slug": "ataque-russo-centro-comercial-kiev-vitimas",
-      "titulo_tema": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
-      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
+      "slug": "mexico-limita-importacao-frango-impacto-brasil",
+      "titulo_tema": "México restringe importações de carne sem tarifa e afeta exportadores brasileiros",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T11:37:23Z",
+      "palavras_chave_busca": [
+        "méxico",
+        "exportação de frango",
+        "agronegócio",
+        "balança comercial",
+        "tarifa de importação",
+        "carne suína",
+        "carne bovina"
+      ],
+      "gatilho_vitrine": "Destaque na editoria de Economia as barreiras comerciais impostas pelo México e os reflexos diretos no agronegócio e superávit comercial brasileiro.",
+      "sintese_nerd": "O governo mexicano estabeleceu novas cotas e taxas severas para importação de carnes para segurar preços internos, o que ameaça diretamente um dos mercados mais relevantes para o frango e a carne suína do Brasil. A medida exige adaptação logística e comercial dos produtores brasileiros diante de barreiras protecionistas no exterior.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "estudo-foco-faccoes-transacoes-pix-amazonia-legal",
+      "titulo_tema": "Estudo aponta alta atípica no Pix e expansão de facções criminosas na Amazônia Legal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia",
-        "Resumo_Ultimas"
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T11:37:23Z",
+      "palavras_chave_busca": [
+        "amazônia legal",
+        "pix",
+        "crime organizado",
+        "segurança pública",
+        "fórum brasileiro de segurança pública",
+        "facções criminosas",
+        "violência na fronteira"
+      ],
+      "gatilho_vitrine": "Conecte a expansão territorial de facções criminosas na Amazônia Legal com as movimentações financeiras atípicas via Pix mapeadas pelo Fórum Brasileiro de Segurança Pública.",
+      "sintese_nerd": "Pesquisa recente revela que facções criminosas já estão presentes em mais da metade dos municípios da Amazônia Legal, acompanhadas por saltos incomuns em transações via Pix em dezenas de cidades. O cenário expõe a vulnerabilidade institucional da região fronteiriça e desafia os mecanismos de inteligência financeira do Estado.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "ataques-russia-ucrania-infraestrutura-crise",
+      "titulo_tema": "Escalada de ataques russos deixa regiões da Ucrânia sem energia e agrava crise humanitária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "urgencia_score": 94,
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T21:12:10Z",
+      "relevancia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T23:37:23Z",
       "palavras_chave_busca": [
         "ucrânia",
         "rússia",
+        "ataques aéreos",
+        "infraestrutura energética",
         "kiev",
-        "ataque de drones",
-        "guerra na europa"
+        "guerra na europa",
+        "ukrenergo"
       ],
-      "palavras_chave": [
-        "ucrânia",
-        "rússia",
-        "kiev",
-        "ataque de drones",
-        "guerra na europa"
+      "gatilho_vitrine": "Posicione os recentes bombardeios russos em Kiev e em múltiplas regiões ucranianas no topo do Radar Geopolítico, destacando o impacto nos cortes de energia e civis afetados.",
+      "sintese_nerd": "Novas ofensivas russas em larga escala utilizando dezenas de drones e mísseis atingiram infraestruturas críticas na Ucrânia, resultando em dezenas de mortes e apagões generalizados em múltiplos oblasts. A persistência dos ataques destrói a rede elétrica ucraniana e pressiona o suporte diplomático e humanitário internacional.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "remigracao-vox-espanha-impacto-brasileiros",
+      "titulo_tema": "Nova exigência de remigração do partido Vox na Espanha acende alerta para imigrantes brasileiros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
       ],
-      "gatilho_vitrine": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
-      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
-      "sintese_nerd": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
-      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
+      "rota_editoria": "/cultura",
+      "relevancia_score": 85,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T11:37:23Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "remigração",
+        "partido vox",
+        "imigração brasileira",
+        "itamaraty",
+        "brasileiros na europa",
+        "política migratória"
       ],
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
+      "gatilho_vitrine": "Destaque na editoria de Sociedade e Cultura as propostas de endurecimento migratório na Espanha e o que significam para a expressiva comunidade de brasileiros no país.",
+      "sintese_nerd": "A investida da extrema-direita espanhola com propostas de remigração coloca em evidência a segurança jurídica e social de quase 200 mil brasileiros estabelecidos na Espanha. O debate reflete a crescente polarização política em torno da pauta migratória na Europa e seus reflexos consulares.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "ataque-russo-centro-comercial-kiev-vitimas",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 12,
+      "expires_at": "2026-12-03T21:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html",
         "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
       ],
+      "titulo_tema": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "sintese_nerd": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
+      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "kiev",
+        "ataque de drones",
+        "guerra na europa"
+      ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-12-03T08:58:00Z",
-      "updated_at": "2026-12-03T09:12:10Z"
-    },
-    {
-      "slug": "efeito-trabuco-pib-mercados-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
-      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
-      "origem_pipeline": "curadoria",
+      "gatilho_vitrine": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
       "relevancia_score": 92,
-      "categoria_primaria": "Economia",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Politica",
+        "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "luiz trabuco",
-        "ministério da fazenda",
-        "pib brasileiro",
-        "ibovespa",
-        "política fiscal",
-        "mercado financeiro"
-      ]
-    },
-    {
-      "slug": "jensen-huang-senado-eua-dependencia-ia",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
-      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "jensen huang",
-        "nvidia",
-        "senado dos eua",
-        "inteligência artificial",
-        "segurança nacional",
-        "exportação de chips"
-      ]
-    },
-    {
-      "slug": "virada-direita-espanha-impacto-energia-lula",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
-      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia",
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sánchez",
-        "psoe",
-        "transição energética",
-        "política externa",
-        "governo lula"
+        "ucrânia",
+        "rússia",
+        "kiev",
+        "ataque de drones",
+        "guerra na europa"
       ]
     },
     {
       "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "titulo_tema": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
-      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-04T09:12:10Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "senado dos eua",
-        "inteligência artificial",
-        "china",
-        "semicondutores"
+      "updated_at": "2026-12-03T09:12:10Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
       ],
+      "titulo_tema": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
+      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
+      "sintese_nerd": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "nvidia",
         "jensen huang",
@@ -170,139 +188,140 @@
         "china",
         "semicondutores"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-03T08:49:53Z",
       "gatilho_vitrine": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
-      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
-      "sintese_nerd": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
       "impacto_pratico": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 95,
       "paises_envolvidos": [
         "US",
         "CN"
       ],
-      "veiculos_origem": [
-        "Al Jazeera English"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
-      ],
-      "data_publicacao": "2026-12-03T08:49:53Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "senado dos eua",
+        "inteligência artificial",
+        "china",
+        "semicondutores"
+      ]
     },
     {
       "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
-      "titulo_tema": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
-      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Mobilidade_Fronteiras",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 88,
       "ttl_horas": 24,
       "expires_at": "2026-12-04T09:12:10Z",
-      "palavras_chave_busca": [
-        "tse",
-        "eleições 2026",
-        "justificativa eleitoral",
-        "e-título"
-      ],
-      "palavras_chave": [
-        "tse",
-        "eleições 2026",
-        "justificativa eleitoral",
-        "e-título"
-      ],
-      "gatilho_vitrine": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
-      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
-      "sintese_nerd": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
-      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/03/justificar-ausencia-1-turno-prazo.ghtml"
       ],
+      "titulo_tema": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
+      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "sintese_nerd": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "tse",
+        "eleições 2026",
+        "justificativa eleitoral",
+        "e-título"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-03T03:00:01Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      "gatilho_vitrine": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "tse",
+        "eleições 2026",
+        "justificativa eleitoral",
+        "e-título"
+      ]
     },
     {
       "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
-      "titulo_tema": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
-      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 96,
       "ttl_horas": 12,
       "expires_at": "2026-12-03T15:31:46Z",
-      "palavras_chave_busca": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "senado",
-        "lula",
-        "ministério da segurança pública"
-      ],
-      "palavras_chave": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "senado",
-        "lula",
-        "ministério da segurança pública"
-      ],
-      "gatilho_vitrine": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
-      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
-      "sintese_nerd": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
-      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.poder360.com.br/?p=2657936"
       ],
+      "titulo_tema": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
+      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "sintese_nerd": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
+      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "senado",
+        "lula",
+        "ministério da segurança pública"
+      ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-12-03T03:00:00Z",
-      "updated_at": "2026-12-03T09:12:10Z"
-    },
-    {
-      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
-      "titulo_tema": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
-      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 86,
+      "palavras_chave_busca": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "senado",
+        "lula",
+        "ministério da segurança pública"
+      ]
+    },
+    {
+      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-04T09:12:10Z",
-      "palavras_chave_busca": [
-        "câmara dos deputados",
-        "bndes",
-        "enem",
-        "inovação",
-        "transporte público"
+      "updated_at": "2026-12-03T09:12:10Z",
+      "fontes_urls": [
+        "https://www.youtube.com/watch?v=ZSVzKUxl0sA"
       ],
+      "titulo_tema": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
+      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
+      "sintese_nerd": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
+      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "câmara dos deputados",
         "bndes",
@@ -310,21 +329,30 @@
         "inovação",
         "transporte público"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-03T02:57:04Z",
       "gatilho_vitrine": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
-      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
-      "sintese_nerd": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
       "impacto_pratico": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Câmara dos Deputados"
       ],
-      "fontes_urls": [
-        "https://www.youtube.com/watch?v=ZSVzKUxl0sA"
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-03T02:57:04Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "câmara dos deputados",
+        "bndes",
+        "enem",
+        "inovação",
+        "transporte público"
+      ]
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -464,53 +492,6 @@
       ]
     },
     {
-      "slug": "chuvas-intensas-afetam-transporte-e-aeroportos-rio",
-      "status": "novo",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T10:44:20Z",
-      "updated_at": "2026-12-02T22:44:20Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-afetam-metro-trens-urbanos-e-funcionamento-do-aeroporto-no-rio"
-      ],
-      "titulo_tema": "Prefeitura do Rio decreta Estágio 2 após temporais que afetam trânsito, metrô e aeroportos",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil (EBC), a cidade do Rio de Janeiro entrou em Estágio 2 de alerta devido a fortes chuvas e ventos intensos, que causaram impactos operacionais em linhas de metrô, trens urbanos e no funcionamento de aeroportos locais.",
-      "sintese_nerd": "Cidadãos, passageiros e viajantes devem prever atrasos e transtornos na mobilidade urbana e aérea na capital fluminense.",
-      "titulo_curto": "Prefeitura do Rio decreta Estágio 2 após temporais que afetam trânsito, metrô e aeroportos",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "rio de janeiro",
-        "chuvas",
-        "metrô",
-        "aeroporto",
-        "defesa civil"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T21:59:00Z",
-      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil (EBC), a cidade do Rio de Janeiro entrou em Estágio 2 de alerta devido a fortes chuvas e ventos intensos, que causaram impactos operacionais em linhas de metrô, trens urbanos e no funcionamento de aeroportos locais.",
-      "impacto_pratico": "Cidadãos, passageiros e viajantes devem prever atrasos e transtornos na mobilidade urbana e aérea na capital fluminense.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "rio de janeiro",
-        "chuvas",
-        "metrô",
-        "aeroporto",
-        "defesa civil"
-      ]
-    },
-    {
       "slug": "durigan-lula-decisao-quinta-proposta-ajuste",
       "status": "novo",
       "categoria": "Economia_Comercio",
@@ -607,30 +588,131 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "mexico-limita-importacao-frango-impacto-brasil",
+      "titulo_tema": "México restringe importações de carne sem tarifa e afeta exportadores brasileiros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T11:37:23Z",
+      "palavras_chave_busca": [
+        "méxico",
+        "exportação de frango",
+        "agronegócio",
+        "balança comercial",
+        "tarifa de importação",
+        "carne suína",
+        "carne bovina"
+      ],
+      "gatilho_vitrine": "Destaque na editoria de Economia as barreiras comerciais impostas pelo México e os reflexos diretos no agronegócio e superávit comercial brasileiro.",
+      "sintese_nerd": "O governo mexicano estabeleceu novas cotas e taxas severas para importação de carnes para segurar preços internos, o que ameaça diretamente um dos mercados mais relevantes para o frango e a carne suína do Brasil. A medida exige adaptação logística e comercial dos produtores brasileiros diante de barreiras protecionistas no exterior.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "estudo-foco-faccoes-transacoes-pix-amazonia-legal",
+      "titulo_tema": "Estudo aponta alta atípica no Pix e expansão de facções criminosas na Amazônia Legal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T11:37:23Z",
+      "palavras_chave_busca": [
+        "amazônia legal",
+        "pix",
+        "crime organizado",
+        "segurança pública",
+        "fórum brasileiro de segurança pública",
+        "facções criminosas",
+        "violência na fronteira"
+      ],
+      "gatilho_vitrine": "Conecte a expansão territorial de facções criminosas na Amazônia Legal com as movimentações financeiras atípicas via Pix mapeadas pelo Fórum Brasileiro de Segurança Pública.",
+      "sintese_nerd": "Pesquisa recente revela que facções criminosas já estão presentes em mais da metade dos municípios da Amazônia Legal, acompanhadas por saltos incomuns em transações via Pix em dezenas de cidades. O cenário expõe a vulnerabilidade institucional da região fronteiriça e desafia os mecanismos de inteligência financeira do Estado.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "ataques-russia-ucrania-infraestrutura-crise",
+      "titulo_tema": "Escalada de ataques russos deixa regiões da Ucrânia sem energia e agrava crise humanitária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-04T23:37:23Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "ataques aéreos",
+        "infraestrutura energética",
+        "kiev",
+        "guerra na europa",
+        "ukrenergo"
+      ],
+      "gatilho_vitrine": "Posicione os recentes bombardeios russos em Kiev e em múltiplas regiões ucranianas no topo do Radar Geopolítico, destacando o impacto nos cortes de energia e civis afetados.",
+      "sintese_nerd": "Novas ofensivas russas em larga escala utilizando dezenas de drones e mísseis atingiram infraestruturas críticas na Ucrânia, resultando em dezenas de mortes e apagões generalizados em múltiplos oblasts. A persistência dos ataques destrói a rede elétrica ucraniana e pressiona o suporte diplomático e humanitário internacional.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    },
+    {
+      "slug": "remigracao-vox-espanha-impacto-brasileiros",
+      "titulo_tema": "Nova exigência de remigração do partido Vox na Espanha acende alerta para imigrantes brasileiros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 85,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T11:37:23Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "remigração",
+        "partido vox",
+        "imigração brasileira",
+        "itamaraty",
+        "brasileiros na europa",
+        "política migratória"
+      ],
+      "gatilho_vitrine": "Destaque na editoria de Sociedade e Cultura as propostas de endurecimento migratório na Espanha e o que significam para a expressiva comunidade de brasileiros no país.",
+      "sintese_nerd": "A investida da extrema-direita espanhola com propostas de remigração coloca em evidência a segurança jurídica e social de quase 200 mil brasileiros estabelecidos na Espanha. O debate reflete a crescente polarização política em torno da pauta migratória na Europa e seus reflexos consulares.",
+      "data_publicacao": "2026-12-03T11:37:23Z",
+      "updated_at": "2026-12-03T11:37:23Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "ataque-russo-centro-comercial-kiev-vitimas",
-      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
-      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
-      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 92,
-      "nivel_confianca": "preliminar",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent"
-      ],
+      "expires_at": "2026-12-03T21:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html",
         "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
       ],
+      "resumo_pulso": "Segundo informações da Ukrinform e do The Kyiv Independent, ataques russos com drones atingiram o distrito de Obolon, em Kiev, danificando um centro comercial localizado sobre uma estação de metrô. Relatórios preliminares apontam ao menos quatro mortos e dezenas de feridos, resultando no fechamento temporário da estação.",
+      "titulo_curto": "Novo ataque russo em distrito de Kiev atinge shopping e deixa mortos e feridos",
       "palavras_chave": [
         "Ucrânia",
         "Rússia",
@@ -638,32 +720,33 @@
         "Ataque de drones",
         "Guerra na Europa"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-12-03T08:58:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-03T21:12:10Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      "impacto_pratico": "Interrupções no transporte público subterrâneo da capital ucraniana e riscos contínuos à segurança de civis em áreas urbanas centrais.",
+      "nivel_confianca": "preliminar",
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
-      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
-      "impacto_pratico": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
       ],
+      "resumo_pulso": "Conforme apuração da Al Jazeera English, o diretor-executivo da Nvidia, Jensen Huang, prestará esclarecimentos ao Senado dos Estados Unidos. O foco da sabatina recai sobre as vendas de semicondutores avançados para a China, a segurança nacional norte-americana e a dependência econômica global em relação ao boom da inteligência artificial.",
+      "titulo_curto": "CEO da Nvidia, Jensen Huang, enfrenta audiência no Senado dos EUA para debater chips e IA",
       "palavras_chave": [
         "Nvidia",
         "Jensen Huang",
@@ -672,74 +755,75 @@
         "China",
         "Semicondutores"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-03T08:49:53Z",
+      "impacto_pratico": "Restrições e novas diretrizes regulatórias podem reconfigurar o mercado global de hardware, afetando cadeias de suprimento e o ritmo de inovação tecnológica.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Entenda como restrições comerciais e tecnológicas são aplicadas por superpotências no contexto da geopolítica global."
+          "motivo_conexao": "Entenda como restrições comerciais e tecnológicas são aplicadas por superpotências no contexto da geopolítica global.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      ]
     },
     {
       "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
-      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
-      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
-      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
       "categoria": "Mobilidade_Fronteiras",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/03/justificar-ausencia-1-turno-prazo.ghtml"
       ],
+      "resumo_pulso": "Conforme alerta da Justiça Eleitoral repercutido pelo G1 Política, encerra-se nesta quinta-feira (3) o prazo para que os eleitores que não votaram no primeiro turno das eleições de 2026 apresentem justificativa. O procedimento pode ser realizado de forma digital pelo aplicativo e-Título ou portal do TSE, mediante comprovação documental.",
+      "titulo_curto": "Termina nesta quinta-feira o prazo para eleitores justificarem ausência no primeiro turno",
       "palavras_chave": [
         "TSE",
         "Eleições 2026",
         "Justificativa eleitoral",
         "e-Título"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-03T03:00:01Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Eleições e Democracia no Mundo",
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Consulte orientações sobre o processo eleitoral, prazos e obrigações cívicas no Brasil."
-        }
+      "impacto_pratico": "Eleitores que perderem o prazo estão sujeitos a restrições cadastrais, multas e impedimentos para emissão de certidões de quitação eleitoral.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política"
       ],
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T09:12:10Z"
-    },
-    {
-      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
-      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
-      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
-      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
-      "categoria": "Geopolitica_Relacoes",
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 96,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Consulte orientações sobre o processo eleitoral, prazos e obrigações cívicas no Brasil.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
+        }
+      ]
+    },
+    {
+      "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "expires_at": "2026-12-03T15:31:46Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.poder360.com.br/?p=2657936"
       ],
+      "resumo_pulso": "Segundo apuração do Poder360, o presidente Luiz Inácio Lula da Silva compareceu ao Senado para a promulgação formal da PEC da Segurança Pública. O ato consolida a criação do Ministério da Segurança Pública, cuja titularidade será assumida por Geraldo Alckmin no próximo mandato.",
+      "titulo_curto": "Lula vai ao Senado para promulgação da PEC da Segurança e consolidação do novo ministério",
       "palavras_chave": [
         "PEC da Segurança",
         "Geraldo Alckmin",
@@ -747,37 +831,37 @@
         "Lula",
         "Ministério da Segurança Pública"
       ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-12-03T03:00:00Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Política no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe as repercussões das decisões institucionais do Planalto e do Congresso no cenário político brasileiro."
-        }
+      "impacto_pratico": "A medida reestrutura as diretrizes federais de segurança e impacta diretamente a governança e articulação policial entre união, estados e municípios.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Poder360"
       ],
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T09:12:10Z"
-    },
-    {
-      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
-      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
-      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
-      "impacto_pratico": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
-      "categoria": "Sociedade_Cultura",
+      "relevancia_score": 96,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 86,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe as repercussões das decisões institucionais do Planalto e do Congresso no cenário político brasileiro.",
+          "titulo_existente": "Política no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "camara-aprova-financiamento-inovacao-transporte-enem",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Câmara dos Deputados"
-      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T09:12:10Z",
       "fontes_urls": [
         "https://www.youtube.com/watch?v=ZSVzKUxl0sA"
       ],
+      "resumo_pulso": "Segundo balanço divulgado pela Câmara dos Deputados, o Plenário aprovou uma série de propostas legislativas de destaque, incluindo o PL 3402/26, que fortalece o financiamento à inovação tecnológica pelo BNDES, e o PL 5072/26, que assegura transporte gratuito para participantes do Enem em dias de prova.",
+      "titulo_curto": "Câmara aprova projetos de incentivo à inovação via BNDES e gratuidade de transporte no Enem",
       "palavras_chave": [
         "Câmara dos Deputados",
         "BNDES",
@@ -785,16 +869,25 @@
         "Inovação",
         "Transporte público"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-03T02:57:04Z",
+      "impacto_pratico": "Ampliação do acesso a exames nacionais de educação e injeção de fomento financeiro estratégico voltado ao desenvolvimento industrial e tecnológico nacional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Câmara dos Deputados"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe as principais tramitações legislativas e deliberações do Congresso Nacional."
+          "motivo_conexao": "Acompanhe as principais tramitações legislativas e deliberações do Congresso Nacional.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T09:12:10Z"
+      ]
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -901,38 +994,6 @@
           "titulo_existente": "Investimentos em energia solar, eólica e biocombustíveis aceleram transição energética no Brasil"
         }
       ]
-    },
-    {
-      "slug": "chuvas-intensas-afetam-transporte-e-aeroportos-rio",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T10:44:20Z",
-      "updated_at": "2026-12-02T22:44:20Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-afetam-metro-trens-urbanos-e-funcionamento-do-aeroporto-no-rio"
-      ],
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil (EBC), a cidade do Rio de Janeiro entrou em Estágio 2 de alerta devido a fortes chuvas e ventos intensos, que causaram impactos operacionais em linhas de metrô, trens urbanos e no funcionamento de aeroportos locais.",
-      "titulo_curto": "Prefeitura do Rio decreta Estágio 2 após temporais que afetam trânsito, metrô e aeroportos",
-      "palavras_chave": [
-        "Rio de Janeiro",
-        "chuvas",
-        "metrô",
-        "aeroporto",
-        "defesa civil"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T21:59:00Z",
-      "impacto_pratico": "Cidadãos, passageiros e viajantes devem prever atrasos e transtornos na mobilidade urbana e aérea na capital fluminense.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": []
     },
     {
       "slug": "durigan-lula-decisao-quinta-proposta-ajuste",
@@ -1117,90 +1178,6 @@
           "motivo_conexao": "Conecta os resultados do PIB às decisões de política monetária e controle inflacionário.",
           "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "efeito-trabuco-pib-mercados-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
-      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "luiz trabuco",
-        "ministério da fazenda",
-        "pib brasileiro",
-        "ibovespa",
-        "política fiscal",
-        "mercado financeiro"
-      ]
-    },
-    {
-      "slug": "jensen-huang-senado-eua-dependencia-ia",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
-      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "jensen huang",
-        "nvidia",
-        "senado dos eua",
-        "inteligência artificial",
-        "segurança nacional",
-        "exportação de chips"
-      ]
-    },
-    {
-      "slug": "virada-direita-espanha-impacto-energia-lula",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T08:52:12Z",
-      "updated_at": "2026-12-03T08:52:12Z",
-      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
-      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T08:52:12Z",
-      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia",
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "pedro sánchez",
-        "psoe",
-        "transição energética",
-        "política externa",
-        "governo lula"
       ]
     }
   ]
