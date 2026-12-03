@@ -2,120 +2,261 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T17:19:06Z",
-  "batch_id": "20261203-1718",
+  "updatedAt": "2026-12-03T18:33:27Z",
+  "batch_id": "20261203-1832",
   "temas_ativos": [
     {
-      "slug": "criacao-ministerio-seguranca-publica-pec-brasil",
-      "titulo_tema": "Criação do Ministério da Segurança Pública e Promulgação da PEC",
+      "slug": "fachin-pede-pf-complementar-relatorios-caso-master",
+      "titulo_tema": "Caso Master: STF determina que PF complemente relatórios sobre menções a ministros",
+      "titulo_curto": "Caso Master: STF determina que PF complemente relatórios sobre menções a ministros",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T17:19:06Z",
+      "rota_editoria": "/radar",
+      "relevancia_score": 94,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T18:33:27Z",
       "palavras_chave_busca": [
-        "ministério da segurança pública",
-        "pec da segurança",
-        "lula",
-        "congresso",
-        "crime organizado",
-        "pacto federativo",
-        "medida provisória"
+        "stf",
+        "edson fachin",
+        "polícia federal",
+        "caso master",
+        "daniel vorcaro"
       ],
-      "gatilho_vitrine": "Destacar análises sobre a nova estrutura institucional da segurança pública e seus reflexos políticos e orçamentários.",
-      "sintese_nerd": "A promulgação da PEC da Segurança Pública e a assinatura da medida provisória que cria o novo ministério redesenham o pacto federativo brasileiro no combate ao crime organizado. A mudança altera a articulação entre União e estados, exigindo novos aportes orçamentários e reconfigurando o tabuleiro político em Brasília.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
+      "palavras_chave": [
+        "stf",
+        "edson fachin",
+        "polícia federal",
+        "caso master",
+        "daniel vorcaro"
+      ],
+      "gatilho_vitrine": "Segundo apuração da JOTA Info e G1 Política, o presidente do STF, ministro Edson Fachin, aceitou pedido para que a Polícia Federal complemente, no prazo de dez dias, os relatórios referentes às relações de ministros da Corte com o banqueiro Daniel Vorcaro. A decisão reforça o dever legal de fundamentação e esclarecimento de eventuais indícios de crimes.",
+      "resumo_pulso": "Segundo apuração da JOTA Info e G1 Política, o presidente do STF, ministro Edson Fachin, aceitou pedido para que a Polícia Federal complemente, no prazo de dez dias, os relatórios referentes às relações de ministros da Corte com o banqueiro Daniel Vorcaro. A decisão reforça o dever legal de fundamentação e esclarecimento de eventuais indícios de crimes.",
+      "sintese_nerd": "Aumenta a transparência institucional e monitoramento jurídico sobre relações entre autoridades e investigados do setor financeiro.",
+      "impacto_pratico": "Aumenta a transparência institucional e monitoramento jurídico sobre relações entre autoridades e investigados do setor financeiro.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "JOTA Info",
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://www.jota.info/stf/do-supremo/caso-master-fachin-aceita-pedido-para-que-pf-complemente-relatorios-sobre-ministros",
+        "https://g1.globo.com/politica/noticia/2026/12/03/caso-master-fachin-manda-pf-complementar-relatorios-sobre-ministros-do-stf-e-reforca-dever-de-comunicar-indicios-de-crimes.ghtml"
+      ],
+      "data_publicacao": "2026-12-03T18:21:04Z",
+      "updated_at": "2026-12-03T18:33:27Z"
+    },
+    {
+      "slug": "eua-avaliam-brasil-investigacao-comercial-acucar",
+      "titulo_tema": "EUA avaliam que Brasil não progrediu em investigação comercial e acenam com tarifas",
+      "titulo_curto": "EUA avaliam que Brasil não progrediu em investigação comercial e acenam com tarifas",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "urgencia_score": 91,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T18:33:27Z",
+      "palavras_chave_busca": [
+        "eua",
+        "brasil",
+        "comércio exterior",
+        "açúcar",
+        "tarifa"
+      ],
+      "palavras_chave": [
+        "eua",
+        "brasil",
+        "comércio exterior",
+        "açúcar",
+        "tarifa"
+      ],
+      "gatilho_vitrine": "Conforme reportagem do Poder360, o Escritório do Representante Comercial dos Estados Unidos (USTR) apontou falta de avanços por parte do Brasil em investigações comerciais. O movimento eleva a pressão para a imposição de barreiras ou sobretaxas ao açúcar brasileiro em favor de produtores norte-americanos.",
+      "resumo_pulso": "Conforme reportagem do Poder360, o Escritório do Representante Comercial dos Estados Unidos (USTR) apontou falta de avanços por parte do Brasil em investigações comerciais. O movimento eleva a pressão para a imposição de barreiras ou sobretaxas ao açúcar brasileiro em favor de produtores norte-americanos.",
+      "sintese_nerd": "Pode afetar diretamente o agronegócio exportador brasileiro e as negociações bilaterais de comércio entre Brasil e EUA.",
+      "impacto_pratico": "Pode afetar diretamente o agronegócio exportador brasileiro e as negociações bilaterais de comércio entre Brasil e EUA.",
+      "paises_envolvidos": [
+        "BR",
+        "US"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/eua-avaliam-que-brasil-nao-fez-progresso-em-investigacao-comercial/"
+      ],
+      "data_publicacao": "2026-12-03T18:16:26Z",
+      "updated_at": "2026-12-03T18:33:27Z"
+    },
+    {
+      "slug": "acordo-ajuste-fiscal-lula-congresso-impacto-mercado",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Governo e Congresso fecham acordo para anúncio de pacote de ajuste fiscal",
+      "sintese_nerd": "O alinhamento entre o Planalto e os presidentes do Senado e da Câmara para apresentar novas medidas de controle de gastos busca acalmar os mercados após quedas expressivas na bolsa. A efetividade da PEC e dos projetos de lei será o fiel da balança para a trajetória da inflação e dos juros no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Destaque na Vitrine IA para explicar o impacto do pacto entre Executivo e Legislativo nas expectativas econômicas, câmbio e Ibovespa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ajuste fiscal",
+        "lula",
+        "alcolumbre",
+        "mota",
+        "pec fiscal",
+        "mercado financeiro",
+        "contas publicas"
+      ]
+    },
+    {
+      "slug": "banco-central-ucrania-adota-euro-integracao-ue",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Banco Central da Ucrânia substitui o dólar pelo euro como moeda de referência",
+      "sintese_nerd": "A decisão do Banco Central ucraniano de adotar o euro reflete o aprofundamento dos laços comerciais e políticos com a União Europeia em meio ao conflito no Leste Europeu. Essa manobra altera fluxos cambiais tradicionais e consolida o alinhamento estratégico de Kiev ao bloco comunitário.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Utilizar no Radar Global para explicar o afastamento monetário da órbita do dólar em prol da integração econômica europeia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "euro",
+        "dólar",
+        "banco central",
+        "união europeia",
+        "integração econômica"
+      ]
+    },
+    {
+      "slug": "vaga-barroso-stf-maior-vacancia-historia",
+      "status": "novo",
+      "ttl_horas": 96,
+      "expires_at": "2026-12-07T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Vacância na vaga de Luís Roberto Barroso no STF atinge recorde histórico",
+      "sintese_nerd": "A demora prolongada do Executivo em preencher a cadeira deixada no Supremo gera pressões crescentes de aliados e do Senado, tensionando a balança entre os Poderes. Esse hiato prolongado enfraxa o quórum deliberativo pleno em julgamentos cruciais para a democracia brasileira.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Exibir na editoria de Política para detalhar os atritos institucionais e o atraso inédito na indicação de ministros para a mais alta Corte do país.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "stf",
+        "vaga",
+        "barroso",
+        "supremo tribunal federal",
+        "executivo",
+        "senado",
+        "indicacao"
+      ]
+    },
+    {
+      "slug": "otan-defesa-aerea-insuficiente-ataques-russos",
+      "titulo_tema": "Otan carece de defesas aéreas suficientes contra ameaças russas, alerta chefe militar polonês",
+      "titulo_curto": "Otan carece de defesas aéreas suficientes contra ameaças russas, alerta chefe militar polonês",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 90,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-04T06:33:27Z",
+      "palavras_chave_busca": [
+        "otan",
+        "polônia",
+        "rússia",
+        "defesa aérea"
+      ],
+      "palavras_chave": [
+        "otan",
+        "polônia",
+        "rússia",
+        "defesa aérea"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo com base em carta obtida pela Reuters, o chefe das Forças Armadas da Polônia alertou aliados da Otan sobre a insuficiência de sistemas de defesa aérea na aliança para conter possíveis investidas da Rússia, solicitando reforços imediatos.",
+      "resumo_pulso": "Segundo apuração do G1 Mundo com base em carta obtida pela Reuters, o chefe das Forças Armadas da Polônia alertou aliados da Otan sobre a insuficiência de sistemas de defesa aérea na aliança para conter possíveis investidas da Rússia, solicitando reforços imediatos.",
+      "sintese_nerd": "Eleva o sinal de alerta sobre a segurança geopolítica e a estabilidade na Europa Oriental.",
+      "impacto_pratico": "Eleva o sinal de alerta sobre a segurança geopolítica e a estabilidade na Europa Oriental.",
+      "paises_envolvidos": [
+        "PL",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Reuters"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/03/otan-nao-tem-defesas-aereas-suficientes-contra-eventual-ataque-russo-diz-lider-militar-polones.ghtml"
+      ],
+      "data_publicacao": "2026-12-03T17:40:20Z",
+      "updated_at": "2026-12-03T18:33:27Z"
     },
     {
       "slug": "ceo-nvidia-audiencia-senado-eua-chips-china",
-      "titulo_tema": "CEO da Nvidia presta esclarecimentos no Senado dos EUA sobre chips e segurança nacional",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "CEO da Nvidia defende exportações de semicondutores e rebate acusações no Senado americano",
+      "sintese_nerd": "A sabatina de Jensen Huang no Congresso dos EUA expõe o delicado cruzamento entre o domínio corporativo de inteligência artificial e a segurança nacional americana. As regras de exportação de chips avançados moldam a cadeia global de tecnologia e afetam a geopolítica industrial do Ocidente e da Ásia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "gatilho_vitrine": "Posicionar no topo da editoria de Geopolítica para detalhar a disputa tecnológica global e as restrições comerciais entre Washington e Pequim.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Cultura"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T05:19:06Z",
       "palavras_chave_busca": [
-        "jensen huang",
         "nvidia",
-        "senado dos eua",
-        "chips",
+        "jensen huang",
+        "senado americano",
+        "semicondutores",
         "china",
-        "inteligência artificial",
-        "segurança nacional"
-      ],
-      "gatilho_vitrine": "Conectar a disputa tecnológica global e as restrições de semicondutores à economia internacional e à cadeia de suprimentos de IA.",
-      "sintese_nerd": "As explicações do CEO da Nvidia no Senado norte-americano escancaram a tensão geopolítica em torno do mercado de semicondutores e o controle de exportações para a China. O cerco regulatório imposto pelos EUA impacta diretamente a inovação global em inteligência artificial e a dinâmica de gigantes tecnológicas no mercado financeiro.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
-    },
-    {
-      "slug": "meta-limita-alcance-conteudo-ia-sem-identificacao",
-      "titulo_tema": "Meta restringe alcance de conteúdos gerados por IA sem identificação",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T17:19:06Z",
-      "palavras_chave_busca": [
-        "meta",
-        "inteligência artificial",
-        "instagram",
-        "facebook",
-        "regulação digital",
-        "desinformação",
-        "conteúdo sintético"
-      ],
-      "gatilho_vitrine": "Agrupar debates sobre regulação de plataformas digitais, desinformação e transparência algorítmica nas redes sociais.",
-      "sintese_nerd": "A decisão da Meta de punir o alcance de postagens sem rótulos de inteligência artificial no Instagram e Facebook marca um aperto na governança digital diante do avanço da desinformação sintética. Essa diretriz corporativa antecipa pressões regulatórias globais sobre a autenticidade de conteúdos na internet.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
-    },
-    {
-      "slug": "vaga-stf-barroso-maior-vacancia-historia",
-      "titulo_tema": "Vacância da vaga de Luís Roberto Barroso no STF atinge recorde histórico",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T17:19:06Z",
-      "palavras_chave_busca": [
-        "stf",
-        "supremo tribunal federal",
-        "vaga de barroso",
-        "vacância",
-        "lula",
-        "indicação stf",
-        "senado"
-      ],
-      "gatilho_vitrine": "Reunir análises sobre a relação entre os Poderes Executivo e Judiciário e a demora institucional na indicação de ministros.",
-      "sintese_nerd": "A marca histórica de dias com a cadeira de Barroso vazia no STF evidencia o cálculo político do Palácio do Planalto e a pressão exercida pelo Senado em torno das nomeações. O prolongamento da vaga intensifica os debates institucionais sobre o equilíbrio e a composição da Suprema Corte.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
+        "seguranca nacional",
+        "inteligencia artificial"
+      ]
     },
     {
       "slug": "meta-restringe-recomendacoes-ia-sem-identificacao",
@@ -732,215 +873,127 @@
         "inovação",
         "transporte público"
       ]
-    },
-    {
-      "slug": "google-multado-falsos-medicos-ia",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T03:31:46Z",
-      "updated_at": "2026-12-03T03:31:46Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/ckd686n19dx2o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titulo_tema": "Justiça de São Paulo multa Google por veiculação de vídeos com falsos médicos gerados por IA",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, a Justiça de São Paulo condenou o Google ao pagamento de multa por sua responsabilidade na disseminação de conteúdos enganosos sobre saúde criados por inteligência artificial, após denúncias expostas por investigações jornalísticas.",
-      "sintese_nerd": "Reforça a responsabilização de big techs sobre desinformação e uso impróprio de inteligência artificial em plataformas de vídeo.",
-      "titulo_curto": "Justiça de São Paulo multa Google por veiculação de vídeos com falsos médicos gerados por IA",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "google",
-        "inteligência artificial",
-        "justiça de sp",
-        "desinformação",
-        "saúde"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-03T01:15:11Z",
-      "gatilho_vitrine": "Conforme apuração da BBC News Brasil, a Justiça de São Paulo condenou o Google ao pagamento de multa por sua responsabilidade na disseminação de conteúdos enganosos sobre saúde criados por inteligência artificial, após denúncias expostas por investigações jornalísticas.",
-      "impacto_pratico": "Reforça a responsabilização de big techs sobre desinformação e uso impróprio de inteligência artificial em plataformas de vídeo.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "google",
-        "inteligência artificial",
-        "justiça de sp",
-        "desinformação",
-        "saúde"
-      ]
-    },
-    {
-      "slug": "volkswagen-confirma-t-roc-hibrido-flex-2027",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T00:53:17Z",
-      "updated_at": "2026-12-03T00:53:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/carros/noticia/2026/12/02/volkswagen-hibrido-flex.ghtml"
-      ],
-      "titulo_tema": "Volkswagen confirma T-Roc como seu primeiro SUV híbrido flex nacional para 2027",
-      "resumo_pulso": "Conforme apuração do G1 Economia, a Volkswagen anunciou o lançamento do SUV médio T-Roc para o segundo semestre de 2027, sendo o primeiro modelo híbrido flex da marca produzido no Brasil dentro do plano de investimentos de R$ 20 bilhões.",
-      "sintese_nerd": "Aceleração da transição energética no setor automotivo nacional com foco em combustíveis renováveis e novas tecnologias de propulsão.",
-      "titulo_curto": "Volkswagen confirma T-Roc como seu primeiro SUV híbrido flex nacional para 2027",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "volkswagen",
-        "carro híbrido",
-        "indústria automotiva",
-        "economia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-02T23:55:57Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Economia, a Volkswagen anunciou o lançamento do SUV médio T-Roc para o segundo semestre de 2027, sendo o primeiro modelo híbrido flex da marca produzido no Brasil dentro do plano de investimentos de R$ 20 bilhões.",
-      "impacto_pratico": "Aceleração da transição energética no setor automotivo nacional com foco em combustíveis renováveis e novas tecnologias de propulsão.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "volkswagen",
-        "carro híbrido",
-        "indústria automotiva",
-        "economia"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "criacao-ministerio-seguranca-publica-pec-brasil",
-      "titulo_tema": "Criação do Ministério da Segurança Pública e Promulgação da PEC",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T17:19:06Z",
-      "palavras_chave_busca": [
-        "ministério da segurança pública",
-        "pec da segurança",
-        "lula",
-        "congresso",
-        "crime organizado",
-        "pacto federativo",
-        "medida provisória"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a nova estrutura institucional da segurança pública e seus reflexos políticos e orçamentários.",
-      "sintese_nerd": "A promulgação da PEC da Segurança Pública e a assinatura da medida provisória que cria o novo ministério redesenham o pacto federativo brasileiro no combate ao crime organizado. A mudança altera a articulação entre União e estados, exigindo novos aportes orçamentários e reconfigurando o tabuleiro político em Brasília.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
-    },
-    {
-      "slug": "ceo-nvidia-audiencia-senado-eua-chips-china",
-      "titulo_tema": "CEO da Nvidia presta esclarecimentos no Senado dos EUA sobre chips e segurança nacional",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T05:19:06Z",
-      "palavras_chave_busca": [
-        "jensen huang",
-        "nvidia",
-        "senado dos eua",
-        "chips",
-        "china",
-        "inteligência artificial",
-        "segurança nacional"
-      ],
-      "gatilho_vitrine": "Conectar a disputa tecnológica global e as restrições de semicondutores à economia internacional e à cadeia de suprimentos de IA.",
-      "sintese_nerd": "As explicações do CEO da Nvidia no Senado norte-americano escancaram a tensão geopolítica em torno do mercado de semicondutores e o controle de exportações para a China. O cerco regulatório imposto pelos EUA impacta diretamente a inovação global em inteligência artificial e a dinâmica de gigantes tecnológicas no mercado financeiro.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
-    },
-    {
-      "slug": "meta-limita-alcance-conteudo-ia-sem-identificacao",
-      "titulo_tema": "Meta restringe alcance de conteúdos gerados por IA sem identificação",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T17:19:06Z",
-      "palavras_chave_busca": [
-        "meta",
-        "inteligência artificial",
-        "instagram",
-        "facebook",
-        "regulação digital",
-        "desinformação",
-        "conteúdo sintético"
-      ],
-      "gatilho_vitrine": "Agrupar debates sobre regulação de plataformas digitais, desinformação e transparência algorítmica nas redes sociais.",
-      "sintese_nerd": "A decisão da Meta de punir o alcance de postagens sem rótulos de inteligência artificial no Instagram e Facebook marca um aperto na governança digital diante do avanço da desinformação sintética. Essa diretriz corporativa antecipa pressões regulatórias globais sobre a autenticidade de conteúdos na internet.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
-    },
-    {
-      "slug": "vaga-stf-barroso-maior-vacancia-historia",
-      "titulo_tema": "Vacância da vaga de Luís Roberto Barroso no STF atinge recorde histórico",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T17:19:06Z",
-      "palavras_chave_busca": [
-        "stf",
-        "supremo tribunal federal",
-        "vaga de barroso",
-        "vacância",
-        "lula",
-        "indicação stf",
-        "senado"
-      ],
-      "gatilho_vitrine": "Reunir análises sobre a relação entre os Poderes Executivo e Judiciário e a demora institucional na indicação de ministros.",
-      "sintese_nerd": "A marca histórica de dias com a cadeira de Barroso vazia no STF evidencia o cálculo político do Palácio do Planalto e a pressão exercida pelo Senado em torno das nomeações. O prolongamento da vaga intensifica os debates institucionais sobre o equilíbrio e a composição da Suprema Corte.",
-      "data_publicacao": "2026-12-03T17:19:06Z",
-      "updated_at": "2026-12-03T17:19:06Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "fachin-pede-pf-complementar-relatorios-caso-master",
+      "titulo_curto": "Caso Master: STF determina que PF complemente relatórios sobre menções a ministros",
+      "resumo_pulso": "Segundo apuração da JOTA Info e G1 Política, o presidente do STF, ministro Edson Fachin, aceitou pedido para que a Polícia Federal complemente, no prazo de dez dias, os relatórios referentes às relações de ministros da Corte com o banqueiro Daniel Vorcaro. A decisão reforça o dever legal de fundamentação e esclarecimento de eventuais indícios de crimes.",
+      "impacto_pratico": "Aumenta a transparência institucional e monitoramento jurídico sobre relações entre autoridades e investigados do setor financeiro.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 93,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "JOTA Info",
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://www.jota.info/stf/do-supremo/caso-master-fachin-aceita-pedido-para-que-pf-complemente-relatorios-sobre-ministros",
+        "https://g1.globo.com/politica/noticia/2026/12/03/caso-master-fachin-manda-pf-complementar-relatorios-sobre-ministros-do-stf-e-reforca-dever-de-comunicar-indicios-de-crimes.ghtml"
+      ],
+      "palavras_chave": [
+        "STF",
+        "Edson Fachin",
+        "Polícia Federal",
+        "Caso Master",
+        "Daniel Vorcaro"
+      ],
+      "data_publicacao": "2026-12-03T18:21:04Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Complementa a análise sobre o papel e as decisões recentes da Suprema Corte brasileira."
+        }
+      ],
+      "expires_at": "2026-12-04T18:33:27Z",
+      "updated_at": "2026-12-03T18:33:27Z"
+    },
+    {
+      "slug": "eua-avaliam-brasil-investigacao-comercial-acucar",
+      "titulo_curto": "EUA avaliam que Brasil não progrediu em investigação comercial e acenam com tarifas",
+      "resumo_pulso": "Conforme reportagem do Poder360, o Escritório do Representante Comercial dos Estados Unidos (USTR) apontou falta de avanços por parte do Brasil em investigações comerciais. O movimento eleva a pressão para a imposição de barreiras ou sobretaxas ao açúcar brasileiro em favor de produtores norte-americanos.",
+      "impacto_pratico": "Pode afetar diretamente o agronegócio exportador brasileiro e as negociações bilaterais de comércio entre Brasil e EUA.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR",
+        "US"
+      ],
+      "urgencia_score": 91,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/eua-avaliam-que-brasil-nao-fez-progresso-em-investigacao-comercial/"
+      ],
+      "palavras_chave": [
+        "EUA",
+        "Brasil",
+        "comércio exterior",
+        "açúcar",
+        "tarifa"
+      ],
+      "data_publicacao": "2026-12-03T18:16:26Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Analisa os reflexos das decisões protecionistas de Washington sobre parceiros estratégicos."
+        }
+      ],
+      "expires_at": "2026-12-04T18:33:27Z",
+      "updated_at": "2026-12-03T18:33:27Z"
+    },
+    {
+      "slug": "otan-defesa-aerea-insuficiente-ataques-russos",
+      "titulo_curto": "Otan carece de defesas aéreas suficientes contra ameaças russas, alerta chefe militar polonês",
+      "resumo_pulso": "Segundo apuração do G1 Mundo com base em carta obtida pela Reuters, o chefe das Forças Armadas da Polônia alertou aliados da Otan sobre a insuficiência de sistemas de defesa aérea na aliança para conter possíveis investidas da Rússia, solicitando reforços imediatos.",
+      "impacto_pratico": "Eleva o sinal de alerta sobre a segurança geopolítica e a estabilidade na Europa Oriental.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "PL",
+        "RU"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Reuters"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/03/otan-nao-tem-defesas-aereas-suficientes-contra-eventual-ataque-russo-diz-lider-militar-polones.ghtml"
+      ],
+      "palavras_chave": [
+        "Otan",
+        "Polônia",
+        "Rússia",
+        "defesa aérea"
+      ],
+      "data_publicacao": "2026-12-03T17:40:20Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Contextualiza as tensões diplomáticas e alianças de segurança global."
+        }
+      ],
+      "expires_at": "2026-12-04T06:33:27Z",
+      "updated_at": "2026-12-03T18:33:27Z"
+    },
     {
       "slug": "meta-restringe-recomendacoes-ia-sem-identificacao",
       "categoria": "Ciencia_Clima",
@@ -1577,6 +1630,117 @@
           "motivo_conexao": "Relaciona-se com os avanços tecnológicos de matrizes sustentáveis no país.",
           "titulo_existente": "Investimentos em energia solar, eólica e biocombustíveis aceleram transição energética no Brasil"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "acordo-ajuste-fiscal-lula-congresso-impacto-mercado",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Governo e Congresso fecham acordo para anúncio de pacote de ajuste fiscal",
+      "sintese_nerd": "O alinhamento entre o Planalto e os presidentes do Senado e da Câmara para apresentar novas medidas de controle de gastos busca acalmar os mercados após quedas expressivas na bolsa. A efetividade da PEC e dos projetos de lei será o fiel da balança para a trajetória da inflação e dos juros no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Destaque na Vitrine IA para explicar o impacto do pacto entre Executivo e Legislativo nas expectativas econômicas, câmbio e Ibovespa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ajuste fiscal",
+        "lula",
+        "alcolumbre",
+        "mota",
+        "pec fiscal",
+        "mercado financeiro",
+        "contas publicas"
+      ]
+    },
+    {
+      "slug": "banco-central-ucrania-adota-euro-integracao-ue",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Banco Central da Ucrânia substitui o dólar pelo euro como moeda de referência",
+      "sintese_nerd": "A decisão do Banco Central ucraniano de adotar o euro reflete o aprofundamento dos laços comerciais e políticos com a União Europeia em meio ao conflito no Leste Europeu. Essa manobra altera fluxos cambiais tradicionais e consolida o alinhamento estratégico de Kiev ao bloco comunitário.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Utilizar no Radar Global para explicar o afastamento monetário da órbita do dólar em prol da integração econômica europeia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "euro",
+        "dólar",
+        "banco central",
+        "união europeia",
+        "integração econômica"
+      ]
+    },
+    {
+      "slug": "vaga-barroso-stf-maior-vacancia-historia",
+      "status": "novo",
+      "ttl_horas": 96,
+      "expires_at": "2026-12-07T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "Vacância na vaga de Luís Roberto Barroso no STF atinge recorde histórico",
+      "sintese_nerd": "A demora prolongada do Executivo em preencher a cadeira deixada no Supremo gera pressões crescentes de aliados e do Senado, tensionando a balança entre os Poderes. Esse hiato prolongado enfraxa o quórum deliberativo pleno em julgamentos cruciais para a democracia brasileira.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T17:43:03Z",
+      "gatilho_vitrine": "Exibir na editoria de Política para detalhar os atritos institucionais e o atraso inédito na indicação de ministros para a mais alta Corte do país.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "stf",
+        "vaga",
+        "barroso",
+        "supremo tribunal federal",
+        "executivo",
+        "senado",
+        "indicacao"
+      ]
+    },
+    {
+      "slug": "ceo-nvidia-audiencia-senado-eua-chips-china",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T17:43:03Z",
+      "updated_at": "2026-12-03T17:43:03Z",
+      "titulo_tema": "CEO da Nvidia defende exportações de semicondutores e rebate acusações no Senado americano",
+      "sintese_nerd": "A sabatina de Jensen Huang no Congresso dos EUA expõe o delicado cruzamento entre o domínio corporativo de inteligência artificial e a segurança nacional americana. As regras de exportação de chips avançados moldam a cadeia global de tecnologia e afetam a geopolítica industrial do Ocidente e da Ásia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "gatilho_vitrine": "Posicionar no topo da editoria de Geopolítica para detalhar a disputa tecnológica global e as restrições comerciais entre Washington e Pequim.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "senado americano",
+        "semicondutores",
+        "china",
+        "seguranca nacional",
+        "inteligencia artificial"
       ]
     }
   ]
