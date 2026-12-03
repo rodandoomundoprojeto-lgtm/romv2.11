@@ -11550,6 +11550,11 @@
       hubCuratedState.eventos = eventos;
       hubCuratedState.q = q;
       var h = '';
+      if (!eventos.length && q) {
+        resultsEl.innerHTML = '<div class="topic-search-status loading" role="status"><span class="topic-search-spinner" aria-hidden="true"></span><p>Sem assunto curado no banco para “' + esc(q) + '” — fazendo busca geral ao vivo…</p></div>';
+        runHubLiveSearch(q, { refresh: false });
+        return;
+      }
       if (!eventos.length) {
         h += '<div class="topic-search-status empty" role="status">';
         h += '<p class="topic-search-empty-title">' + (q
@@ -11565,6 +11570,7 @@
         if (scopeMeta.code !== 'GLOBAL') h += '<button type="button" class="btn btn-sm btn-outline" id="hub-curated-global">Tentar no Global Multi-país</button>';
         h += '</div></div>';
         resultsEl.innerHTML = h;
+        if (!q) loadCuratedHighlightLegacy(scopeMeta.code);
         bindCuratedEmptyActions(q);
         return;
       }
@@ -11581,7 +11587,7 @@
         h += '<button type="button" role="listitem" class="compare-curated-db-card' + (i === 0 ? ' is-active' : '') + '" data-curated-idx="' + i + '">';
         h += '<span class="compare-curated-cat">' + esc(String(ev.categoria || 'Assunto').replace(/_/g, ' ')) + '</span>';
         h += '<span class="compare-curated-title">' + esc(ev.titulo || '') + '</span>';
-        h += '<span class="compare-curated-meta">' + esc(String(ev.totalVeiculos || (ev.grupos || []).length)) + ' veículos</span>';
+        h += '<span class="compare-curated-meta">' + esc(String(ev.totalVeiculos || (ev.grupos || []).length)) + ' veículos' + (ev.origem_tabela === 'ai_documentos_coletados' ? ' · acervo' : '') + '</span>';
         h += '</button>';
       });
       h += '</div></section>';

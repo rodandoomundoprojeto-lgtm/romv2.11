@@ -6157,6 +6157,58 @@ def listar_comparar_curados(
                     "consensoFactual": [x for x in [r.get("impacto_pratico")] if x][:1],
                     "grupos": grupos, "_ts": ts or "",
                 })
+
+            # --- 3) Acervo coletado (ai_documentos_coletados): só se q informado e nada curado ---
+            if termo and tokens and not candidatos:
+                params = []
+                if pais_n == "GLOBAL":
+                    filtro_f = ""
+                elif pais_n == "EU":
+                    params.append(_COMPARAR_PAISES_EU)
+                    filtro_f = " AND f.pais_iso = ANY(%s)"
+                else:
+                    params.append(pais_n[:2])
+                    filtro_f = " AND f.pais_iso = %s"
+                padroes = [f"%{t}%" for t in tokens] or [f"%{q_norm}%"]
+                cur.execute(
+                    f"""
+                    SELECT d.canonical_url, d.titulo_original, d.trecho_utilizado, d.published_at, d.fetched_at,
+                           f.nome AS veiculo, f.pais_iso, COALESCE(f.exibicao_permitida, 'sintese_e_link') AS exibicao
+                    FROM ai_documentos_coletados d
+                    JOIN ai_fontes_referencia f ON f.id = d.source_id
+                    WHERE d.fetched_at > NOW() - INTERVAL '30 days'{filtro_f}
+                      AND (d.titulo_original ILIKE ANY(%s) OR COALESCE(d.trecho_utilizado, '') ILIKE ANY(%s))
+                    ORDER BY COALESCE(d.published_at, d.fetched_at) DESC
+                    LIMIT 400;
+                    """,
+                    tuple(params + [padroes, padroes]),
+                )
+                docs = []
+                for r in cur.fetchall():
+                    texto_busca = f"{r['titulo_original']} {r.get('trecho_utilizado') or ''}"
+                    sc = _comparar_pontuar(q_norm, tokens, r["titulo_original"], texto_busca, 1)
+                    if sc <= 0:
+                        continue
+                    permitido = r.get("exibicao") == "manchete_sintese_e_link"
+                    resumo_doc = str(r.get("trecho_utilizado") or "").strip()
+                    docs.append((sc, {
+                        "veiculo": r["veiculo"], "pais": r.get("pais_iso"),
+                        "titulo": r["titulo_original"] if permitido else (resumo_doc[:160] or f"Matéria sobre “{termo}”"),
+                        "resumo": resumo_doc, "enfoque": "", "url": r["canonical_url"],
+                        "publicadoEm": _serializar_valor_temporal(r.get("published_at") or r.get("fetched_at")),
+                    }))
+                docs.sort(key=lambda x: x[0], reverse=True)
+                grupos = _comparar_montar_grupos([d for _, d in docs[:60]])
+                if len(grupos) >= 2:
+                    candidatos.append({
+                        "slug": "acervo-" + re.sub(r"[^a-z0-9]+", "-", q_norm).strip("-"),
+                        "titulo": f"Cobertura no acervo sobre “{termo}”",
+                        "resumo": f"Matérias já coletadas no banco sobre “{termo}” por {len(grupos)} veículos.",
+                        "categoria": "Acervo coletado", "paises_envolvidos": [] if pais_n == "GLOBAL" else [pais_n],
+                        "atualizado_em": docs[0][1]["publicadoEm"], "origem_tabela": "ai_documentos_coletados",
+                        "totalVeiculos": len(grupos), "relevancia": docs[0][0], "consensoFactual": [],
+                        "grupos": grupos, "_ts": docs[0][1]["publicadoEm"] or "",
+                    })
     except Exception as e:  # noqa: BLE001
         try:
             conn.rollback()

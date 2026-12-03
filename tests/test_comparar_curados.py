@@ -78,3 +78,27 @@ def test_busca_nao_casa_substring_no_meio_da_palavra():
 def test_sem_conexao_retorna_vazio():
     r = rv.listar_comparar_curados(Response(), q=None, pais="BR", limit=5, _t=None, conn=None)
     assert r["ok"] and r["eventos"] == []
+
+
+def test_camada2_acervo_quando_nada_curado():
+    docs = [
+        {"canonical_url": "https://g1.globo.com/selic", "titulo_original": "Copom mantém Selic em 15%", "trecho_utilizado": "",
+         "published_at": NOW, "fetched_at": NOW, "veiculo": "G1", "pais_iso": "BR", "exibicao": "manchete_sintese_e_link"},
+        {"canonical_url": "https://valor.globo.com/x", "titulo_original": "Selic: o que esperar", "trecho_utilizado": "analistas",
+         "published_at": NOW, "fetched_at": NOW, "veiculo": "Valor", "pais_iso": "BR", "exibicao": "sintese_e_link"},
+        {"canonical_url": "https://g1.globo.com/y", "titulo_original": "Taxa sem relação", "trecho_utilizado": "",
+         "published_at": NOW, "fetched_at": NOW, "veiculo": "G1", "pais_iso": "BR", "exibicao": "sintese_e_link"},
+    ]
+    conn = FakeConn([("FROM ai_documentos_coletados", docs)])
+    r = rv.listar_comparar_curados(Response(), q="Selic", pais="BR", limit=20, _t=None, conn=conn)
+    assert r["totalEventos"] == 1
+    ev = r["eventos"][0]
+    assert ev["origem_tabela"] == "ai_documentos_coletados" and ev["totalVeiculos"] == 2
+
+
+def test_camada2_um_veiculo_nao_gera_evento():
+    docs = [{"canonical_url": "https://g1.globo.com/selic", "titulo_original": "Selic", "trecho_utilizado": "",
+             "published_at": NOW, "fetched_at": NOW, "veiculo": "G1", "pais_iso": "BR", "exibicao": "sintese_e_link"}]
+    conn = FakeConn([("FROM ai_documentos_coletados", docs)])
+    r = rv.listar_comparar_curados(Response(), q="Selic", pais="BR", limit=20, _t=None, conn=conn)
+    assert r["totalEventos"] == 0
