@@ -2,53 +2,157 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T22:44:24Z",
-  "batch_id": "20261203-2244",
+  "updatedAt": "2026-12-03T22:54:40Z",
+  "batch_id": "20261203-2254",
   "temas_ativos": [
     {
-      "slug": "casos-graves-covid-19-aumentam-dez-estados-df-fiocruz",
-      "titulo_tema": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
-      "titulo_curto": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
+      "slug": "crise-nvidia-jensen-huang-senado-eua-impacto-tecnologico",
+      "titulo_tema": "Escândalo político e depoimento de Jensen Huang geram pressão sobre a Nvidia e limites de apoio nos EUA",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Ciencia_Clima",
       "categorias_cruzadas": [
         "Economia",
-        "Resumo_Ultimas"
+        "Cultura"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 92,
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T22:54:40Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "congresso dos eua",
+        "chips para a china",
+        "inteligência artificial",
+        "mercado global"
+      ],
+      "gatilho_vitrine": "Destacar desdobramentos da geopolítica de semicondutores e o impacto nas ações e governança global da Nvidia.",
+      "sintese_nerd": "O depoimento do CEO da Nvidia ao Senado norte-americano e as ressalvas políticas sobre seu comando expõem a fragilidade da cadeia global de semicondutores diante das tensões comerciais entre EUA e China. O episódio afeta diretamente a confiança dos mercados globais de tecnologia e a oferta de infraestrutura para inteligência artificial.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "pacote-fiscal-teto-arcabouco-reacao-mercados",
+      "titulo_tema": "Planalto nega alteração em gastos com saúde e educação no arcabouço após pressão cambial e juros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T22:54:40Z",
+      "palavras_chave_busca": [
+        "arcabouço fiscal",
+        "dólar",
+        "juros futuros",
+        "gastos públicos",
+        "governo lula",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Monitorar a volatilidade do câmbio e dos juros no Brasil frente a boatos e esclarecimentos sobre o teto de gastos.",
+      "sintese_nerd": "Especulações sobre mudanças no teto de despesas do arcabouço fiscal geraram volatilidade imediata no câmbio e na curva de juros futuros no Brasil. Embora o Planalto tenha negado recuos, a sensibilidade dos mercados evidencia a pressão contínua por rigor fiscal e previsibilidade macroeconômica.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "novo-ministerio-seguranca-publica-mudancas-governo",
+      "titulo_tema": "Governo cria Ministério da Segurança Pública e redesenha atribuições da Polícia Federal e Abin",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T22:54:40Z",
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "polícia federal",
+        "abin",
+        "governo federal",
+        "congresso nacional"
+      ],
+      "gatilho_vitrine": "Cobrir as alterações na estrutura ministerial e a redistribuição de órgãos de inteligência e segurança do Estado.",
+      "sintese_nerd": "A assinatura da medida provisória que institui o Ministério da Segurança Pública altera profundamente o organograma de segurança institucional do país, realocando a Polícia Federal e a Abin. Essa reestruturação busca centralizar respostas ao crime organizado, mas gera debates sobre a governança dos órgãos de controle.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "credito-companhias-aereas-reforma-tributaria",
+      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e discute reflexos tributários para o setor aéreo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T10:54:40Z",
+      "palavras_chave_busca": [
+        "companhias aéreas",
+        "crédito",
+        "reforma tributária",
+        "setor aéreo",
+        "imposto de renda",
+        "economia"
+      ],
+      "gatilho_vitrine": "Explicar o impacto financeiro do suporte estatal e da reforma tributária nas passagens e custos operacionais das aéreas.",
+      "sintese_nerd": "A injeção de crédito bilionário e o alívio em tarifas e impostos sobre arrendamento de aeronaves buscam desafogar o fluxo de caixa das companhias aéreas. A medida caminha junto aos debates da reforma tributária na Fazenda, buscando equilibrar a sustentabilidade do setor e o custo para o consumidor.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "casos-graves-covid-19-aumentam-dez-estados-df-fiocruz",
+      "status": "novo",
+      "categoria": "Ciencia_Clima",
       "ttl_horas": 24,
       "expires_at": "2026-12-04T22:44:24Z",
-      "palavras_chave_busca": [
-        "fiocruz",
-        "covid-19",
-        "infogripe",
-        "saúde pública"
+      "updated_at": "2026-12-03T22:44:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz"
       ],
+      "titulo_tema": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
+      "resumo_pulso": "Segundo boletim Infogripe divulgado pela Fundação Oswaldo Cruz (Fiocruz), o Brasil registra alta nos casos graves de Covid-19, com maior incidência entre crianças menores de dois anos e mortalidade concentrada em idosos. O crescimento expressivo afeta o Distrito Federal e dez estados, incluindo São Paulo, Rio de Janeiro e Minas Gerais.",
+      "sintese_nerd": "Alerta sanitário exige atenção de viajantes e reforço em unidades de saúde locais nas regiões afetadas.",
+      "titulo_curto": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "fiocruz",
         "covid-19",
         "infogripe",
         "saúde pública"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-12-03T22:04:00Z",
       "gatilho_vitrine": "Segundo boletim Infogripe divulgado pela Fundação Oswaldo Cruz (Fiocruz), o Brasil registra alta nos casos graves de Covid-19, com maior incidência entre crianças menores de dois anos e mortalidade concentrada em idosos. O crescimento expressivo afeta o Distrito Federal e dez estados, incluindo São Paulo, Rio de Janeiro e Minas Gerais.",
-      "resumo_pulso": "Segundo boletim Infogripe divulgado pela Fundação Oswaldo Cruz (Fiocruz), o Brasil registra alta nos casos graves de Covid-19, com maior incidência entre crianças menores de dois anos e mortalidade concentrada em idosos. O crescimento expressivo afeta o Distrito Federal e dez estados, incluindo São Paulo, Rio de Janeiro e Minas Gerais.",
-      "sintese_nerd": "Alerta sanitário exige atenção de viajantes e reforço em unidades de saúde locais nas regiões afetadas.",
       "impacto_pratico": "Alerta sanitário exige atenção de viajantes e reforço em unidades de saúde locais nas regiões afetadas.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz"
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-03T22:04:00Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "fiocruz",
+        "covid-19",
+        "infogripe",
+        "saúde pública"
+      ]
     },
     {
       "slug": "operacao-404-mj-sp-bloqueia-sites-pirataria",
@@ -151,155 +255,47 @@
     },
     {
       "slug": "camara-aprova-projeto-regulamentacao-big-techs",
-      "titulo_tema": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
-      "titulo_curto": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "urgencia_score": 93,
       "ttl_horas": 24,
       "expires_at": "2026-12-04T21:00:11Z",
-      "palavras_chave_busca": [
-        "câmara dos deputados",
-        "big techs",
-        "cade",
-        "regulação digital"
+      "updated_at": "2026-12-03T22:44:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
       ],
+      "titulo_tema": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, a Câmara dos Deputados aprovou o projeto que estabelece marcos regulatórios para a concorrência em mercados digitais dominados por big techs, prevendo a criação de uma superintendência especializada no Cade. O texto, que recebeu 311 votos favoráveis, segue agora para tramitação no Senado Federal.",
+      "sintese_nerd": "A medida impacta diretamente o modelo de negócios de gigantes tecnológicas no país e acirra o debate sobre regulação de inteligência artificial e plataformas digitais.",
+      "titulo_curto": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "câmara dos deputados",
         "big techs",
         "cade",
         "regulação digital"
       ],
+      "urgencia_score": 93,
+      "data_publicacao": "2026-12-03T20:50:07Z",
       "gatilho_vitrine": "Conforme apuração da Agência Brasil, a Câmara dos Deputados aprovou o projeto que estabelece marcos regulatórios para a concorrência em mercados digitais dominados por big techs, prevendo a criação de uma superintendência especializada no Cade. O texto, que recebeu 311 votos favoráveis, segue agora para tramitação no Senado Federal.",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, a Câmara dos Deputados aprovou o projeto que estabelece marcos regulatórios para a concorrência em mercados digitais dominados por big techs, prevendo a criação de uma superintendência especializada no Cade. O texto, que recebeu 311 votos favoráveis, segue agora para tramitação no Senado Federal.",
-      "sintese_nerd": "A medida impacta diretamente o modelo de negócios de gigantes tecnológicas no país e acirra o debate sobre regulação de inteligência artificial e plataformas digitais.",
       "impacto_pratico": "A medida impacta diretamente o modelo de negócios de gigantes tecnológicas no país e acirra o debate sobre regulação de inteligência artificial e plataformas digitais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
-      ],
-      "data_publicacao": "2026-12-03T20:50:07Z",
-      "updated_at": "2026-12-03T22:44:24Z"
-    },
-    {
-      "slug": "pacote-fiscal-governo-lula-impacto-dolar-bolsa",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Pacote fiscal e ajuste de despesas do governo federal mexem com câmbio e mercados",
-      "sintese_nerd": "A expectativa em torno da nova PEC e das medidas de contenção de despesas públicas enviadas pelo governo federal gera cautela nos mercados financeiros, elevando a cotação do dólar e pressionando a Bolsa. Essa dinâmica macroeconômica afeta diretamente o custo de vida e as projeções inflacionárias do cidadão brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Destaque a análise sobre o impacto do novo pacote de ajuste fiscal do governo nas expectativas dos investidores, alta do dólar e volatilidade na Bolsa.",
-      "origem_pipeline": "curadoria",
       "relevancia_score": 95,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "dolar",
-        "bolsa de valores",
-        "governo lula",
-        "economia brasil"
-      ]
-    },
-    {
-      "slug": "russia-intensifica-ataques-infraestrutura-energetica-ucrania",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Rússia intensifica ofensiva contra o setor energético ucraniano no início do inverno",
-      "sintese_nerd": "Novas dezenas de ataques direcionados às redes energéticas ucranianas no início do inverno revelam a estratégia russa de usar a escassez de recursos básicos como arma de pressão geopolítica. O agravamento do conflito reverbera nos preços internacionais de commodities energéticas e na estabilidade europeia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Analise a escalada de ataques russos à infraestrutura energética da Ucrânia no início da estação fria e os reflexos nos mercados globais de energia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "russia",
-        "ucrania",
-        "energia",
-        "inverno",
-        "conflito geopolitico",
-        "guerra"
-      ]
-    },
-    {
-      "slug": "guerra-oriente-medio-impacta-mercado-luxo-global",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Conflitos no Oriente Médio reduzem gastos e afetam o mercado global de luxo",
-      "sintese_nerd": "As tensões bélicas na região transformaram um polo de alta expansão de consumo de luxo em motivo de alerta para grandes conglomerados globais como LVMH e Kering. A retração nos gastos locais evidencia como conflitos geopolíticos atingem cadeias de valor e setores comerciais distantes.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Mostre como a instabilidade geopolítica no Oriente Médio afeta o consumo em um dos mercados de luxo que mais cresciam no mundo.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "oriente medio",
-        "mercado de luxo",
-        "economia global",
-        "kering",
-        "lvmh",
-        "conflito regional"
-      ]
-    },
-    {
-      "slug": "camara-aprova-regulamentacao-economica-big-techs",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Câmara aprova marco regulatório econômico das big techs e envia texto ao Senado",
-      "sintese_nerd": "A aprovação na Câmara do projeto de lei que estabelece regras econômicas para grandes empresas de tecnologia cria mecanismos de fiscalização via Cade para coibir abusos de mercado. A medida redefine o ambiente concorrencial digital no Brasil antes de seguir para análise no Senado.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T20:12:53Z",
-      "gatilho_vitrine": "Cubra a aprovação do projeto de regulamentação econômica das plataformas digitais pela Câmara e a criação de órgão no Cade.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
+        "câmara dos deputados",
         "big techs",
-        "regulamentação",
-        "camara dos deputados",
         "cade",
-        "mercado digital",
-        "economia digital"
+        "regulação digital"
       ]
     },
     {
@@ -593,28 +589,19 @@
     },
     {
       "slug": "congresso-promulga-pec-seguranca-publica-ministerio",
-      "titulo_tema": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
-      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 97,
       "ttl_horas": 24,
       "expires_at": "2026-12-05T15:04:59Z",
-      "palavras_chave_busca": [
-        "ministério da segurança pública",
-        "polícia federal",
-        "pec da segurança",
-        "lula",
-        "geraldo alckmin"
+      "updated_at": "2026-12-03T22:44:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
       ],
+      "titulo_tema": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
+      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
+      "sintese_nerd": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
+      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "ministério da segurança pública",
         "polícia federal",
@@ -622,23 +609,32 @@
         "lula",
         "geraldo alckmin"
       ],
+      "urgencia_score": 97,
+      "data_publicacao": "2026-12-03T14:34:09Z",
       "gatilho_vitrine": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "sintese_nerd": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
       "impacto_pratico": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Gov (Planalto)",
         "InfoMoney Mercados",
         "TV Senado - YouTube"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-03T14:34:09Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "polícia federal",
+        "pec da segurança",
+        "lula",
+        "geraldo alckmin"
+      ]
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -782,48 +778,48 @@
     },
     {
       "slug": "governo-prepara-pacote-apoio-companhias-aereas-financiamento",
-      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
-      "titulo_curto": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "urgencia_score": 90,
       "ttl_horas": 24,
       "expires_at": "2026-12-04T11:53:37Z",
-      "palavras_chave_busca": [
-        "companhias aéreas",
-        "crédito",
-        "poder360",
-        "setor aéreo"
+      "updated_at": "2026-12-03T22:44:24Z",
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/"
       ],
+      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
+      "resumo_pulso": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
+      "sintese_nerd": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
+      "titulo_curto": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "companhias aéreas",
         "crédito",
         "poder360",
         "setor aéreo"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-12-03T11:49:14Z",
       "gatilho_vitrine": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
-      "resumo_pulso": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
-      "sintese_nerd": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
       "impacto_pratico": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Poder360"
       ],
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/"
+      "relevancia_score": 92,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-03T11:49:14Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "companhias aéreas",
+        "crédito",
+        "poder360",
+        "setor aéreo"
+      ]
     },
     {
       "slug": "direita-e-extrema-direita-iniciam-negociacoes-governo-espanha",
@@ -873,43 +869,149 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "crise-nvidia-jensen-huang-senado-eua-impacto-tecnologico",
+      "titulo_tema": "Escândalo político e depoimento de Jensen Huang geram pressão sobre a Nvidia e limites de apoio nos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T22:54:40Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "congresso dos eua",
+        "chips para a china",
+        "inteligência artificial",
+        "mercado global"
+      ],
+      "gatilho_vitrine": "Destacar desdobramentos da geopolítica de semicondutores e o impacto nas ações e governança global da Nvidia.",
+      "sintese_nerd": "O depoimento do CEO da Nvidia ao Senado norte-americano e as ressalvas políticas sobre seu comando expõem a fragilidade da cadeia global de semicondutores diante das tensões comerciais entre EUA e China. O episódio afeta diretamente a confiança dos mercados globais de tecnologia e a oferta de infraestrutura para inteligência artificial.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "pacote-fiscal-teto-arcabouco-reacao-mercados",
+      "titulo_tema": "Planalto nega alteração em gastos com saúde e educação no arcabouço após pressão cambial e juros",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T22:54:40Z",
+      "palavras_chave_busca": [
+        "arcabouço fiscal",
+        "dólar",
+        "juros futuros",
+        "gastos públicos",
+        "governo lula",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Monitorar a volatilidade do câmbio e dos juros no Brasil frente a boatos e esclarecimentos sobre o teto de gastos.",
+      "sintese_nerd": "Especulações sobre mudanças no teto de despesas do arcabouço fiscal geraram volatilidade imediata no câmbio e na curva de juros futuros no Brasil. Embora o Planalto tenha negado recuos, a sensibilidade dos mercados evidencia a pressão contínua por rigor fiscal e previsibilidade macroeconômica.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "novo-ministerio-seguranca-publica-mudancas-governo",
+      "titulo_tema": "Governo cria Ministério da Segurança Pública e redesenha atribuições da Polícia Federal e Abin",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T22:54:40Z",
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "polícia federal",
+        "abin",
+        "governo federal",
+        "congresso nacional"
+      ],
+      "gatilho_vitrine": "Cobrir as alterações na estrutura ministerial e a redistribuição de órgãos de inteligência e segurança do Estado.",
+      "sintese_nerd": "A assinatura da medida provisória que institui o Ministério da Segurança Pública altera profundamente o organograma de segurança institucional do país, realocando a Polícia Federal e a Abin. Essa reestruturação busca centralizar respostas ao crime organizado, mas gera debates sobre a governança dos órgãos de controle.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    },
+    {
+      "slug": "credito-companhias-aereas-reforma-tributaria",
+      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e discute reflexos tributários para o setor aéreo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T10:54:40Z",
+      "palavras_chave_busca": [
+        "companhias aéreas",
+        "crédito",
+        "reforma tributária",
+        "setor aéreo",
+        "imposto de renda",
+        "economia"
+      ],
+      "gatilho_vitrine": "Explicar o impacto financeiro do suporte estatal e da reforma tributária nas passagens e custos operacionais das aéreas.",
+      "sintese_nerd": "A injeção de crédito bilionário e o alívio em tarifas e impostos sobre arrendamento de aeronaves buscam desafogar o fluxo de caixa das companhias aéreas. A medida caminha junto aos debates da reforma tributária na Fazenda, buscando equilibrar a sustentabilidade do setor e o custo para o consumidor.",
+      "data_publicacao": "2026-12-03T22:54:40Z",
+      "updated_at": "2026-12-03T22:54:40Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "casos-graves-covid-19-aumentam-dez-estados-df-fiocruz",
-      "titulo_curto": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
-      "resumo_pulso": "Segundo boletim Infogripe divulgado pela Fundação Oswaldo Cruz (Fiocruz), o Brasil registra alta nos casos graves de Covid-19, com maior incidência entre crianças menores de dois anos e mortalidade concentrada em idosos. O crescimento expressivo afeta o Distrito Federal e dez estados, incluindo São Paulo, Rio de Janeiro e Minas Gerais.",
-      "impacto_pratico": "Alerta sanitário exige atenção de viajantes e reforço em unidades de saúde locais nas regiões afetadas.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-04T22:44:24Z",
+      "updated_at": "2026-12-03T22:44:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz"
       ],
+      "resumo_pulso": "Segundo boletim Infogripe divulgado pela Fundação Oswaldo Cruz (Fiocruz), o Brasil registra alta nos casos graves de Covid-19, com maior incidência entre crianças menores de dois anos e mortalidade concentrada em idosos. O crescimento expressivo afeta o Distrito Federal e dez estados, incluindo São Paulo, Rio de Janeiro e Minas Gerais.",
+      "titulo_curto": "Casos graves de Covid-19 aumentam em dez estados e no Distrito Federal, alerta Fiocruz",
       "palavras_chave": [
         "Fiocruz",
         "Covid-19",
         "Infogripe",
         "Saúde pública"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-12-03T22:04:00Z",
+      "impacto_pratico": "Alerta sanitário exige atenção de viajantes e reforço em unidades de saúde locais nas regiões afetadas.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica",
           "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Acompanhe informações e diretrizes sobre o sistema de saúde e alertas epidemiológicos."
+          "motivo_conexao": "Acompanhe informações e diretrizes sobre o sistema de saúde e alertas epidemiológicos.",
+          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
-      ],
-      "expires_at": "2026-12-04T22:44:24Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      ]
     },
     {
       "slug": "operacao-404-mj-sp-bloqueia-sites-pirataria",
@@ -988,40 +1090,40 @@
     },
     {
       "slug": "camara-aprova-projeto-regulamentacao-big-techs",
-      "titulo_curto": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, a Câmara dos Deputados aprovou o projeto que estabelece marcos regulatórios para a concorrência em mercados digitais dominados por big techs, prevendo a criação de uma superintendência especializada no Cade. O texto, que recebeu 311 votos favoráveis, segue agora para tramitação no Senado Federal.",
-      "impacto_pratico": "A medida impacta diretamente o modelo de negócios de gigantes tecnológicas no país e acirra o debate sobre regulação de inteligência artificial e plataformas digitais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-04T21:00:11Z",
+      "updated_at": "2026-12-03T22:44:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais"
       ],
+      "resumo_pulso": "Conforme apuração da Agência Brasil, a Câmara dos Deputados aprovou o projeto que estabelece marcos regulatórios para a concorrência em mercados digitais dominados por big techs, prevendo a criação de uma superintendência especializada no Cade. O texto, que recebeu 311 votos favoráveis, segue agora para tramitação no Senado Federal.",
+      "titulo_curto": "Câmara dos Deputados aprova projeto de regras para mercados digitais de big techs",
       "palavras_chave": [
         "Câmara dos Deputados",
         "Big Techs",
         "Cade",
         "Regulação digital"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-03T20:50:07Z",
+      "impacto_pratico": "A medida impacta diretamente o modelo de negócios de gigantes tecnológicas no país e acirra o debate sobre regulação de inteligência artificial e plataformas digitais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Analise os reflexos da regulação de mercados digitais e da concorrência corporativa."
+          "motivo_conexao": "Analise os reflexos da regulação de mercados digitais e da concorrência corporativa.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-04T21:00:11Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      ]
     },
     {
       "slug": "brasil-bate-marrocos-quartas-mundial-sub17",
@@ -1249,26 +1351,15 @@
     },
     {
       "slug": "congresso-promulga-pec-seguranca-publica-ministerio",
-      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
-      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "impacto_pratico": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 97,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "InfoMoney Mercados",
-        "TV Senado - YouTube"
-      ],
+      "expires_at": "2026-12-05T15:04:59Z",
+      "updated_at": "2026-12-03T22:44:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
       ],
+      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
+      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
       "palavras_chave": [
         "Ministério da Segurança Pública",
         "Polícia Federal",
@@ -1276,16 +1367,27 @@
         "Lula",
         "Geraldo Alckmin"
       ],
+      "urgencia_score": 97,
       "data_publicacao": "2026-12-03T14:34:09Z",
+      "impacto_pratico": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Gov (Planalto)",
+        "InfoMoney Mercados",
+        "TV Senado - YouTube"
+      ],
+      "relevancia_score": 96,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe desdobramentos sobre a reestruturação ministerial e as articulações no Congresso."
+          "motivo_conexao": "Acompanhe desdobramentos sobre a reestruturação ministerial e as articulações no Congresso.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      ]
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -1404,40 +1506,40 @@
     },
     {
       "slug": "governo-prepara-pacote-apoio-companhias-aereas-financiamento",
-      "titulo_curto": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
-      "resumo_pulso": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
-      "impacto_pratico": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "expires_at": "2026-12-04T11:53:37Z",
+      "updated_at": "2026-12-03T22:44:24Z",
       "fontes_urls": [
         "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/"
       ],
+      "resumo_pulso": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
+      "titulo_curto": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
       "palavras_chave": [
         "Companhias aéreas",
         "Crédito",
         "Poder360",
         "Setor aéreo"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-03T11:49:14Z",
+      "impacto_pratico": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Entenda o impacto de pacotes de crédito setorial na atividade econômica e inflação."
+          "motivo_conexao": "Entenda o impacto de pacotes de crédito setorial na atividade econômica e inflação.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T22:44:24Z"
+      ]
     },
     {
       "slug": "direita-e-extrema-direita-iniciam-negociacoes-governo-espanha",
@@ -1589,26 +1691,15 @@
     },
     {
       "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "titulo_curto": "Trump sinaliza limites ao apoio político a Jensen Huang em meio a sabatina no Senado dos EUA",
-      "resumo_pulso": "Segundo apuração do InfoMoney e da Al Jazeera, o presidente norte-americano Donald Trump declarou que os legisladores republicanos devem ter total liberdade para investigar o CEO da Nvidia, Jensen Huang. A manifestação ocorre após o executivo prestar depoimento no Senado dos EUA em meio a escrutínio sobre cadeias globais de semicondutores e segurança comercial.",
-      "impacto_pratico": "Aumento da pressão regulatória internacional afeta diretamente a cadeia global de suprimentos de chips e inteligência artificial.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "InfoMoney Mercados",
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T22:44:24Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/business/global/trump-sinaliza-que-seu-apoio-a-jensen-huang-da-nvidia-tem-limites/"
       ],
+      "resumo_pulso": "Segundo apuração do InfoMoney e da Al Jazeera, o presidente norte-americano Donald Trump declarou que os legisladores republicanos devem ter total liberdade para investigar o CEO da Nvidia, Jensen Huang. A manifestação ocorre após o executivo prestar depoimento no Senado dos EUA em meio a escrutínio sobre cadeias globais de semicondutores e segurança comercial.",
+      "titulo_curto": "Trump sinaliza limites ao apoio político a Jensen Huang em meio a sabatina no Senado dos EUA",
       "palavras_chave": [
         "Nvidia",
         "Jensen Huang",
@@ -1616,125 +1707,26 @@
         "Semicondutores",
         "Inteligência Artificial"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-12-03T08:49:53Z",
+      "impacto_pratico": "Aumento da pressão regulatória internacional afeta diretamente a cadeia global de suprimentos de chips e inteligência artificial.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhe as repercussões das investigações do Congresso norte-americano sobre tecnologia e comércio."
+          "motivo_conexao": "Acompanhe as repercussões das investigações do Congresso norte-americano sobre tecnologia e comércio.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T22:44:24Z"
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pacote-fiscal-governo-lula-impacto-dolar-bolsa",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Pacote fiscal e ajuste de despesas do governo federal mexem com câmbio e mercados",
-      "sintese_nerd": "A expectativa em torno da nova PEC e das medidas de contenção de despesas públicas enviadas pelo governo federal gera cautela nos mercados financeiros, elevando a cotação do dólar e pressionando a Bolsa. Essa dinâmica macroeconômica afeta diretamente o custo de vida e as projeções inflacionárias do cidadão brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Destaque a análise sobre o impacto do novo pacote de ajuste fiscal do governo nas expectativas dos investidores, alta do dólar e volatilidade na Bolsa.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "dolar",
-        "bolsa de valores",
-        "governo lula",
-        "economia brasil"
-      ]
-    },
-    {
-      "slug": "russia-intensifica-ataques-infraestrutura-energetica-ucrania",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Rússia intensifica ofensiva contra o setor energético ucraniano no início do inverno",
-      "sintese_nerd": "Novas dezenas de ataques direcionados às redes energéticas ucranianas no início do inverno revelam a estratégia russa de usar a escassez de recursos básicos como arma de pressão geopolítica. O agravamento do conflito reverbera nos preços internacionais de commodities energéticas e na estabilidade europeia.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Analise a escalada de ataques russos à infraestrutura energética da Ucrânia no início da estação fria e os reflexos nos mercados globais de energia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "russia",
-        "ucrania",
-        "energia",
-        "inverno",
-        "conflito geopolitico",
-        "guerra"
-      ]
-    },
-    {
-      "slug": "guerra-oriente-medio-impacta-mercado-luxo-global",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Conflitos no Oriente Médio reduzem gastos e afetam o mercado global de luxo",
-      "sintese_nerd": "As tensões bélicas na região transformaram um polo de alta expansão de consumo de luxo em motivo de alerta para grandes conglomerados globais como LVMH e Kering. A retração nos gastos locais evidencia como conflitos geopolíticos atingem cadeias de valor e setores comerciais distantes.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T20:45:01Z",
-      "gatilho_vitrine": "Mostre como a instabilidade geopolítica no Oriente Médio afeta o consumo em um dos mercados de luxo que mais cresciam no mundo.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "oriente medio",
-        "mercado de luxo",
-        "economia global",
-        "kering",
-        "lvmh",
-        "conflito regional"
-      ]
-    },
-    {
-      "slug": "camara-aprova-regulamentacao-economica-big-techs",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T20:45:01Z",
-      "updated_at": "2026-12-03T20:45:01Z",
-      "titulo_tema": "Câmara aprova marco regulatório econômico das big techs e envia texto ao Senado",
-      "sintese_nerd": "A aprovação na Câmara do projeto de lei que estabelece regras econômicas para grandes empresas de tecnologia cria mecanismos de fiscalização via Cade para coibir abusos de mercado. A medida redefine o ambiente concorrencial digital no Brasil antes de seguir para análise no Senado.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T20:12:53Z",
-      "gatilho_vitrine": "Cubra a aprovação do projeto de regulamentação econômica das plataformas digitais pela Câmara e a criação de órgão no Cade.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "big techs",
-        "regulamentação",
-        "camara dos deputados",
-        "cade",
-        "mercado digital",
-        "economia digital"
       ]
     }
   ]
