@@ -1,52 +1,37 @@
 {
-  "batch_data": "2026-12-02",
-  "gerado_em": "2026-12-02T09:01:12.649324+00:00",
-  "modelo_juiza": "gemini-3.5-flash",
-  "veredito_geral": "excelente",
+  "batch_data": "2026-12-03",
+  "gerado_em": "2026-12-03T09:12:09.077854+00:00",
+  "modelo_juiza": "gemini-3.5-flash-lite",
+  "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Monitoramento de Semicondutores e Guerra Tecnológica",
-      "instrucao_prompt": "Priorizar apurações sobre audiências no Congresso dos EUA envolvendo a Nvidia e restrições tecnológicas contra a China, destacando os reflexos na indústria de hardware.",
-      "prioridade": 4
-    },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Metáforas Dramáticas",
-      "instrucao_prompt": "Substituir formulações como 'cenário nebuloso' ou 'futuro incerto' por dados empíricos precisos sobre impacto regulatório e cambial para viajantes.",
-      "prioridade": 3
+      "titulo_regra": "Eliminação de Clichês e Transições Vazias",
+      "instrucao_prompt": "Evite bordões genéricos e frases feitas no início dos parágrafos (ex: 'recoloca no centro do debate'). Vá direto ao impacto prático e financeiro para o leitor.",
+      "prioridade": 4
     },
     {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Segurança no Turismo Religioso no Oriente Médio",
-      "instrucao_prompt": "Ao analisar alertas de autoridades eclesiásticas em Jerusalém, levantar os dados de fluxo de viajantes e posições oficiais dos ministérios de turismo da região.",
-      "prioridade": 4
+      "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Prioridade em Tecnologia e Cadeias Globais",
+      "instrucao_prompt": "Monitore com rigor as repercussões internacionais de regulação de inteligência artificial e semicondutores, conectando-as sempre aos reflexos econômicos domésticos.",
+      "prioridade": 5
     }
   ],
   "pautas_ouro_dia": [
-    "Nvidia sob pressão nos EUA: A disputa por microchips entre Washington e Pequim e o impacto na tecnologia de viagem.",
-    "STJ e o futuro das milhas aéreas: Como a decisão de transmissão por herança afeta o consumidor brasileiro.",
-    "Cúpula do Mercosul em Montevidéu: A divergência de visões entre Brasil e Argentina na relação comercial com a União Europeia."
+    "Os reflexos da sabatina da Nvidia no Congresso americano para o mercado de tecnologia global",
+    "A leitura econômica da Receita Federal sobre a transição da reforma tributária em 2027",
+    "O impacto do rebaixamento de clubes tradicionais no turismo de grandes eventos esportivos"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Warren Buffett deixa 99,5% da fortuna para filantropia e recebe homenagens globais",
-      "categoria": "Economia Global",
-      "nota_isencao": 97,
-      "texto_exemplo": "O testamento do megainvestidor Warren Buffett, falecido aos 96 anos com patrimônio estimado em US$ 157,5 bilhões, determina que 99,5% de seus ativos sejam transferidos para fundações filantrópicas geridas por seus filhos, encerrando um ciclo histórico no mercado de capitais mundial.",
-      "justificativa_excelencia": "Equilíbrio impecável entre dados patrimoniais, contexto histórico e sobriedade jornalística."
-    },
-    {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "STJ decide que milhas aéreas integram patrimônio e são transferíveis a herdeiros",
-      "categoria": "Direito & Viagens",
-      "nota_isencao": 94,
-      "texto_exemplo": "A Terceira Turma do Superior Tribunal de Justiça (STJ) determinou que os pontos de programas de fidelidade integram o acervo hereditário do titular, afastando cláusulas contratuais de companhias aéreas que previam o cancelamento do saldo após a morte do passageiro.",
-      "justificativa_excelencia": "Conexão perfeita entre jurisprudência técnica e interesse prático imediato do público viajante do Rodando o Mundo."
+      "titulo": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
+      "categoria": "Economia",
+      "nota_isencao": 98,
+      "texto_exemplo": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
+      "justificativa_excelencia": "Rigor absoluto na apuração primária, concisão exemplar e contextualização clara do significado macroeconômico do dado sem alarmismos."
     }
   ]
 }
