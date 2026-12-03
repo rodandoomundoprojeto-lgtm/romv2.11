@@ -42,6 +42,20 @@ except ImportError:
 
 CONFIG_SOURCES = ROOT_DIR / "config" / "sources.json"
 DEFAULT_OUT_PATH = ROOT_DIR / "data" / "noticias_youtube.json"
+MAX_VIDEOS_RADAR = 100  # teto de vídeos acumulados: novos entram, os mais antigos saem
+
+
+def _limitar_videos_radar(itens, limite: int = MAX_VIDEOS_RADAR):
+    """Mantém no máximo `limite` vídeos (aprovados manualmente primeiro, depois os mais recentes)."""
+    ordenados = sorted(
+        [i for i in itens if isinstance(i, dict)],
+        key=lambda x: (
+            1 if x.get("aprovado_manualmente") else 0,
+            str(x.get("data_publicacao") or x.get("published_at") or x.get("publicado_em") or ""),
+        ),
+        reverse=True,
+    )
+    return ordenados[:limite]
 FEED_OUTPUT_PATH = ROOT_DIR / "data" / "feed_output.json"
 
 
@@ -764,7 +778,7 @@ def gravar_payload_atomicamente(dados: Any, destino: Path) -> None:
 def _sincronizar_videos_com_feed_output(
     videos: List[Dict[str, Any]],
     feed_path: Optional[Path] = None,
-    max_items: int = 120,
+    max_items: int = 400,
 ) -> int:
     """
     Sincroniza vídeos de data/noticias_youtube.json com data/feed_output.json (suportando list ou dict na raiz)
@@ -1149,6 +1163,8 @@ def _executar_bot_youtube_impl(
         ),
         reverse=True,
     )
+
+    videos_mesclados = _limitar_videos_radar(videos_mesclados)
 
     t1 = datetime.datetime.now(datetime.timezone.utc)
     duracao_ms = int((t1 - t0).total_seconds() * 1000)
@@ -1983,6 +1999,8 @@ def adicionar_fonte_e_coletar_para_radar(
             continue
         _garantir_item_em_portugues_yt(old_v)
         mesclados.append(old_v)
+
+    mesclados = _limitar_videos_radar(mesclados)
 
     # 4. Gravar atomicamente noticias_youtube.json
     t_agora = datetime.datetime.now(datetime.timezone.utc).isoformat()

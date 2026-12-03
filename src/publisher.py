@@ -40,6 +40,9 @@ def _eh_destaque_pulso_v2(item: Dict[str, Any]) -> bool:
     return "pulso v2" in normalizar_fonte_key(item.get("fonte_nome"))
 
 
+MAX_ITENS_POR_TIPO = 100  # teto: 100 vídeos e 100 matérias/sínteses no feed do Radar
+
+
 def _eh_video_card(item: Dict[str, Any]) -> bool:
     """Identifica se o card é de formato vídeo (YouTube, canais analíticos ou atributo formato)."""
     if not isinstance(item, dict):
@@ -385,7 +388,7 @@ def _selecionar_feed_diversificado(
 def _mesclar_e_ordenar_feed(
     existing_raw: Any,
     cards: List[Dict[str, Any]],
-    max_items: int = 50,
+    max_items: int = MAX_ITENS_POR_TIPO,
 ) -> tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
     """Mescla novos cards preservando timestamps originais, sem carimbar itens sem data com `now()`."""
     existing_feed: List[Dict[str, Any]] = [
@@ -438,7 +441,12 @@ def _mesclar_e_ordenar_feed(
         novos_itens.append(clean_card)
 
     existing_feed.sort(key=_timestamp_publicacao, reverse=True)
-    diversificados = _selecionar_feed_diversificado(existing_feed, max_items=max_items, max_por_fonte=4)
+    # Teto independente: até `max_items` vídeos e até `max_items` matérias/sínteses (mais novos entram, mais antigos saem)
+    so_videos = [i for i in existing_feed if _eh_video_card(i)]
+    so_materias = [i for i in existing_feed if not _eh_video_card(i)]
+    diversificados = _selecionar_feed_diversificado(so_materias, max_items=max_items, max_por_fonte=4, min_videos_cota=0)
+    diversificados += so_videos[:max_items]
+    diversificados.sort(key=_timestamp_publicacao, reverse=True)
     trimmed_feed = sortir_cards_rodizio_amplo(diversificados)
     return trimmed_feed, novos_itens
 
@@ -454,7 +462,7 @@ def _notificar_novos_cards(novos_itens: List[Dict[str, Any]]) -> None:
             pass
 
 
-def publish_cards(cards: List[Dict[str, Any]], max_items: int = 50) -> int:
+def publish_cards(cards: List[Dict[str, Any]], max_items: int = MAX_ITENS_POR_TIPO) -> int:
     """
     Insere novos cards no estado `feed_output` (DB atômico + espelho em arquivo),
     ordena por data mais recente, limita a `max_items` e aplica rodízio amplo.

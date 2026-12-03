@@ -691,7 +691,16 @@ export async function onRequestGet(context) {
         ? combinados.filter((item) => normalizar(item.categoria) === categoriaFiltro)
         : combinados;
 
-    const filtrados = sortirCardsRodizioAmplo(paraOrdenar, 2);
+    // Teto: no máximo 100 vídeos e 100 matérias/sínteses (mais recentes ficam, mais antigos saem)
+    const LIMITE_POR_TIPO = 100;
+    const porRecencia = [...paraOrdenar].sort((a, b) => timestampPublicacao(b) - timestampPublicacao(a));
+    const ehVideoItem = (it) => it.formato === 'video' || Boolean(it.origem_video);
+    const videosTop = porRecencia.filter(ehVideoItem).slice(0, LIMITE_POR_TIPO);
+    const materiasTop = porRecencia.filter((it) => !ehVideoItem(it)).slice(0, LIMITE_POR_TIPO);
+    const mantidos = new Set([...videosTop, ...materiasTop]);
+    const limitados = paraOrdenar.filter((it) => mantidos.has(it));
+
+    const filtrados = sortirCardsRodizioAmplo(limitados, 2);
 
     let maisRecenteIso = (vitrineSnap && vitrineSnap.updatedAt) || '';
     let maxTs = 0;
