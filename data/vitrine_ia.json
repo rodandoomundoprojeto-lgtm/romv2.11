@@ -2,186 +2,135 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T06:13:08Z",
-  "batch_id": "20261203-0613",
+  "updatedAt": "2026-12-03T08:52:12Z",
+  "batch_id": "20261203-0851",
   "temas_ativos": [
     {
-      "slug": "pec-seguranca-publica-alckmin-ministerio",
+      "slug": "efeito-trabuco-pib-mercados-brasil",
+      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Promulgação da PEC da Segurança e Alckmin no novo Ministério",
-      "sintese_nerd": "A articulação política do governo Lula culminou na criação de uma nova pasta e na promulgação da PEC da Segurança pelo Congresso, redesenhando as diretrizes de segurança pública nacional sob a gestão de Geraldo Alckmin. A mudança institucional altera o pacto federativo e exige cooperação estreita entre estados e União no combate ao crime organizado.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Destacar análises sobre a reestruturação da segurança pública federal e a nomeação de Alckmin.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Politica",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
+        "Politica",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T08:52:12Z",
       "palavras_chave_busca": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "ministério da segurança pública",
-        "congresso nacional",
-        "davi alcolumbre",
-        "governo lula"
-      ]
+        "luiz trabuco",
+        "ministério da fazenda",
+        "pib brasileiro",
+        "ibovespa",
+        "política fiscal",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
+      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
     },
     {
-      "slug": "cupula-mercosul-brasil-uruguai-argentina",
+      "slug": "jensen-huang-senado-eua-dependencia-ia",
+      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Cúpula do Mercosul em Montevidéu e tensões regionais",
-      "sintese_nerd": "O desembarque do presidente Lula em Montevidéu para a cúpula do Mercosul ocorre em meio a fortes desgastes diplomáticos com a Argentina e impasses comerciais na transição da presidência rotativa do bloco. A coesão das negociações em bloco é posta à prova diante de interesses unilaterais e divergências macroeconômicas entre os países membros.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Focar nos desafios diplomáticos do Brasil e nos impasses comerciais durante a cúpula do bloco sul-americano.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "mercosul",
-        "luiz inácio lula da silva",
-        "montevidéu",
-        "argentina",
-        "uruguai",
-        "comércio exterior",
-        "integração regional"
-      ]
-    },
-    {
-      "slug": "risco-fiscal-projetos-congresso-2026",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Risco fiscal impacta um terço dos projetos no Congresso em 2026",
-      "sintese_nerd": "Um terço das propostas legislativas em tramitação no Congresso em 2026 apresenta forte viés de alta nos gastos públicos, acendendo o sinal amarelo para o equilíbrio fiscal do país. O avanço de pautas expansionistas sem a devida contrapartida de receitas pressiona as contas públicas e desafia a credibilidade da âncora fiscal.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Exibir o monitoramento do Insper sobre a pressão de gastos nas propostas legislativas em tramitação.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "risco fiscal",
-        "congresso nacional",
-        "contas públicas",
-        "insper",
-        "gastos públicos",
-        "orçamento"
-      ]
-    },
-    {
-      "slug": "eua-posicao-russia-ucrania-misseis",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "EUA sinalizam abertura para Polônia interceptar mísseis russos",
-      "sintese_nerd": "A declaração de Marco Rubio sinalizando apoio à proposta polonesa de interceptar mísseis russos sobre o espaço aéreo ucraniano eleva o patamar de envolvimento da OTAN no conflito. A escalada militar ocorre em meio a intensos bombardeios contra infraestruturas energéticas e residenciais na Ucrânia, acirrando as tensões geopolíticas globais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Noticiar a declaração de autoridades americanas sobre a defesa aérea ucraniana e o envolvimento de aliados da OTAN.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 87,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "marco rubio",
-        "ucrânia",
-        "polônia",
-        "otan",
-        "mísseis russos",
-        "zaporizhzhia",
-        "conflito europeu"
-      ]
-    },
-    {
-      "slug": "cbf-perda-patrocinios-bets-cortes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Fim de patrocínios de apostas gera rombo bilionário na CBF",
-      "sintese_nerd": "A retração nos patrocínios de empresas de apostas esportivas provocou uma perda estimada em centenas de milhões de reais no orçamento da CBF para 2027, forçando cortes operacionais na seleção brasileira. O enxugamento financeiro evidencia a dependência recente do esporte em relação a este setor regulado de receitas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Contextou o impacto financeiro da proibição ou retração de contratos de bets no orçamento do futebol brasileiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
         "Cultura"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
       "palavras_chave_busca": [
-        "cbf",
-        "apostas esportivas",
-        "bets",
-        "futebol brasileiro",
-        "finanças do esporte",
-        "carlo ancelotti"
-      ]
+        "jensen huang",
+        "nvidia",
+        "senado dos eua",
+        "inteligência artificial",
+        "segurança nacional",
+        "exportação de chips"
+      ],
+      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
+      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
+    },
+    {
+      "slug": "virada-direita-espanha-impacto-energia-lula",
+      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia",
+        "Eleicoes"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "pedro sánchez",
+        "psoe",
+        "transição energética",
+        "política externa",
+        "governo lula"
+      ],
+      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
+      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
     },
     {
       "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
-      "titulo_tema": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
-      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "urgencia_score": 95,
       "ttl_horas": 12,
       "expires_at": "2026-12-03T15:31:46Z",
-      "palavras_chave_busca": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "congresso nacional",
-        "ministério da segurança"
+      "updated_at": "2026-12-03T06:13:08Z",
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
       ],
+      "titulo_tema": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
+      "sintese_nerd": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
+      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "pec da segurança",
         "geraldo alckmin",
         "congresso nacional",
         "ministério da segurança"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-03T03:00:00Z",
       "gatilho_vitrine": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "sintese_nerd": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
       "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
+      "relevancia_score": 95,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-03T03:00:00Z",
-      "updated_at": "2026-12-03T06:13:08Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pec da segurança",
+        "geraldo alckmin",
+        "congresso nacional",
+        "ministério da segurança"
+      ]
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -368,372 +317,6 @@
       ]
     },
     {
-      "slug": "davi-indica-stf-2027",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/02/davi-indicacao-para-o-stf-fica-para-2027"
-      ],
-      "titulo_tema": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
-      "sintese_nerd": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
-      "titulo_curto": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "stf",
-        "senado",
-        "davi alcolumbre",
-        "lula",
-        "indicação"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-02T20:26:55Z",
-      "gatilho_vitrine": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
-      "impacto_pratico": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "senado",
-        "davi alcolumbre",
-        "lula",
-        "indicação"
-      ]
-    },
-    {
-      "slug": "jorge-oliveira-eleito-presidente-tcu",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml"
-      ],
-      "titulo_tema": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
-      "resumo_pulso": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
-      "sintese_nerd": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
-      "titulo_curto": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "tcu",
-        "jorge oliveira",
-        "antonio anastasia",
-        "tribunal de contas da união"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T20:12:17Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
-      "impacto_pratico": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "tcu",
-        "jorge oliveira",
-        "antonio anastasia",
-        "tribunal de contas da união"
-      ]
-    },
-    {
-      "slug": "lula-envia-pl-antifaccao-congresso",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas"
-      ],
-      "titulo_tema": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
-      "resumo_pulso": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
-      "sintese_nerd": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
-      "titulo_curto": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "lula",
-        "congresso",
-        "crime organizado",
-        "facções",
-        "licitações"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-02T20:10:00Z",
-      "gatilho_vitrine": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
-      "impacto_pratico": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "congresso",
-        "crime organizado",
-        "facções",
-        "licitações"
-      ]
-    },
-    {
-      "slug": "fazenda-mantem-pib-19-viés-baixa",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda"
-      ],
-      "titulo_tema": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
-      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
-      "sintese_nerd": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
-      "titulo_curto": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "pib",
-        "ministério da fazenda",
-        "economia",
-        "crescimento"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T19:46:00Z",
-      "gatilho_vitrine": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
-      "impacto_pratico": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 94,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pib",
-        "ministério da fazenda",
-        "economia",
-        "crescimento"
-      ]
-    },
-    {
-      "slug": "receita-federal-isentara-multas-erros-boa-fe-reforma",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita"
-      ],
-      "titulo_tema": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
-      "sintese_nerd": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
-      "titulo_curto": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "receita federal",
-        "reforma tributária",
-        "multas",
-        "pnct"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T19:41:00Z",
-      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
-      "impacto_pratico": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "receita federal",
-        "reforma tributária",
-        "multas",
-        "pnct"
-      ]
-    },
-    {
-      "slug": "ccj-senado-aprova-proposta-protege-biblia-sagrada",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-03T00:53:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/senado-federal-aprova-projeto-que-proibe-qualquer-alteracao-no-texto-da-biblia.ghtml"
-      ],
-      "titulo_tema": "Senado Federal aprova projeto que proíbe alterações no texto da Bíblia Sagrada",
-      "resumo_pulso": "Segundo apuração do G1 Política e da Agência Brasil, o Senado Federal aprovou a proposta que proíbe modificações nos textos da Bíblia Sagrada, encaminhando a matéria para sanção presidencial.",
-      "sintese_nerd": "Garantia jurídica e proteção de direitos editoriais e religiosos sobre publicações textuais sagradas.",
-      "titulo_curto": "Senado Federal aprova projeto que proíbe alterações no texto da Bíblia Sagrada",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "senado federal",
-        "bíblia sagrada",
-        "congresso",
-        "cultura"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T18:23:11Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política e da Agência Brasil, o Senado Federal aprovou a proposta que proíbe modificações nos textos da Bíblia Sagrada, encaminhando a matéria para sanção presidencial.",
-      "impacto_pratico": "Garantia jurídica e proteção de direitos editoriais e religiosos sobre publicações textuais sagradas.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "senado federal",
-        "bíblia sagrada",
-        "congresso",
-        "cultura"
-      ]
-    },
-    {
-      "slug": "comissaao-camara-discute-reducao-maioridade-penal",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-02T18:26:29Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/relator-da-camara-propoe-reduzir-maioridade-penal-para-16-anos-para-todos-os-crimes.ghtml"
-      ],
-      "titulo_tema": "Relator na Câmara propõe reduzir a maioridade penal para 16 anos em todos os crimes",
-      "resumo_pulso": "Segundo apuração do G1 Política, o deputado Mendonça Filho apresentou parecer na comissão especial da Câmara propondo a redução da maioridade penal para 16 anos aplicada a qualquer infração penal, buscando encaminhar o texto ao plenário.",
-      "sintese_nerd": "Altera profundamente o sistema de responsabilidade penal de adolescentes no Brasil caso aprovada pelo Congresso.",
-      "titulo_curto": "Relator na Câmara propõe reduzir a maioridade penal para 16 anos em todos os crimes",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "maioridade penal",
-        "câmara dos deputados",
-        "segurança pública",
-        "pec"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-02T18:08:48Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política, o deputado Mendonça Filho apresentou parecer na comissão especial da Câmara propondo a redução da maioridade penal para 16 anos aplicada a qualquer infração penal, buscando encaminhar o texto ao plenário.",
-      "impacto_pratico": "Altera profundamente o sistema de responsabilidade penal de adolescentes no Brasil caso aprovada pelo Congresso.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "maioridade penal",
-        "câmara dos deputados",
-        "segurança pública",
-        "pec"
-      ]
-    },
-    {
-      "slug": "pf-prende-suspeitos-desvios-saude-gaucha-operacao-emendafest",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-02T18:26:29Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-autoriza-e-pf-prende-dois-acusados-por-desvios-na-saude-gaucha"
-      ],
-      "titulo_tema": "Polícia Federal prende dois investigados por desvios de emendas na Saúde no Rio Grande do Sul",
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Polícia Federal executou nesta quarta-feira mandados de prisão preventiva na segunda fase da Operação EmendaFest, mirando suspeitos de desviar cerca de R$ 8 milhões em verbas de emendas parlamentares destinadas a hospitais gaúchos.",
-      "sintese_nerd": "Apuração rigorosa sobre desvios de recursos públicos na saúde pública e maior fiscalização sobre a aplicação de emendas parlamentares em hospitais regionais.",
-      "titulo_curto": "Polícia Federal prende dois investigados por desvios de emendas na Saúde no Rio Grande do Sul",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "polícia federal",
-        "emendafest",
-        "rio grande do sul",
-        "desvio de verbas",
-        "saúde"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T17:26:00Z",
-      "gatilho_vitrine": "Segundo comunicado oficial da Agência Brasil, a Polícia Federal executou nesta quarta-feira mandados de prisão preventiva na segunda fase da Operação EmendaFest, mirando suspeitos de desviar cerca de R$ 8 milhões em verbas de emendas parlamentares destinadas a hospitais gaúchos.",
-      "impacto_pratico": "Apuração rigorosa sobre desvios de recursos públicos na saúde pública e maior fiscalização sobre a aplicação de emendas parlamentares em hospitais regionais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "polícia federal",
-        "emendafest",
-        "rio grande do sul",
-        "desvio de verbas",
-        "saúde"
-      ]
-    },
-    {
       "slug": "durigan-lula-decisao-quinta-proposta-ajuste",
       "status": "novo",
       "categoria": "Economia_Comercio",
@@ -830,43 +413,127 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "efeito-trabuco-pib-mercados-brasil",
+      "titulo_tema": "Efeito Trabuco e Queda do PIB: Otimismo no Ministério da Fazenda versus Realidade da Bolsa",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T08:52:12Z",
+      "palavras_chave_busca": [
+        "luiz trabuco",
+        "ministério da fazenda",
+        "pib brasileiro",
+        "ibovespa",
+        "política fiscal",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Exibir análises detalhadas sobre a transição econômica e os impactos do anúncio de Luiz Trabuco na Fazenda frente aos dados fracos do PIB.",
+      "sintese_nerd": "A retração de 0,4% no PIB do terceiro trimestre acendeu alertas sobre a atividade econômica, mas a indicação de Luiz Trabuco para o Ministério da Fazenda gerou expectativas de maior pragmatismo fiscal nos mercados. Contudo, o receio com as contas públicas e a lucratividade corporativa ainda pesou sobre o Ibovespa, travando o otimismo generalizado.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
+    },
+    {
+      "slug": "jensen-huang-senado-eua-dependencia-ia",
+      "titulo_tema": "Jensen Huang no Senado dos EUA e a Dependência Global da Economia em IA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "palavras_chave_busca": [
+        "jensen huang",
+        "nvidia",
+        "senado dos eua",
+        "inteligência artificial",
+        "segurança nacional",
+        "exportação de chips"
+      ],
+      "gatilho_vitrine": "Destacar o depoimento de Jensen Huang no Congresso norte-americano e as repercussões globais sobre o mercado de semicondutores e a economia impulsionada por inteligência artificial.",
+      "sintese_nerd": "O depoimento do CEO da Nvidia, Jensen Huang, no Senado dos EUA expõe tanto as tensões comerciais e de segurança nacional envolvendo vendas de chips para a China quanto a extrema dependência do crescimento econômico americano no boom dos investimentos em IA. Esse desdobramento geopolítico redefine as cadeias globais de suprimento tecnológico e afeta diretamente mercados emergentes.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
+    },
+    {
+      "slug": "virada-direita-espanha-impacto-energia-lula",
+      "titulo_tema": "Virada da Direita na Espanha: Impactos na Transição Energética e no Xadrez Diplomático de Lula",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia",
+        "Eleicoes"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T08:52:12Z",
+      "palavras_chave_busca": [
+        "espanha",
+        "pedro sánchez",
+        "psoe",
+        "transição energética",
+        "política externa",
+        "governo lula"
+      ],
+      "gatilho_vitrine": "Conectar a derrota do PSOE na Espanha com as mudanças na pauta de energia limpa europeia e os reflexos na diplomacia do governo brasileiro para 2027.",
+      "sintese_nerd": "A derrota do partido de Pedro Sánchez (PSOE) e a ascensão da direita na Espanha ameaçam desacelerar metas ambiciosas de energias limpas e podem reativar o debate sobre energia nuclear na Europa. Para o Brasil, a perda de um aliado estratégico-chave no continente complica o xadrez da política externa e a articulação global para os próximos anos.",
+      "data_publicacao": "2026-12-03T08:52:12Z",
+      "updated_at": "2026-12-03T08:52:12Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
-      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
-      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
-      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-03T15:31:46Z",
+      "updated_at": "2026-12-03T06:13:08Z",
       "fontes_urls": [
         "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Política, o Congresso Nacional formaliza a promulgação da Proposta de Emenda à Constituição (PEC) da Segurança Pública, enquanto o vice-presidente Geraldo Alckmin se prepara para assumir a titularidade do recriado Ministério da Segurança Pública.",
+      "titulo_curto": "Congresso promulga PEC da Segurança Pública e consolida Ministério sob chefia de Alckmin",
       "palavras_chave": [
         "PEC da Segurança",
         "Geraldo Alckmin",
         "Congresso Nacional",
         "Ministério da Segurança"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-03T03:00:00Z",
+      "impacto_pratico": "Redenvolve a arquitetura de segurança pública federal e a coordenação entre União e estados.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as principais articulações institucionais e decisões do Planalto e do Congresso."
+          "motivo_conexao": "Acompanha as principais articulações institucionais e decisões do Planalto e do Congresso.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-03T15:31:46Z",
-      "updated_at": "2026-12-03T06:13:08Z"
+      ]
     },
     {
       "slug": "google-multado-falsos-medicos-ia",
@@ -1005,305 +672,6 @@
         "BR"
       ],
       "links_internos_relacionados": []
-    },
-    {
-      "slug": "davi-indica-stf-2027",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/02/davi-indicacao-para-o-stf-fica-para-2027"
-      ],
-      "resumo_pulso": "Segundo comunicado oficial da Agência Senado, o presidente da Casa, Davi Alcolumbre, informou que solicitou ao presidente Luiz Inácio Lula da Silva o adiamento da indicação de um novo ministro para o Supremo Tribunal Federal para o ano de 2027, obtendo concordância do Executivo devido ao curto prazo regimental.",
-      "titulo_curto": "Presidente do Senado pede e Lula concorda em adiar indicação para o STF para 2027",
-      "palavras_chave": [
-        "STF",
-        "Senado",
-        "Davi Alcolumbre",
-        "Lula",
-        "indicação"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-02T20:26:55Z",
-      "impacto_pratico": "Modifica o cronograma institucional de preenchimento da vaga na Suprema Corte, postergando sabatinas e votações para o próximo ano.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a relação institucional entre o Congresso e o Supremo Tribunal Federal.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
-      ]
-    },
-    {
-      "slug": "jorge-oliveira-eleito-presidente-tcu",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Política, o ministro Jorge Oliveira foi eleito nesta quarta-feira para presidir o Tribunal de Contas da União (TCU), tendo como vice o ministro Antonio Anastasia, com posse marcada para o dia 9 de dezembro.",
-      "titulo_curto": "Ministro Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
-      "palavras_chave": [
-        "TCU",
-        "Jorge Oliveira",
-        "Antonio Anastasia",
-        "Tribunal de Contas da União"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T20:12:17Z",
-      "impacto_pratico": "Define a nova cúpula de comando do órgão máximo de controle externo da administração pública federal.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as movimentações nas instâncias de poder e órgãos de controle do país.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "lula-envia-pl-antifaccao-congresso",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas"
-      ],
-      "resumo_pulso": "Segundo comunicado da Agência Gov, o presidente Luiz Inácio Lula da Silva assinou o encaminhamento de um Projeto de Lei ao Congresso criando o Processo Administrativo Antifacção, com o objetivo de impedir qualquer vínculo entre a administração pública e empresas ligadas a facções criminosas.",
-      "titulo_curto": "Governo envia ao Congresso projeto para instituir processo administrativo antifacção no serviço público",
-      "palavras_chave": [
-        "Lula",
-        "Congresso",
-        "crime organizado",
-        "facções",
-        "licitações"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-02T20:10:00Z",
-      "impacto_pratico": "Cria barreiras legais e administrativas rigorosas em licitações e contratos públicos contra a infiltração do crime organizado.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Detalha a relação de propostas enviadas pelo Executivo ao Congresso Nacional.",
-          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento"
-        }
-      ]
-    },
-    {
-      "slug": "fazenda-mantem-pib-19-viés-baixa",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda"
-      ],
-      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil, a Secretaria de Política Econômica do Ministério da Fazenda preservou a projeção de crescimento de 1,9% para o PIB em 2026, mas incluiu um viés de baixa em decorrência da retração de 0,4% registrada no terceiro trimestre.",
-      "titulo_curto": "Ministério da Fazenda mantém previsão de alta do PIB em 1,9% para 2026, mas aponta viés de baixa",
-      "palavras_chave": [
-        "PIB",
-        "Ministério da Fazenda",
-        "economia",
-        "crescimento"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T19:46:00Z",
-      "impacto_pratico": "Sinaliza cautela na condução da política econômica frente ao esfriamento pontual da atividade produtiva no final do ano.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Analisa o desempenho das contas nacionais, inflação e perspectivas para o crescimento econômico.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "receita-federal-isentara-multas-erros-boa-fe-reforma",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T08:35:12Z",
-      "updated_at": "2026-12-02T20:35:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita"
-      ],
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Receita Federal e o CGIBS regulamentaram o Programa Nacional de Conformidade Tributária (PNCT), estabelecendo que empresas que cometerem equívocos sem dolo durante a fase inicial da reforma tributária em 2027 não serão multadas.",
-      "titulo_curto": "Receita Federal afasta multas para erros de boa-fé na transição da reforma tributária em 2027",
-      "palavras_chave": [
-        "Receita Federal",
-        "reforma tributária",
-        "multas",
-        "PNCT"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T19:41:00Z",
-      "impacto_pratico": "Garante maior segurança jurídica e flexibilidade para o setor produtivo na adaptação ao novo modelo de impostos sobre consumo.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a discussão sobre os impactos regulatórios e operacionais da nova tributação.",
-          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília"
-        }
-      ]
-    },
-    {
-      "slug": "ccj-senado-aprova-proposta-protege-biblia-sagrada",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-03T00:53:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/senado-federal-aprova-projeto-que-proibe-qualquer-alteracao-no-texto-da-biblia.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Política e da Agência Brasil, o Senado Federal aprovou a proposta que proíbe modificações nos textos da Bíblia Sagrada, encaminhando a matéria para sanção presidencial.",
-      "titulo_curto": "Senado Federal aprova projeto que proíbe alterações no texto da Bíblia Sagrada",
-      "palavras_chave": [
-        "Senado Federal",
-        "Bíblia Sagrada",
-        "Congresso",
-        "Cultura"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-02T18:23:11Z",
-      "impacto_pratico": "Garantia jurídica e proteção de direitos editoriais e religiosos sobre publicações textuais sagradas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as decisões do Congresso Nacional e tramitação de pautas sociais e culturais.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "comissaao-camara-discute-reducao-maioridade-penal",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-02T18:26:29Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/02/relator-da-camara-propoe-reduzir-maioridade-penal-para-16-anos-para-todos-os-crimes.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Política, o deputado Mendonça Filho apresentou parecer na comissão especial da Câmara propondo a redução da maioridade penal para 16 anos aplicada a qualquer infração penal, buscando encaminhar o texto ao plenário.",
-      "titulo_curto": "Relator na Câmara propõe reduzir a maioridade penal para 16 anos em todos os crimes",
-      "palavras_chave": [
-        "Maioridade penal",
-        "Câmara dos Deputados",
-        "Segurança pública",
-        "PEC"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-02T18:08:48Z",
-      "impacto_pratico": "Altera profundamente o sistema de responsabilidade penal de adolescentes no Brasil caso aprovada pelo Congresso.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Expõe as articulações e debates legislativos em torno de pautas sensíveis de segurança pública.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "pf-prende-suspeitos-desvios-saude-gaucha-operacao-emendafest",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-03T06:26:29Z",
-      "updated_at": "2026-12-02T18:26:29Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-autoriza-e-pf-prende-dois-acusados-por-desvios-na-saude-gaucha"
-      ],
-      "resumo_pulso": "Segundo comunicado oficial da Agência Brasil, a Polícia Federal executou nesta quarta-feira mandados de prisão preventiva na segunda fase da Operação EmendaFest, mirando suspeitos de desviar cerca de R$ 8 milhões em verbas de emendas parlamentares destinadas a hospitais gaúchos.",
-      "titulo_curto": "Polícia Federal prende dois investigados por desvios de emendas na Saúde no Rio Grande do Sul",
-      "palavras_chave": [
-        "Polícia Federal",
-        "EmendaFest",
-        "Rio Grande do Sul",
-        "Desvio de verbas",
-        "Saúde"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-02T17:26:00Z",
-      "impacto_pratico": "Apuração rigorosa sobre desvios de recursos públicos na saúde pública e maior fiscalização sobre a aplicação de emendas parlamentares em hospitais regionais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha a atuação do Judiciário e da Polícia Federal no combate a ilícitos envolvendo recursos públicos.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
-      ]
     },
     {
       "slug": "durigan-lula-decisao-quinta-proposta-ajuste",
@@ -1530,25 +898,15 @@
     },
     {
       "slug": "parceiros-internacionais-atencao-politica-tecnologica-eua",
-      "titulo_curto": "Audiência no Congresso dos EUA debate restrições e conformidade de chips de IA da Nvidia",
-      "resumo_pulso": "Conforme apuração do New York Times e cobertura internacional, o Congresso dos Estados Unidos intensifica o escrutínio sobre o mercado de semicondutores e a eficácia das barreiras tecnológicas contra a China, acompanhando de perto o cumprimento de regras de exportação de hardware por gigantes como a Nvidia.",
-      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de tecnologia e o ritmo de desenvolvimento de inteligência artificial nos mercados ocidental e asiático.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "urgencia_score": 98,
-      "relevancia_score": 98,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
+      "expires_at": "2026-12-03T09:02:36Z",
+      "updated_at": "2026-12-03T06:13:08Z",
       "fontes_urls": [
         "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html"
       ],
+      "resumo_pulso": "Conforme apuração do New York Times e cobertura internacional, o Congresso dos Estados Unidos intensifica o escrutínio sobre o mercado de semicondutores e a eficácia das barreiras tecnológicas contra a China, acompanhando de perto o cumprimento de regras de exportação de hardware por gigantes como a Nvidia.",
+      "titulo_curto": "Audiência no Congresso dos EUA debate restrições e conformidade de chips de IA da Nvidia",
       "palavras_chave": [
         "Nvidia",
         "Inteligência Artificial",
@@ -1556,155 +914,30 @@
         "Estados Unidos",
         "Semicondutores"
       ],
+      "urgencia_score": 98,
       "data_publicacao": "2026-12-02T08:10:37Z",
+      "impacto_pratico": "Afeta diretamente a cadeia global de suprimentos de tecnologia e o ritmo de desenvolvimento de inteligência artificial nos mercados ocidental e asiático.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "The New York Times - World"
+      ],
+      "relevancia_score": 98,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o uso de restrições tecnológicas e comerciais como instrumentos de pressão geopolítica."
+          "motivo_conexao": "Explica o uso de restrições tecnológicas e comerciais como instrumentos de pressão geopolítica.",
+          "titulo_existente": "O que é uma sanção internacional?"
         },
         {
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa os reflexos de diretrizes econômicas e comerciais dos EUA nas cadeias industriais."
+          "motivo_conexao": "Analisa os reflexos de diretrizes econômicas e comerciais dos EUA nas cadeias industriais.",
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
-      ],
-      "expires_at": "2026-12-03T09:02:36Z",
-      "updated_at": "2026-12-03T06:13:08Z"
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pec-seguranca-publica-alckmin-ministerio",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Promulgação da PEC da Segurança e Alckmin no novo Ministério",
-      "sintese_nerd": "A articulação política do governo Lula culminou na criação de uma nova pasta e na promulgação da PEC da Segurança pelo Congresso, redesenhando as diretrizes de segurança pública nacional sob a gestão de Geraldo Alckmin. A mudança institucional altera o pacto federativo e exige cooperação estreita entre estados e União no combate ao crime organizado.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Destacar análises sobre a reestruturação da segurança pública federal e a nomeação de Alckmin.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pec da segurança",
-        "geraldo alckmin",
-        "ministério da segurança pública",
-        "congresso nacional",
-        "davi alcolumbre",
-        "governo lula"
-      ]
-    },
-    {
-      "slug": "cupula-mercosul-brasil-uruguai-argentina",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-06T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Cúpula do Mercosul em Montevidéu e tensões regionais",
-      "sintese_nerd": "O desembarque do presidente Lula em Montevidéu para a cúpula do Mercosul ocorre em meio a fortes desgastes diplomáticos com a Argentina e impasses comerciais na transição da presidência rotativa do bloco. A coesão das negociações em bloco é posta à prova diante de interesses unilaterais e divergências macroeconômicas entre os países membros.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Focar nos desafios diplomáticos do Brasil e nos impasses comerciais durante a cúpula do bloco sul-americano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "mercosul",
-        "luiz inácio lula da silva",
-        "montevidéu",
-        "argentina",
-        "uruguai",
-        "comércio exterior",
-        "integração regional"
-      ]
-    },
-    {
-      "slug": "risco-fiscal-projetos-congresso-2026",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Risco fiscal impacta um terço dos projetos no Congresso em 2026",
-      "sintese_nerd": "Um terço das propostas legislativas em tramitação no Congresso em 2026 apresenta forte viés de alta nos gastos públicos, acendendo o sinal amarelo para o equilíbrio fiscal do país. O avanço de pautas expansionistas sem a devida contrapartida de receitas pressiona as contas públicas e desafia a credibilidade da âncora fiscal.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Exibir o monitoramento do Insper sobre a pressão de gastos nas propostas legislativas em tramitação.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "risco fiscal",
-        "congresso nacional",
-        "contas públicas",
-        "insper",
-        "gastos públicos",
-        "orçamento"
-      ]
-    },
-    {
-      "slug": "eua-posicao-russia-ucrania-misseis",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "EUA sinalizam abertura para Polônia interceptar mísseis russos",
-      "sintese_nerd": "A declaração de Marco Rubio sinalizando apoio à proposta polonesa de interceptar mísseis russos sobre o espaço aéreo ucraniano eleva o patamar de envolvimento da OTAN no conflito. A escalada militar ocorre em meio a intensos bombardeios contra infraestruturas energéticas e residenciais na Ucrânia, acirrando as tensões geopolíticas globais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Noticiar a declaração de autoridades americanas sobre a defesa aérea ucraniana e o envolvimento de aliados da OTAN.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 87,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "marco rubio",
-        "ucrânia",
-        "polônia",
-        "otan",
-        "mísseis russos",
-        "zaporizhzhia",
-        "conflito europeu"
-      ]
-    },
-    {
-      "slug": "cbf-perda-patrocinios-bets-cortes",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T05:58:55Z",
-      "updated_at": "2026-12-03T05:58:55Z",
-      "titulo_tema": "Fim de patrocínios de apostas gera rombo bilionário na CBF",
-      "sintese_nerd": "A retração nos patrocínios de empresas de apostas esportivas provocou uma perda estimada em centenas de milhões de reais no orçamento da CBF para 2027, forçando cortes operacionais na seleção brasileira. O enxugamento financeiro evidencia a dependência recente do esporte em relação a este setor regulado de receitas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T05:58:55Z",
-      "gatilho_vitrine": "Contextou o impacto financeiro da proibição ou retração de contratos de bets no orçamento do futebol brasileiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "cbf",
-        "apostas esportivas",
-        "bets",
-        "futebol brasileiro",
-        "finanças do esporte",
-        "carlo ancelotti"
       ]
     }
   ]
