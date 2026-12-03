@@ -2,80 +2,183 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T16:29:32Z",
-  "batch_id": "20261203-1629",
+  "updatedAt": "2026-12-03T17:19:06Z",
+  "batch_id": "20261203-1718",
   "temas_ativos": [
     {
-      "slug": "meta-restringe-recomendacoes-ia-sem-identificacao",
-      "titulo_tema": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
-      "titulo_curto": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
+      "slug": "criacao-ministerio-seguranca-publica-pec-brasil",
+      "titulo_tema": "Criação do Ministério da Segurança Pública e Promulgação da PEC",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Ciencia_Clima",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:19:06Z",
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "pec da segurança",
+        "lula",
+        "congresso",
+        "crime organizado",
+        "pacto federativo",
+        "medida provisória"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a nova estrutura institucional da segurança pública e seus reflexos políticos e orçamentários.",
+      "sintese_nerd": "A promulgação da PEC da Segurança Pública e a assinatura da medida provisória que cria o novo ministério redesenham o pacto federativo brasileiro no combate ao crime organizado. A mudança altera a articulação entre União e estados, exigindo novos aportes orçamentários e reconfigurando o tabuleiro político em Brasília.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "ceo-nvidia-audiencia-senado-eua-chips-china",
+      "titulo_tema": "CEO da Nvidia presta esclarecimentos no Senado dos EUA sobre chips e segurança nacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
       "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 89,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T16:29:32Z",
+      "relevancia_score": 90,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T05:19:06Z",
+      "palavras_chave_busca": [
+        "jensen huang",
+        "nvidia",
+        "senado dos eua",
+        "chips",
+        "china",
+        "inteligência artificial",
+        "segurança nacional"
+      ],
+      "gatilho_vitrine": "Conectar a disputa tecnológica global e as restrições de semicondutores à economia internacional e à cadeia de suprimentos de IA.",
+      "sintese_nerd": "As explicações do CEO da Nvidia no Senado norte-americano escancaram a tensão geopolítica em torno do mercado de semicondutores e o controle de exportações para a China. O cerco regulatório imposto pelos EUA impacta diretamente a inovação global em inteligência artificial e a dinâmica de gigantes tecnológicas no mercado financeiro.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "meta-limita-alcance-conteudo-ia-sem-identificacao",
+      "titulo_tema": "Meta restringe alcance de conteúdos gerados por IA sem identificação",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:19:06Z",
       "palavras_chave_busca": [
         "meta",
-        "instagram",
         "inteligência artificial",
-        "regulação",
-        "moderação de conteúdo"
-      ],
-      "palavras_chave": [
-        "meta",
         "instagram",
-        "inteligência artificial",
-        "regulação",
-        "moderação de conteúdo"
+        "facebook",
+        "regulação digital",
+        "desinformação",
+        "conteúdo sintético"
       ],
-      "gatilho_vitrine": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
-      "resumo_pulso": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
-      "sintese_nerd": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
-      "impacto_pratico": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
-      "paises_envolvidos": [
-        "BR"
+      "gatilho_vitrine": "Agrupar debates sobre regulação de plataformas digitais, desinformação e transparência algorítmica nas redes sociais.",
+      "sintese_nerd": "A decisão da Meta de punir o alcance de postagens sem rótulos de inteligência artificial no Instagram e Facebook marca um aperto na governança digital diante do avanço da desinformação sintética. Essa diretriz corporativa antecipa pressões regulatórias globais sobre a autenticidade de conteúdos na internet.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "vaga-stf-barroso-maior-vacancia-historia",
+      "titulo_tema": "Vacância da vaga de Luís Roberto Barroso no STF atinge recorde histórico",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
       ],
-      "veiculos_origem": [
-        "G1 Economia"
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T17:19:06Z",
+      "palavras_chave_busca": [
+        "stf",
+        "supremo tribunal federal",
+        "vaga de barroso",
+        "vacância",
+        "lula",
+        "indicação stf",
+        "senado"
       ],
+      "gatilho_vitrine": "Reunir análises sobre a relação entre os Poderes Executivo e Judiciário e a demora institucional na indicação de ministros.",
+      "sintese_nerd": "A marca histórica de dias com a cadeira de Barroso vazia no STF evidencia o cálculo político do Palácio do Planalto e a pressão exercida pelo Senado em torno das nomeações. O prolongamento da vaga intensifica os debates institucionais sobre o equilíbrio e a composição da Suprema Corte.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "meta-restringe-recomendacoes-ia-sem-identificacao",
+      "status": "novo",
+      "categoria": "Ciencia_Clima",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T16:29:32Z",
+      "updated_at": "2026-12-03T16:29:32Z",
       "fontes_urls": [
         "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml"
       ],
+      "titulo_tema": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
+      "resumo_pulso": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
+      "sintese_nerd": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
+      "titulo_curto": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "meta",
+        "instagram",
+        "inteligência artificial",
+        "regulação",
+        "moderação de conteúdo"
+      ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-03T15:58:14Z",
-      "updated_at": "2026-12-03T16:29:32Z"
-    },
-    {
-      "slug": "edmundo-gonzalez-retorna-venezuela-espanha",
-      "titulo_tema": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
-      "titulo_curto": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
+      "impacto_pratico": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 90,
+      "palavras_chave_busca": [
+        "meta",
+        "instagram",
+        "inteligência artificial",
+        "regulação",
+        "moderação de conteúdo"
+      ]
+    },
+    {
+      "slug": "edmundo-gonzalez-retorna-venezuela-espanha",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-04T16:29:32Z",
-      "palavras_chave_busca": [
-        "edmundo gonzález",
-        "venezuela",
-        "espanha",
-        "exílio",
-        "geopolítica"
+      "updated_at": "2026-12-03T16:29:32Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/03/edmundo-gonzalez-deixa-hoje-a-espanha-e-retorna-a-venezuela-apos-mais-de-dois-anos-no-exilio.ghtml"
       ],
+      "titulo_tema": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
+      "resumo_pulso": "Segundo relatos do G1 Mundo, o líder da oposição venezuelana Edmundo González embarcou de volta à Venezuela após permanecer mais de dois anos em exílio na Espanha. O político, que reivindicou vitória no pleito de 2024, sinaliza nova reviravolta nas articulações políticas do país sul-americano.",
+      "sintese_nerd": "Modifica o panorama diplomático e migratório entre a Espanha e a América do Sul.",
+      "titulo_curto": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "edmundo gonzález",
         "venezuela",
@@ -83,104 +186,31 @@
         "exílio",
         "geopolítica"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-12-03T15:56:49Z",
       "gatilho_vitrine": "Segundo relatos do G1 Mundo, o líder da oposição venezuelana Edmundo González embarcou de volta à Venezuela após permanecer mais de dois anos em exílio na Espanha. O político, que reivindicou vitória no pleito de 2024, sinaliza nova reviravolta nas articulações políticas do país sul-americano.",
-      "resumo_pulso": "Segundo relatos do G1 Mundo, o líder da oposição venezuelana Edmundo González embarcou de volta à Venezuela após permanecer mais de dois anos em exílio na Espanha. O político, que reivindicou vitória no pleito de 2024, sinaliza nova reviravolta nas articulações políticas do país sul-americano.",
-      "sintese_nerd": "Modifica o panorama diplomático e migratório entre a Espanha e a América do Sul.",
       "impacto_pratico": "Modifica o panorama diplomático e migratório entre a Espanha e a América do Sul.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 89,
       "paises_envolvidos": [
         "VE",
         "ES"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/03/edmundo-gonzalez-deixa-hoje-a-espanha-e-retorna-a-venezuela-apos-mais-de-dois-anos-no-exilio.ghtml"
-      ],
-      "data_publicacao": "2026-12-03T15:56:49Z",
-      "updated_at": "2026-12-03T16:29:32Z"
-    },
-    {
-      "slug": "dolar-acima-de-560-transicao-ministerial",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T15:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Alta do dólar acima de R$ 5,60 reflete transição na Fazenda e cenário externo",
-      "sintese_nerd": "A flutuação do câmbio acima de R$ 5,60 combina a cautela dos investidores diante da transição e montagem da equipe econômica com oscilações no cenário externo. A oscilação direta afeta os custos de importação e repercute na inflação doméstica e no poder de compra do brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T15:04:59Z",
-      "gatilho_vitrine": "Monitore os movimentos do câmbio e a reação dos mercados financeiros às mudanças na composição ministerial e ao cenário macroeconômico internacional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "dólar",
-        "câmbio",
-        "ministério da fazenda",
-        "economia brasileira",
-        "mercados",
-        "transição de governo"
-      ]
-    },
-    {
-      "slug": "articulacao-politica-lula-centrao-ministerios",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T03:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Lula articula base governista com novos nomes do Centrão nos Ministérios",
-      "sintese_nerd": "A distribuição de pastas estratégicas para aliados do Centrão evidencia a estratégia de estabilização da base de apoio no Congresso para o novo mandato. Essa reconfiguração altera o eixo de votações e exige novas alianças na pauta legislativa.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T15:04:59Z",
-      "gatilho_vitrine": "Entenda as trocas no primeiro escalão do governo federal e a acomodação de forças partidárias de centro para garantir governabilidade no Congresso.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "centrão",
-        "governo lula",
-        "ministérios 2027",
-        "congresso",
-        "articulação política",
-        "base governamental"
-      ]
-    },
-    {
-      "slug": "congresso-promulga-pec-da-seguranca-publica",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Congresso Nacional promulga a PEC da Segurança Pública",
-      "sintese_nerd": "A promulgação da PEC da Segurança Pública reorganiza as atribuições institucionais no combate ao crime organizado e amplia os poderes da PRF. A medida atende a uma demanda central do governo federal para unificar forças com estados e municípios, redesenhando a governança da segurança no Brasil.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T14:34:09Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos da promulgação da PEC da Segurança Pública e seus impactos na articulação com governos estaduais e forças policiais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Politica",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "pec da segurança",
-        "congresso nacional",
-        "governo lula",
-        "segurança pública",
-        "crime organizado",
-        "prf"
-      ],
-      "urgencia_score": 96
+        "edmundo gonzález",
+        "venezuela",
+        "espanha",
+        "exílio",
+        "geopolítica"
+      ]
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -565,28 +595,19 @@
     },
     {
       "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "titulo_tema": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
-      "titulo_curto": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "urgencia_score": 94,
       "ttl_horas": 24,
       "expires_at": "2026-12-04T09:12:10Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "senado dos eua",
-        "semicondutores",
-        "inteligência artificial"
+      "updated_at": "2026-12-03T16:29:32Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/03/depoimento-jensen-huang-ceo-nvidia-senado-eua.ghtml"
       ],
+      "titulo_tema": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, o diretor-executivo da Nvidia, Jensen Huang, admitiu perante o Senado dos Estados Unidos que componentes e semicondutores avançados da empresa foram contrabandeados por terceiros para o exterior. A sabatina reforça o escrutínio regulatório sobre cadeias globais de suprimento tecnológico e segurança comercial.",
+      "sintese_nerd": "Aumenta a pressão sobre restrições de exportação de semicondutores e afeta o ecossistema global de inteligência artificial.",
+      "titulo_curto": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "nvidia",
         "jensen huang",
@@ -594,22 +615,31 @@
         "semicondutores",
         "inteligência artificial"
       ],
+      "urgencia_score": 94,
+      "data_publicacao": "2026-12-03T08:49:53Z",
       "gatilho_vitrine": "Conforme apuração do G1 Mundo, o diretor-executivo da Nvidia, Jensen Huang, admitiu perante o Senado dos Estados Unidos que componentes e semicondutores avançados da empresa foram contrabandeados por terceiros para o exterior. A sabatina reforça o escrutínio regulatório sobre cadeias globais de suprimento tecnológico e segurança comercial.",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o diretor-executivo da Nvidia, Jensen Huang, admitiu perante o Senado dos Estados Unidos que componentes e semicondutores avançados da empresa foram contrabandeados por terceiros para o exterior. A sabatina reforça o escrutínio regulatório sobre cadeias globais de suprimento tecnológico e segurança comercial.",
-      "sintese_nerd": "Aumenta a pressão sobre restrições de exportação de semicondutores e afeta o ecossistema global de inteligência artificial.",
       "impacto_pratico": "Aumenta a pressão sobre restrições de exportação de semicondutores e afeta o ecossistema global de inteligência artificial.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 95,
       "paises_envolvidos": [
         "US",
         "CN"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/03/depoimento-jensen-huang-ceo-nvidia-senado-eua.ghtml"
-      ],
-      "data_publicacao": "2026-12-03T08:49:53Z",
-      "updated_at": "2026-12-03T16:29:32Z"
+      "palavras_chave_busca": [
+        "nvidia",
+        "jensen huang",
+        "senado dos eua",
+        "semicondutores",
+        "inteligência artificial"
+      ]
     },
     {
       "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
@@ -796,27 +826,132 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "criacao-ministerio-seguranca-publica-pec-brasil",
+      "titulo_tema": "Criação do Ministério da Segurança Pública e Promulgação da PEC",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:19:06Z",
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "pec da segurança",
+        "lula",
+        "congresso",
+        "crime organizado",
+        "pacto federativo",
+        "medida provisória"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a nova estrutura institucional da segurança pública e seus reflexos políticos e orçamentários.",
+      "sintese_nerd": "A promulgação da PEC da Segurança Pública e a assinatura da medida provisória que cria o novo ministério redesenham o pacto federativo brasileiro no combate ao crime organizado. A mudança altera a articulação entre União e estados, exigindo novos aportes orçamentários e reconfigurando o tabuleiro político em Brasília.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "ceo-nvidia-audiencia-senado-eua-chips-china",
+      "titulo_tema": "CEO da Nvidia presta esclarecimentos no Senado dos EUA sobre chips e segurança nacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T05:19:06Z",
+      "palavras_chave_busca": [
+        "jensen huang",
+        "nvidia",
+        "senado dos eua",
+        "chips",
+        "china",
+        "inteligência artificial",
+        "segurança nacional"
+      ],
+      "gatilho_vitrine": "Conectar a disputa tecnológica global e as restrições de semicondutores à economia internacional e à cadeia de suprimentos de IA.",
+      "sintese_nerd": "As explicações do CEO da Nvidia no Senado norte-americano escancaram a tensão geopolítica em torno do mercado de semicondutores e o controle de exportações para a China. O cerco regulatório imposto pelos EUA impacta diretamente a inovação global em inteligência artificial e a dinâmica de gigantes tecnológicas no mercado financeiro.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "meta-limita-alcance-conteudo-ia-sem-identificacao",
+      "titulo_tema": "Meta restringe alcance de conteúdos gerados por IA sem identificação",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T17:19:06Z",
+      "palavras_chave_busca": [
+        "meta",
+        "inteligência artificial",
+        "instagram",
+        "facebook",
+        "regulação digital",
+        "desinformação",
+        "conteúdo sintético"
+      ],
+      "gatilho_vitrine": "Agrupar debates sobre regulação de plataformas digitais, desinformação e transparência algorítmica nas redes sociais.",
+      "sintese_nerd": "A decisão da Meta de punir o alcance de postagens sem rótulos de inteligência artificial no Instagram e Facebook marca um aperto na governança digital diante do avanço da desinformação sintética. Essa diretriz corporativa antecipa pressões regulatórias globais sobre a autenticidade de conteúdos na internet.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    },
+    {
+      "slug": "vaga-stf-barroso-maior-vacancia-historia",
+      "titulo_tema": "Vacância da vaga de Luís Roberto Barroso no STF atinge recorde histórico",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-04T17:19:06Z",
+      "palavras_chave_busca": [
+        "stf",
+        "supremo tribunal federal",
+        "vaga de barroso",
+        "vacância",
+        "lula",
+        "indicação stf",
+        "senado"
+      ],
+      "gatilho_vitrine": "Reunir análises sobre a relação entre os Poderes Executivo e Judiciário e a demora institucional na indicação de ministros.",
+      "sintese_nerd": "A marca histórica de dias com a cadeira de Barroso vazia no STF evidencia o cálculo político do Palácio do Planalto e a pressão exercida pelo Senado em torno das nomeações. O prolongamento da vaga intensifica os debates institucionais sobre o equilíbrio e a composição da Suprema Corte.",
+      "data_publicacao": "2026-12-03T17:19:06Z",
+      "updated_at": "2026-12-03T17:19:06Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "meta-restringe-recomendacoes-ia-sem-identificacao",
-      "titulo_curto": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
-      "resumo_pulso": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
-      "impacto_pratico": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-04T16:29:32Z",
+      "updated_at": "2026-12-03T16:29:32Z",
       "fontes_urls": [
         "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Economia, a Meta iniciou a implementação de restrições algorítmicas no Instagram e Facebook para publicações hiperrealistas geradas por inteligência artificial que careçam de identificação visual. Os posts deixarão de ser impulsionados para novos públicos, embora a plataforma ainda não aplique remoção automática total.",
+      "titulo_curto": "Meta restringe no Instagram recomendações de conteúdos realistas de IA sem selo",
       "palavras_chave": [
         "Meta",
         "Instagram",
@@ -824,32 +959,31 @@
         "Regulação",
         "Moderação de Conteúdo"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-03T15:58:14Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-04T16:29:32Z",
-      "updated_at": "2026-12-03T16:29:32Z"
+      "impacto_pratico": "Afeta criadores de conteúdo e cria novos padrões de conformidade técnica para mídias sintéticas nas redes sociais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "edmundo-gonzalez-retorna-venezuela-espanha",
-      "titulo_curto": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
-      "resumo_pulso": "Segundo relatos do G1 Mundo, o líder da oposição venezuelana Edmundo González embarcou de volta à Venezuela após permanecer mais de dois anos em exílio na Espanha. O político, que reivindicou vitória no pleito de 2024, sinaliza nova reviravolta nas articulações políticas do país sul-americano.",
-      "impacto_pratico": "Modifica o panorama diplomático e migratório entre a Espanha e a América do Sul.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "VE",
-        "ES"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-04T16:29:32Z",
+      "updated_at": "2026-12-03T16:29:32Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/03/edmundo-gonzalez-deixa-hoje-a-espanha-e-retorna-a-venezuela-apos-mais-de-dois-anos-no-exilio.ghtml"
       ],
+      "resumo_pulso": "Segundo relatos do G1 Mundo, o líder da oposição venezuelana Edmundo González embarcou de volta à Venezuela após permanecer mais de dois anos em exílio na Espanha. O político, que reivindicou vitória no pleito de 2024, sinaliza nova reviravolta nas articulações políticas do país sul-americano.",
+      "titulo_curto": "Lider oposicionista Edmundo González deixa Espanha e retorna à Venezuela",
       "palavras_chave": [
         "Edmundo González",
         "Venezuela",
@@ -857,40 +991,39 @@
         "Exílio",
         "Geopolítica"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-03T15:56:49Z",
+      "impacto_pratico": "Modifica o panorama diplomático e migratório entre a Espanha e a América do Sul.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "VE",
+        "ES"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Acompanhe os desdobramentos de crises eleitorais e trânsitos políticos internacionais."
+          "motivo_conexao": "Acompanhe os desdobramentos de crises eleitorais e trânsitos políticos internacionais.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-12-04T16:29:32Z",
-      "updated_at": "2026-12-03T16:29:32Z"
+      ]
     },
     {
       "slug": "congresso-promulga-pec-seguranca-publica-ministerio",
-      "titulo_curto": "Congresso promulga PEC da Segurança Pública e Lula cria novo ministério",
-      "resumo_pulso": "Segundo apuração da Agência Senado e da Agência Gov, o Congresso Nacional promulgou a Emenda Constitucional 142, estabelecendo um novo pacto federativo e mecanismos rígidos contra o crime organizado. Na mesma cerimônia, o presidente Luiz Inácio Lula da Silva assinou medida provisória criando o Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin a partir de 2027.",
-      "impacto_pratico": "Modifica a cooperação entre forças policiais federais, estaduais e municipais, com foco em desarticular facções e milícias.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 96,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "Agência Senado",
-        "Agência Gov (Planalto)",
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-05T15:04:59Z",
+      "updated_at": "2026-12-03T16:29:32Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area",
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca"
       ],
+      "resumo_pulso": "Segundo apuração da Agência Senado e da Agência Gov, o Congresso Nacional promulgou a Emenda Constitucional 142, estabelecendo um novo pacto federativo e mecanismos rígidos contra o crime organizado. Na mesma cerimônia, o presidente Luiz Inácio Lula da Silva assinou medida provisória criando o Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin a partir de 2027.",
+      "titulo_curto": "Congresso promulga PEC da Segurança Pública e Lula cria novo ministério",
       "palavras_chave": [
         "Segurança Pública",
         "PEC",
@@ -898,16 +1031,27 @@
         "Ministério da Segurança Pública",
         "Crime Organizado"
       ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-12-03T14:34:09Z",
+      "impacto_pratico": "Modifica a cooperação entre forças policiais federais, estaduais e municipais, com foco em desarticular facções e milícias.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Senado",
+        "Agência Gov (Planalto)",
+        "G1 Política"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe as articulações em Brasília sobre a nova estrutura ministerial e a pactuação federativa."
+          "motivo_conexao": "Acompanhe as articulações em Brasília sobre a nova estrutura ministerial e a pactuação federativa.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T16:29:32Z"
+      ]
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -1254,25 +1398,15 @@
     },
     {
       "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "titulo_curto": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o diretor-executivo da Nvidia, Jensen Huang, admitiu perante o Senado dos Estados Unidos que componentes e semicondutores avançados da empresa foram contrabandeados por terceiros para o exterior. A sabatina reforça o escrutínio regulatório sobre cadeias globais de suprimento tecnológico e segurança comercial.",
-      "impacto_pratico": "Aumenta a pressão sobre restrições de exportação de semicondutores e afeta o ecossistema global de inteligência artificial.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-04T09:12:10Z",
+      "updated_at": "2026-12-03T16:29:32Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/03/depoimento-jensen-huang-ceo-nvidia-senado-eua.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Mundo, o diretor-executivo da Nvidia, Jensen Huang, admitiu perante o Senado dos Estados Unidos que componentes e semicondutores avançados da empresa foram contrabandeados por terceiros para o exterior. A sabatina reforça o escrutínio regulatório sobre cadeias globais de suprimento tecnológico e segurança comercial.",
+      "titulo_curto": "CEO da Nvidia admite contrabando de chips ao depor no Senado dos EUA",
       "palavras_chave": [
         "Nvidia",
         "Jensen Huang",
@@ -1280,16 +1414,26 @@
         "Semicondutores",
         "Inteligência Artificial"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-12-03T08:49:53Z",
+      "impacto_pratico": "Aumenta a pressão sobre restrições de exportação de semicondutores e afeta o ecossistema global de inteligência artificial.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Entenda as audiências no Congresso norte-americano e os reflexos nas cadeias industriais globais."
+          "motivo_conexao": "Entenda as audiências no Congresso norte-americano e os reflexos nas cadeias industriais globais.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T16:29:32Z"
+      ]
     },
     {
       "slug": "eleitor-prazo-justificar-ausencia-primeiro-turno-tse",
@@ -1433,89 +1577,6 @@
           "motivo_conexao": "Relaciona-se com os avanços tecnológicos de matrizes sustentáveis no país.",
           "titulo_existente": "Investimentos em energia solar, eólica e biocombustíveis aceleram transição energética no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "dolar-acima-de-560-transicao-ministerial",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T15:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Alta do dólar acima de R$ 5,60 reflete transição na Fazenda e cenário externo",
-      "sintese_nerd": "A flutuação do câmbio acima de R$ 5,60 combina a cautela dos investidores diante da transição e montagem da equipe econômica com oscilações no cenário externo. A oscilação direta afeta os custos de importação e repercute na inflação doméstica e no poder de compra do brasileiro.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-03T15:04:59Z",
-      "gatilho_vitrine": "Monitore os movimentos do câmbio e a reação dos mercados financeiros às mudanças na composição ministerial e ao cenário macroeconômico internacional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "dólar",
-        "câmbio",
-        "ministério da fazenda",
-        "economia brasileira",
-        "mercados",
-        "transição de governo"
-      ]
-    },
-    {
-      "slug": "articulacao-politica-lula-centrao-ministerios",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T03:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Lula articula base governista com novos nomes do Centrão nos Ministérios",
-      "sintese_nerd": "A distribuição de pastas estratégicas para aliados do Centrão evidencia a estratégia de estabilização da base de apoio no Congresso para o novo mandato. Essa reconfiguração altera o eixo de votações e exige novas alianças na pauta legislativa.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T15:04:59Z",
-      "gatilho_vitrine": "Entenda as trocas no primeiro escalão do governo federal e a acomodação de forças partidárias de centro para garantir governabilidade no Congresso.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "centrão",
-        "governo lula",
-        "ministérios 2027",
-        "congresso",
-        "articulação política",
-        "base governamental"
-      ]
-    },
-    {
-      "slug": "congresso-promulga-pec-da-seguranca-publica",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T15:04:59Z",
-      "titulo_tema": "Congresso Nacional promulga a PEC da Segurança Pública",
-      "sintese_nerd": "A promulgação da PEC da Segurança Pública reorganiza as atribuições institucionais no combate ao crime organizado e amplia os poderes da PRF. A medida atende a uma demanda central do governo federal para unificar forças com estados e municípios, redesenhando a governança da segurança no Brasil.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-03T14:34:09Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos da promulgação da PEC da Segurança Pública e seus impactos na articulação com governos estaduais e forças policiais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pec da segurança",
-        "congresso nacional",
-        "governo lula",
-        "segurança pública",
-        "crime organizado",
-        "prf"
       ]
     }
   ]
