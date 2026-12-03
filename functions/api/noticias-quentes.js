@@ -1101,8 +1101,8 @@ export async function handleNoticiasQuentes(request, env = {}) {
       }
 
       const [resExt, resPulso] = await Promise.allSettled([
-        consultarBackendExterno(backendUrl, 'v1/noticias-quentes', params, 9000),
-        consultarBackendExterno(backendUrl, 'v1/atlas/pulso-continental', new URLSearchParams(), 5000),
+        consultarBackendExterno(backendUrl, 'v1/noticias-quentes', params, isRefresh ? 9000 : 2200),
+        consultarBackendExterno(backendUrl, 'v1/atlas/pulso-continental', new URLSearchParams(), isRefresh ? 5000 : 1800),
       ]);
 
       const ext = resExt.status === 'fulfilled' ? resExt.value : null;
@@ -1163,7 +1163,7 @@ export async function handleNoticiasQuentes(request, env = {}) {
         backendUrl,
         'v1/estado/vitrine_ia',
         estadoParams,
-        9000
+        isRefresh ? 9000 : 2000
       );
       const estadoPayload =
         estadoRaw && Object.prototype.hasOwnProperty.call(estadoRaw, 'payload')

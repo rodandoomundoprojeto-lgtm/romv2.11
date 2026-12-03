@@ -97,14 +97,14 @@ function diversificarShortsPorCanal(shorts, maxItems = null, minItens = 6) {
   return unicos;
 }
 
-export async function carregarDadosPilulasShorts(request, env) {
+export async function carregarDadosPilulasShorts(request, env, isRefresh = false) {
   // 1. Tentar ler do backend FastAPI se configurado
   const backendUrl = String((env && env.CURADORIA_BACKEND_URL) || '').trim().replace(/\/+$/, '');
   if (backendUrl && !backendUrl.includes('api.rodandoomundo.com.br')) {
     try {
       const resp = await fetch(`${backendUrl}/v2/pilulas-shorts?_t=${Date.now()}`, {
         headers: { Accept: 'application/json' },
-        signal: AbortSignal.timeout(2500),
+        signal: AbortSignal.timeout(isRefresh ? 4000 : 1800),
       });
       if (resp.ok) {
         return await resp.json();
@@ -192,13 +192,17 @@ export async function onRequestOptions() {
 
 export async function onRequestGet(context) {
   const { request, env } = context;
-  const dados = await carregarDadosPilulasShorts(request, env);
+  const url = new URL(request.url);
+  const isRefresh = url.searchParams.get('refresh') === '1' || url.searchParams.has('_t');
+  const dados = await carregarDadosPilulasShorts(request, env, isRefresh);
   return new Response(JSON.stringify(dados), {
     status: 200,
     headers: {
       ...CORS_HEADERS,
       'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store, no-cache, must-revalidate',
+      'Cache-Control': isRefresh
+        ? 'no-store, no-cache, must-revalidate'
+        : 'public, max-age=60, s-maxage=120, stale-while-revalidate=300',
     },
   });
 }

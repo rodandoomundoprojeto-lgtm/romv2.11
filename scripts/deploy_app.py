@@ -808,6 +808,15 @@ class DeployApp:
             return
         self._emit("log", "Scripts canônicos (app.js / ui-v2-2.js) consistentes.", "ok")
 
+        # 1. Regenerar assets minificados (.min.js / .min.css) antes de checar git status
+        try:
+            from minify_assets import minify_all
+            min_results = minify_all(cwd)
+            if min_results:
+                self._emit("log", f"Assets minificados atualizados ({len(min_results)} arquivo(s)).", "ok")
+        except Exception as exc:
+            self._emit("log", f"Aviso: minificação automática ignorada ({exc}).", "detail")
+
         # 2. Adicionar e commitar alterações locais (se houver)
         rc_st, st_out = run_git(["status", "--porcelain"], cwd=cwd)
         if rc_st != 0:

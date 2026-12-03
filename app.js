@@ -4624,8 +4624,13 @@
   function checkHotNewsOnMap(isPeriodic) {
     lastAutonomousFetchTimestamps.hotNews = Date.now();
     var seq = ++hotNewsFetchSeq;
-    var hotUrl = '/api/noticias-quentes?_t=' + Date.now() + (isPeriodic ? '&refresh=1' : '');
-    fetch(hotUrl, { cache: 'no-store', headers: { Accept: 'application/json' } })
+    var hotUrl = isPeriodic
+      ? ('/api/noticias-quentes?_t=' + Date.now() + '&refresh=1')
+      : '/api/noticias-quentes';
+    var hotOpts = isPeriodic
+      ? { cache: 'no-store', headers: { Accept: 'application/json' } }
+      : { headers: { Accept: 'application/json' } };
+    fetch(hotUrl, hotOpts)
       .then(function (r) {
         if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : 0));
         return r.json();
@@ -15994,12 +15999,18 @@
     var seq = ++radarFetchSeq;
     var apiUrl = forceRefresh
       ? ('/api/radar?refresh=1&_t=' + Date.now())
-      : ('/api/radar?_t=' + Date.now());
-    var grokPromise = fetch('/data/noticias_x.json?_t=' + Date.now(), { cache: 'no-store', headers: { Accept: 'application/json' } })
+      : '/api/radar';
+    var grokUrl = forceRefresh
+      ? ('/data/noticias_x.json?_t=' + Date.now())
+      : '/data/noticias_x.json';
+    var radarFetchOpts = forceRefresh
+      ? { cache: 'no-store', headers: { Accept: 'application/json' } }
+      : { headers: { Accept: 'application/json' } };
+    var grokPromise = fetch(grokUrl, radarFetchOpts)
       .then(function (r) { return r && r.ok ? r.json().catch(function () { return null; }) : null; })
       .catch(function () { return null; });
 
-    fetch(apiUrl, { cache: 'no-store', headers: { Accept: 'application/json' } })
+    fetch(apiUrl, radarFetchOpts)
       .then(function (res) {
         if (!res || !res.ok) throw new Error('Status ' + (res ? res.status : 0));
         return res.json();
@@ -17131,9 +17142,11 @@
       } catch (e) { }
     }
 
-    var fetchOpts = { cache: 'no-store', headers: { Accept: 'application/json' } };
-    var grokUrl = '/data/noticias_x.json?_t=' + Date.now();
-    var resumoUrl = '/api/resumo?_t=' + Date.now() + (forcar ? '&refresh=1' : '');
+    var fetchOpts = forcar
+      ? { cache: 'no-store', headers: { Accept: 'application/json' } }
+      : { headers: { Accept: 'application/json' } };
+    var grokUrl = forcar ? ('/data/noticias_x.json?_t=' + Date.now()) : '/data/noticias_x.json';
+    var resumoUrl = forcar ? ('/api/resumo?_t=' + Date.now() + '&refresh=1') : '/api/resumo';
 
     fetch(grokUrl, fetchOpts)
       .then(function (r) {
@@ -22820,8 +22833,12 @@
     }
 
     var seq = ++vitrineIaFetchSeq;
-    var endpoint = '/api/vitrine-em-alta?_t=' + Date.now() + (forceRefresh ? '&refresh=1' : '');
-    var fetchOpts = { cache: 'no-store', headers: { 'Accept': 'application/json' } };
+    var endpoint = forceRefresh
+      ? ('/api/vitrine-em-alta?_t=' + Date.now() + '&refresh=1')
+      : '/api/vitrine-em-alta';
+    var fetchOpts = forceRefresh
+      ? { cache: 'no-store', headers: { 'Accept': 'application/json' } }
+      : { headers: { 'Accept': 'application/json' } };
 
     fetch(endpoint, fetchOpts)
       .then(function (r) {

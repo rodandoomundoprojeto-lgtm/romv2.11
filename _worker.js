@@ -1484,11 +1484,50 @@ export default {
       return new Response('Not Found', { status: 404 });
     }
 
-    // Tentar servir o arquivo estático existente (HTML, CSS, JS, SVG, imagens, etc.)
-    const response = await env.ASSETS.fetch(request);
+    // Mapeia assets principais para suas versões minificadas (.min.js / .min.css) quando disponíveis
+    const MINIFIED_ASSET_MAP = {
+      '/app.js': '/app.min.js',
+      '/ui-v2-2.js': '/ui-v2-2.min.js',
+      '/styles.css': '/styles.min.css',
+      '/design-system-v2_2.css': '/design-system-v2_2.min.css',
+    };
+    const minTarget = !url.searchParams.has('raw') ? MINIFIED_ASSET_MAP[url.pathname] : null;
+    let response = null;
+    if (minTarget) {
+      const minUrl = new URL(minTarget + url.search, request.url);
+      const minResp = await env.ASSETS.fetch(new Request(minUrl.toString(), request));
+      if (minResp && minResp.status !== 404) {
+        response = minResp;
+      }
+    }
+    if (!response) {
+      response = await env.ASSETS.fetch(request);
+    }
 
-    // Se o arquivo estático foi encontrado com sucesso, retorna-o
+    // Se o arquivo estático foi encontrado com sucesso, aplica Cache-Control otimizado (respeitando ?_t= de refresh)
     if (response.status !== 404) {
+      const hasCacheBust = url.searchParams.has('_t');
+      let cacheControl = null;
+      if (hasCacheBust) {
+        cacheControl = 'no-store, no-cache, must-revalidate';
+      } else if (url.pathname.startsWith('/vendor/')) {
+        cacheControl = 'public, max-age=31536000, immutable';
+      } else if (/\.(min\.js|min\.css)$/i.test(url.pathname) || /^\/(app\.js|ui-v2-2\.js|styles\.css|design-system-v2_2\.css)$/i.test(url.pathname)) {
+        cacheControl = 'public, max-age=14400, stale-while-revalidate=86400';
+      } else if (/^\/data\/.+\.js$/i.test(url.pathname)) {
+        cacheControl = 'public, max-age=3600, stale-while-revalidate=86400';
+      } else if (/^\/data\/.+\.json$/i.test(url.pathname)) {
+        cacheControl = 'public, max-age=120, stale-while-revalidate=300';
+      }
+      if (cacheControl) {
+        const headers = new Headers(response.headers);
+        headers.set('Cache-Control', cacheControl);
+        return new Response(response.body, {
+          status: response.status,
+          statusText: response.statusText,
+          headers,
+        });
+      }
       return response;
     }
 

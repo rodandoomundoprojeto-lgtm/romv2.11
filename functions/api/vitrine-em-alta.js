@@ -345,7 +345,7 @@ export async function handleVitrineEmAlta(request, env = {}) {
         backendUrl,
         'v1/estado/vitrine_ia',
         estadoParams,
-        9000
+        isRefresh ? 9000 : 2000
       );
       const estadoPayload =
         estadoRaw && Object.prototype.hasOwnProperty.call(estadoRaw, 'payload')
@@ -358,7 +358,12 @@ export async function handleVitrineEmAlta(request, env = {}) {
       ) {
         return estadoPayload;
       }
-      const nqRaw = await consultarBackendExterno(backendUrl, 'v1/noticias-quentes', estadoParams, 7000);
+      const nqRaw = await consultarBackendExterno(
+        backendUrl,
+        'v1/noticias-quentes',
+        estadoParams,
+        isRefresh ? 7000 : 2000
+      );
       if (nqRaw && Array.isArray(nqRaw.noticias_quentes) && nqRaw.noticias_quentes.length > 0) {
         return {
           updatedAt: nqRaw.updatedAt || '',

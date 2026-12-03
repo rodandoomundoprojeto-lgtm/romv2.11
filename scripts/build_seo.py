@@ -93,7 +93,7 @@ def normalize_text(text: str, app_js: str, ui_js: str) -> tuple[str, bool]:
         stripped = body.strip()
         if _is_app_line(stripped):
             indent = body[: len(body) - len(body.lstrip())]
-            canonical_app = f'<script src="{app_js}"></script>'
+            canonical_app = f'<script src="{app_js}" defer></script>'
             if stripped != canonical_app:
                 changed = True
             out.append(f"{indent}{canonical_app}{ending}")

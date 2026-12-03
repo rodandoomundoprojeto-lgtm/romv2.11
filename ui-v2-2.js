@@ -479,19 +479,25 @@
     }
   }
 
-  function fetchPilulasShortsConfig() {
+  function fetchPilulasShortsConfig(forceRefresh) {
     var ts = Date.now();
-    var endpoints = [
-      '/v2/pilulas-shorts?_t=' + ts,
-      '/api/pilulas-shorts?_t=' + ts,
-      '/data/pilulas_shorts.json?_t=' + ts
-    ];
+    var endpoints = forceRefresh
+      ? [
+          '/v2/pilulas-shorts?_t=' + ts,
+          '/api/pilulas-shorts?_t=' + ts + '&refresh=1',
+          '/data/pilulas_shorts.json?_t=' + ts
+        ]
+      : [
+          '/api/pilulas-shorts',
+          '/data/pilulas_shorts.json'
+        ];
+    var fetchOpts = forceRefresh ? { cache: 'no-store' } : {};
 
     function tryNext(idx) {
       if (idx >= endpoints.length) {
         return Promise.resolve(null);
       }
-      return fetch(endpoints[idx], { cache: 'no-store' })
+      return fetch(endpoints[idx], fetchOpts)
         .then(function (res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();
@@ -539,7 +545,7 @@
   }
 
   function carregarFallbackYoutubeShorts(section) {
-    return fetch('/data/noticias_youtube.json?_t=' + Date.now())
+    return fetch('/data/noticias_youtube.json')
       .then(function (res) { return res.json(); })
       .then(function (data) {
         var items = (data && Array.isArray(data.items)) ? data.items : [];
@@ -620,7 +626,7 @@
 
             // Se houver menos de 8 itens e fallback ativo, complementa com vídeos recentes de canais ainda não exibidos
             if (activeShorts.length < 8 && cfg.usar_fallback_youtube !== false) {
-              fetch('/data/noticias_youtube.json?_t=' + Date.now())
+              fetch('/data/noticias_youtube.json')
                 .then(function (res) { return res.json(); })
                 .then(function (ytData) {
                   var extras = (ytData && Array.isArray(ytData.items)) ? ytData.items : [];

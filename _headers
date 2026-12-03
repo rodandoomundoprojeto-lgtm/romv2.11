@@ -1,0 +1,26 @@
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.min.js
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/*.min.css
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/app.js
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/ui-v2-2.js
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/styles.css
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/design-system-v2_2.css
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400
+
+/data/*.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/data/*.json
+  Cache-Control: public, max-age=120, stale-while-revalidate=300

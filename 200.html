@@ -34,7 +34,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
+    rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+  </noscript>
   <link rel="stylesheet" href="/styles.css?v=2.2.4-fullblack">
   <link rel="stylesheet" href="/design-system-v2_2.css?v=2.2.4-fullblack">
   <script>
@@ -2003,12 +2008,12 @@
   <!-- Toast Notificação Teleporte Global -->
   <div class="rom-teleporte-toast" id="rom-teleporte-toast" role="status" aria-live="polite"></div>
 
-  <script src="/vendor/d3.min.js"></script>
-  <script src="/vendor/topojson-client.min.js"></script>
-  <script src="/data/world.js"></script>
-  <script src="/data/data.js"></script>
-  <script src="/data/editorial.js"></script>
-  <script src="/app.js?v=2.2.3-comparar-fix"></script>
+  <script src="/vendor/d3.min.js" defer></script>
+  <script src="/vendor/topojson-client.min.js" defer></script>
+  <script src="/data/world.js" defer></script>
+  <script src="/data/data.js" defer></script>
+  <script src="/data/editorial.js" defer></script>
+  <script src="/app.js?v=2.2.3-comparar-fix" defer></script>
   <script src="/ui-v2-2.js?v=2.2.1-radar-deeplink" defer></script>
 </body>
 

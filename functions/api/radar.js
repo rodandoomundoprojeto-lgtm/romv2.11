@@ -289,7 +289,8 @@ async function carregarEstadoBackend(chave, request, env, isRefresh = false) {
   }
 
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 9000);
+  const timeoutMs = isRefresh ? 9000 : 2000;
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const sufixoRefresh = isRefresh ? `?_t=${Date.now()}&refresh=1` : '';
     const alvo = `${backendUrl}/v1/estado/${encodeURIComponent(chave)}${sufixoRefresh}`;
