@@ -2,80 +2,205 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-04T12:37:58Z",
-  "batch_id": "20261204-1237",
+  "updatedAt": "2026-12-04T13:37:46Z",
+  "batch_id": "20261204-1337",
   "temas_ativos": [
     {
-      "slug": "projeto-cria-selo-cafe-artesanal-simplifica-regras",
-      "titulo_tema": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
-      "titulo_curto": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
-      "status": "novo",
-      "origem_pipeline": "pulso",
+      "slug": "payroll-eua-queda-dolar-impacto-juros-brasil",
+      "titulo_tema": "Payroll dos EUA Decepciona e Enfraquece Dólar Globalmente",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Economia",
+        "Geopolitica_Radar",
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "urgencia_score": 88,
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T13:37:46Z",
+      "palavras_chave_busca": [
+        "payroll eua",
+        "dolar hoje",
+        "cortes de juros fed",
+        "emprego estados unidos",
+        "copom selic",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar no topo de Economia e Câmbio a desaceleração do emprego nos EUA e o alívio na cotação do real.",
+      "sintese_nerd": "A perda inesperada de 6 mil vagas nos Estados Unidos aumentou as apostas de corte nas taxas de juros pelo Federal Reserve. A desaceleração da economia americana alivia o dólar globalmente, reduzindo a pressão inflacionária importada e trazendo fôlego ao mercado brasileiro.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "cupula-mercosul-lula-milei-impasse-comercial",
+      "titulo_tema": "Cúpula do Mercosul Expõe Tensão entre Lula e Milei sobre Acordo Comercial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T13:37:46Z",
+      "palavras_chave_busca": [
+        "cupula do mercosul",
+        "lula e milei",
+        "diplomacia montevideu",
+        "acordo bilateral argentina",
+        "comercio exterior brasil",
+        "tarifa externa comum"
+      ],
+      "gatilho_vitrine": "Exibir na Vitrine Geopolítica o atrito diplomático sobre a flexibilização do bloco do Cone Sul.",
+      "sintese_nerd": "O encontro de líderes do Mercosul em Montevidéu explicita a fratura entre o desenvolvimentismo regional defendido pelo Brasil e as exigências de abertura bilateral da Argentina e do Uruguai. O impasse ameaça a coesão da Tarifa Externa Comum e tensiona a capacidade de negociação do bloco perante outros mercados globais.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "governo-regulamenta-fim-escala-6x1-trabalhista",
+      "titulo_tema": "Governo Publica Diretrizes para Flexibilização e Fim da Escala 6x1",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 86,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-08T13:37:46Z",
+      "palavras_chave_busca": [
+        "fim da escala 6x1",
+        "regulamentacao trabalho",
+        "acordo coletivo clt",
+        "jornada de trabalho",
+        "ministerio do trabalho",
+        "impacto produtivo"
+      ],
+      "gatilho_vitrine": "Fixar na aba de Política e Economia com foco no impacto regulatório do modelo de trabalho.",
+      "sintese_nerd": "A regulamentação governamental estabelece balizas para a substituição gradual da escala 6x1 via negociação e acordos coletivos específicos. A medida busca conciliar demandas por bem-estar com os receios do setor produtivo quanto ao aumento do custo da mão de obra.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "crise-banco-master-afastamento-presidente-fgc",
+      "titulo_tema": "Afastamento na Presidência do FGC Eleva Alerta no Sistema Financeiro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 83,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T13:37:46Z",
+      "palavras_chave_busca": [
+        "banco master",
+        "fgc afastamento",
+        "daniel lima",
+        "banco central liquidação",
+        "garantia de depositos",
+        "sistema financeiro nacional"
+      ],
+      "gatilho_vitrine": "Posicionar em destaque de Economia a governança do sistema garantidor de crédito bancário.",
+      "sintese_nerd": "O afastamento preventivo do presidente do Fundo Garantidor de Créditos após investigações envolvendo o Banco Master expõe discussões sobre governança bancária. A atuação paralela do Banco Central decretações de liquidação extrajudicial acentua o rigor regulatório sobre instituições financeiras de médio porte.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "europa-combate-frota-fantasma-petroleo-russia",
+      "titulo_tema": "Europa Intensifica Cercamento Contra Frota Fantasma de Petróleo Russo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 81,
+      "ttl_horas": 120,
+      "expires_at": "2026-12-09T13:37:46Z",
+      "palavras_chave_busca": [
+        "frota fantasma russia",
+        "sançoes petroleo russo",
+        "uniao europeia ucrania",
+        "mercado de energia",
+        "sanções navais",
+        "geopolitica petroleo"
+      ],
+      "gatilho_vitrine": "Promover no Radar Geopolítico o cerco naval e financeiro à economia de guerra russa.",
+      "sintese_nerd": "Dezenas de países europeus alinham estratégias navais e diplomáticas para interceptar petroleiros clandestinos que financiam o orçamento de Moscou. A ofensiva eleva os custos operacionais no transporte marítimo de energia e insere volatilidade na cotação internacional do barril de petróleo.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "projeto-cria-selo-cafe-artesanal-simplifica-regras",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T12:37:58Z",
-      "palavras_chave_busca": [
-        "senado",
-        "café",
-        "agricultura",
-        "selo arte",
-        "economia"
-      ],
-      "palavras_chave": [
-        "senado",
-        "café",
-        "agricultura",
-        "selo arte",
-        "economia"
-      ],
-      "gatilho_vitrine": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
-      "resumo_pulso": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
-      "sintese_nerd": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
-      "impacto_pratico": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "updated_at": "2026-12-04T12:37:58Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-selo-para-cafes-artesanais-e-simplifica-regras-para-pequeno-produtor"
       ],
+      "titulo_tema": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
+      "resumo_pulso": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
+      "sintese_nerd": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
+      "titulo_curto": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
+      "rota_editoria": "/economia",
+      "palavras_chave": [
+        "senado",
+        "café",
+        "agricultura",
+        "selo arte",
+        "economia"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-04T12:34:18Z",
-      "updated_at": "2026-12-04T12:37:58Z"
-    },
-    {
-      "slug": "dolar-avanca-bate-5-70-espera-payroll-eua",
-      "titulo_tema": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
-      "titulo_curto": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
+      "impacto_pratico": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 92,
+      "palavras_chave_busca": [
+        "senado",
+        "café",
+        "agricultura",
+        "selo arte",
+        "economia"
+      ]
+    },
+    {
+      "slug": "dolar-avanca-bate-5-70-espera-payroll-eua",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 12,
       "expires_at": "2026-12-05T00:37:58Z",
-      "palavras_chave_busca": [
-        "dólar",
-        "payroll",
-        "câmbio",
-        "mercados",
-        "economia"
+      "updated_at": "2026-12-04T12:37:58Z",
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
       ],
+      "titulo_tema": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
+      "resumo_pulso": "Conforme apuração do InfoMoney Mercados, a cotação do dólar registra alta nesta sexta-feira, alcançando o patamar de R$ 5,70. O movimento reflete a cautela de investidores globais e domésticos antes da divulgação do relatório de emprego norte-americano (payroll).",
+      "sintese_nerd": "Provoca volatilidade imediata no câmbio comercial e turismo, encarecendo importações e viagens internacionais.",
+      "titulo_curto": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "dólar",
         "payroll",
@@ -83,47 +208,47 @@
         "mercados",
         "economia"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-12-04T12:27:08Z",
       "gatilho_vitrine": "Conforme apuração do InfoMoney Mercados, a cotação do dólar registra alta nesta sexta-feira, alcançando o patamar de R$ 5,70. O movimento reflete a cautela de investidores globais e domésticos antes da divulgação do relatório de emprego norte-americano (payroll).",
-      "resumo_pulso": "Conforme apuração do InfoMoney Mercados, a cotação do dólar registra alta nesta sexta-feira, alcançando o patamar de R$ 5,70. O movimento reflete a cautela de investidores globais e domésticos antes da divulgação do relatório de emprego norte-americano (payroll).",
-      "sintese_nerd": "Provoca volatilidade imediata no câmbio comercial e turismo, encarecendo importações e viagens internacionais.",
       "impacto_pratico": "Provoca volatilidade imediata no câmbio comercial e turismo, encarecendo importações e viagens internacionais.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 94,
       "paises_envolvidos": [
         "BR",
         "US"
       ],
-      "veiculos_origem": [
-        "InfoMoney Mercados"
-      ],
-      "fontes_urls": [
-        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
-      ],
-      "data_publicacao": "2026-12-04T12:27:08Z",
-      "updated_at": "2026-12-04T12:37:58Z"
-    },
-    {
-      "slug": "ministerio-trabalho-regulamenta-jornada-motoristas-profissionais",
-      "titulo_tema": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
-      "titulo_curto": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 86,
+      "palavras_chave_busca": [
+        "dólar",
+        "payroll",
+        "câmbio",
+        "mercados",
+        "economia"
+      ]
+    },
+    {
+      "slug": "ministerio-trabalho-regulamenta-jornada-motoristas-profissionais",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T12:37:58Z",
-      "palavras_chave_busca": [
-        "ministério do trabalho",
-        "motoristas",
-        "jornada",
-        "folgas",
-        "legislação trabalhista"
+      "updated_at": "2026-12-04T12:37:58Z",
+      "fontes_urls": [
+        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-motoristas-poderao-acumular-folgas.ghtml"
       ],
+      "titulo_tema": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
+      "resumo_pulso": "Conforme apuração do G1 Economia, o Ministério do Trabalho e Emprego publicou diretrizes que permitem a motoristas de viagens de longa distância acumular descansos semanais e usufruir folgas posteriormente. A medida integra o conjunto de regulamentações setoriais ligadas a jornadas especiais.",
+      "sintese_nerd": "Altera a rotina de trabalho de motoristas de longa distância e reorganiza a gestão de frotas e cumprimento de prazos logísticos.",
+      "titulo_curto": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "ministério do trabalho",
         "motoristas",
@@ -131,21 +256,30 @@
         "folgas",
         "legislação trabalhista"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-04T12:16:57Z",
       "gatilho_vitrine": "Conforme apuração do G1 Economia, o Ministério do Trabalho e Emprego publicou diretrizes que permitem a motoristas de viagens de longa distância acumular descansos semanais e usufruir folgas posteriormente. A medida integra o conjunto de regulamentações setoriais ligadas a jornadas especiais.",
-      "resumo_pulso": "Conforme apuração do G1 Economia, o Ministério do Trabalho e Emprego publicou diretrizes que permitem a motoristas de viagens de longa distância acumular descansos semanais e usufruir folgas posteriormente. A medida integra o conjunto de regulamentações setoriais ligadas a jornadas especiais.",
-      "sintese_nerd": "Altera a rotina de trabalho de motoristas de longa distância e reorganiza a gestão de frotas e cumprimento de prazos logísticos.",
       "impacto_pratico": "Altera a rotina de trabalho de motoristas de longa distância e reorganiza a gestão de frotas e cumprimento de prazos logísticos.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Economia"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-motoristas-poderao-acumular-folgas.ghtml"
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-04T12:16:57Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ministério do trabalho",
+        "motoristas",
+        "jornada",
+        "folgas",
+        "legislação trabalhista"
+      ]
     },
     {
       "slug": "itau-unibanco-emite-letras-financeiras-perpetuas",
@@ -282,141 +416,6 @@
         "inep",
         "medicina",
         "educação"
-      ]
-    },
-    {
-      "slug": "lula-retira-saude-educacao-ajuste-fiscal-dolar-alta",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Alterações no Pacote Fiscal: Lula retira Saúde e Educação da Limitação de Gastos e Mercado Reage",
-      "sintese_nerd": "A decisão de preservar os pisos constitucionais de saúde e educação alivia a pressão da base governista no Congresso, mas reduz o potencial de economia do pacote fiscal e impulsionou a alta do dólar. O movimento evidencia a dificuldade estrutural do país em equilibrar as contas públicas mantendo despesas sociais obrigatórias.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Destacar a reação do mercado financeiro à flexibilização das metas do pacote fiscal pelo Poder Executivo.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 93,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "corte de gastos",
-        "governo lula",
-        "saude e educacao",
-        "alta do dolar",
-        "arcabouco fiscal",
-        "mercado financeiro"
-      ]
-    },
-    {
-      "slug": "iran-ataques-petroleiros-estreito-ormuz-petroleo",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-07T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Escalação no Golfo Pérsico: Lanchas Iranianas Intensificam Ataques a Petroleiros no Estreito de Ormuz",
-      "sintese_nerd": "A tática de utilizar lanchas rápidas camufladas entre embarcações de pesca para atacar navios-tanque ameaça uma das principais artérias de escoamento energético mundial. A elevação dos custos com frete marítimo e seguro de carga pressiona o preço internacional do barril de petróleo, com reflexos diretos na inflação global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Monitorar o impacto dos conflitos no Estreito de Ormuz sobre as cadeias globais de suprimento de combustível.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "estreito de ormuz",
-        "iran",
-        "petroleiros",
-        "golfo persico",
-        "preco do petroleo",
-        "rotas maritimas",
-        "seguranca energetica"
-      ]
-    },
-    {
-      "slug": "stf-julga-lei-dosimetria-penas-8-de-janeiro",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "STF Inicia Julgamento da Lei da Dosimetria com Potencial Impacto em Penas de Políticos",
-      "sintese_nerd": "O Supremo Tribunal Federal analisa a validade de alterações legislativas nas regras de dosimetria penal aprovadas pelo Congresso Nacional. O desfecho da apreciação balizará a revisão de condenações de réus dos atos antidemocráticos de 8 de janeiro e definirá novos limites no contraponto de atribuições entre o Judiciário e o Legislativo.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Acompanhar a análise do Supremo Tribunal Federal sobre regras de fixação de pena e repercussões institucionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 83,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "lei da dosimetria",
-        "8 de janeiro",
-        "execucao penal",
-        "supremo tribunal federal",
-        "congresso nacional"
-      ]
-    },
-    {
-      "slug": "tcu-aprova-metodologia-cbs-reforma-tributaria-2028",
-      "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-09T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "TCU Aprova Metodologia da CBS para 2028 no Âmbito da Reforma Tributária",
-      "sintese_nerd": "A aprovação unânime do modelo metodológico da CBS pelo Tribunal de Contas da União estabelece o padrão técnico de arrecadação a ser adotado pela Receita Federal a partir de 2028. Embora a definição da alíquota dependa de deliberação posterior do Senado, a medida reduz a insegurança jurídica do setor privado na transição para o modelo IVA.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Apresentar a validação do modelo de cálculo da Contribuição sobre Bens e Serviços para a transição tributária.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "cbs",
-        "tcu",
-        "reforma tributaria",
-        "receita federal",
-        "aliquota",
-        "imposto sobre consumo",
-        "sistema tributario"
-      ]
-    },
-    {
-      "slug": "governo-lista-minerais-criticos-estrategicos-transicao-energetica",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-08T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Governo Publica Lista de 27 Minerais Críticos para a Transição Energética e Segurança Industrial",
-      "sintese_nerd": "A formalização da lista com 27 minerais estratégicos visa direcionar investimentos e políticas de incentivo para a produção de insumos vitais à transição energética. A medida posiciona o Brasil na disputa geopolítica internacional de suprimentos de lítio, níquel e terras raras, reduzindo a dependência de cadeias externas.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:22:15Z",
-      "gatilho_vitrine": "Exibir o planejamento de soberania mineral e industrial do Brasil na corrida global de tecnologia limpa.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "minerais criticos",
-        "transicao energetica",
-        "litio",
-        "terras raras",
-        "politica industrial",
-        "geopolitica de recursos",
-        "cadeias de suprimento"
       ]
     },
     {
@@ -703,28 +702,19 @@
     },
     {
       "slug": "lula-e-milei-encontro-cupula-mercosul-buenos-aires",
-      "titulo_tema": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
-      "titulo_curto": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-05T07:13:27Z",
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "milei",
-        "montevidéu",
-        "comércio exterior"
+      "updated_at": "2026-12-04T12:37:58Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
       ],
+      "titulo_tema": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
+      "resumo_pulso": "Segundo cobertura do G1 Política, a cúpula do Mercosul reúne presidentes em Montevidéu em meio a impasses comerciais e divergências entre Brasil, Argentina e Uruguai. O bloco debate pressões de vizinhos por maior liberdade para negociações bilaterais paralelas, enquanto a presidência pro tempore é transferida para a Argentina.",
+      "sintese_nerd": "Afeta diretrizes de comércio exterior, tarifas alfandegárias e acordos bilaterais de parceiros do bloco sul-americano.",
+      "titulo_curto": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "mercosul",
         "lula",
@@ -732,23 +722,32 @@
         "montevidéu",
         "comércio exterior"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-04T06:00:00Z",
       "gatilho_vitrine": "Segundo cobertura do G1 Política, a cúpula do Mercosul reúne presidentes em Montevidéu em meio a impasses comerciais e divergências entre Brasil, Argentina e Uruguai. O bloco debate pressões de vizinhos por maior liberdade para negociações bilaterais paralelas, enquanto a presidência pro tempore é transferida para a Argentina.",
-      "resumo_pulso": "Segundo cobertura do G1 Política, a cúpula do Mercosul reúne presidentes em Montevidéu em meio a impasses comerciais e divergências entre Brasil, Argentina e Uruguai. O bloco debate pressões de vizinhos por maior liberdade para negociações bilaterais paralelas, enquanto a presidência pro tempore é transferida para a Argentina.",
-      "sintese_nerd": "Afeta diretrizes de comércio exterior, tarifas alfandegárias e acordos bilaterais de parceiros do bloco sul-americano.",
       "impacto_pratico": "Afeta diretrizes de comércio exterior, tarifas alfandegárias e acordos bilaterais de parceiros do bloco sul-americano.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 96,
       "paises_envolvidos": [
         "BR",
         "AR",
         "UY"
       ],
-      "veiculos_origem": [
-        "G1 Política"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
-      ],
-      "data_publicacao": "2026-12-04T06:00:00Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      "palavras_chave_busca": [
+        "mercosul",
+        "lula",
+        "milei",
+        "montevidéu",
+        "comércio exterior"
+      ]
     },
     {
       "slug": "brasil-cresce-numero-bilionarios-relatorio-ubs",
@@ -846,27 +845,154 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "payroll-eua-queda-dolar-impacto-juros-brasil",
+      "titulo_tema": "Payroll dos EUA Decepciona e Enfraquece Dólar Globalmente",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T13:37:46Z",
+      "palavras_chave_busca": [
+        "payroll eua",
+        "dolar hoje",
+        "cortes de juros fed",
+        "emprego estados unidos",
+        "copom selic",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar no topo de Economia e Câmbio a desaceleração do emprego nos EUA e o alívio na cotação do real.",
+      "sintese_nerd": "A perda inesperada de 6 mil vagas nos Estados Unidos aumentou as apostas de corte nas taxas de juros pelo Federal Reserve. A desaceleração da economia americana alivia o dólar globalmente, reduzindo a pressão inflacionária importada e trazendo fôlego ao mercado brasileiro.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "cupula-mercosul-lula-milei-impasse-comercial",
+      "titulo_tema": "Cúpula do Mercosul Expõe Tensão entre Lula e Milei sobre Acordo Comercial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T13:37:46Z",
+      "palavras_chave_busca": [
+        "cupula do mercosul",
+        "lula e milei",
+        "diplomacia montevideu",
+        "acordo bilateral argentina",
+        "comercio exterior brasil",
+        "tarifa externa comum"
+      ],
+      "gatilho_vitrine": "Exibir na Vitrine Geopolítica o atrito diplomático sobre a flexibilização do bloco do Cone Sul.",
+      "sintese_nerd": "O encontro de líderes do Mercosul em Montevidéu explicita a fratura entre o desenvolvimentismo regional defendido pelo Brasil e as exigências de abertura bilateral da Argentina e do Uruguai. O impasse ameaça a coesão da Tarifa Externa Comum e tensiona a capacidade de negociação do bloco perante outros mercados globais.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "governo-regulamenta-fim-escala-6x1-trabalhista",
+      "titulo_tema": "Governo Publica Diretrizes para Flexibilização e Fim da Escala 6x1",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 86,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-08T13:37:46Z",
+      "palavras_chave_busca": [
+        "fim da escala 6x1",
+        "regulamentacao trabalho",
+        "acordo coletivo clt",
+        "jornada de trabalho",
+        "ministerio do trabalho",
+        "impacto produtivo"
+      ],
+      "gatilho_vitrine": "Fixar na aba de Política e Economia com foco no impacto regulatório do modelo de trabalho.",
+      "sintese_nerd": "A regulamentação governamental estabelece balizas para a substituição gradual da escala 6x1 via negociação e acordos coletivos específicos. A medida busca conciliar demandas por bem-estar com os receios do setor produtivo quanto ao aumento do custo da mão de obra.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "crise-banco-master-afastamento-presidente-fgc",
+      "titulo_tema": "Afastamento na Presidência do FGC Eleva Alerta no Sistema Financeiro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 83,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T13:37:46Z",
+      "palavras_chave_busca": [
+        "banco master",
+        "fgc afastamento",
+        "daniel lima",
+        "banco central liquidação",
+        "garantia de depositos",
+        "sistema financeiro nacional"
+      ],
+      "gatilho_vitrine": "Posicionar em destaque de Economia a governança do sistema garantidor de crédito bancário.",
+      "sintese_nerd": "O afastamento preventivo do presidente do Fundo Garantidor de Créditos após investigações envolvendo o Banco Master expõe discussões sobre governança bancária. A atuação paralela do Banco Central decretações de liquidação extrajudicial acentua o rigor regulatório sobre instituições financeiras de médio porte.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    },
+    {
+      "slug": "europa-combate-frota-fantasma-petroleo-russia",
+      "titulo_tema": "Europa Intensifica Cercamento Contra Frota Fantasma de Petróleo Russo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 81,
+      "ttl_horas": 120,
+      "expires_at": "2026-12-09T13:37:46Z",
+      "palavras_chave_busca": [
+        "frota fantasma russia",
+        "sançoes petroleo russo",
+        "uniao europeia ucrania",
+        "mercado de energia",
+        "sanções navais",
+        "geopolitica petroleo"
+      ],
+      "gatilho_vitrine": "Promover no Radar Geopolítico o cerco naval e financeiro à economia de guerra russa.",
+      "sintese_nerd": "Dezenas de países europeus alinham estratégias navais e diplomáticas para interceptar petroleiros clandestinos que financiam o orçamento de Moscou. A ofensiva eleva os custos operacionais no transporte marítimo de energia e insere volatilidade na cotação internacional do barril de petróleo.",
+      "data_publicacao": "2026-12-04T13:37:46Z",
+      "updated_at": "2026-12-04T13:37:46Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "projeto-cria-selo-cafe-artesanal-simplifica-regras",
-      "titulo_curto": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
-      "resumo_pulso": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
-      "impacto_pratico": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 10,
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "expires_at": "2026-12-05T12:37:58Z",
+      "updated_at": "2026-12-04T12:37:58Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-selo-para-cafes-artesanais-e-simplifica-regras-para-pequeno-produtor"
       ],
+      "resumo_pulso": "Segundo informações da Agência Senado, está pronta para votação na Comissão de Agricultura e Reforma Agrária a proposta (PL 1.454/2023) que institui o Selo Arte Café. O texto visa reconhecer a produção artesanal, facilitar a comercialização interestadual e priorizar a orientação regulatória antes da aplicação de penalidades.",
+      "titulo_curto": "Projeto de lei no Senado cria o Selo Arte Café e flexibiliza normas para pequenos produtores",
       "palavras_chave": [
         "Senado",
         "Café",
@@ -874,38 +1000,37 @@
         "Selo Arte",
         "Economia"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-04T12:34:18Z",
+      "impacto_pratico": "Beneficia pequenos produtores rurais com desburocratização sanitária e novas facilidades de circulação de mercadorias entre estados.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 10,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Detalha o impacto de iniciativas voltadas aos setores produtivos e ao agronegócio nacional."
+          "motivo_conexao": "Detalha o impacto de iniciativas voltadas aos setores produtivos e ao agronegócio nacional.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-05T12:37:58Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      ]
     },
     {
       "slug": "dolar-avanca-bate-5-70-espera-payroll-eua",
-      "titulo_curto": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
-      "resumo_pulso": "Conforme apuração do InfoMoney Mercados, a cotação do dólar registra alta nesta sexta-feira, alcançando o patamar de R$ 5,70. O movimento reflete a cautela de investidores globais e domésticos antes da divulgação do relatório de emprego norte-americano (payroll).",
-      "impacto_pratico": "Provoca volatilidade imediata no câmbio comercial e turismo, encarecendo importações e viagens internacionais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR",
-        "US"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "InfoMoney Mercados"
-      ],
+      "expires_at": "2026-12-05T00:37:58Z",
+      "updated_at": "2026-12-04T12:37:58Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
       ],
+      "resumo_pulso": "Conforme apuração do InfoMoney Mercados, a cotação do dólar registra alta nesta sexta-feira, alcançando o patamar de R$ 5,70. O movimento reflete a cautela de investidores globais e domésticos antes da divulgação do relatório de emprego norte-americano (payroll).",
+      "titulo_curto": "Dólar avança no mercado interno e atinge R$ 5,70 à espera da divulgação do payroll nos EUA",
       "palavras_chave": [
         "Dólar",
         "Payroll",
@@ -913,37 +1038,38 @@
         "Mercados",
         "Economia"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-12-04T12:27:08Z",
+      "impacto_pratico": "Provoca volatilidade imediata no câmbio comercial e turismo, encarecendo importações e viagens internacionais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR",
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Explica a relação entre oscilações cambiais, inflação e atuação do Banco Central."
+          "motivo_conexao": "Explica a relação entre oscilações cambiais, inflação e atuação do Banco Central.",
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ],
-      "expires_at": "2026-12-05T00:37:58Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      ]
     },
     {
       "slug": "ministerio-trabalho-regulamenta-jornada-motoristas-profissionais",
-      "titulo_curto": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
-      "resumo_pulso": "Conforme apuração do G1 Economia, o Ministério do Trabalho e Emprego publicou diretrizes que permitem a motoristas de viagens de longa distância acumular descansos semanais e usufruir folgas posteriormente. A medida integra o conjunto de regulamentações setoriais ligadas a jornadas especiais.",
-      "impacto_pratico": "Altera a rotina de trabalho de motoristas de longa distância e reorganiza a gestão de frotas e cumprimento de prazos logísticos.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 86,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-05T12:37:58Z",
+      "updated_at": "2026-12-04T12:37:58Z",
       "fontes_urls": [
         "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-motoristas-poderao-acumular-folgas.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Economia, o Ministério do Trabalho e Emprego publicou diretrizes que permitem a motoristas de viagens de longa distância acumular descansos semanais e usufruir folgas posteriormente. A medida integra o conjunto de regulamentações setoriais ligadas a jornadas especiais.",
+      "titulo_curto": "Ministério do Trabalho publica portaria com regras de descanso para motoristas profissionais",
       "palavras_chave": [
         "Ministério do Trabalho",
         "Motoristas",
@@ -951,10 +1077,19 @@
         "Folgas",
         "Legislação Trabalhista"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-04T12:16:57Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-05T12:37:58Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      "impacto_pratico": "Altera a rotina de trabalho de motoristas de longa distância e reorganiza a gestão de frotas e cumprimento de prazos logísticos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "itau-unibanco-emite-letras-financeiras-perpetuas",
@@ -1338,26 +1473,15 @@
     },
     {
       "slug": "lula-e-milei-encontro-cupula-mercosul-buenos-aires",
-      "titulo_curto": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
-      "resumo_pulso": "Segundo cobertura do G1 Política, a cúpula do Mercosul reúne presidentes em Montevidéu em meio a impasses comerciais e divergências entre Brasil, Argentina e Uruguai. O bloco debate pressões de vizinhos por maior liberdade para negociações bilaterais paralelas, enquanto a presidência pro tempore é transferida para a Argentina.",
-      "impacto_pratico": "Afeta diretrizes de comércio exterior, tarifas alfandegárias e acordos bilaterais de parceiros do bloco sul-americano.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR",
-        "AR",
-        "UY"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-05T07:13:27Z",
+      "updated_at": "2026-12-04T12:37:58Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
       ],
+      "resumo_pulso": "Segundo cobertura do G1 Política, a cúpula do Mercosul reúne presidentes em Montevidéu em meio a impasses comerciais e divergências entre Brasil, Argentina e Uruguai. O bloco debate pressões de vizinhos por maior liberdade para negociações bilaterais paralelas, enquanto a presidência pro tempore é transferida para a Argentina.",
+      "titulo_curto": "Cúpula do Mercosul em Montevidéu reúne líderes sob atritos comerciais e debate sobre acordos",
       "palavras_chave": [
         "Mercosul",
         "Lula",
@@ -1365,16 +1489,27 @@
         "Montevidéu",
         "Comércio Exterior"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-04T06:00:00Z",
+      "impacto_pratico": "Afeta diretrizes de comércio exterior, tarifas alfandegárias e acordos bilaterais de parceiros do bloco sul-americano.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "relevancia_score": 96,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR",
+        "AR",
+        "UY"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza as articulações e divergências geopolíticas regionais e internacionais."
+          "motivo_conexao": "Contextualiza as articulações e divergências geopolíticas regionais e internacionais.",
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
         }
-      ],
-      "expires_at": "2026-12-05T07:13:27Z",
-      "updated_at": "2026-12-04T12:37:58Z"
+      ]
     },
     {
       "slug": "brasil-cresce-numero-bilionarios-relatorio-ubs",
@@ -1584,143 +1719,6 @@
         "AF"
       ],
       "links_internos_relacionados": []
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "lula-retira-saude-educacao-ajuste-fiscal-dolar-alta",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Alterações no Pacote Fiscal: Lula retira Saúde e Educação da Limitação de Gastos e Mercado Reage",
-      "sintese_nerd": "A decisão de preservar os pisos constitucionais de saúde e educação alivia a pressão da base governista no Congresso, mas reduz o potencial de economia do pacote fiscal e impulsionou a alta do dólar. O movimento evidencia a dificuldade estrutural do país em equilibrar as contas públicas mantendo despesas sociais obrigatórias.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Destacar a reação do mercado financeiro à flexibilização das metas do pacote fiscal pelo Poder Executivo.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 93,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "corte de gastos",
-        "governo lula",
-        "saude e educacao",
-        "alta do dolar",
-        "arcabouco fiscal",
-        "mercado financeiro"
-      ]
-    },
-    {
-      "slug": "iran-ataques-petroleiros-estreito-ormuz-petroleo",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-07T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Escalação no Golfo Pérsico: Lanchas Iranianas Intensificam Ataques a Petroleiros no Estreito de Ormuz",
-      "sintese_nerd": "A tática de utilizar lanchas rápidas camufladas entre embarcações de pesca para atacar navios-tanque ameaça uma das principais artérias de escoamento energético mundial. A elevação dos custos com frete marítimo e seguro de carga pressiona o preço internacional do barril de petróleo, com reflexos diretos na inflação global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Monitorar o impacto dos conflitos no Estreito de Ormuz sobre as cadeias globais de suprimento de combustível.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "estreito de ormuz",
-        "iran",
-        "petroleiros",
-        "golfo persico",
-        "preco do petroleo",
-        "rotas maritimas",
-        "seguranca energetica"
-      ]
-    },
-    {
-      "slug": "stf-julga-lei-dosimetria-penas-8-de-janeiro",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "STF Inicia Julgamento da Lei da Dosimetria com Potencial Impacto em Penas de Políticos",
-      "sintese_nerd": "O Supremo Tribunal Federal analisa a validade de alterações legislativas nas regras de dosimetria penal aprovadas pelo Congresso Nacional. O desfecho da apreciação balizará a revisão de condenações de réus dos atos antidemocráticos de 8 de janeiro e definirá novos limites no contraponto de atribuições entre o Judiciário e o Legislativo.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Acompanhar a análise do Supremo Tribunal Federal sobre regras de fixação de pena e repercussões institucionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 83,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "lei da dosimetria",
-        "8 de janeiro",
-        "execucao penal",
-        "supremo tribunal federal",
-        "congresso nacional"
-      ]
-    },
-    {
-      "slug": "tcu-aprova-metodologia-cbs-reforma-tributaria-2028",
-      "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-09T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "TCU Aprova Metodologia da CBS para 2028 no Âmbito da Reforma Tributária",
-      "sintese_nerd": "A aprovação unânime do modelo metodológico da CBS pelo Tribunal de Contas da União estabelece o padrão técnico de arrecadação a ser adotado pela Receita Federal a partir de 2028. Embora a definição da alíquota dependa de deliberação posterior do Senado, a medida reduz a insegurança jurídica do setor privado na transição para o modelo IVA.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T10:39:54Z",
-      "gatilho_vitrine": "Apresentar a validação do modelo de cálculo da Contribuição sobre Bens e Serviços para a transição tributária.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "cbs",
-        "tcu",
-        "reforma tributaria",
-        "receita federal",
-        "aliquota",
-        "imposto sobre consumo",
-        "sistema tributario"
-      ]
-    },
-    {
-      "slug": "governo-lista-minerais-criticos-estrategicos-transicao-energetica",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-08T10:39:54Z",
-      "updated_at": "2026-12-04T10:39:54Z",
-      "titulo_tema": "Governo Publica Lista de 27 Minerais Críticos para a Transição Energética e Segurança Industrial",
-      "sintese_nerd": "A formalização da lista com 27 minerais estratégicos visa direcionar investimentos e políticas de incentivo para a produção de insumos vitais à transição energética. A medida posiciona o Brasil na disputa geopolítica internacional de suprimentos de lítio, níquel e terras raras, reduzindo a dependência de cadeias externas.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T10:22:15Z",
-      "gatilho_vitrine": "Exibir o planejamento de soberania mineral e industrial do Brasil na corrida global de tecnologia limpa.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "minerais criticos",
-        "transicao energetica",
-        "litio",
-        "terras raras",
-        "politica industrial",
-        "geopolitica de recursos",
-        "cadeias de suprimento"
-      ]
     }
   ]
 }
