@@ -2,143 +2,246 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-04T18:59:43Z",
-  "batch_id": "20261204-1858",
+  "updatedAt": "2026-12-04T19:25:30Z",
+  "batch_id": "20261204-1925",
   "temas_ativos": [
     {
-      "slug": "governo-cria-ministerio-da-seguranca-publica",
-      "titulo_tema": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
-      "titulo_curto": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
+      "slug": "lula-e-milei-choque-de-visao-no-mercosul",
+      "titulo_tema": "Choque ideológico e comercial entre Lula e Milei na Cúpula do Mercosul",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 95,
+      "relevancia_score": 94,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T19:25:30Z",
+      "palavras_chave_busca": [
+        "mercosul",
+        "javier milei",
+        "luiz inácio lula da silva",
+        "comércio exterior",
+        "uruguai",
+        "acordos comerciais"
+      ],
+      "gatilho_vitrine": "Exibir no topo da editoria de Geopolitica e Política com destaque para o impasse sobre negociações externas independentes no bloco.",
+      "sintese_nerd": "Durante a Cúpula do Mercosul em Montevidéu, o presidente Lula defendeu o bloco e criticou barreiras europeias à carne sul-americana, enquanto o argentino Javier Milei assumiu a presidência rotativa exigindo maior liberdade para negociar acordos comerciais fora do bloco. A divergência acentua o racha político e econômico na integração regional sul-americana.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "venezuela-retomada-mercado-petroleo-global",
+      "titulo_tema": "A recuperação histórica das exportações de petróleo da Venezuela",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T19:25:30Z",
+      "palavras_chave_busca": [
+        "venezuela",
+        "petróleo",
+        "mercado de energia",
+        "sanções eua",
+        "reservas globais"
+      ],
+      "gatilho_vitrine": "Conectar com conteúdos de energia, câmbio e geopolítica global na Vitrine IA.",
+      "sintese_nerd": "Com as maiores reservas provadas de petróleo do mundo, a Venezuela recuperou quase totalmente seus níveis de exportação pré-sanções para o mercado norte-americano após mudanças drásticas em sua liderança e reaproximação com Washington. O reingresso massivo de crude venezuelano altera a dinâmica global de oferta energética e preços do petróleo.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "bitcoin-e-criptoativos-quedas-temores-ia",
+      "titulo_tema": "Tombos no mercado cripto: Bitcoin cai abaixo de US$ 50 mil pressionado por temores tecnológicos",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 86,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T19:25:30Z",
+      "palavras_chave_busca": [
+        "bitcoin",
+        "criptomoedas",
+        "inteligência artificial",
+        "mercados financeiros",
+        "computação quântica"
+      ],
+      "gatilho_vitrine": "Posicionar na editoria de Economia para alertar investidores sobre volatilidade em ativos digitais.",
+      "sintese_nerd": "O recrudescimento da aversão ao risco nos mercados globais, somado a novas apreensões sobre o impacto da inteligência artificial e da computação quântica na segurança de criptografia, derrubou o Bitcoin abaixo da marca de US$ 50 mil. O movimento reflete o nervosismo transversal entre ativos de alta especulação e o avanço tecnológico disruptivo.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "segundo-leilao-baterias-brasil-infraestrutura",
+      "titulo_tema": "Leilão de baterias no Brasil contrata centenas de megawatts e bilhões em investimentos",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T19:25:30Z",
+      "palavras_chave_busca": [
+        "leilão de baterias",
+        "transição energética",
+        "infraestrutura",
+        "setor elétrico",
+        "investimentos"
+      ],
+      "gatilho_vitrine": "Destacar na editoria de Economia como marco para a transição energética e infraestrutura nacional.",
+      "sintese_nerd": "O segundo leilão de baterias do Brasil garantiu a contratação de centenas de megawatts e bilhões em aportes na rede elétrica, flexibilizando regras de conteúdo nacional para atrair capital estrangeiro. A expansão do armazenamento de energia reforça a segurança do sistema frente à matriz renovável.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "governo-cria-ministerio-da-seguranca-publica",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T18:59:43Z",
-      "palavras_chave_busca": [
-        "segurança pública",
-        "alckmin",
-        "governo federal",
-        "polícia federal"
-      ],
-      "palavras_chave": [
-        "segurança pública",
-        "alckmin",
-        "governo federal",
-        "polícia federal"
-      ],
-      "gatilho_vitrine": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
-      "resumo_pulso": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
-      "sintese_nerd": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
-      "impacto_pratico": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "updated_at": "2026-12-04T18:59:43Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica"
       ],
+      "titulo_tema": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
+      "resumo_pulso": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
+      "sintese_nerd": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
+      "titulo_curto": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "segurança pública",
+        "alckmin",
+        "governo federal",
+        "polícia federal"
+      ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-04T18:42:08Z",
-      "updated_at": "2026-12-04T18:59:43Z"
-    },
-    {
-      "slug": "balanca-comercial-superavit-novembro",
-      "titulo_tema": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
-      "titulo_curto": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
+      "impacto_pratico": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "urgencia_score": 89,
+      "palavras_chave_busca": [
+        "segurança pública",
+        "alckmin",
+        "governo federal",
+        "polícia federal"
+      ]
+    },
+    {
+      "slug": "balanca-comercial-superavit-novembro",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 12,
       "expires_at": "2026-12-05T06:59:43Z",
-      "palavras_chave_busca": [
-        "balança comercial",
-        "exportações",
-        "economia"
+      "updated_at": "2026-12-04T18:59:43Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml"
       ],
+      "titulo_tema": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
+      "resumo_pulso": "Segundo dados oficiais, o superávit da balança comercial brasileira cresceu 33% em novembro, atingindo US$ 7,66 bilhões. O resultado foi impulsionado por um forte desempenho nas exportações, que somaram US$ 35,04 bilhões.",
+      "sintese_nerd": "Reforço nas reservas cambiais e indicadores positivos para a balança de pagamentos do país.",
+      "titulo_curto": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "balança comercial",
         "exportações",
         "economia"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-12-04T18:26:09Z",
       "gatilho_vitrine": "Segundo dados oficiais, o superávit da balança comercial brasileira cresceu 33% em novembro, atingindo US$ 7,66 bilhões. O resultado foi impulsionado por um forte desempenho nas exportações, que somaram US$ 35,04 bilhões.",
-      "resumo_pulso": "Segundo dados oficiais, o superávit da balança comercial brasileira cresceu 33% em novembro, atingindo US$ 7,66 bilhões. O resultado foi impulsionado por um forte desempenho nas exportações, que somaram US$ 35,04 bilhões.",
-      "sintese_nerd": "Reforço nas reservas cambiais e indicadores positivos para a balança de pagamentos do país.",
       "impacto_pratico": "Reforço nas reservas cambiais e indicadores positivos para a balança de pagamentos do país.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Economia",
         "Poder360"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml"
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-04T18:26:09Z",
-      "updated_at": "2026-12-04T18:59:43Z"
-    },
-    {
-      "slug": "lula-paraguai-acordo-itaipu",
-      "titulo_tema": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
-      "titulo_curto": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "urgencia_score": 87,
+      "palavras_chave_busca": [
+        "balança comercial",
+        "exportações",
+        "economia"
+      ]
+    },
+    {
+      "slug": "lula-paraguai-acordo-itaipu",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T18:59:43Z",
-      "palavras_chave_busca": [
-        "itaipu",
-        "lula",
-        "paraguai",
-        "energia"
+      "updated_at": "2026-12-04T18:59:43Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu"
       ],
+      "titulo_tema": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
+      "resumo_pulso": "Em reunião bilateral, o presidente Lula e o presidente paraguaio Pedro Alliana definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. O acordo visa definir bases financeiras e regras de precificação de energia.",
+      "sintese_nerd": "Maior previsibilidade nos custos de energia e estabilidade nas relações comerciais energéticas entre Brasil e Paraguai.",
+      "titulo_curto": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "itaipu",
         "lula",
         "paraguai",
         "energia"
       ],
+      "urgencia_score": 87,
+      "data_publicacao": "2026-12-04T18:16:00Z",
       "gatilho_vitrine": "Em reunião bilateral, o presidente Lula e o presidente paraguaio Pedro Alliana definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. O acordo visa definir bases financeiras e regras de precificação de energia.",
-      "resumo_pulso": "Em reunião bilateral, o presidente Lula e o presidente paraguaio Pedro Alliana definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. O acordo visa definir bases financeiras e regras de precificação de energia.",
-      "sintese_nerd": "Maior previsibilidade nos custos de energia e estabilidade nas relações comerciais energéticas entre Brasil e Paraguai.",
       "impacto_pratico": "Maior previsibilidade nos custos de energia e estabilidade nas relações comerciais energéticas entre Brasil e Paraguai.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Brasil"
+      ],
+      "relevancia_score": 88,
       "paises_envolvidos": [
         "BR",
         "PY"
       ],
-      "veiculos_origem": [
-        "Agência Brasil"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu"
-      ],
-      "data_publicacao": "2026-12-04T18:16:00Z",
-      "updated_at": "2026-12-04T18:59:43Z"
+      "palavras_chave_busca": [
+        "itaipu",
+        "lula",
+        "paraguai",
+        "energia"
+      ]
     },
     {
       "slug": "stf-avanca-para-validar-lei-da-dosimetria",
@@ -322,112 +425,6 @@
         "clima",
         "onu",
         "meio ambiente"
-      ]
-    },
-    {
-      "slug": "lula-mercosul-tensao-milei-integracao",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Lula endurece tom no Mercosul e critica postura de Milei",
-      "sintese_nerd": "O presidente Lula adotou um tom inédito de confronto contra a tentativa de flexibilização das regras do Mercosul por parte da Argentina e Uruguai. A disputa ameaça a coesão do bloco e sinaliza um possível isolamento comercial brasileiro caso as negociações paralelas avancem.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Acompanhe a cobertura da cúpula do Mercosul e os impactos da crise diplomática entre Brasil e Argentina.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "mercosul",
-        "javier milei",
-        "integracao regional",
-        "diplomacia",
-        "comercio exterior"
-      ]
-    },
-    {
-      "slug": "escandalo-nvidia-geopolitica-chips",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Escândalo da Nvidia e a crise na hegemonia tecnológica dos EUA",
-      "sintese_nerd": "Revelações sobre o desvio de tecnologia de ponta para a China colocam em xeque a eficácia das sanções americanas e a própria liderança tecnológica da Nvidia. O caso expõe a fragilidade das cadeias de suprimentos globais frente à disputa geopolítica por IA.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Entenda como o suposto contrabando de chips da Nvidia para a China desafia o poder global dos EUA.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "nvidia",
-        "semicondutores",
-        "china",
-        "geopolitica tecnologica",
-        "guerra comercial",
-        "chips"
-      ]
-    },
-    {
-      "slug": "moraes-anistia-8-janeiro-inconstitucional",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Moraes declara inconstitucionalidade de anistia ao 8 de Janeiro",
-      "sintese_nerd": "O ministro Alexandre de Moraes estabeleceu um precedente jurídico ao classificar como inconstitucional qualquer tentativa de perdão aos envolvidos na tentativa de golpe. A decisão limita o escopo de atuação do Legislativo e Executivo em temas de segurança democrática.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "STF define limites institucionais sobre possíveis decretos de anistia aos envolvidos nos atos de 8 de janeiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "alexandre de moraes",
-        "stf",
-        "anistia",
-        "8 de janeiro",
-        "constituicao",
-        "poder judiciario"
-      ]
-    },
-    {
-      "slug": "queda-fecundidade-brasil-ibge",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-07T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Fecundidade no Brasil cai 16% e acelera transição demográfica",
-      "sintese_nerd": "A queda acentuada na taxa de fecundidade brasileira sinaliza um envelhecimento populacional mais rápido do que o esperado. Isso impõe desafios estruturais imediatos para a Previdência e o mercado de trabalho nas próximas décadas.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Dados do IBGE mostram queda acelerada na fecundidade: o que isso significa para o futuro do Brasil?",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ibge",
-        "fecundidade",
-        "demografia",
-        "populacao brasileira",
-        "envelhecimento",
-        "economia"
       ]
     },
     {
@@ -853,112 +850,217 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "lula-e-milei-choque-de-visao-no-mercosul",
+      "titulo_tema": "Choque ideológico e comercial entre Lula e Milei na Cúpula do Mercosul",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 94,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T19:25:30Z",
+      "palavras_chave_busca": [
+        "mercosul",
+        "javier milei",
+        "luiz inácio lula da silva",
+        "comércio exterior",
+        "uruguai",
+        "acordos comerciais"
+      ],
+      "gatilho_vitrine": "Exibir no topo da editoria de Geopolitica e Política com destaque para o impasse sobre negociações externas independentes no bloco.",
+      "sintese_nerd": "Durante a Cúpula do Mercosul em Montevidéu, o presidente Lula defendeu o bloco e criticou barreiras europeias à carne sul-americana, enquanto o argentino Javier Milei assumiu a presidência rotativa exigindo maior liberdade para negociar acordos comerciais fora do bloco. A divergência acentua o racha político e econômico na integração regional sul-americana.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "venezuela-retomada-mercado-petroleo-global",
+      "titulo_tema": "A recuperação histórica das exportações de petróleo da Venezuela",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T19:25:30Z",
+      "palavras_chave_busca": [
+        "venezuela",
+        "petróleo",
+        "mercado de energia",
+        "sanções eua",
+        "reservas globais"
+      ],
+      "gatilho_vitrine": "Conectar com conteúdos de energia, câmbio e geopolítica global na Vitrine IA.",
+      "sintese_nerd": "Com as maiores reservas provadas de petróleo do mundo, a Venezuela recuperou quase totalmente seus níveis de exportação pré-sanções para o mercado norte-americano após mudanças drásticas em sua liderança e reaproximação com Washington. O reingresso massivo de crude venezuelano altera a dinâmica global de oferta energética e preços do petróleo.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "bitcoin-e-criptoativos-quedas-temores-ia",
+      "titulo_tema": "Tombos no mercado cripto: Bitcoin cai abaixo de US$ 50 mil pressionado por temores tecnológicos",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 86,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T19:25:30Z",
+      "palavras_chave_busca": [
+        "bitcoin",
+        "criptomoedas",
+        "inteligência artificial",
+        "mercados financeiros",
+        "computação quântica"
+      ],
+      "gatilho_vitrine": "Posicionar na editoria de Economia para alertar investidores sobre volatilidade em ativos digitais.",
+      "sintese_nerd": "O recrudescimento da aversão ao risco nos mercados globais, somado a novas apreensões sobre o impacto da inteligência artificial e da computação quântica na segurança de criptografia, derrubou o Bitcoin abaixo da marca de US$ 50 mil. O movimento reflete o nervosismo transversal entre ativos de alta especulação e o avanço tecnológico disruptivo.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    },
+    {
+      "slug": "segundo-leilao-baterias-brasil-infraestrutura",
+      "titulo_tema": "Leilão de baterias no Brasil contrata centenas de megawatts e bilhões em investimentos",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T19:25:30Z",
+      "palavras_chave_busca": [
+        "leilão de baterias",
+        "transição energética",
+        "infraestrutura",
+        "setor elétrico",
+        "investimentos"
+      ],
+      "gatilho_vitrine": "Destacar na editoria de Economia como marco para a transição energética e infraestrutura nacional.",
+      "sintese_nerd": "O segundo leilão de baterias do Brasil garantiu a contratação de centenas de megawatts e bilhões em aportes na rede elétrica, flexibilizando regras de conteúdo nacional para atrair capital estrangeiro. A expansão do armazenamento de energia reforça a segurança do sistema frente à matriz renovável.",
+      "data_publicacao": "2026-12-04T19:25:30Z",
+      "updated_at": "2026-12-04T19:25:30Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "governo-cria-ministerio-da-seguranca-publica",
-      "titulo_curto": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
-      "resumo_pulso": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
-      "impacto_pratico": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "expires_at": "2026-12-05T18:59:43Z",
+      "updated_at": "2026-12-04T18:59:43Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica"
       ],
+      "resumo_pulso": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
+      "titulo_curto": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
       "palavras_chave": [
         "Segurança Pública",
         "Alckmin",
         "Governo Federal",
         "Polícia Federal"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-04T18:42:08Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Política no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a reestruturação ministerial no cenário político atual."
-        }
+      "impacto_pratico": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Senado"
       ],
-      "expires_at": "2026-12-05T18:59:43Z",
-      "updated_at": "2026-12-04T18:59:43Z"
-    },
-    {
-      "slug": "balanca-comercial-superavit-novembro",
-      "titulo_curto": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
-      "resumo_pulso": "Segundo dados oficiais, o superávit da balança comercial brasileira cresceu 33% em novembro, atingindo US$ 7,66 bilhões. O resultado foi impulsionado por um forte desempenho nas exportações, que somaram US$ 35,04 bilhões.",
-      "impacto_pratico": "Reforço nas reservas cambiais e indicadores positivos para a balança de pagamentos do país.",
-      "categoria": "Economia_Comercio",
+      "relevancia_score": 96,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 89,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextualiza a reestruturação ministerial no cenário político atual.",
+          "titulo_existente": "Política no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "balanca-comercial-superavit-novembro",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 12,
-      "horas_em_destaque": 6,
-      "veiculos_origem": [
-        "G1 Economia",
-        "Poder360"
-      ],
+      "expires_at": "2026-12-05T06:59:43Z",
+      "updated_at": "2026-12-04T18:59:43Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml"
       ],
+      "resumo_pulso": "Segundo dados oficiais, o superávit da balança comercial brasileira cresceu 33% em novembro, atingindo US$ 7,66 bilhões. O resultado foi impulsionado por um forte desempenho nas exportações, que somaram US$ 35,04 bilhões.",
+      "titulo_curto": "Balança comercial registra superávit de US$ 7,7 bilhões em novembro",
       "palavras_chave": [
         "Balança Comercial",
         "Exportações",
         "Economia"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-04T18:26:09Z",
+      "impacto_pratico": "Reforço nas reservas cambiais e indicadores positivos para a balança de pagamentos do país.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia",
+        "Poder360"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 6,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a análise sobre o desempenho econômico brasileiro."
+          "motivo_conexao": "Complementa a análise sobre o desempenho econômico brasileiro.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-05T06:59:43Z",
-      "updated_at": "2026-12-04T18:59:43Z"
+      ]
     },
     {
       "slug": "lula-paraguai-acordo-itaipu",
-      "titulo_curto": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
-      "resumo_pulso": "Em reunião bilateral, o presidente Lula e o presidente paraguaio Pedro Alliana definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. O acordo visa definir bases financeiras e regras de precificação de energia.",
-      "impacto_pratico": "Maior previsibilidade nos custos de energia e estabilidade nas relações comerciais energéticas entre Brasil e Paraguai.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR",
-        "PY"
-      ],
-      "urgencia_score": 87,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Agência Brasil"
-      ],
+      "expires_at": "2026-12-05T18:59:43Z",
+      "updated_at": "2026-12-04T18:59:43Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu"
       ],
+      "resumo_pulso": "Em reunião bilateral, o presidente Lula e o presidente paraguaio Pedro Alliana definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. O acordo visa definir bases financeiras e regras de precificação de energia.",
+      "titulo_curto": "Lula e presidente do Paraguai priorizam conclusão do Anexo C de Itaipu",
       "palavras_chave": [
         "Itaipu",
         "Lula",
         "Paraguai",
         "Energia"
       ],
+      "urgencia_score": 87,
       "data_publicacao": "2026-12-04T18:16:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-05T18:59:43Z",
-      "updated_at": "2026-12-04T18:59:43Z"
+      "impacto_pratico": "Maior previsibilidade nos custos de energia e estabilidade nas relações comerciais energéticas entre Brasil e Paraguai.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR",
+        "PY"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "stf-avanca-para-validar-lei-da-dosimetria",
@@ -1584,114 +1686,6 @@
           "motivo_conexao": "Relaciona políticas educacionais e formação de profissionais de saúde no país.",
           "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "lula-mercosul-tensao-milei-integracao",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Lula endurece tom no Mercosul e critica postura de Milei",
-      "sintese_nerd": "O presidente Lula adotou um tom inédito de confronto contra a tentativa de flexibilização das regras do Mercosul por parte da Argentina e Uruguai. A disputa ameaça a coesão do bloco e sinaliza um possível isolamento comercial brasileiro caso as negociações paralelas avancem.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Acompanhe a cobertura da cúpula do Mercosul e os impactos da crise diplomática entre Brasil e Argentina.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "mercosul",
-        "javier milei",
-        "integracao regional",
-        "diplomacia",
-        "comercio exterior"
-      ]
-    },
-    {
-      "slug": "escandalo-nvidia-geopolitica-chips",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Escândalo da Nvidia e a crise na hegemonia tecnológica dos EUA",
-      "sintese_nerd": "Revelações sobre o desvio de tecnologia de ponta para a China colocam em xeque a eficácia das sanções americanas e a própria liderança tecnológica da Nvidia. O caso expõe a fragilidade das cadeias de suprimentos globais frente à disputa geopolítica por IA.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Entenda como o suposto contrabando de chips da Nvidia para a China desafia o poder global dos EUA.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "nvidia",
-        "semicondutores",
-        "china",
-        "geopolitica tecnologica",
-        "guerra comercial",
-        "chips"
-      ]
-    },
-    {
-      "slug": "moraes-anistia-8-janeiro-inconstitucional",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Moraes declara inconstitucionalidade de anistia ao 8 de Janeiro",
-      "sintese_nerd": "O ministro Alexandre de Moraes estabeleceu um precedente jurídico ao classificar como inconstitucional qualquer tentativa de perdão aos envolvidos na tentativa de golpe. A decisão limita o escopo de atuação do Legislativo e Executivo em temas de segurança democrática.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "STF define limites institucionais sobre possíveis decretos de anistia aos envolvidos nos atos de 8 de janeiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "alexandre de moraes",
-        "stf",
-        "anistia",
-        "8 de janeiro",
-        "constituicao",
-        "poder judiciario"
-      ]
-    },
-    {
-      "slug": "queda-fecundidade-brasil-ibge",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-07T16:39:33Z",
-      "updated_at": "2026-12-04T16:39:33Z",
-      "titulo_tema": "Fecundidade no Brasil cai 16% e acelera transição demográfica",
-      "sintese_nerd": "A queda acentuada na taxa de fecundidade brasileira sinaliza um envelhecimento populacional mais rápido do que o esperado. Isso impõe desafios estruturais imediatos para a Previdência e o mercado de trabalho nas próximas décadas.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-04T16:39:33Z",
-      "gatilho_vitrine": "Dados do IBGE mostram queda acelerada na fecundidade: o que isso significa para o futuro do Brasil?",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ibge",
-        "fecundidade",
-        "demografia",
-        "populacao brasileira",
-        "envelhecimento",
-        "economia"
       ]
     }
   ]
