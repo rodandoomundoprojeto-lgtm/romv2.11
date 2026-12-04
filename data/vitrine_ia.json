@@ -2,80 +2,180 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-04T15:35:55Z",
-  "batch_id": "20261204-1535",
+  "updatedAt": "2026-12-04T16:18:25Z",
+  "batch_id": "20261204-1618",
   "temas_ativos": [
     {
-      "slug": "lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
-      "titulo_tema": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
-      "titulo_curto": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
+      "slug": "cupula-mercosul-impasse-lula-milei-acordos",
+      "titulo_tema": "Cúpula do Mercosul expõe racha entre Lula e Milei sobre acordos comerciais e futuro do bloco",
       "status": "novo",
-      "origem_pipeline": "pulso",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Mobilidade_Fronteiras",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Economia"
       ],
       "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T16:18:25Z",
+      "palavras_chave_busca": [
+        "mercosul",
+        "lula",
+        "javier milei",
+        "montevidéu",
+        "acordos comerciais",
+        "união europeia",
+        "geopolítica sul-americana"
+      ],
+      "gatilho_vitrine": "Destaque a cobertura crítica sobre o impasse comercial no Mercosul e o choque de visões econômicas entre Brasil e Argentina.",
+      "sintese_nerd": "O descompasso entre a defesa de negociações conjuntas pelo Brasil e o pleito de flexibilidade individual por Argentina e Uruguai ameaça paralisar a integração regional. A divergência impacta diretamente acordos comerciais estratégicos e o posicionamento geopolítico do Cone Sul frente a potências globais.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "crise-ia-nvidia-openai-impacto-tecnologico-mercados",
+      "titulo_tema": "Escândalo da Nvidia e turbulências na OpenAI estremecem mercado tecnológico e geopolítica dos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
+      ],
+      "rota_editoria": "/economia",
       "relevancia_score": 90,
-      "urgencia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-06T04:18:25Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "openai",
+        "nasdaq",
+        "guerra comercial",
+        "chips",
+        "inteligência artificial",
+        "paul krugman"
+      ],
+      "gatilho_vitrine": "Posicione nas editorias de Economia e Geopolitica_Radar os riscos sistêmicos e geopolíticos decorrentes da pressão regulatória e escândalos envolvendo gigantes da inteligência artificial.",
+      "sintese_nerd": "Investigações e percalços envolvendo o fornecimento de semicondutores avançados para a China colocam em xeque a liderança tecnológica norte-americana. O efeito dominó atinge Wall Street e gera volatilidade nos mercados globais de inovação.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "anuncio-novo-pacote-fiscal-governo-economia",
+      "titulo_tema": "Equipe econômica define novo pacote fiscal para anúncio na próxima semana",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T16:18:25Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "governo federal",
+        "congresso nacional",
+        "contas públicas",
+        "economia brasil",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Priorize na home as expectativas em torno das novas medidas fiscais e a articulação do governo junto ao Congresso.",
+      "sintese_nerd": "A preparação de um novo pacote de ajuste fiscal pelo governo visa conter o avanço das contas públicas e sinalizar responsabilidade fiscal ao mercado. A receptividade da medida no Congresso será determinante para a estabilidade da taxa de juros e do câmbio no curto prazo.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "queda-fecundidade-ibge-desafio-demografico-brasil",
+      "titulo_tema": "IBGE aponta aceleração na queda da fecundidade e acende alerta demográfico no Brasil",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T16:18:25Z",
+      "palavras_chave_busca": [
+        "fecundidade",
+        "ibge",
+        "população brasileira",
+        "demografia",
+        "previdência social",
+        "sociedade"
+      ],
+      "gatilho_vitrine": "Conecte os dados de queda populacional do IBGE aos reflexos estruturais de longo prazo na previdência e na economia nacional.",
+      "sintese_nerd": "A retração acelerada na taxa de fecundidade brasileira em uma década transforma rapidamente a pirâmide etária do país. O envelhecimento populacional impõe desafios profundos à sustentabilidade da previdência social e ao planejamento de políticas públicas.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
+      "status": "novo",
+      "categoria": "Mobilidade_Fronteiras",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T15:35:55Z",
-      "palavras_chave_busca": [
-        "adicional de fronteira",
-        "abin",
-        "polícia federal",
-        "receita federal",
-        "legislação"
-      ],
-      "palavras_chave": [
-        "adicional de fronteira",
-        "abin",
-        "polícia federal",
-        "receita federal",
-        "legislação"
-      ],
-      "gatilho_vitrine": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
-      "resumo_pulso": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
-      "sintese_nerd": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
-      "impacto_pratico": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "updated_at": "2026-12-04T15:35:55Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira"
       ],
+      "titulo_tema": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
+      "resumo_pulso": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
+      "sintese_nerd": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
+      "titulo_curto": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "adicional de fronteira",
+        "abin",
+        "polícia federal",
+        "receita federal",
+        "legislação"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-04T15:31:29Z",
-      "updated_at": "2026-12-04T15:35:55Z"
-    },
-    {
-      "slug": "supermercados-espirito-santo-escala-5x2-horario",
-      "titulo_tema": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
-      "titulo_curto": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
+      "impacto_pratico": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 90,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 87,
-      "urgencia_score": 85,
+      "palavras_chave_busca": [
+        "adicional de fronteira",
+        "abin",
+        "polícia federal",
+        "receita federal",
+        "legislação"
+      ]
+    },
+    {
+      "slug": "supermercados-espirito-santo-escala-5x2-horario",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-05T15:35:55Z",
-      "palavras_chave_busca": [
-        "supermercados",
-        "espírito santo",
-        "escala 6x1",
-        "escala 5x2",
-        "trabalho"
+      "updated_at": "2026-12-04T15:35:55Z",
+      "fontes_urls": [
+        "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml"
       ],
+      "titulo_tema": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
+      "resumo_pulso": "Segundo apuração do G1 Economia, a Associação Capixaba de Supermercados determinou que os estabelecimentos comerciais no estado passarão a fechar até duas horas mais cedo a partir de 16 de dezembro. A medida é uma adaptação operacional decorrente do fim da escala de trabalho 6x1.",
+      "sintese_nerd": "Alteração na rotina de atendimento aos consumidores e reestruturação de turnos operacionais no setor varejista capixaba.",
+      "titulo_curto": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "supermercados",
         "espírito santo",
@@ -83,21 +183,30 @@
         "escala 5x2",
         "trabalho"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-04T14:51:30Z",
       "gatilho_vitrine": "Segundo apuração do G1 Economia, a Associação Capixaba de Supermercados determinou que os estabelecimentos comerciais no estado passarão a fechar até duas horas mais cedo a partir de 16 de dezembro. A medida é uma adaptação operacional decorrente do fim da escala de trabalho 6x1.",
-      "resumo_pulso": "Segundo apuração do G1 Economia, a Associação Capixaba de Supermercados determinou que os estabelecimentos comerciais no estado passarão a fechar até duas horas mais cedo a partir de 16 de dezembro. A medida é uma adaptação operacional decorrente do fim da escala de trabalho 6x1.",
-      "sintese_nerd": "Alteração na rotina de atendimento aos consumidores e reestruturação de turnos operacionais no setor varejista capixaba.",
       "impacto_pratico": "Alteração na rotina de atendimento aos consumidores e reestruturação de turnos operacionais no setor varejista capixaba.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Economia"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml"
+      "relevancia_score": 87,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-04T14:51:30Z",
-      "updated_at": "2026-12-04T15:35:55Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "supermercados",
+        "espírito santo",
+        "escala 6x1",
+        "escala 5x2",
+        "trabalho"
+      ]
     },
     {
       "slug": "criacao-dia-nacional-musica-instrumental-hermeto-pascoal",
@@ -190,115 +299,6 @@
         "daniel lima",
         "banco master",
         "mercado financeiro"
-      ]
-    },
-    {
-      "slug": "cupula-mercosul-desgaste-lula-milei-impasse-comercial",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Cúpula do Mercosul em Montevidéu tensionada por divergências entre Brasil e Argentina",
-      "sintese_nerd": "O avanço de pressões por acordos comerciais bilaterais independentes por parte de Argentina e Uruguai coloca o futuro do bloco aduaneiro em xeque. O atrito político entre os governos reflete a dificuldade de harmonizar agendas econômicas divergentes na América do Sul.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Destacar a cobertura diplomática sobre o impasse comercial e os atritos políticos na cúpula do bloco sul-americano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "milei",
-        "montevidéu",
-        "comércio exterior",
-        "diplomacia",
-        "acordos comerciais"
-      ]
-    },
-    {
-      "slug": "taxas-di-altas-preocupacao-politica-fiscal-brasil",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Taxas dos DIs avançam com temor fiscal após recuo em gastos sociais",
-      "sintese_nerd": "Sinais de flexibilização na contenção de despesas primárias elevaram a percepção de risco fiscal, pressionando as taxas dos DIs para cima. Essa reação dos mercados encarece o custo da dívida soberana e impacta diretamente a formação de preços e juros na economia real.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Vincular a alta das taxas futuras de juros às reações dos mercados frente à incerteza sobre o controle do gasto fiscal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "taxas dos dis",
-        "política fiscal",
-        "gastos públicos",
-        "mercado financeiro",
-        "inflação",
-        "juros",
-        "orçamento"
-      ]
-    },
-    {
-      "slug": "emprego-eua-desemprego-estavel-impacto-global",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-06T01:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Dados de emprego nos EUA mostram desaceleração na criação de vagas",
-      "sintese_nerd": "A retração na abertura de postos de trabalho e as revisões para baixo em meses anteriores indicam arrefecimento gradual no mercado de trabalho americano. O cenário reforça apostas sobre os próximos passos da política monetária do Fed, respingando nos fluxos de capitais para emergentes como o Brasil.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Monitorar os impactos globais do relatório de emprego norte-americano nas decisões futuras do Federal Reserve e nos mercados emergentes.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "payroll",
-        "emprego eua",
-        "fed",
-        "taxa de desemprego",
-        "mercado americano",
-        "economia global",
-        "juros nos eua"
-      ]
-    },
-    {
-      "slug": "stj-decide-contra-gol-milhas-aereas-heranca",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "STJ garante transmissibilidade de milhas aéreas por herança",
-      "sintese_nerd": "A decisão do STJ de considerar abusiva a extinção de milhas por falecimento do titular altera as regras contratuais impostas por companhias aéreas. A medida estabelece novo precedente jurídico sobre a titularidade de ativos digitais e programas de fidelidade no direito sucessório.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Destacar a mudança jurisprudencial do Superior Tribunal de Justiça protegendo os direitos patrimoniais de consumidores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "milhas aéreas",
-        "stj",
-        "gol",
-        "herança",
-        "direitos do consumidor",
-        "jurisprudência",
-        "pontos"
       ]
     },
     {
@@ -490,28 +490,19 @@
     },
     {
       "slug": "dolar-avanca-bate-5-70-espera-payroll-eua",
-      "titulo_tema": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
-      "titulo_curto": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "urgencia_score": 90,
       "ttl_horas": 12,
       "expires_at": "2026-12-05T00:37:58Z",
-      "palavras_chave_busca": [
-        "dólar",
-        "câmbio",
-        "mercados",
-        "eua",
-        "emprego"
+      "updated_at": "2026-12-04T15:35:55Z",
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
       ],
+      "titulo_tema": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
+      "resumo_pulso": "Segundo análises do InfoMoney Mercados, a cotação da moeda norte-americana registra valorização na abertura e fechamento comercial. O movimento ocorre mesmo após a divulgação de dados que apontaram perda líquida de vagas no mercado de trabalho dos Estados Unidos em novembro.",
+      "sintese_nerd": "Cautela nos mercados cambiais e impacto direto nos custos de importação e planejamento financeiro doméstico.",
+      "titulo_curto": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "dólar",
         "câmbio",
@@ -519,22 +510,31 @@
         "eua",
         "emprego"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-12-04T12:27:08Z",
       "gatilho_vitrine": "Segundo análises do InfoMoney Mercados, a cotação da moeda norte-americana registra valorização na abertura e fechamento comercial. O movimento ocorre mesmo após a divulgação de dados que apontaram perda líquida de vagas no mercado de trabalho dos Estados Unidos em novembro.",
-      "resumo_pulso": "Segundo análises do InfoMoney Mercados, a cotação da moeda norte-americana registra valorização na abertura e fechamento comercial. O movimento ocorre mesmo após a divulgação de dados que apontaram perda líquida de vagas no mercado de trabalho dos Estados Unidos em novembro.",
-      "sintese_nerd": "Cautela nos mercados cambiais e impacto direto nos custos de importação e planejamento financeiro doméstico.",
       "impacto_pratico": "Cautela nos mercados cambiais e impacto direto nos custos de importação e planejamento financeiro doméstico.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 92,
       "paises_envolvidos": [
         "BR",
         "US"
       ],
-      "veiculos_origem": [
-        "InfoMoney Mercados"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
-      ],
-      "data_publicacao": "2026-12-04T12:27:08Z",
-      "updated_at": "2026-12-04T15:35:55Z"
+      "palavras_chave_busca": [
+        "dólar",
+        "câmbio",
+        "mercados",
+        "eua",
+        "emprego"
+      ]
     },
     {
       "slug": "ministerio-trabalho-regulamenta-jornada-motoristas-profissionais",
@@ -860,27 +860,129 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "cupula-mercosul-impasse-lula-milei-acordos",
+      "titulo_tema": "Cúpula do Mercosul expõe racha entre Lula e Milei sobre acordos comerciais e futuro do bloco",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T16:18:25Z",
+      "palavras_chave_busca": [
+        "mercosul",
+        "lula",
+        "javier milei",
+        "montevidéu",
+        "acordos comerciais",
+        "união europeia",
+        "geopolítica sul-americana"
+      ],
+      "gatilho_vitrine": "Destaque a cobertura crítica sobre o impasse comercial no Mercosul e o choque de visões econômicas entre Brasil e Argentina.",
+      "sintese_nerd": "O descompasso entre a defesa de negociações conjuntas pelo Brasil e o pleito de flexibilidade individual por Argentina e Uruguai ameaça paralisar a integração regional. A divergência impacta diretamente acordos comerciais estratégicos e o posicionamento geopolítico do Cone Sul frente a potências globais.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "crise-ia-nvidia-openai-impacto-tecnologico-mercados",
+      "titulo_tema": "Escândalo da Nvidia e turbulências na OpenAI estremecem mercado tecnológico e geopolítica dos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Cultura"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 90,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-06T04:18:25Z",
+      "palavras_chave_busca": [
+        "nvidia",
+        "openai",
+        "nasdaq",
+        "guerra comercial",
+        "chips",
+        "inteligência artificial",
+        "paul krugman"
+      ],
+      "gatilho_vitrine": "Posicione nas editorias de Economia e Geopolitica_Radar os riscos sistêmicos e geopolíticos decorrentes da pressão regulatória e escândalos envolvendo gigantes da inteligência artificial.",
+      "sintese_nerd": "Investigações e percalços envolvendo o fornecimento de semicondutores avançados para a China colocam em xeque a liderança tecnológica norte-americana. O efeito dominó atinge Wall Street e gera volatilidade nos mercados globais de inovação.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "anuncio-novo-pacote-fiscal-governo-economia",
+      "titulo_tema": "Equipe econômica define novo pacote fiscal para anúncio na próxima semana",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-07T16:18:25Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "governo federal",
+        "congresso nacional",
+        "contas públicas",
+        "economia brasil",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Priorize na home as expectativas em torno das novas medidas fiscais e a articulação do governo junto ao Congresso.",
+      "sintese_nerd": "A preparação de um novo pacote de ajuste fiscal pelo governo visa conter o avanço das contas públicas e sinalizar responsabilidade fiscal ao mercado. A receptividade da medida no Congresso será determinante para a estabilidade da taxa de juros e do câmbio no curto prazo.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    },
+    {
+      "slug": "queda-fecundidade-ibge-desafio-demografico-brasil",
+      "titulo_tema": "IBGE aponta aceleração na queda da fecundidade e acende alerta demográfico no Brasil",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 82,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-06T16:18:25Z",
+      "palavras_chave_busca": [
+        "fecundidade",
+        "ibge",
+        "população brasileira",
+        "demografia",
+        "previdência social",
+        "sociedade"
+      ],
+      "gatilho_vitrine": "Conecte os dados de queda populacional do IBGE aos reflexos estruturais de longo prazo na previdência e na economia nacional.",
+      "sintese_nerd": "A retração acelerada na taxa de fecundidade brasileira em uma década transforma rapidamente a pirâmide etária do país. O envelhecimento populacional impõe desafios profundos à sustentabilidade da previdência social e ao planejamento de políticas públicas.",
+      "data_publicacao": "2026-12-04T16:18:25Z",
+      "updated_at": "2026-12-04T16:18:25Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
-      "titulo_curto": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
-      "resumo_pulso": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
-      "impacto_pratico": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
       "categoria": "Mobilidade_Fronteiras",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "expires_at": "2026-12-05T15:35:55Z",
+      "updated_at": "2026-12-04T15:35:55Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira"
       ],
+      "resumo_pulso": "Conforme publicação da Agência Senado, o presidente Luiz Inácio Lula da Silva sancionou a Lei 15.563/2026, estendendo o adicional de fronteira a analistas técnicos, auditores e profissionais da Abin, Polícia Federal, Polícia Rodoviária Federal e Receita Federal lotados em áreas estratégicas.",
+      "titulo_curto": "Governo sanciona lei que amplia o pagamento de adicional de fronteira para servidores federais",
       "palavras_chave": [
         "Adicional de Fronteira",
         "Abin",
@@ -888,31 +990,31 @@
         "Receita Federal",
         "Legislação"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-04T15:31:29Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-05T15:35:55Z",
-      "updated_at": "2026-12-04T15:35:55Z"
-    },
-    {
-      "slug": "supermercados-espirito-santo-escala-5x2-horario",
-      "titulo_curto": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
-      "resumo_pulso": "Segundo apuração do G1 Economia, a Associação Capixaba de Supermercados determinou que os estabelecimentos comerciais no estado passarão a fechar até duas horas mais cedo a partir de 16 de dezembro. A medida é uma adaptação operacional decorrente do fim da escala de trabalho 6x1.",
-      "impacto_pratico": "Alteração na rotina de atendimento aos consumidores e reestruturação de turnos operacionais no setor varejista capixaba.",
-      "categoria": "Sociedade_Cultura",
+      "impacto_pratico": "Incentivo e valorização funcional para equipes atuando em zonas críticas de fiscalização e segurança nas fronteiras nacionais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 85,
-      "relevancia_score": 87,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": []
+    },
+    {
+      "slug": "supermercados-espirito-santo-escala-5x2-horario",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-05T15:35:55Z",
+      "updated_at": "2026-12-04T15:35:55Z",
       "fontes_urls": [
         "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Economia, a Associação Capixaba de Supermercados determinou que os estabelecimentos comerciais no estado passarão a fechar até duas horas mais cedo a partir de 16 de dezembro. A medida é uma adaptação operacional decorrente do fim da escala de trabalho 6x1.",
+      "titulo_curto": "Supermercados no Espírito Santo fecharão mais cedo com transição para escala 5x2",
       "palavras_chave": [
         "Supermercados",
         "Espírito Santo",
@@ -920,16 +1022,25 @@
         "Escala 5x2",
         "Trabalho"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-04T14:51:30Z",
+      "impacto_pratico": "Alteração na rotina de atendimento aos consumidores e reestruturação de turnos operacionais no setor varejista capixaba.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 87,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza os reflexos das novas leis e acordos trabalhistas sobre a dinâmica econômica e corporativa."
+          "motivo_conexao": "Contextualiza os reflexos das novas leis e acordos trabalhistas sobre a dinâmica econômica e corporativa.",
+          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico"
         }
-      ],
-      "expires_at": "2026-12-05T15:35:55Z",
-      "updated_at": "2026-12-04T15:35:55Z"
+      ]
     },
     {
       "slug": "criacao-dia-nacional-musica-instrumental-hermeto-pascoal",
@@ -1155,25 +1266,15 @@
     },
     {
       "slug": "dolar-avanca-bate-5-70-espera-payroll-eua",
-      "titulo_curto": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
-      "resumo_pulso": "Segundo análises do InfoMoney Mercados, a cotação da moeda norte-americana registra valorização na abertura e fechamento comercial. O movimento ocorre mesmo após a divulgação de dados que apontaram perda líquida de vagas no mercado de trabalho dos Estados Unidos em novembro.",
-      "impacto_pratico": "Cautela nos mercados cambiais e impacto direto nos custos de importação e planejamento financeiro doméstico.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR",
-        "US"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "InfoMoney Mercados"
-      ],
+      "expires_at": "2026-12-05T00:37:58Z",
+      "updated_at": "2026-12-04T15:35:55Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
       ],
+      "resumo_pulso": "Segundo análises do InfoMoney Mercados, a cotação da moeda norte-americana registra valorização na abertura e fechamento comercial. O movimento ocorre mesmo após a divulgação de dados que apontaram perda líquida de vagas no mercado de trabalho dos Estados Unidos em novembro.",
+      "titulo_curto": "Dólar opera em alta nos mercados internos apesar de dados fracos de emprego nos EUA",
       "palavras_chave": [
         "Dólar",
         "Câmbio",
@@ -1181,16 +1282,26 @@
         "EUA",
         "Emprego"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-04T12:27:08Z",
+      "impacto_pratico": "Cautela nos mercados cambiais e impacto direto nos custos de importação e planejamento financeiro doméstico.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR",
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Explica como o comportamento do câmbio afeta as expectativas de inflação e a economia interna."
+          "motivo_conexao": "Explica como o comportamento do câmbio afeta as expectativas de inflação e a economia interna.",
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ],
-      "expires_at": "2026-12-05T00:37:58Z",
-      "updated_at": "2026-12-04T15:35:55Z"
+      ]
     },
     {
       "slug": "ministerio-trabalho-regulamenta-jornada-motoristas-profissionais",
@@ -1608,117 +1719,6 @@
           "motivo_conexao": "Relaciona o andamento de pautas legislativas de segurança e trânsito no Congresso Nacional.",
           "titulo_existente": "Política no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "cupula-mercosul-desgaste-lula-milei-impasse-comercial",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Cúpula do Mercosul em Montevidéu tensionada por divergências entre Brasil e Argentina",
-      "sintese_nerd": "O avanço de pressões por acordos comerciais bilaterais independentes por parte de Argentina e Uruguai coloca o futuro do bloco aduaneiro em xeque. O atrito político entre os governos reflete a dificuldade de harmonizar agendas econômicas divergentes na América do Sul.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Destacar a cobertura diplomática sobre o impasse comercial e os atritos políticos na cúpula do bloco sul-americano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "milei",
-        "montevidéu",
-        "comércio exterior",
-        "diplomacia",
-        "acordos comerciais"
-      ]
-    },
-    {
-      "slug": "taxas-di-altas-preocupacao-politica-fiscal-brasil",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Taxas dos DIs avançam com temor fiscal após recuo em gastos sociais",
-      "sintese_nerd": "Sinais de flexibilização na contenção de despesas primárias elevaram a percepção de risco fiscal, pressionando as taxas dos DIs para cima. Essa reação dos mercados encarece o custo da dívida soberana e impacta diretamente a formação de preços e juros na economia real.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Vincular a alta das taxas futuras de juros às reações dos mercados frente à incerteza sobre o controle do gasto fiscal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 89,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "taxas dos dis",
-        "política fiscal",
-        "gastos públicos",
-        "mercado financeiro",
-        "inflação",
-        "juros",
-        "orçamento"
-      ]
-    },
-    {
-      "slug": "emprego-eua-desemprego-estavel-impacto-global",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-06T01:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "Dados de emprego nos EUA mostram desaceleração na criação de vagas",
-      "sintese_nerd": "A retração na abertura de postos de trabalho e as revisões para baixo em meses anteriores indicam arrefecimento gradual no mercado de trabalho americano. O cenário reforça apostas sobre os próximos passos da política monetária do Fed, respingando nos fluxos de capitais para emergentes como o Brasil.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Monitorar os impactos globais do relatório de emprego norte-americano nas decisões futuras do Federal Reserve e nos mercados emergentes.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 86,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "payroll",
-        "emprego eua",
-        "fed",
-        "taxa de desemprego",
-        "mercado americano",
-        "economia global",
-        "juros nos eua"
-      ]
-    },
-    {
-      "slug": "stj-decide-contra-gol-milhas-aereas-heranca",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-06T13:56:34Z",
-      "updated_at": "2026-12-04T13:56:34Z",
-      "titulo_tema": "STJ garante transmissibilidade de milhas aéreas por herança",
-      "sintese_nerd": "A decisão do STJ de considerar abusiva a extinção de milhas por falecimento do titular altera as regras contratuais impostas por companhias aéreas. A medida estabelece novo precedente jurídico sobre a titularidade de ativos digitais e programas de fidelidade no direito sucessório.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-04T13:56:34Z",
-      "gatilho_vitrine": "Destacar a mudança jurisprudencial do Superior Tribunal de Justiça protegendo os direitos patrimoniais de consumidores.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "milhas aéreas",
-        "stj",
-        "gol",
-        "herança",
-        "direitos do consumidor",
-        "jurisprudência",
-        "pontos"
       ]
     }
   ]
