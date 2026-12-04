@@ -2,112 +2,300 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-03T22:54:40Z",
-  "batch_id": "20261203-2254",
+  "updatedAt": "2026-12-04T01:10:51Z",
+  "batch_id": "20261204-0110",
   "temas_ativos": [
     {
-      "slug": "crise-nvidia-jensen-huang-senado-eua-impacto-tecnologico",
-      "titulo_tema": "Escândalo político e depoimento de Jensen Huang geram pressão sobre a Nvidia e limites de apoio nos EUA",
+      "slug": "tesla-spacex-negociacoes-fusao",
+      "titulo_tema": "Tesla e SpaceX avançam em tratativas corporativas, mas fusão ainda não é concretizada",
+      "titulo_curto": "Tesla e SpaceX avançam em tratativas corporativas, mas fusão ainda não é concretizada",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 90,
+      "urgencia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T01:10:51Z",
+      "palavras_chave_busca": [
+        "tesla",
+        "spacex",
+        "elon musk",
+        "fusão",
+        "mercado financeiro"
+      ],
+      "palavras_chave": [
+        "tesla",
+        "spacex",
+        "elon musk",
+        "fusão",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Conforme apuração do Poder360, executivos de Tesla e SpaceX intensificaram conversas sobre uma eventual união corporativa liderada por Elon Musk. Caso concretizada, a operação poderia gerar uma gigante empresarial avaliada em cerca de US$ 3,5 trilhões, embora acordos definitivos permaneçam em aberto.",
+      "resumo_pulso": "Conforme apuração do Poder360, executivos de Tesla e SpaceX intensificaram conversas sobre uma eventual união corporativa liderada por Elon Musk. Caso concretizada, a operação poderia gerar uma gigante empresarial avaliada em cerca de US$ 3,5 trilhões, embora acordos definitivos permaneçam em aberto.",
+      "sintese_nerd": "Potencial consolidação de grandes empresas de tecnologia e mobilidade global no mercado financeiro.",
+      "impacto_pratico": "Potencial consolidação de grandes empresas de tecnologia e mobilidade global no mercado financeiro.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/tesla-e-spacex-avancam-nas-negociacoes-mas-ainda-nao-acertam-fusao/"
+      ],
+      "data_publicacao": "2026-12-04T00:53:48Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "moraes-nega-pedido-psol-rede-julgamento-dosimetria",
+      "titulo_tema": "STF: Moraes nega pedido da federação PSOL-Rede e mantém julgamento virtual da dosimetria",
+      "titulo_curto": "STF: Moraes nega pedido da federação PSOL-Rede e mantém julgamento virtual da dosimetria",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T01:10:51Z",
+      "palavras_chave_busca": [
+        "stf",
+        "alexandre de moraes",
+        "dosimetria",
+        "supremo tribunal federal"
+      ],
+      "palavras_chave": [
+        "stf",
+        "alexandre de moraes",
+        "dosimetria",
+        "supremo tribunal federal"
+      ],
+      "gatilho_vitrine": "Segundo informações do InfoMoney, o ministro Alexandre de Moraes rejeitou o pedido apresentado pela federação PSOL-Rede para suspender o formato de análise. Com a decisão, o julgamento virtual referente à dosimetria seguirá ocorrendo entre os dias 4 e 15 de dezembro.",
+      "resumo_pulso": "Segundo informações do InfoMoney, o ministro Alexandre de Moraes rejeitou o pedido apresentado pela federação PSOL-Rede para suspender o formato de análise. Com a decisão, o julgamento virtual referente à dosimetria seguirá ocorrendo entre os dias 4 e 15 de dezembro.",
+      "sintese_nerd": "Mantém o cronograma de deliberação da Suprema Corte sobre regras de dosimetria penal.",
+      "impacto_pratico": "Mantém o cronograma de deliberação da Suprema Corte sobre regras de dosimetria penal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/politica/moraes-nega-pedido-da-federacao-psol-rede-e-mantem-o-julgamento-virtual-da-dosimetria/"
+      ],
+      "data_publicacao": "2026-12-04T00:50:46Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "justica-autoriza-discord-retomar-lives-maiores-18",
+      "titulo_tema": "Justiça autoriza Discord a retomar transmissões ao vivo para maiores de 18 anos",
+      "titulo_curto": "Justiça autoriza Discord a retomar transmissões ao vivo para maiores de 18 anos",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T01:10:51Z",
+      "palavras_chave_busca": [
+        "discord",
+        "justiça",
+        "regulação digital",
+        "anpd",
+        "streaming"
+      ],
+      "palavras_chave": [
+        "discord",
+        "justiça",
+        "regulação digital",
+        "anpd",
+        "streaming"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Política, a Justiça autorizou nesta quinta-feira a retomada parcial de lives no Discord para usuários maiores de idade, após quatro meses de bloqueio no Brasil. A suspensão anterior havia sido decretada pela Agência Nacional de Proteção de Dados na sequência de investigações sobre incidentes na plataforma.",
+      "resumo_pulso": "Conforme apuração do G1 Política, a Justiça autorizou nesta quinta-feira a retomada parcial de lives no Discord para usuários maiores de idade, após quatro meses de bloqueio no Brasil. A suspensão anterior havia sido decretada pela Agência Nacional de Proteção de Dados na sequência de investigações sobre incidentes na plataforma.",
+      "sintese_nerd": "Retorno parcial de recursos de transmissão para usuários adultos na plataforma de comunicação digital.",
+      "impacto_pratico": "Retorno parcial de recursos de transmissão para usuários adultos na plataforma de comunicação digital.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml"
+      ],
+      "data_publicacao": "2026-12-04T00:22:06Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "brasil-rejeita-discriminacao-institucionalizada-afeganistao",
+      "titulo_tema": "Itamaraty classifica restrições a mulheres no Afeganistão como discriminação institucionalizada",
+      "titulo_curto": "Itamaraty classifica restrições a mulheres no Afeganistão como discriminação institucionalizada",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 86,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T01:10:51Z",
+      "palavras_chave_busca": [
+        "itamaraty",
+        "afeganistão",
+        "direitos humanos",
+        "mulheres",
+        "diplomacia"
+      ],
+      "palavras_chave": [
+        "itamaraty",
+        "afeganistão",
+        "direitos humanos",
+        "mulheres",
+        "diplomacia"
+      ],
+      "gatilho_vitrine": "Segundo comunicado oficial divulgado pelo Ministério das Relações Exteriores, o governo brasileiro expressou forte preocupação com as restrições impostas pelo Talibã às mulheres afegãs. O Itamaraty apontou que as medidas configuram um sistema de violação sistemática de convenções internacionais de direitos humanos.",
+      "resumo_pulso": "Segundo comunicado oficial divulgado pelo Ministério das Relações Exteriores, o governo brasileiro expressou forte preocupação com as restrições impostas pelo Talibã às mulheres afegãs. O Itamaraty apontou que as medidas configuram um sistema de violação sistemática de convenções internacionais de direitos humanos.",
+      "sintese_nerd": "Posicionamento diplomático do Brasil em fóruns internacionais sobre direitos humanos e gênero.",
+      "impacto_pratico": "Posicionamento diplomático do Brasil em fóruns internacionais sobre direitos humanos e gênero.",
+      "paises_envolvidos": [
+        "BR",
+        "AF"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/03/brasil-diz-que-restricoes-a-mulheres-no-afeganistao-criam-sistema-de-discriminacao-institucionalizada.ghtml"
+      ],
+      "data_publicacao": "2026-12-03T23:25:53Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "criacao-ministerio-seguranca-publica-pf-prf",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Criação do Ministério da Segurança Pública e remanejamento da Polícia Federal",
+      "sintese_nerd": "A assinatura da medida provisória pelo presidente Lula cria o Ministério da Segurança Pública e transfere a PF e a PRF para o comando de Geraldo Alckmin, redesenhando a arquitetura de inteligência e controle do Estado brasileiro. A mudança desloca o eixo de atuação das forças federais e altera o peso político do Ministério da Justiça.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Destacar impacto institucional da reestruturação ministerial e a divisão de forças entre pastas federais.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "polícia federal",
+        "prf",
+        "abin",
+        "governo lula",
+        "geraldo alckmin"
+      ]
+    },
+    {
+      "slug": "crise-fiscal-teto-gastos-educacao-saude",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T11:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Esclarecimento do Planalto sobre teto de gastos e impacto nos mercados",
+      "sintese_nerd": "Especulações sobre uma possível submissão de gastos com educação e saúde ao teto do arcabouço fiscal pressionaram o câmbio e elevaram os juros futuros, forçando o Planalto a desmentir o recuo. A sensibilidade dos mercados reflete o nervosismo macroeconômico em torno da sustentabilidade fiscal brasileira.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Monitorar a volatilidade cambial e de juros gerada por especulações sobre o arcabouço fiscal e o tom oficial do governo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "arcabouço fiscal",
+        "teto de gastos",
+        "educação e saúde",
+        "planalto",
+        "mercado financeiro",
+        "juros futuros"
+      ]
+    },
+    {
+      "slug": "depoimento-jensen-huang-nvidia-senado-eua",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Investigação e depoimento de Jensen Huang (Nvidia) no Senado americano",
+      "sintese_nerd": "O CEO da Nvidia, Jensen Huang, enfrentou questionamentos duros no Senado dos EUA sobre controle de exportação de semicondutores para a China e laços pessoais sob escrutínio de inteligência. A mudança de tom de aliados políticos como Donald Trump sinaliza um cerco regulatório e geopolítico inédito sobre o setor de inteligência artificial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Conectar a disputa tecnológica global em torno de semicondutores com a pressão política sobre a liderança da Nvidia nos EUA.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Cultura"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T22:54:40Z",
       "palavras_chave_busca": [
-        "nvidia",
         "jensen huang",
-        "congresso dos eua",
-        "chips para a china",
-        "inteligência artificial",
-        "mercado global"
-      ],
-      "gatilho_vitrine": "Destacar desdobramentos da geopolítica de semicondutores e o impacto nas ações e governança global da Nvidia.",
-      "sintese_nerd": "O depoimento do CEO da Nvidia ao Senado norte-americano e as ressalvas políticas sobre seu comando expõem a fragilidade da cadeia global de semicondutores diante das tensões comerciais entre EUA e China. O episódio afeta diretamente a confiança dos mercados globais de tecnologia e a oferta de infraestrutura para inteligência artificial.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
+        "nvidia",
+        "senado eua",
+        "donald trump",
+        "chips para china",
+        "inteligência artificial"
+      ]
     },
     {
-      "slug": "pacote-fiscal-teto-arcabouco-reacao-mercados",
-      "titulo_tema": "Planalto nega alteração em gastos com saúde e educação no arcabouço após pressão cambial e juros",
+      "slug": "pacote-apoio-setor-aereo-credito-governo",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 89,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T22:54:40Z",
-      "palavras_chave_busca": [
-        "arcabouço fiscal",
-        "dólar",
-        "juros futuros",
-        "gastos públicos",
-        "governo lula",
-        "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Monitorar a volatilidade do câmbio e dos juros no Brasil frente a boatos e esclarecimentos sobre o teto de gastos.",
-      "sintese_nerd": "Especulações sobre mudanças no teto de despesas do arcabouço fiscal geraram volatilidade imediata no câmbio e na curva de juros futuros no Brasil. Embora o Planalto tenha negado recuos, a sensibilidade dos mercados evidencia a pressão contínua por rigor fiscal e previsibilidade macroeconômica.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
-    },
-    {
-      "slug": "novo-ministerio-seguranca-publica-mudancas-governo",
-      "titulo_tema": "Governo cria Ministério da Segurança Pública e redesenha atribuições da Polícia Federal e Abin",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 86,
       "ttl_horas": 48,
-      "expires_at": "2026-12-05T22:54:40Z",
-      "palavras_chave_busca": [
-        "ministério da segurança pública",
-        "polícia federal",
-        "abin",
-        "governo federal",
-        "congresso nacional"
-      ],
-      "gatilho_vitrine": "Cobrir as alterações na estrutura ministerial e a redistribuição de órgãos de inteligência e segurança do Estado.",
-      "sintese_nerd": "A assinatura da medida provisória que institui o Ministério da Segurança Pública altera profundamente o organograma de segurança institucional do país, realocando a Polícia Federal e a Abin. Essa reestruturação busca centralizar respostas ao crime organizado, mas gera debates sobre a governança dos órgãos de controle.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
-    },
-    {
-      "slug": "credito-companhias-aereas-reforma-tributaria",
-      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e discute reflexos tributários para o setor aéreo",
-      "status": "novo",
+      "expires_at": "2026-12-05T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e benefícios para companhias aéreas",
+      "sintese_nerd": "O Ministério da Fazenda admitiu ter postergado demandas tributárias do setor aéreo devido ao calendário eleitoral e agora injeta R$ 3 bilhões em crédito com manutenção de alíquotas reduzidas. A medida busca aliviar o caixa das empresas aéreas, mas reabre o debate sobre concessões fiscais setoriais em momento de ajuste fiscal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Avaliar o impacto de subsídios e facilidades de crédito nas contas públicas e no custo das passagens para o consumidor.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T10:54:40Z",
       "palavras_chave_busca": [
         "companhias aéreas",
         "crédito",
-        "reforma tributária",
+        "ministério da fazenda",
         "setor aéreo",
-        "imposto de renda",
-        "economia"
-      ],
-      "gatilho_vitrine": "Explicar o impacto financeiro do suporte estatal e da reforma tributária nas passagens e custos operacionais das aéreas.",
-      "sintese_nerd": "A injeção de crédito bilionário e o alívio em tarifas e impostos sobre arrendamento de aeronaves buscam desafogar o fluxo de caixa das companhias aéreas. A medida caminha junto aos debates da reforma tributária na Fazenda, buscando equilibrar a sustentabilidade do setor e o custo para o consumidor.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
+        "imposto de renda aeronaves"
+      ]
     },
     {
       "slug": "casos-graves-covid-19-aumentam-dez-estados-df-fiocruz",
@@ -589,52 +777,51 @@
     },
     {
       "slug": "congresso-promulga-pec-seguranca-publica-ministerio",
+      "titulo_tema": "Governo cria Ministério da Segurança Pública e transfere PF e Abin para a nova pasta",
+      "titulo_curto": "Governo cria Ministério da Segurança Pública e transfere PF e Abin para a nova pasta",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T22:44:24Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
-      ],
-      "titulo_tema": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
-      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "sintese_nerd": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
-      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "ministério da segurança pública",
-        "polícia federal",
-        "pec da segurança",
-        "lula",
-        "geraldo alckmin"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-03T14:34:09Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "impacto_pratico": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "InfoMoney Mercados",
-        "TV Senado - YouTube"
-      ],
-      "relevancia_score": 96,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 96,
+      "urgencia_score": 97,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-05T15:04:59Z",
       "palavras_chave_busca": [
-        "ministério da segurança pública",
+        "segurança pública",
         "polícia federal",
-        "pec da segurança",
-        "lula",
-        "geraldo alckmin"
-      ]
+        "abin",
+        "geraldo alckmin",
+        "governo federal"
+      ],
+      "palavras_chave": [
+        "segurança pública",
+        "polícia federal",
+        "abin",
+        "geraldo alckmin",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Segundo apuração do InfoMoney e fontes oficiais, o governo federal estruturou o novo Ministério da Segurança Pública, sob o comando do vice-presidente Geraldo Alckmin. A mudança engloba a transferência da Polícia Federal, da Abin e de órgãos estratégicos para a nova pasta, em consonância com a reformulação institucional em curso no país.",
+      "resumo_pulso": "Segundo apuração do InfoMoney e fontes oficiais, o governo federal estruturou o novo Ministério da Segurança Pública, sob o comando do vice-presidente Geraldo Alckmin. A mudança engloba a transferência da Polícia Federal, da Abin e de órgãos estratégicos para a nova pasta, em consonância com a reformulação institucional em curso no país.",
+      "sintese_nerd": "Ajuste na estrutura de inteligência e segurança pública federal, centralizando operações sob nova diretriz ministerial.",
+      "impacto_pratico": "Ajuste na estrutura de inteligência e segurança pública federal, centralizando operações sob nova diretriz ministerial.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "Agência Gov"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/politica/pf-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica/"
+      ],
+      "data_publicacao": "2026-12-03T14:34:09Z",
+      "updated_at": "2026-12-04T01:10:51Z"
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -684,298 +871,149 @@
         "pgr",
         "covid-19"
       ]
-    },
-    {
-      "slug": "tecnologia-gigantes-seguranca-ameaca-ia",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T13:59:54Z",
-      "updated_at": "2026-12-03T13:59:54Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/cm5y12d2y90yo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titulo_tema": "Gigantes da tecnologia cobram padrões urgentes de criptografia diante de riscos de IA",
-      "resumo_pulso": "Conforme reportagem da BBC News Brasil, empresas como OpenAI, Anthropic, Microsoft e Google uniram-se para instar organizações globais a reforçarem padrões de criptografia e segurança cibernética. O grupo aponta vulnerabilidades crescentes associadas ao avanço rápido de sistemas de inteligência artificial.",
-      "sintese_nerd": "Necessidade de adaptação corporativa para mitigar riscos cibernéticos globais ligados a ferramentas de IA.",
-      "titulo_curto": "Gigantes da tecnologia cobram padrões urgentes de criptografia diante de riscos de IA",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "inteligência artificial",
-        "segurança cibernética",
-        "criptografia",
-        "big tech"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-03T13:39:49Z",
-      "gatilho_vitrine": "Conforme reportagem da BBC News Brasil, empresas como OpenAI, Anthropic, Microsoft e Google uniram-se para instar organizações globais a reforçarem padrões de criptografia e segurança cibernética. O grupo aponta vulnerabilidades crescentes associadas ao avanço rápido de sistemas de inteligência artificial.",
-      "impacto_pratico": "Necessidade de adaptação corporativa para mitigar riscos cibernéticos globais ligados a ferramentas de IA.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "US",
-        "GB"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "inteligência artificial",
-        "segurança cibernética",
-        "criptografia",
-        "big tech"
-      ]
-    },
-    {
-      "slug": "presiq-programa-incentivo-industria-quimica",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T13:59:54Z",
-      "updated_at": "2026-12-03T13:59:54Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel"
-      ],
-      "titulo_tema": "Governo federal regulamenta o Presiq para impulsionar a indústria química sustentável",
-      "resumo_pulso": "Segundo comunicado da Agência Brasil, o governo federal publicou decreto que regulamenta a Lei 15.294/2025, instituindo o Programa Especial de Sustentabilidade da Indústria Química (Presiq). A iniciativa estabelece diretrizes nacionais para que empresas do setor acessem créditos financeiros atrelados a metas de sustentabilidade, inovação e preservação de empregos.",
-      "sintese_nerd": "Estímulo a investimentos produtivos na cadeia química brasileira com foco em padrões ambientais e transição ecológica.",
-      "titulo_curto": "Governo federal regulamenta o Presiq para impulsionar a indústria química sustentável",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "presiq",
-        "indústria química",
-        "sustentabilidade",
-        "governo federal"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-03T12:52:00Z",
-      "gatilho_vitrine": "Segundo comunicado da Agência Brasil, o governo federal publicou decreto que regulamenta a Lei 15.294/2025, instituindo o Programa Especial de Sustentabilidade da Indústria Química (Presiq). A iniciativa estabelece diretrizes nacionais para que empresas do setor acessem créditos financeiros atrelados a metas de sustentabilidade, inovação e preservação de empregos.",
-      "impacto_pratico": "Estímulo a investimentos produtivos na cadeia química brasileira com foco em padrões ambientais e transição ecológica.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "presiq",
-        "indústria química",
-        "sustentabilidade",
-        "governo federal"
-      ]
-    },
-    {
-      "slug": "governo-prepara-pacote-apoio-companhias-aereas-financiamento",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T22:44:24Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/"
-      ],
-      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
-      "resumo_pulso": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
-      "sintese_nerd": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
-      "titulo_curto": "Governo anuncia pacote de R$ 3 bilhões em crédito e alívio tributário para companhias aéreas",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "companhias aéreas",
-        "crédito",
-        "poder360",
-        "setor aéreo"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-03T11:49:14Z",
-      "gatilho_vitrine": "Conforme reportagem do Poder360, o governo federal anunciou um pacote de apoio ao setor aéreo que inclui uma linha de financiamento de R$ 3 bilhões, a manutenção da alíquota de 3% do Imposto de Renda sobre arrendamento de aeronaves e o adiamento no pagamento de tarifas de navegação aérea.",
-      "impacto_pratico": "Medidas visam garantir a estabilidade financeira de empresas aéreas, impactando diretamente o custo de passagens e a malha de voos nacionais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "companhias aéreas",
-        "crédito",
-        "poder360",
-        "setor aéreo"
-      ]
-    },
-    {
-      "slug": "direita-e-extrema-direita-iniciam-negociacoes-governo-espanha",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T11:53:37Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/03/direita-e-extrema-direita-iniciam-discussoes-para-formar-governo-na-espanha.ghtml"
-      ],
-      "titulo_tema": "Partido Popular e Vox iniciam tratativas para formar novo governo na Espanha",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, a direita do Partido Popular e a extrema direita do Vox iniciaram negociações formais para formar um novo governo espanhol, após a derrota eleitoral dos socialistas liderados por Pedro Sánchez. As discussões miram a substituição do atual Executivo, gerando repercussões sobre políticas migratórias e relações com comunidades estrangeiras.",
-      "sintese_nerd": "Afeta diretamente a estabilidade política europeia e desperta atenção de comunidades de imigrantes, incluindo brasileiros residentes no país.",
-      "titulo_curto": "Partido Popular e Vox iniciam tratativas para formar novo governo na Espanha",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "espanha",
-        "partido popular",
-        "vox",
-        "governo",
-        "política internacional"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-03T11:46:24Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo, a direita do Partido Popular e a extrema direita do Vox iniciaram negociações formais para formar um novo governo espanhol, após a derrota eleitoral dos socialistas liderados por Pedro Sánchez. As discussões miram a substituição do atual Executivo, gerando repercussões sobre políticas migratórias e relações com comunidades estrangeiras.",
-      "impacto_pratico": "Afeta diretamente a estabilidade política europeia e desperta atenção de comunidades de imigrantes, incluindo brasileiros residentes no país.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "ES"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "espanha",
-        "partido popular",
-        "vox",
-        "governo",
-        "política internacional"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "crise-nvidia-jensen-huang-senado-eua-impacto-tecnologico",
-      "titulo_tema": "Escândalo político e depoimento de Jensen Huang geram pressão sobre a Nvidia e limites de apoio nos EUA",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T22:54:40Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "jensen huang",
-        "congresso dos eua",
-        "chips para a china",
-        "inteligência artificial",
-        "mercado global"
-      ],
-      "gatilho_vitrine": "Destacar desdobramentos da geopolítica de semicondutores e o impacto nas ações e governança global da Nvidia.",
-      "sintese_nerd": "O depoimento do CEO da Nvidia ao Senado norte-americano e as ressalvas políticas sobre seu comando expõem a fragilidade da cadeia global de semicondutores diante das tensões comerciais entre EUA e China. O episódio afeta diretamente a confiança dos mercados globais de tecnologia e a oferta de infraestrutura para inteligência artificial.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
-    },
-    {
-      "slug": "pacote-fiscal-teto-arcabouco-reacao-mercados",
-      "titulo_tema": "Planalto nega alteração em gastos com saúde e educação no arcabouço após pressão cambial e juros",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 89,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T22:54:40Z",
-      "palavras_chave_busca": [
-        "arcabouço fiscal",
-        "dólar",
-        "juros futuros",
-        "gastos públicos",
-        "governo lula",
-        "mercado financeiro"
-      ],
-      "gatilho_vitrine": "Monitorar a volatilidade do câmbio e dos juros no Brasil frente a boatos e esclarecimentos sobre o teto de gastos.",
-      "sintese_nerd": "Especulações sobre mudanças no teto de despesas do arcabouço fiscal geraram volatilidade imediata no câmbio e na curva de juros futuros no Brasil. Embora o Planalto tenha negado recuos, a sensibilidade dos mercados evidencia a pressão contínua por rigor fiscal e previsibilidade macroeconômica.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
-    },
-    {
-      "slug": "novo-ministerio-seguranca-publica-mudancas-governo",
-      "titulo_tema": "Governo cria Ministério da Segurança Pública e redesenha atribuições da Polícia Federal e Abin",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 86,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-05T22:54:40Z",
-      "palavras_chave_busca": [
-        "ministério da segurança pública",
-        "polícia federal",
-        "abin",
-        "governo federal",
-        "congresso nacional"
-      ],
-      "gatilho_vitrine": "Cobrir as alterações na estrutura ministerial e a redistribuição de órgãos de inteligência e segurança do Estado.",
-      "sintese_nerd": "A assinatura da medida provisória que institui o Ministério da Segurança Pública altera profundamente o organograma de segurança institucional do país, realocando a Polícia Federal e a Abin. Essa reestruturação busca centralizar respostas ao crime organizado, mas gera debates sobre a governança dos órgãos de controle.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
-    },
-    {
-      "slug": "credito-companhias-aereas-reforma-tributaria",
-      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e discute reflexos tributários para o setor aéreo",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-05T10:54:40Z",
-      "palavras_chave_busca": [
-        "companhias aéreas",
-        "crédito",
-        "reforma tributária",
-        "setor aéreo",
-        "imposto de renda",
-        "economia"
-      ],
-      "gatilho_vitrine": "Explicar o impacto financeiro do suporte estatal e da reforma tributária nas passagens e custos operacionais das aéreas.",
-      "sintese_nerd": "A injeção de crédito bilionário e o alívio em tarifas e impostos sobre arrendamento de aeronaves buscam desafogar o fluxo de caixa das companhias aéreas. A medida caminha junto aos debates da reforma tributária na Fazenda, buscando equilibrar a sustentabilidade do setor e o custo para o consumidor.",
-      "data_publicacao": "2026-12-03T22:54:40Z",
-      "updated_at": "2026-12-03T22:54:40Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "tesla-spacex-negociacoes-fusao",
+      "titulo_curto": "Tesla e SpaceX avançam em tratativas corporativas, mas fusão ainda não é concretizada",
+      "resumo_pulso": "Conforme apuração do Poder360, executivos de Tesla e SpaceX intensificaram conversas sobre uma eventual união corporativa liderada por Elon Musk. Caso concretizada, a operação poderia gerar uma gigante empresarial avaliada em cerca de US$ 3,5 trilhões, embora acordos definitivos permaneçam em aberto.",
+      "impacto_pratico": "Potencial consolidação de grandes empresas de tecnologia e mobilidade global no mercado financeiro.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 90,
+      "nivel_confianca": "media",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/tesla-e-spacex-avancam-nas-negociacoes-mas-ainda-nao-acertam-fusao/"
+      ],
+      "palavras_chave": [
+        "Tesla",
+        "SpaceX",
+        "Elon Musk",
+        "Fusão",
+        "Mercado Financeiro"
+      ],
+      "data_publicacao": "2026-12-04T00:53:48Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política nos Estados Unidos",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Relaciona movimentações corporativas norte-americanas de grande impacto global."
+        }
+      ],
+      "expires_at": "2026-12-05T01:10:51Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "moraes-nega-pedido-psol-rede-julgamento-dosimetria",
+      "titulo_curto": "STF: Moraes nega pedido da federação PSOL-Rede e mantém julgamento virtual da dosimetria",
+      "resumo_pulso": "Segundo informações do InfoMoney, o ministro Alexandre de Moraes rejeitou o pedido apresentado pela federação PSOL-Rede para suspender o formato de análise. Com a decisão, o julgamento virtual referente à dosimetria seguirá ocorrendo entre os dias 4 e 15 de dezembro.",
+      "impacto_pratico": "Mantém o cronograma de deliberação da Suprema Corte sobre regras de dosimetria penal.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/politica/moraes-nega-pedido-da-federacao-psol-rede-e-mantem-o-julgamento-virtual-da-dosimetria/"
+      ],
+      "palavras_chave": [
+        "STF",
+        "Alexandre de Moraes",
+        "Dosimetria",
+        "Supremo Tribunal Federal"
+      ],
+      "data_publicacao": "2026-12-04T00:50:46Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha as decisões e o rito processual adotado pelo Supremo Tribunal Federal."
+        }
+      ],
+      "expires_at": "2026-12-05T01:10:51Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "justica-autoriza-discord-retomar-lives-maiores-18",
+      "titulo_curto": "Justiça autoriza Discord a retomar transmissões ao vivo para maiores de 18 anos",
+      "resumo_pulso": "Conforme apuração do G1 Política, a Justiça autorizou nesta quinta-feira a retomada parcial de lives no Discord para usuários maiores de idade, após quatro meses de bloqueio no Brasil. A suspensão anterior havia sido decretada pela Agência Nacional de Proteção de Dados na sequência de investigações sobre incidentes na plataforma.",
+      "impacto_pratico": "Retorno parcial de recursos de transmissão para usuários adultos na plataforma de comunicação digital.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml"
+      ],
+      "palavras_chave": [
+        "Discord",
+        "Justiça",
+        "Regulação Digital",
+        "ANPD",
+        "Streaming"
+      ],
+      "data_publicacao": "2026-12-04T00:22:06Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-05T01:10:51Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
+    {
+      "slug": "brasil-rejeita-discriminacao-institucionalizada-afeganistao",
+      "titulo_curto": "Itamaraty classifica restrições a mulheres no Afeganistão como discriminação institucionalizada",
+      "resumo_pulso": "Segundo comunicado oficial divulgado pelo Ministério das Relações Exteriores, o governo brasileiro expressou forte preocupação com as restrições impostas pelo Talibã às mulheres afegãs. O Itamaraty apontou que as medidas configuram um sistema de violação sistemática de convenções internacionais de direitos humanos.",
+      "impacto_pratico": "Posicionamento diplomático do Brasil em fóruns internacionais sobre direitos humanos e gênero.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR",
+        "AF"
+      ],
+      "urgencia_score": 86,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/03/brasil-diz-que-restricoes-a-mulheres-no-afeganistao-criam-sistema-de-discriminacao-institucionalizada.ghtml"
+      ],
+      "palavras_chave": [
+        "Itamaraty",
+        "Afeganistão",
+        "Direitos Humanos",
+        "Mulheres",
+        "Diplomacia"
+      ],
+      "data_publicacao": "2026-12-03T23:25:53Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-05T01:10:51Z",
+      "updated_at": "2026-12-04T01:10:51Z"
+    },
     {
       "slug": "casos-graves-covid-19-aumentam-dez-estados-df-fiocruz",
       "categoria": "Ciencia_Clima",
@@ -1351,43 +1389,42 @@
     },
     {
       "slug": "congresso-promulga-pec-seguranca-publica-ministerio",
+      "titulo_curto": "Governo cria Ministério da Segurança Pública e transfere PF e Abin para a nova pasta",
+      "resumo_pulso": "Segundo apuração do InfoMoney e fontes oficiais, o governo federal estruturou o novo Ministério da Segurança Pública, sob o comando do vice-presidente Geraldo Alckmin. A mudança engloba a transferência da Polícia Federal, da Abin e de órgãos estratégicos para a nova pasta, em consonância com a reformulação institucional em curso no país.",
+      "impacto_pratico": "Ajuste na estrutura de inteligência e segurança pública federal, centralizando operações sob nova diretriz ministerial.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T15:04:59Z",
-      "updated_at": "2026-12-03T22:44:24Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Gov e InfoMoney, o presidente Luiz Inácio Lula da Silva assinou medida provisória que transfere a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal para o recém-criado Ministério da Segurança Pública, sob comando de Geraldo Alckmin. A mudança estrutural ocorre simultaneamente à promulgação da PEC da Segurança Pública no Congresso Nacional.",
-      "titulo_curto": "Governo transfere Polícia Federal e PRF para o novo Ministério da Segurança Pública",
-      "palavras_chave": [
-        "Ministério da Segurança Pública",
-        "Polícia Federal",
-        "PEC da Segurança",
-        "Lula",
-        "Geraldo Alckmin"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-03T14:34:09Z",
-      "impacto_pratico": "Reorganização das forças policiais federais altera diretrizes de atuação em fronteiras e combate ao crime organizado em todo o país.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "InfoMoney Mercados",
-        "TV Senado - YouTube"
-      ],
-      "relevancia_score": 96,
-      "horas_em_destaque": 24,
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 97,
+      "relevancia_score": 96,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "Agência Gov"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/politica/pf-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica/"
+      ],
+      "palavras_chave": [
+        "Segurança Pública",
+        "Polícia Federal",
+        "Abin",
+        "Geraldo Alckmin",
+        "Governo Federal"
+      ],
+      "data_publicacao": "2026-12-03T14:34:09Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe desdobramentos sobre a reestruturação ministerial e as articulações no Congresso.",
-          "titulo_existente": "Política no Brasil"
+          "motivo_conexao": "Contextualiza a reestruturação administrativa e as mudanças na Esplanada dos Ministérios."
         }
-      ]
+      ],
+      "expires_at": "2026-12-05T15:04:59Z",
+      "updated_at": "2026-12-04T01:10:51Z"
     },
     {
       "slug": "fachin-arquiva-inquerito-contra-bolsonaro-fala-covid-aids",
@@ -1578,155 +1615,112 @@
           "titulo_existente": "Eleições e Democracia no Mundo"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "uniao-europeia-acusa-meta-falha-protecao-golpes",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T11:53:37Z",
-      "fontes_urls": [
-        "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml"
+      "slug": "criacao-ministerio-seguranca-publica-pf-prf",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Criação do Ministério da Segurança Pública e remanejamento da Polícia Federal",
+      "sintese_nerd": "A assinatura da medida provisória pelo presidente Lula cria o Ministério da Segurança Pública e transfere a PF e a PRF para o comando de Geraldo Alckmin, redesenhando a arquitetura de inteligência e controle do Estado brasileiro. A mudança desloca o eixo de atuação das forças federais e altera o peso político do Ministério da Justiça.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Destacar impacto institucional da reestruturação ministerial e a divisão de forças entre pastas federais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
       ],
-      "resumo_pulso": "Conforme apuração do G1 Economia com base em posicionamento da Comissão Europeia, a gigante tecnológica Meta enfrenta riscos de pesadas sanções regulatórias. O bloco europeu aponta que a empresa falhou em adotar medidas eficazes para combater fraudes e esquemas de golpes direcionados a usuários nas plataformas.",
-      "titulo_curto": "Comissão Europeia acusa Meta por falhas na proteção contra golpes no Facebook e Instagram",
-      "palavras_chave": [
-        "Meta",
-        "União Europeia",
-        "regulamentação de IA",
-        "golpes digitais",
-        "tecnologia"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-03T11:44:06Z",
-      "impacto_pratico": "Reforça o cerco regulatório internacional contra grandes redes sociais e suas políticas de moderação de conteúdo e segurança digital.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "EU",
-        "US"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
-      "slug": "senado-aprova-estatuto-do-aprendiz-inclusao-sus",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T11:53:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-com-alteracoes-o-estatuto-do-aprendiz",
-        "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-inclusao-da-equoterapia-nas-praticas-integrativas-do-sus"
-      ],
-      "resumo_pulso": "Segundo comunicados oficiais da Agência Senado, o Plenário aprovou o projeto que institui o Estatuto do Aprendiz, unificando regras para jovens e adolescentes, além de aprovar a inserção da equoterapia nas práticas integrativas do Sistema Único de Saúde (SUS), enviando a proposta para sanção.",
-      "titulo_curto": "Senado aprova Estatuto do Aprendiz e inclusão da equoterapia no SUS",
-      "palavras_chave": [
-        "Senado Federal",
-        "Estatuto do Aprendiz",
-        "SUS",
-        "equoterapia",
-        "legislação"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-12-03T11:34:01Z",
-      "impacto_pratico": "Altera diretrizes de contratação de jovens aprendizes pelas empresas e amplia as opções de reabilitação e saúde pública pelo SUS.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha a movimentação legislativa e as aprovações recentes no Congresso Nacional.",
-          "titulo_existente": "Política no Brasil"
-        }
+      "palavras_chave_busca": [
+        "ministério da segurança pública",
+        "polícia federal",
+        "prf",
+        "abin",
+        "governo lula",
+        "geraldo alckmin"
       ]
     },
     {
-      "slug": "brigadistas-enfrentam-queimadas-historicas-alter-do-chao",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T11:53:37Z",
-      "updated_at": "2026-12-03T11:53:37Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brigadistas-em-alter-do-chao-enfrentam-fogo-exaustao-e-adoecimento"
-      ],
-      "resumo_pulso": "Segundo reportagem da Agência Brasil, equipes voluntárias em Alter do Chão (PA) relatam exaustão extrema e novos focos contínuos de incêndio. Dados oficiais apontam que novembro registrou o maior número de queimadas na Amazônia para o mês nos últimos 22 anos, totalizando mais de 21 mil focos.",
-      "titulo_curto": "Brigadistas voluntários enfrentam exaustão em meio a recorde de queimadas em Alter do Chão",
-      "palavras_chave": [
-        "queimadas",
-        "Amazônia",
-        "Alter do Chão",
-        "meio ambiente",
-        "mudanças climáticas"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-03T11:01:00Z",
-      "impacto_pratico": "Acentua o debate urgente sobre os impactos das mudanças climáticas, eficácia de brigadas e preservação de biomas na região amazônica.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "slug": "crise-fiscal-teto-gastos-educacao-saude",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-05T11:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Esclarecimento do Planalto sobre teto de gastos e impacto nos mercados",
+      "sintese_nerd": "Especulações sobre uma possível submissão de gastos com educação e saúde ao teto do arcabouço fiscal pressionaram o câmbio e elevaram os juros futuros, forçando o Planalto a desmentir o recuo. A sensibilidade dos mercados reflete o nervosismo macroeconômico em torno da sustentabilidade fiscal brasileira.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Monitorar a volatilidade cambial e de juros gerada por especulações sobre o arcabouço fiscal e o tom oficial do governo.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Aprofunda a cobertura sobre desmatamento, eventos climáticos extremos e preservação ambiental.",
-          "titulo_existente": "Clima, Amazônia e Transição Energética"
-        }
+      "palavras_chave_busca": [
+        "arcabouço fiscal",
+        "teto de gastos",
+        "educação e saúde",
+        "planalto",
+        "mercado financeiro",
+        "juros futuros"
       ]
     },
     {
-      "slug": "nvidia-jensen-huang-senado-eua-riscos-tecnologicos",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-04T09:12:10Z",
-      "updated_at": "2026-12-03T22:44:24Z",
-      "fontes_urls": [
-        "https://www.infomoney.com.br/business/global/trump-sinaliza-que-seu-apoio-a-jensen-huang-da-nvidia-tem-limites/"
+      "slug": "depoimento-jensen-huang-nvidia-senado-eua",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-06T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Investigação e depoimento de Jensen Huang (Nvidia) no Senado americano",
+      "sintese_nerd": "O CEO da Nvidia, Jensen Huang, enfrentou questionamentos duros no Senado dos EUA sobre controle de exportação de semicondutores para a China e laços pessoais sob escrutínio de inteligência. A mudança de tom de aliados políticos como Donald Trump sinaliza um cerco regulatório e geopolítico inédito sobre o setor de inteligência artificial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Conectar a disputa tecnológica global em torno de semicondutores com a pressão política sobre a liderança da Nvidia nos EUA.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
       ],
-      "resumo_pulso": "Segundo apuração do InfoMoney e da Al Jazeera, o presidente norte-americano Donald Trump declarou que os legisladores republicanos devem ter total liberdade para investigar o CEO da Nvidia, Jensen Huang. A manifestação ocorre após o executivo prestar depoimento no Senado dos EUA em meio a escrutínio sobre cadeias globais de semicondutores e segurança comercial.",
-      "titulo_curto": "Trump sinaliza limites ao apoio político a Jensen Huang em meio a sabatina no Senado dos EUA",
-      "palavras_chave": [
-        "Nvidia",
-        "Jensen Huang",
-        "Estados Unidos",
-        "Semicondutores",
-        "Inteligência Artificial"
+      "palavras_chave_busca": [
+        "jensen huang",
+        "nvidia",
+        "senado eua",
+        "donald trump",
+        "chips para china",
+        "inteligência artificial"
+      ]
+    },
+    {
+      "slug": "pacote-apoio-setor-aereo-credito-governo",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-05T23:25:00Z",
+      "updated_at": "2026-12-03T23:25:00Z",
+      "titulo_tema": "Governo anuncia pacote de R$ 3 bilhões em crédito e benefícios para companhias aéreas",
+      "sintese_nerd": "O Ministério da Fazenda admitiu ter postergado demandas tributárias do setor aéreo devido ao calendário eleitoral e agora injeta R$ 3 bilhões em crédito com manutenção de alíquotas reduzidas. A medida busca aliviar o caixa das empresas aéreas, mas reabre o debate sobre concessões fiscais setoriais em momento de ajuste fiscal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-03T23:25:00Z",
+      "gatilho_vitrine": "Avaliar o impacto de subsídios e facilidades de crédito nas contas públicas e no custo das passagens para o consumidor.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
       ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-03T08:49:53Z",
-      "impacto_pratico": "Aumento da pressão regulatória internacional afeta diretamente a cadeia global de suprimentos de chips e inteligência artificial.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "InfoMoney Mercados",
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhe as repercussões das investigações do Congresso norte-americano sobre tecnologia e comércio.",
-          "titulo_existente": "Política nos Estados Unidos"
-        }
+      "palavras_chave_busca": [
+        "companhias aéreas",
+        "crédito",
+        "ministério da fazenda",
+        "setor aéreo",
+        "imposto de renda aeronaves"
       ]
     }
   ]
