@@ -1,103 +1,112 @@
 {
-  "batch_data": "2026-12-03",
+  "batch_data": "2026-12-05",
   "modelo_juiza": "gemini-3.5-flash-lite",
-  "total_avaliados": 24,
+  "total_avaliados": 35,
   "media_isencao": 92.4,
-  "media_qualidade_nerd": 91.8,
+  "media_qualidade_nerd": 89.1,
   "alucinacoes_detectadas": 0,
   "cliches_detectados": 1,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo conclui a auditoria do ciclo das últimas 24 horas registrando um elevado padrão de rigor factual e forte alinhamento com a editoria de impacto prático. A cobertura sobre a retração do PIB brasileiro e os desdobramentos institucionais mereceu destaque, embora pequenos vícios estilísticos e clichês tenham sido identificados em colunas editoriais preliminares. Identificou-se também um ponto cego crucial na agenda internacional acerca das movimentações do Senado norte-americano em relação à liderança da Nvidia e o xadrez político europeu, que passam a integrar as diretrizes mandatórias de calibração para o novo dia.",
+  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo conclui a auditoria do ciclo de 24 horas registrando um elevado padrão factual e robustez nas coberturas de economia, câmbio e geopolítica. A linha de frente operou com forte rigor apuratório, destacando-se na cobertura de eventos macroeconômicos e desdobramentos institucionais do país e do exterior. Identificamos, contudo, a necessidade de aprimorar a ponte imediata com o cotidiano do viajante e do explorador em pautas de grande repercussão internacional. Emitimos diretrizes cirúrgicas para o alinhamento estilístico e a mitigação de pontos cegos estratégicos no novo dia.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "congresso-promulga-pec-da-seguranca-alckmin-ministerio",
+      "identificador": "governo-amplia-acoes-contra-queimadas-regiao-norte",
       "nota_isencao": 95,
+      "nota_factual": 98,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente cobertura baseada estritamente em dados oficiais da Agência Brasil, preservando total isenção e rigor."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "apreensao-de-canetas-emagrecedoras-cresce-1500-por-cento-receita",
+      "nota_isencao": 94,
       "nota_factual": 96,
       "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura institucional sólida, precisa quanto às fontes do G1 e alinhada ao contexto de segurança."
+      "parecer_resumido": "Dado estatístico preciso com forte apelo de utilidade pública e alerta ao consumidor."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "pib-brasileiro-recua-no-terceiro-trimestre-de-2026",
-      "nota_isencao": 98,
-      "nota_factual": 99,
-      "nota_estilo_nerd": 95,
+      "identificador": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
+      "nota_isencao": 95,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 94,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente síntese sobre o PIB, cruzando perfeitamente os dados do IBGE com o impacto para o planejamento macroeconômico."
+      "parecer_resumido": "Cobertura internacional de alto nível, contextualizando o fato histórico sem sensacionalismo desnecessário."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "seguranca-turismo-religioso-oriente-medio-arrow-4",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 85,
+      "origem_tipo": "noticia_quente",
+      "identificador": "dolar-fecha-acima-de-r-5-70-e-sobe-3-5-na-semana",
+      "nota_isencao": 96,
+      "nota_factual": 99,
+      "nota_estilo_nerd": 98,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Abordagem correta sobre o sistema Arrow 4, mas apresentou leves repetições e clichês de transição que exigem polimento."
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Padrão-ouro em utilidade para o viajante e investidor, conectando o câmbio diretamente à realidade prática."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Audiência de Jensen Huang (Nvidia) no Senado dos EUA",
+      "tema": "Atrito diplomático entre Brasil e Argentina na Cúpula do Mercosul",
       "regiao_ou_paises": [
-        "Estados Unidos",
-        "China"
+        "Brasil",
+        "Argentina",
+        "Uruguay"
       ],
-      "por_que_era_importante": "Afeta diretamente a cadeia global de suprimentos de semicondutores, o custo de hardware tecnológico e a inflação global voltada a IA.",
-      "sugestao_pauta_urgente": "Analisar como as restrições e os debates no Capitólio sobre chips impactam o ecossistema tecnológico e os custos de importação para o consumidor brasileiro."
+      "por_que_era_importante": "A imprensa argentina destacou que uma linha vermelha foi cruzada no encontro entre Lula e Javier Milei, impactando diretamente as relações bilaterais e o fluxo de turismo fronteiriço.",
+      "sugestao_pauta_urgente": "Analisar os reflexos práticos das divergências no Mercosul para o trânsito de turistas e acordos comerciais regionais."
     },
     {
-      "tema": "Impacto da derrota do PSOE na Espanha para a articulação externa do Brasil",
+      "tema": "Incêndio em instalação nuclear na Rússia",
       "regiao_ou_paises": [
-        "Espanha",
-        "União Europeia",
-        "Brasil"
+        "Rússia"
       ],
-      "por_que_era_importante": "Muda o eixo de interlocução diplomática de Lula na Europa para 2027, impactando acordos bilaterais e o tom das negociações com o bloco.",
-      "sugestao_pauta_urgente": "Mapear o reconfiguramento das alianças diplomáticas europeias para o governo brasileiro no próximo ano."
+      "por_que_era_importante": "O incidente em uma instalação de pesquisa na cidade de Sarov resultou em óbitos e gerou apreensão internacional sobre protocolos de segurança.",
+      "sugestao_pauta_urgente": "Monitorar relatórios da AIEA e o impacto geopolítico de emergências nucleares na Europa Oriental."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Clichês e Transições Vazias",
-      "instrucao_prompt": "Evite bordões genéricos e frases feitas no início dos parágrafos (ex: 'recoloca no centro do debate'). Vá direto ao impacto prático e financeiro para o leitor.",
-      "prioridade": 4
-    },
-    {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade em Tecnologia e Cadeias Globais",
-      "instrucao_prompt": "Monitore com rigor as repercussões internacionais de regulação de inteligência artificial e semicondutores, conectando-as sempre aos reflexos econômicos domésticos.",
+      "titulo_regra": "Prioridade Absoluta em Tensões Regionais do Mercosul",
+      "instrucao_prompt": "Ao reportar cúpulas e encontros presidenciais sul-americanos, incluir imediatamente a repercussão diplomática e o impacto prático em fronteiras e acordos comerciais vigentes.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Conexão Direta com Custos de Viagem",
+      "instrucao_prompt": "Sempre que tratar de variações cambiais fortes (como o dólar acima de R$ 5,70), ancorar o texto com dicas práticas de planejamento financeiro para exploradores e viajantes internacionais.",
+      "prioridade": 4
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
-      "categoria": "Economia",
-      "nota_isencao": 98,
-      "texto_exemplo": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
-      "justificativa_excelencia": "Rigor absoluto na apuração primária, concisão exemplar e contextualização clara do significado macroeconômico do dado sem alarmismos."
+      "titulo": "Dólar fecha acima de R$ 5,70 e acumula alta de 3,5% na semana nos mercados",
+      "categoria": "Economia e Câmbio",
+      "nota_isencao": 96,
+      "texto_exemplo": "Segundo dados divulgados pela Agência Brasil, o mercado financeiro brasileiro encerrou o dia com a moeda norte-americana cotada acima de R$ 5,70, acumulando valorização de 3,5% na semana.",
+      "justificativa_excelencia": "Apresenta dados factuais rigorosos, linguagem sóbria e apelo direto ao leitor do Rodando o Mundo."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "Al Jazeera English",
+      "fonte_nome": "G1 Mundo",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Demonstrou cobertura ágil e superior sobre os bastidores da tecnologia e economia global antes dos veículos locais."
+      "motivo": "Demonstrou excelente agilidade e precisão na cobertura de eventos geopolíticos complexos nas últimas 24h."
     }
   ],
   "pautas_ouro_dia": [
-    "Os reflexos da sabatina da Nvidia no Congresso americano para o mercado de tecnologia global",
-    "A leitura econômica da Receita Federal sobre a transição da reforma tributária em 2027",
-    "O impacto do rebaixamento de clubes tradicionais no turismo de grandes eventos esportivos"
+    "Os reflexos econômicos do câmbio elevado para o planejamento de férias de verão no exterior",
+    "Novas regras de jornada de trabalho e o impacto na prestação de serviços turísticos e comerciais",
+    "O cenário do Mercosul após o encontro de cúpula no Uruguai e seus desdobramentos logísticos"
   ]
 }

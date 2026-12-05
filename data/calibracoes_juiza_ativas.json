@@ -1,37 +1,37 @@
 {
-  "batch_data": "2026-12-03",
-  "gerado_em": "2026-12-03T09:12:09.077854+00:00",
+  "batch_data": "2026-12-05",
+  "gerado_em": "2026-12-05T07:46:22.206883+00:00",
   "modelo_juiza": "gemini-3.5-flash-lite",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Clichês e Transições Vazias",
-      "instrucao_prompt": "Evite bordões genéricos e frases feitas no início dos parágrafos (ex: 'recoloca no centro do debate'). Vá direto ao impacto prático e financeiro para o leitor.",
-      "prioridade": 4
-    },
-    {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade em Tecnologia e Cadeias Globais",
-      "instrucao_prompt": "Monitore com rigor as repercussões internacionais de regulação de inteligência artificial e semicondutores, conectando-as sempre aos reflexos econômicos domésticos.",
+      "titulo_regra": "Prioridade Absoluta em Tensões Regionais do Mercosul",
+      "instrucao_prompt": "Ao reportar cúpulas e encontros presidenciais sul-americanos, incluir imediatamente a repercussão diplomática e o impacto prático em fronteiras e acordos comerciais vigentes.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Conexão Direta com Custos de Viagem",
+      "instrucao_prompt": "Sempre que tratar de variações cambiais fortes (como o dólar acima de R$ 5,70), ancorar o texto com dicas práticas de planejamento financeiro para exploradores e viajantes internacionais.",
+      "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Os reflexos da sabatina da Nvidia no Congresso americano para o mercado de tecnologia global",
-    "A leitura econômica da Receita Federal sobre a transição da reforma tributária em 2027",
-    "O impacto do rebaixamento de clubes tradicionais no turismo de grandes eventos esportivos"
+    "Os reflexos econômicos do câmbio elevado para o planejamento de férias de verão no exterior",
+    "Novas regras de jornada de trabalho e o impacto na prestação de serviços turísticos e comerciais",
+    "O cenário do Mercosul após o encontro de cúpula no Uruguai e seus desdobramentos logísticos"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "PIB brasileiro recua 0,4% no terceiro trimestre e interrompe sequência de alta",
-      "categoria": "Economia",
-      "nota_isencao": 98,
-      "texto_exemplo": "Segundo dados divulgados pelo IBGE e apuração do G1 Economia, o Produto Interno Bruto (PIB) do Brasil caiu 0,4% entre julho e setembro, encerrando um ciclo de 20 trimestres consecutivos de crescimento e acendendo alertas para a atividade econômica em 2027.",
-      "justificativa_excelencia": "Rigor absoluto na apuração primária, concisão exemplar e contextualização clara do significado macroeconômico do dado sem alarmismos."
+      "titulo": "Dólar fecha acima de R$ 5,70 e acumula alta de 3,5% na semana nos mercados",
+      "categoria": "Economia e Câmbio",
+      "nota_isencao": 96,
+      "texto_exemplo": "Segundo dados divulgados pela Agência Brasil, o mercado financeiro brasileiro encerrou o dia com a moeda norte-americana cotada acima de R$ 5,70, acumulando valorização de 3,5% na semana.",
+      "justificativa_excelencia": "Apresenta dados factuais rigorosos, linguagem sóbria e apelo direto ao leitor do Rodando o Mundo."
     }
   ]
 }
