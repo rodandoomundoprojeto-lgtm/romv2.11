@@ -2,112 +2,207 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-05T13:22:49Z",
-  "batch_id": "20261205-1322",
+  "updatedAt": "2026-12-05T14:03:00Z",
+  "batch_id": "20261205-1402",
   "temas_ativos": [
     {
-      "slug": "choques-de-precos-levam-inflacao-ao-pico-de-quatro-anos-no-brasil",
-      "titulo_tema": "Choques de preços e projeção de inflação no Brasil",
+      "slug": "ataques-petroleiros-emirados-arabes",
+      "titulo_tema": "Agência britânica relata ataques contra dois petroleiros nos Emirados Árabes Unidos",
+      "titulo_curto": "Agência britânica relata ataques contra dois petroleiros nos Emirados Árabes Unidos",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 92,
+      "relevancia_score": 93,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T14:03:00Z",
+      "palavras_chave_busca": [
+        "petroleiros",
+        "emirados árabes",
+        "fujairah",
+        "segurança marítima",
+        "petróleo"
+      ],
+      "palavras_chave": [
+        "petroleiros",
+        "emirados árabes",
+        "fujairah",
+        "segurança marítima",
+        "petróleo"
+      ],
+      "gatilho_vitrine": "Segundo informações da InfoMoney e agências de segurança marítima, dois petroleiros foram alvejados por projéteis na região de Fujairah, nos Emirados Árabes Unidos, gerando preocupações sobre a segurança das rotas energéticas no Oriente Médio.",
+      "resumo_pulso": "Segundo informações da InfoMoney e agências de segurança marítima, dois petroleiros foram alvejados por projéteis na região de Fujairah, nos Emirados Árabes Unidos, gerando preocupações sobre a segurança das rotas energéticas no Oriente Médio.",
+      "sintese_nerd": "Possível volatilidade nos preços internacionais do petróleo e reforço de patrulhas de segurança em rotas marítimas estratégicas.",
+      "impacto_pratico": "Possível volatilidade nos preços internacionais do petróleo e reforço de patrulhas de segurança em rotas marítimas estratégicas.",
+      "paises_envolvidos": [
+        "AE",
+        "GB"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mundo/agencia-britanica-diz-que-dois-petroleiros-foram-atacados-nos-emirados-arabes/"
+      ],
+      "data_publicacao": "2026-12-05T13:54:20Z",
+      "updated_at": "2026-12-05T14:03:00Z"
+    },
+    {
+      "slug": "choques-de-precos-levam-inflacao-pico-quatro-anos",
+      "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-07T13:22:49Z",
-      "palavras_chave_busca": [
-        "inflação brasil",
-        "choques de preços",
-        "ipca",
-        "mercado financeiro",
-        "subsídios",
-        "reforma tributária",
-        "preço do petróleo"
-      ],
-      "gatilho_vitrine": "Destacar o impacto iminente dos choques globais e domésticos no custo de vida do brasileiro e na condução da política monetária.",
-      "sintese_nerd": "Fatores como a retirada de subsídios, variações no preço do petróleo e os custos da reforma tributária pressionam o custo de vida, elevando a inflação ao patamar mais alto em quatro anos. Essa dinâmica restringe a margem de manobra do Banco Central e encarece o crédito para os consumidores e empresas no país.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
-    },
-    {
-      "slug": "crise-do-rial-iraniano-e-impactos-geopoliticos-no-oriente-medio",
-      "titulo_tema": "Colapso do Rial do Irã e instabilidade regional",
-      "status": "novo",
+      "expires_at": "2026-12-07T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Choques de preços e riscos inflacionários no Brasil",
+      "sintese_nerd": "Fatores externos como oscilações no petróleo e pressões climáticas aliadas a custos internos de reformas tributárias elevam o risco inflacionário brasileiro ao patamar mais alto em quatro anos. Essa dinâmica obriga o Banco Central a manter uma postura de juros restritivos por mais tempo, encarecendo o crédito e o consumo interno.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Exibir na editoria de Economia conectando os choques globais e internos à projeção de inflação e impacto na taxa Selic.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia"
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-07T01:22:49Z",
       "palavras_chave_busca": [
-        "irã",
-        "rial iraniano",
-        "sanções dos eua",
-        "governo pezeshkian",
-        "oriente médio",
-        "crise cambial"
-      ],
-      "gatilho_vitrine": "Conectar a derrocada cambial iraniana às tensões geopolíticas globais e à volatilidade dos mercados internacionais de energia.",
-      "sintese_nerd": "A forte desvalorização do rial frente ao dólar, intensificada pelas sanções e pressões econômicas ocidentais, debilita a administração do presidente Masoud Pezeshkian e acirra os conflitos internos e regionais. Esse cenário de instabilidade no Oriente Médio afeta diretamente o fornecimento energético global e a estabilidade dos mercados de commodities.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
+        "inflacao",
+        "copom",
+        "juros",
+        "reforma tributaria",
+        "custo de vida",
+        "selic"
+      ]
     },
     {
-      "slug": "congresso-inicia-analise-mp-imposto-do-pecado",
-      "titulo_tema": "Análise da MP do Imposto do Pecado no Congresso",
+      "slug": "bitcoin-desaba-cerca-de-14-por-cento-e-flerta-com-40-mil-dolares",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Queda acentuada do Bitcoin e volatilidade nos mercados cripto",
+      "sintese_nerd": "O recuo expressivo nas cotações das criptomoedas reflete tanto a saída líquida de capitais de ETFs dedicados quanto o temor crescente de investidores frente aos riscos disruptivos de novas tecnologias, como a computação quântica. Para o investidor brasileiro, o movimento exige cautela redobrada diante da alta volatilidade dos mercados globais de risco.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Destacar no feed de Economia e Resumo Diário para explicar os fatores por trás da desvalorização expressiva dos ativos digitais.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "bitcoin",
+        "criptomoedas",
+        "etf de bitcoin",
+        "mercado financeiro",
+        "inteligencia artificial"
+      ]
+    },
+    {
+      "slug": "congresso-analisa-mp-imposto-do-pecado",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Início da tramitação da MP do 'imposto do pecado' no Congresso",
+      "sintese_nerd": "A necessidade de aprovação da Medida Provisória pelo Congresso impõe um prazo apertado para o governo federal consolidar as novas diretrizes de tributação sobre itens específicos de consumo. A medida gera intensos debates sobre arrecadação fiscal e os reflexos diretos nos preços ao consumidor final.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Posicionar na editoria de Política para detalhar o andamento legislativo e a urgência de votação pelo governo até o final do ano.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T13:22:49Z",
       "palavras_chave_busca": [
         "imposto do pecado",
         "congresso nacional",
-        "reforma tributária",
-        "medida provisória",
+        "medida provisoria",
+        "reforma tributaria",
         "governo federal"
-      ],
-      "gatilho_vitrine": "Monitorar a tramitação legislativa de regras fiscais que impactam diretamente o setor produtivo e o consumo interno.",
-      "sintese_nerd": "A corrida contra o tempo no Congresso para aprovar a Medida Provisória do 'imposto do pecado' reflete o esforço do governo em garantir novas fontes de arrecadação antes do encerramento do ano legislativo. A medida altera tributações sobre produtos específicos, gerando debates intensos entre o ajuste fiscal almejado e os impactos nos preços ao consumidor.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
+      ]
     },
     {
-      "slug": "escalada-dos-ataques-na-ucrania-e-respostas-diplomaticas",
-      "titulo_tema": "Ataques na Ucrânia e alinhamento estratégico internacional",
+      "slug": "crise-cambial-ira-pressao-politica-governo-pezeshkian",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Despencar do rial iraniano e pressão sobre o governo de Pezeshkian",
+      "sintese_nerd": "A forte desvalorização da moeda do Irã frente ao dólar, impulsionada pelas severas sanções internacionais e restrições comerciais, intensifica o desgaste político interno da administração de Masoud Pezeshkian. O cenário evidencia como choques cambiais extremos alimentam instabilidades sociais e tensões geopolíticas regionais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Destacar na seção de Geopolítica Radar para rastrear os desdobramentos econômicos e políticos das sanções internacionais no Oriente Médio.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ira",
+        "rial iraniano",
+        "sancoes dos eua",
+        "geopolitica oriente medio",
+        "economia global"
+      ]
+    },
+    {
+      "slug": "berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+      "titulo_tema": "Ilhéus inicia preparativos para impacto logístico da futura Ferrovia Transoceânica",
+      "titulo_curto": "Ilhéus inicia preparativos para impacto logístico da futura Ferrovia Transoceânica",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 87,
+      "rota_editoria": "/economia",
+      "relevancia_score": 89,
+      "urgencia_score": 85,
       "ttl_horas": 24,
-      "expires_at": "2026-12-06T13:22:49Z",
+      "expires_at": "2026-12-06T14:03:00Z",
       "palavras_chave_busca": [
-        "guerra na ucrânia",
-        "zaporizhzhia",
-        "naftogaz",
-        "apoio britânico",
-        "diplomacia internacional"
+        "transoceânica",
+        "ilhéus",
+        "ferrovia",
+        "logística",
+        "comércio exterior"
       ],
-      "gatilho_vitrine": "Contextualizar a intensificação dos bombardeios a infraestruturas ucranianas e o papel contínuo das potências europeias na crise.",
-      "sintese_nerd": "A ofensiva russa contra instalações energéticas e áreas residenciais na Ucrânia eleva a pressão humanitária e acentua a resposta diplomática de aliados ocidentais, como o Reino Unido. Essa escalada militar compromete a segurança energética europeia e prolonga o impasse diplomático de longo prazo.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
+      "palavras_chave": [
+        "transoceânica",
+        "ilhéus",
+        "ferrovia",
+        "logística",
+        "comércio exterior"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil, o município baiano de Ilhéus já começa a registrar transformações econômicas com o projeto da Ferrovia Transoceânica, infraestrutura que pretende ligar o Oceano Atlântico ao porto peruano de Chancay, cruzando o continente sul-americano.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o município baiano de Ilhéus já começa a registrar transformações econômicas com o projeto da Ferrovia Transoceânica, infraestrutura que pretende ligar o Oceano Atlântico ao porto peruano de Chancay, cruzando o continente sul-americano.",
+      "sintese_nerd": "Potencial expansão das rotas de exportação agrícola e industrial conectando o Brasil aos mercados do Pacífico.",
+      "impacto_pratico": "Potencial expansão das rotas de exportação agrícola e industrial conectando o Brasil aos mercados do Pacífico.",
+      "paises_envolvidos": [
+        "BR",
+        "PE"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto"
+      ],
+      "data_publicacao": "2026-12-05T12:57:00Z",
+      "updated_at": "2026-12-05T14:03:00Z"
     },
     {
       "slug": "operacoes-na-baixada-santista-deixaram-trauma-duradouro",
@@ -302,54 +397,54 @@
     },
     {
       "slug": "ataques-russos-deixam-vitimas-em-quive",
+      "titulo_tema": "Ataques russos em larga escala deixam mortos na Ucrânia e alvejam infraestruturas críticas",
+      "titulo_curto": "Ataques russos em larga escala deixam mortos na Ucrânia e alvejam infraestruturas críticas",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T12:54:29Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-economy/4192022-russia-launches-massive-attack-on-naftogaz-facilities-in-three-regions.html",
-        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
-      ],
-      "titulo_tema": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
-      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "sintese_nerd": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
-      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "ucrânia",
-        "rússia",
-        "ataque aéreo",
-        "naftogaz",
-        "kiev"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-05T08:30:00Z",
-      "gatilho_vitrine": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "impacto_pratico": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent",
-        "InfoMoney"
-      ],
-      "relevancia_score": 96,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 96,
+      "urgencia_score": 98,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T08:48:04Z",
       "palavras_chave_busca": [
         "ucrânia",
         "rússia",
-        "ataque aéreo",
-        "naftogaz",
-        "kiev"
-      ]
+        "ataques",
+        "mísseis",
+        "guerra"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "ataques",
+        "mísseis",
+        "guerra"
+      ],
+      "gatilho_vitrine": "Segundo relatórios atualizados da Ukrinform, The Kyiv Independent e The Moscow Times, novas barragens de ataques russos com dezenas de mísseis e drones atingiram 13 regiões ucranianas, deixando dezenas de vítimas e instalações energéticas e militares severamente danificadas.",
+      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform, The Kyiv Independent e The Moscow Times, novas barragens de ataques russos com dezenas de mísseis e drones atingiram 13 regiões ucranianas, deixando dezenas de vítimas e instalações energéticas e militares severamente danificadas.",
+      "sintese_nerd": "Aumento dos riscos de desabastecimento energético na Ucrânia e intensificação de alertas de segurança em rotas de transporte e fronteiras europeias.",
+      "impacto_pratico": "Aumento dos riscos de desabastecimento energético na Ucrânia e intensificação de alertas de segurança em rotas de transporte e fronteiras europeias.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent",
+        "The Moscow Times"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4192040-russian-attacks-hit-13-regions-of-ukraine-over-pm-koretsky.html",
+        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+      ],
+      "data_publicacao": "2026-12-05T08:30:00Z",
+      "updated_at": "2026-12-05T14:03:00Z"
     },
     {
       "slug": "insurgentes-atacam-projeto-minerio-paquistao",
@@ -497,19 +592,28 @@
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
+      "titulo_tema": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
+      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 94,
+      "urgencia_score": 95,
       "ttl_horas": 12,
       "expires_at": "2026-12-06T04:03:17Z",
-      "updated_at": "2026-12-05T12:54:29Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
+      "palavras_chave_busca": [
+        "eua",
+        "fuzilamento",
+        "exército",
+        "nidal hasan",
+        "justiça militar"
       ],
-      "titulo_tema": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
-      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "sintese_nerd": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
-      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "fuzilamento",
@@ -517,30 +621,23 @@
         "nidal hasan",
         "justiça militar"
       ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-05T03:00:00Z",
-      "gatilho_vitrine": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "impacto_pratico": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 93,
+      "gatilho_vitrine": "Conforme cobertura da BBC News Brasil e do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan, marcada para este sábado com a presença de cerca de 70 testemunhas, sendo o primeiro caso do tipo no país desde a Segunda Guerra Mundial.",
+      "resumo_pulso": "Conforme cobertura da BBC News Brasil e do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan, marcada para este sábado com a presença de cerca de 70 testemunhas, sendo o primeiro caso do tipo no país desde a Segunda Guerra Mundial.",
+      "sintese_nerd": "Precedente histórico no sistema de justiça militar dos Estados Unidos e debates sobre penas capitais federais.",
+      "impacto_pratico": "Precedente histórico no sistema de justiça militar dos Estados Unidos e debates sobre penas capitais federais.",
       "paises_envolvidos": [
         "US"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
       ],
-      "palavras_chave_busca": [
-        "eua",
-        "fuzilamento",
-        "exército",
-        "nidal hasan",
-        "justiça militar"
-      ]
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
+      ],
+      "data_publicacao": "2026-12-05T03:00:00Z",
+      "updated_at": "2026-12-05T14:03:00Z"
     },
     {
       "slug": "lula-montagem-esplanada-cúpula-mercosul",
@@ -781,203 +878,87 @@
         "eua",
         "china"
       ]
-    },
-    {
-      "slug": "governo-amplia-acoes-contra-queimadas-regiao-norte",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T06:26:59Z",
-      "updated_at": "2026-12-05T06:26:59Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte"
-      ],
-      "titulo_tema": "Governo federal amplia ações de combate a queimadas e assistência na Região Norte",
-      "resumo_pulso": "Conforme comunicado da Agência Brasil, o governo federal anunciou um conjunto de medidas na Região Norte para reforçar o combate a incêndios florestais, incluindo envio de brigadistas, aeronaves e apoio a comunidades indígenas. A medida ocorre em paralelo a investigações da Polícia Federal sobre focos criminosos.",
-      "sintese_nerd": "Reforça operações de proteção ambiental e combate a focos de incêndio na Amazônia.",
-      "titulo_curto": "Governo federal amplia ações de combate a queimadas e assistência na Região Norte",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "queimadas",
-        "região norte",
-        "governo federal",
-        "meio ambiente"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-05T00:33:00Z",
-      "gatilho_vitrine": "Conforme comunicado da Agência Brasil, o governo federal anunciou um conjunto de medidas na Região Norte para reforçar o combate a incêndios florestais, incluindo envio de brigadistas, aeronaves e apoio a comunidades indígenas. A medida ocorre em paralelo a investigações da Polícia Federal sobre focos criminosos.",
-      "impacto_pratico": "Reforça operações de proteção ambiental e combate a focos de incêndio na Amazônia.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "queimadas",
-        "região norte",
-        "governo federal",
-        "meio ambiente"
-      ]
-    },
-    {
-      "slug": "vigilante-morto-por-pm-em-sao-paulo",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T07:48:00Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado"
-      ],
-      "titulo_tema": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
-      "resumo_pulso": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
-      "sintese_nerd": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
-      "titulo_curto": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "são paulo",
-        "polícia militar",
-        "segurança pública"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-04T23:58:00Z",
-      "gatilho_vitrine": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
-      "impacto_pratico": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "são paulo",
-        "polícia militar",
-        "segurança pública"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "choques-de-precos-levam-inflacao-ao-pico-de-quatro-anos-no-brasil",
-      "titulo_tema": "Choques de preços e projeção de inflação no Brasil",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T13:22:49Z",
-      "palavras_chave_busca": [
-        "inflação brasil",
-        "choques de preços",
-        "ipca",
-        "mercado financeiro",
-        "subsídios",
-        "reforma tributária",
-        "preço do petróleo"
-      ],
-      "gatilho_vitrine": "Destacar o impacto iminente dos choques globais e domésticos no custo de vida do brasileiro e na condução da política monetária.",
-      "sintese_nerd": "Fatores como a retirada de subsídios, variações no preço do petróleo e os custos da reforma tributária pressionam o custo de vida, elevando a inflação ao patamar mais alto em quatro anos. Essa dinâmica restringe a margem de manobra do Banco Central e encarece o crédito para os consumidores e empresas no país.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
-    },
-    {
-      "slug": "crise-do-rial-iraniano-e-impactos-geopoliticos-no-oriente-medio",
-      "titulo_tema": "Colapso do Rial do Irã e instabilidade regional",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-07T01:22:49Z",
-      "palavras_chave_busca": [
-        "irã",
-        "rial iraniano",
-        "sanções dos eua",
-        "governo pezeshkian",
-        "oriente médio",
-        "crise cambial"
-      ],
-      "gatilho_vitrine": "Conectar a derrocada cambial iraniana às tensões geopolíticas globais e à volatilidade dos mercados internacionais de energia.",
-      "sintese_nerd": "A forte desvalorização do rial frente ao dólar, intensificada pelas sanções e pressões econômicas ocidentais, debilita a administração do presidente Masoud Pezeshkian e acirra os conflitos internos e regionais. Esse cenário de instabilidade no Oriente Médio afeta diretamente o fornecimento energético global e a estabilidade dos mercados de commodities.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
-    },
-    {
-      "slug": "congresso-inicia-analise-mp-imposto-do-pecado",
-      "titulo_tema": "Análise da MP do Imposto do Pecado no Congresso",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T13:22:49Z",
-      "palavras_chave_busca": [
-        "imposto do pecado",
-        "congresso nacional",
-        "reforma tributária",
-        "medida provisória",
-        "governo federal"
-      ],
-      "gatilho_vitrine": "Monitorar a tramitação legislativa de regras fiscais que impactam diretamente o setor produtivo e o consumo interno.",
-      "sintese_nerd": "A corrida contra o tempo no Congresso para aprovar a Medida Provisória do 'imposto do pecado' reflete o esforço do governo em garantir novas fontes de arrecadação antes do encerramento do ano legislativo. A medida altera tributações sobre produtos específicos, gerando debates intensos entre o ajuste fiscal almejado e os impactos nos preços ao consumidor.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
-    },
-    {
-      "slug": "escalada-dos-ataques-na-ucrania-e-respostas-diplomaticas",
-      "titulo_tema": "Ataques na Ucrânia e alinhamento estratégico internacional",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 87,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T13:22:49Z",
-      "palavras_chave_busca": [
-        "guerra na ucrânia",
-        "zaporizhzhia",
-        "naftogaz",
-        "apoio britânico",
-        "diplomacia internacional"
-      ],
-      "gatilho_vitrine": "Contextualizar a intensificação dos bombardeios a infraestruturas ucranianas e o papel contínuo das potências europeias na crise.",
-      "sintese_nerd": "A ofensiva russa contra instalações energéticas e áreas residenciais na Ucrânia eleva a pressão humanitária e acentua a resposta diplomática de aliados ocidentais, como o Reino Unido. Essa escalada militar compromete a segurança energética europeia e prolonga o impasse diplomático de longo prazo.",
-      "data_publicacao": "2026-12-05T13:22:49Z",
-      "updated_at": "2026-12-05T13:22:49Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "ataques-petroleiros-emirados-arabes",
+      "titulo_curto": "Agência britânica relata ataques contra dois petroleiros nos Emirados Árabes Unidos",
+      "resumo_pulso": "Segundo informações da InfoMoney e agências de segurança marítima, dois petroleiros foram alvejados por projéteis na região de Fujairah, nos Emirados Árabes Unidos, gerando preocupações sobre a segurança das rotas energéticas no Oriente Médio.",
+      "impacto_pratico": "Possível volatilidade nos preços internacionais do petróleo e reforço de patrulhas de segurança em rotas marítimas estratégicas.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "AE",
+        "GB"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 93,
+      "nivel_confianca": "media",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mundo/agencia-britanica-diz-que-dois-petroleiros-foram-atacados-nos-emirados-arabes/"
+      ],
+      "palavras_chave": [
+        "Petroleiros",
+        "Emirados Árabes",
+        "Fujairah",
+        "Segurança Marítima",
+        "Petróleo"
+      ],
+      "data_publicacao": "2026-12-05T13:54:20Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é inflação?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
+          "motivo_conexao": "Ajuda a compreender como choques nos preços do petróleo afetam a inflação global e interna."
+        }
+      ],
+      "expires_at": "2026-12-06T14:03:00Z",
+      "updated_at": "2026-12-05T14:03:00Z"
+    },
+    {
+      "slug": "berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+      "titulo_curto": "Ilhéus inicia preparativos para impacto logístico da futura Ferrovia Transoceânica",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o município baiano de Ilhéus já começa a registrar transformações econômicas com o projeto da Ferrovia Transoceânica, infraestrutura que pretende ligar o Oceano Atlântico ao porto peruano de Chancay, cruzando o continente sul-americano.",
+      "impacto_pratico": "Potencial expansão das rotas de exportação agrícola e industrial conectando o Brasil aos mercados do Pacífico.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR",
+        "PE"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 89,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto"
+      ],
+      "palavras_chave": [
+        "Transoceânica",
+        "Ilhéus",
+        "Ferrovia",
+        "Logística",
+        "Comércio Exterior"
+      ],
+      "data_publicacao": "2026-12-05T12:57:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza investimentos em infraestrutura e escoamento de produção nacional."
+        }
+      ],
+      "expires_at": "2026-12-06T14:03:00Z",
+      "updated_at": "2026-12-05T14:03:00Z"
+    },
     {
       "slug": "operacoes-na-baixada-santista-deixaram-trauma-duradouro",
       "categoria": "Sociedade_Cultura",
@@ -1174,45 +1155,45 @@
     },
     {
       "slug": "ataques-russos-deixam-vitimas-em-quive",
+      "titulo_curto": "Ataques russos em larga escala deixam mortos na Ucrânia e alvejam infraestruturas críticas",
+      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform, The Kyiv Independent e The Moscow Times, novas barragens de ataques russos com dezenas de mísseis e drones atingiram 13 regiões ucranianas, deixando dezenas de vítimas e instalações energéticas e militares severamente danificadas.",
+      "impacto_pratico": "Aumento dos riscos de desabastecimento energético na Ucrânia e intensificação de alertas de segurança em rotas de transporte e fronteiras europeias.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T12:54:29Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-economy/4192022-russia-launches-massive-attack-on-naftogaz-facilities-in-three-regions.html",
-        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
-      ],
-      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
-      "palavras_chave": [
-        "Ucrânia",
-        "Rússia",
-        "Ataque aéreo",
-        "Naftogaz",
-        "Kiev"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-05T08:30:00Z",
-      "impacto_pratico": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent",
-        "InfoMoney"
-      ],
-      "relevancia_score": 96,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
+      "urgencia_score": 98,
+      "relevancia_score": 96,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent",
+        "The Moscow Times"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4192040-russian-attacks-hit-13-regions-of-ukraine-over-pm-koretsky.html",
+        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Ataques",
+        "Mísseis",
+        "Guerra"
+      ],
+      "data_publicacao": "2026-12-05T08:30:00Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as pressões geopolíticas e restrições econômicas aplicadas no contexto do conflito no Leste Europeu.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Contextualiza as pressões econômicas e sanções aplicadas no contexto do conflito entre Rússia e Ucrânia."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T14:03:00Z"
     },
     {
       "slug": "insurgentes-atacam-projeto-minerio-paquistao",
@@ -1328,15 +1309,26 @@
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
+      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
+      "resumo_pulso": "Conforme cobertura da BBC News Brasil e do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan, marcada para este sábado com a presença de cerca de 70 testemunhas, sendo o primeiro caso do tipo no país desde a Segunda Guerra Mundial.",
+      "impacto_pratico": "Precedente histórico no sistema de justiça militar dos Estados Unidos e debates sobre penas capitais federais.",
       "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "expires_at": "2026-12-06T04:03:17Z",
-      "updated_at": "2026-12-05T12:54:29Z",
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
       "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
         "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
       ],
-      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
       "palavras_chave": [
         "EUA",
         "Fuzilamento",
@@ -1344,25 +1336,16 @@
         "Nidal Hasan",
         "Justiça Militar"
       ],
-      "urgencia_score": 94,
       "data_publicacao": "2026-12-05T03:00:00Z",
-      "impacto_pratico": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "US"
-      ],
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Contextualiza decisões institucionais e judiciais de grande repercussão nos Estados Unidos.",
-          "titulo_existente": "Política nos Estados Unidos"
+          "motivo_conexao": "Acompanha desdobramentos de decisões institucionais e judiciais relevantes nos Estados Unidos."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T04:03:17Z",
+      "updated_at": "2026-12-05T14:03:00Z"
     },
     {
       "slug": "lula-montagem-esplanada-cúpula-mercosul",
@@ -1649,83 +1632,110 @@
         "BR"
       ],
       "links_internos_relacionados": []
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "caca-f16-dos-eua-cai-perto-do-estreito-de-ormuz",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T02:00:42Z",
-      "updated_at": "2026-12-05T11:48:25Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-        "https://www.iranintl.com/en/202612051432"
+      "slug": "choques-de-precos-levam-inflacao-pico-quatro-anos",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Choques de preços e riscos inflacionários no Brasil",
+      "sintese_nerd": "Fatores externos como oscilações no petróleo e pressões climáticas aliadas a custos internos de reformas tributárias elevam o risco inflacionário brasileiro ao patamar mais alto em quatro anos. Essa dinâmica obriga o Banco Central a manter uma postura de juros restritivos por mais tempo, encarecendo o crédito e o consumo interno.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Exibir na editoria de Economia conectando os choques globais e internos à projeção de inflação e impacto na taxa Selic.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Segundo apurações da Al Jazeera e do Iran International, relatórios divergentes cercam a queda de um caça F-16 dos Estados Unidos na região do Estreito de Ormuz. Enquanto militares norte-americanos investigam a hipótese de fogo amigo ou abatimento por míssil iraniano, autoridades de Teerã recuaram da alegação inicial de terem derrubado a aeronave.",
-      "titulo_curto": "Versões conflitantes cercam a queda de caça F-16 dos EUA perto do Estreito de Ormuz",
-      "palavras_chave": [
-        "F-16",
-        "Estreito de Ormuz",
-        "Estados Unidos",
-        "Irã",
-        "Conflito militar"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-12-04T23:13:33Z",
-      "impacto_pratico": "O incidente amplia a volatilidade militar em uma das principais rotas de transporte marítimo de petróleo do mundo, mantendo os mercados de energia em alerta.",
-      "nivel_confianca": "media",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "Iran International"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "US",
-        "IR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o contexto de pressões econômicas e escalada militar entre Washington e Teerã.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
+      "palavras_chave_busca": [
+        "inflacao",
+        "copom",
+        "juros",
+        "reforma tributaria",
+        "custo de vida",
+        "selic"
       ]
     },
     {
-      "slug": "camara-aprova-projeto-que-regulamenta-concorrencia-mercados-digitais",
-      "categoria": "Economia_Comercio",
+      "slug": "bitcoin-desaba-cerca-de-14-por-cento-e-flerta-com-40-mil-dolares",
+      "status": "novo",
       "ttl_horas": 24,
-      "expires_at": "2026-12-05T23:27:21Z",
-      "updated_at": "2026-12-04T23:27:21Z",
-      "fontes_urls": [
-        "https://www.youtube.com/watch?v=d_E4vA3u204"
+      "expires_at": "2026-12-06T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Queda acentuada do Bitcoin e volatilidade nos mercados cripto",
+      "sintese_nerd": "O recuo expressivo nas cotações das criptomoedas reflete tanto a saída líquida de capitais de ETFs dedicados quanto o temor crescente de investidores frente aos riscos disruptivos de novas tecnologias, como a computação quântica. Para o investidor brasileiro, o movimento exige cautela redobrada diante da alta volatilidade dos mercados globais de risco.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Destacar no feed de Economia e Resumo Diário para explicar os fatores por trás da desvalorização expressiva dos ativos digitais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Segundo boletins da Rádio Câmara, o plenário aprovou o projeto que estabelece regras de concorrência e controle para os mercados digitais no país. A medida visa coibir práticas monopolistas de grandes plataformas de tecnologia.",
-      "titulo_curto": "Câmara dos Deputados aprova projeto de lei que regulamenta a concorrência em mercados digitais",
-      "palavras_chave": [
-        "mercados digitais",
-        "Câmara dos Deputados",
-        "concorrência",
-        "tecnologia"
+      "palavras_chave_busca": [
+        "bitcoin",
+        "criptomoedas",
+        "etf de bitcoin",
+        "mercado financeiro",
+        "inteligencia artificial"
+      ]
+    },
+    {
+      "slug": "congresso-analisa-mp-imposto-do-pecado",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Início da tramitação da MP do 'imposto do pecado' no Congresso",
+      "sintese_nerd": "A necessidade de aprovação da Medida Provisória pelo Congresso impõe um prazo apertado para o governo federal consolidar as novas diretrizes de tributação sobre itens específicos de consumo. A medida gera intensos debates sobre arrecadação fiscal e os reflexos diretos nos preços ao consumidor final.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Posicionar na editoria de Política para detalhar o andamento legislativo e a urgência de votação pelo governo até o final do ano.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-04T22:40:10Z",
-      "impacto_pratico": "Impacta diretamente o modelo de negócios de big techs e empresas de comércio eletrônico com atuação no Brasil.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Câmara dos Deputados - YouTube"
+      "palavras_chave_busca": [
+        "imposto do pecado",
+        "congresso nacional",
+        "medida provisoria",
+        "reforma tributaria",
+        "governo federal"
+      ]
+    },
+    {
+      "slug": "crise-cambial-ira-pressao-politica-governo-pezeshkian",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T13:50:56Z",
+      "updated_at": "2026-12-05T13:50:56Z",
+      "titulo_tema": "Despencar do rial iraniano e pressão sobre o governo de Pezeshkian",
+      "sintese_nerd": "A forte desvalorização da moeda do Irã frente ao dólar, impulsionada pelas severas sanções internacionais e restrições comerciais, intensifica o desgaste político interno da administração de Masoud Pezeshkian. O cenário evidencia como choques cambiais extremos alimentam instabilidades sociais e tensões geopolíticas regionais.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-05T13:50:56Z",
+      "gatilho_vitrine": "Destacar na seção de Geopolítica Radar para rastrear os desdobramentos econômicos e políticos das sanções internacionais no Oriente Médio.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha a tramitação de pautas regulatórias estruturantes no Congresso Nacional.",
-          "titulo_existente": "Política no Brasil"
-        }
+      "palavras_chave_busca": [
+        "ira",
+        "rial iraniano",
+        "sancoes dos eua",
+        "geopolitica oriente medio",
+        "economia global"
       ]
     }
   ]
