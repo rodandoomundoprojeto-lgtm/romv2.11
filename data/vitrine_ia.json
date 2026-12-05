@@ -2,8 +2,8 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-05T20:22:58Z",
-  "batch_id": "20261205-2022",
+  "updatedAt": "2026-12-05T21:17:50Z",
+  "batch_id": "20261205-2117",
   "temas_ativos": [
     {
       "slug": "tensao-oriente-medio-ameacas-houthis-aramco-arabia-saudita",
@@ -119,29 +119,19 @@
     },
     {
       "slug": "tempestades-atingem-sudeste-centro-oeste-e-sul",
-      "titulo_tema": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
-      "titulo_curto": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Ciencia_Clima",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 89,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T20:22:58Z",
-      "palavras_chave_busca": [
-        "inmet",
-        "tempestades",
-        "clima",
-        "sudeste",
-        "sul",
-        "centro-oeste"
+      "updated_at": "2026-12-05T20:22:58Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul"
       ],
+      "titulo_tema": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
+      "resumo_pulso": "Conforme aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), a atuação de sistemas meteorológicos em diferentes níveis da atmosfera vai provocar novas ondas de tempestades e chuvas persistentes neste final de semana. O cenário exige atenção redobrada de moradores e autoridades nas regiões Sul, Sudeste e no sul do Centro-Oeste devido ao risco de alagamentos e ventos fortes.",
+      "sintese_nerd": "Riscos de interrupções no trânsito rodoviário, quedas de energia e transtornos para viagens de fim de semana nas estradas das regiões afetadas.",
+      "titulo_curto": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "inmet",
         "tempestades",
@@ -150,21 +140,31 @@
         "sul",
         "centro-oeste"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-12-05T18:10:00Z",
       "gatilho_vitrine": "Conforme aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), a atuação de sistemas meteorológicos em diferentes níveis da atmosfera vai provocar novas ondas de tempestades e chuvas persistentes neste final de semana. O cenário exige atenção redobrada de moradores e autoridades nas regiões Sul, Sudeste e no sul do Centro-Oeste devido ao risco de alagamentos e ventos fortes.",
-      "resumo_pulso": "Conforme aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), a atuação de sistemas meteorológicos em diferentes níveis da atmosfera vai provocar novas ondas de tempestades e chuvas persistentes neste final de semana. O cenário exige atenção redobrada de moradores e autoridades nas regiões Sul, Sudeste e no sul do Centro-Oeste devido ao risco de alagamentos e ventos fortes.",
-      "sintese_nerd": "Riscos de interrupções no trânsito rodoviário, quedas de energia e transtornos para viagens de fim de semana nas estradas das regiões afetadas.",
       "impacto_pratico": "Riscos de interrupções no trânsito rodoviário, quedas de energia e transtornos para viagens de fim de semana nas estradas das regiões afetadas.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul"
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-05T18:10:00Z",
-      "updated_at": "2026-12-05T20:22:58Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "inmet",
+        "tempestades",
+        "clima",
+        "sudeste",
+        "sul",
+        "centro-oeste"
+      ]
     },
     {
       "slug": "sus-mais-medicos-especialistas-supera-meta",
@@ -215,53 +215,53 @@
     },
     {
       "slug": "mercado-cripto-perde-bilhoes-alerta-eua-ia",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T18:14:47Z",
-      "updated_at": "2026-12-05T18:14:47Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-        "https://www.infomoney.com.br/mercados/google-mozilla-abandonam-criptografia-p256/"
-      ],
       "titulo_tema": "Mercado de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
-      "resumo_pulso": "Conforme apuração do G1 Economia, o mercado global de criptomoedas perdeu mais de US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados na internet.",
-      "sintese_nerd": "Investidores e plataformas globais enfrentam volatilidade imediata e pressões por revisão de padrões de criptografia e segurança digital.",
       "titulo_curto": "Mercado de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "criptomoedas",
-        "bitcoin",
-        "inteligência artificial",
-        "segurança digital",
-        "eua"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-05T17:58:07Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Economia, o mercado global de criptomoedas perdeu mais de US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados na internet.",
-      "impacto_pratico": "Investidores e plataformas globais enfrentam volatilidade imediata e pressões por revisão de padrões de criptografia e segurança digital.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T18:14:47Z",
       "palavras_chave_busca": [
         "criptomoedas",
-        "bitcoin",
         "inteligência artificial",
         "segurança digital",
-        "eua"
-      ]
+        "eua",
+        "bitcoin"
+      ],
+      "palavras_chave": [
+        "criptomoedas",
+        "inteligência artificial",
+        "segurança digital",
+        "eua",
+        "bitcoin"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Economia e análises do mercado financeiro, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados e criptografia na internet.",
+      "resumo_pulso": "Conforme apuração do G1 Economia e análises do mercado financeiro, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados e criptografia na internet.",
+      "sintese_nerd": "Desvalorização expressiva de ativos digitais e necessidade urgente de migração para sistemas de segurança pós-quântica por parte de exchanges e investidores.",
+      "impacto_pratico": "Desvalorização expressiva de ativos digitais e necessidade urgente de migração para sistemas de segurança pós-quântica por parte de exchanges e investidores.",
+      "paises_envolvidos": [
+        "US",
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+        "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/"
+      ],
+      "data_publicacao": "2026-12-05T17:58:07Z",
+      "updated_at": "2026-12-05T21:17:50Z"
     },
     {
       "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
@@ -355,48 +355,53 @@
     },
     {
       "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T19:28:12Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml"
-      ],
       "titulo_tema": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após a confirmação da pena e esgotamento dos recursos judiciais. Ele foi o primeiro militar a sofrer pena de execução por fuzilamento no país desde 1945.",
-      "sintese_nerd": "O desfecho encerra um dos casos judiciais e militares de maior repercussão sobre segurança interna nos EUA nas últimas décadas.",
       "titulo_curto": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "eua",
-        "fuzilamento",
-        "nidal hasan",
-        "exército dos eua"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após a confirmação da pena e esgotamento dos recursos judiciais. Ele foi o primeiro militar a sofrer pena de execução por fuzilamento no país desde 1945.",
-      "impacto_pratico": "O desfecho encerra um dos casos judiciais e militares de maior repercussão sobre segurança interna nos EUA nas últimas décadas.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "US"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 97,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T15:12:32Z",
       "palavras_chave_busca": [
         "eua",
+        "pena de morte",
         "fuzilamento",
-        "nidal hasan",
-        "exército dos eua"
-      ]
+        "exército",
+        "fort hood"
+      ],
+      "palavras_chave": [
+        "eua",
+        "pena de morte",
+        "fuzilamento",
+        "exército",
+        "fort hood"
+      ],
+      "gatilho_vitrine": "Segundo apuração da BBC News Brasil e InfoMoney, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, reacendendo o debate sobre a pena capital.",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e InfoMoney, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, reacendendo o debate sobre a pena capital.",
+      "sintese_nerd": "Intensificação do debate sobre métodos de execução e aplicação da justiça militar nos Estados Unidos.",
+      "impacto_pratico": "Intensificação do debate sobre métodos de execução e aplicação da justiça militar nos Estados Unidos.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "InfoMoney Mercados",
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
+        "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
+      "updated_at": "2026-12-05T21:17:50Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -878,24 +883,15 @@
   "noticias_quentes": [
     {
       "slug": "tempestades-atingem-sudeste-centro-oeste-e-sul",
-      "titulo_curto": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
-      "resumo_pulso": "Conforme aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), a atuação de sistemas meteorológicos em diferentes níveis da atmosfera vai provocar novas ondas de tempestades e chuvas persistentes neste final de semana. O cenário exige atenção redobrada de moradores e autoridades nas regiões Sul, Sudeste e no sul do Centro-Oeste devido ao risco de alagamentos e ventos fortes.",
-      "impacto_pratico": "Riscos de interrupções no trânsito rodoviário, quedas de energia e transtornos para viagens de fim de semana nas estradas das regiões afetadas.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-06T20:22:58Z",
+      "updated_at": "2026-12-05T20:22:58Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul"
       ],
+      "resumo_pulso": "Conforme aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), a atuação de sistemas meteorológicos em diferentes níveis da atmosfera vai provocar novas ondas de tempestades e chuvas persistentes neste final de semana. O cenário exige atenção redobrada de moradores e autoridades nas regiões Sul, Sudeste e no sul do Centro-Oeste devido ao risco de alagamentos e ventos fortes.",
+      "titulo_curto": "Inmet emite alerta de tempestades e chuvas intensas para Sul, Sudeste e Centro-Oeste",
       "palavras_chave": [
         "Inmet",
         "Tempestades",
@@ -904,16 +900,25 @@
         "Sul",
         "Centro-Oeste"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-05T18:10:00Z",
+      "impacto_pratico": "Riscos de interrupções no trânsito rodoviário, quedas de energia e transtornos para viagens de fim de semana nas estradas das regiões afetadas.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Clima, Amazônia e Transição Energética",
           "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Aprofunda a discussão sobre eventos climáticos extremos e monitoramento ambiental no país."
+          "motivo_conexao": "Aprofunda a discussão sobre eventos climáticos extremos e monitoramento ambiental no país.",
+          "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ],
-      "expires_at": "2026-12-06T20:22:58Z",
-      "updated_at": "2026-12-05T20:22:58Z"
+      ]
     },
     {
       "slug": "sus-mais-medicos-especialistas-supera-meta",
@@ -956,44 +961,44 @@
     },
     {
       "slug": "mercado-cripto-perde-bilhoes-alerta-eua-ia",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T18:14:47Z",
-      "updated_at": "2026-12-05T18:14:47Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-        "https://www.infomoney.com.br/mercados/google-mozilla-abandonam-criptografia-p256/"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Economia, o mercado global de criptomoedas perdeu mais de US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados na internet.",
       "titulo_curto": "Mercado de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
-      "palavras_chave": [
-        "criptomoedas",
-        "bitcoin",
-        "inteligência artificial",
-        "segurança digital",
-        "EUA"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-05T17:58:07Z",
-      "impacto_pratico": "Investidores e plataformas globais enfrentam volatilidade imediata e pressões por revisão de padrões de criptografia e segurança digital.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 12,
+      "resumo_pulso": "Conforme apuração do G1 Economia e análises do mercado financeiro, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda abrupta ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de proteção de dados e criptografia na internet.",
+      "impacto_pratico": "Desvalorização expressiva de ativos digitais e necessidade urgente de migração para sistemas de segurança pós-quântica por parte de exchanges e investidores.",
+      "categoria": "Economia_Comercio",
       "paises_envolvidos": [
         "US",
         "BR"
       ],
+      "urgencia_score": 95,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 20,
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+        "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/"
+      ],
+      "palavras_chave": [
+        "criptomoedas",
+        "inteligência artificial",
+        "segurança digital",
+        "EUA",
+        "Bitcoin"
+      ],
+      "data_publicacao": "2026-12-05T17:58:07Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Analisa os reflexos de volatilidades financeiras internacionais no mercado doméstico.",
-          "titulo_existente": "Economia no Brasil"
+          "motivo_conexao": "Contextorna os reflexos de volatilidade nos mercados globais e ativos de risco."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T18:14:47Z",
+      "updated_at": "2026-12-05T21:17:50Z"
     },
     {
       "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
@@ -1071,40 +1076,44 @@
     },
     {
       "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T19:28:12Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após a confirmação da pena e esgotamento dos recursos judiciais. Ele foi o primeiro militar a sofrer pena de execução por fuzilamento no país desde 1945.",
       "titulo_curto": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "palavras_chave": [
-        "EUA",
-        "fuzilamento",
-        "Nidal Hasan",
-        "Exército dos EUA"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "impacto_pratico": "O desfecho encerra um dos casos judiciais e militares de maior repercussão sobre segurança interna nos EUA nas últimas décadas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 18,
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e InfoMoney, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan, após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, reacendendo o debate sobre a pena capital.",
+      "impacto_pratico": "Intensificação do debate sobre métodos de execução e aplicação da justiça militar nos Estados Unidos.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "US"
       ],
+      "urgencia_score": 97,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "InfoMoney Mercados",
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
+        "https://www.infomoney.com.br/mundo/eua-executam-nidal-hasan-ataque-fort-hood/"
+      ],
+      "palavras_chave": [
+        "EUA",
+        "pena de morte",
+        "fuzilamento",
+        "Exército",
+        "Fort Hood"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhamento das decisões de tribunais e agências federais em Washington com reflexos globais.",
-          "titulo_existente": "Política nos Estados Unidos"
+          "motivo_conexao": "Aprofunda o panorama institucional e judicial nos Estados Unidos."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T15:12:32Z",
+      "updated_at": "2026-12-05T21:17:50Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -1531,22 +1540,21 @@
     {
       "slug": "atrito-diplomatico-lula-milei-mercosul",
       "titulo_curto": "Brasil aponta risco do Mercosul e endurece tom sobre acordos bilaterais e postura de parceiros",
-      "resumo_pulso": "Segundo análises e declarações recentes repercutidas por especialistas em geopolítica e canais oficiais, o governo brasileiro afirmou que políticas defendidas pela administração de Donald Trump e posturas de sócios regionais, como a Argentina de Javier Milei, ameaçam a coesão do Mercosul. Diante do impasse, o Brasil sinaliza a aceleração de acordos comerciais bilaterais alternativos para blindar seus interesses econômicos, elevando a tensão diplomática na região.",
-      "impacto_pratico": "Possíveis mudanças nas regras de comércio exterior, tarifas alfandegárias nas fronteiras do bloco e renegociação de acordos comerciais para exportadores brasileiros.",
+      "resumo_pulso": "Conforme análises e declarações recentes repercutidas pelo canal Prof Ricardo Marcílio e canais oficiais, o governo brasileiro afirmou que políticas defendidas pela administração de Donald Trump e posturas de sócios regionais, como a Argentina de Javier Milei, ameaçam a coesão do Mercosul. O cenário exige repercussão diplomática imediata e impacto prático em fronteiras e acordos comerciais vigentes, com o Brasil sinalizando a aceleração de acordos comerciais bilaterais alternativos para blindar seus interesses.",
+      "impacto_pratico": "Aceleração de acordos comerciais bilaterais pelo Brasil e possíveis revisões nas regras de trânsito comercial e aduaneiro nas fronteiras do Mercosul.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "BR",
         "AR",
         "US"
       ],
-      "urgencia_score": 95,
-      "relevancia_score": 96,
+      "urgencia_score": 96,
+      "relevancia_score": 97,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
+      "horas_em_destaque": 24,
       "veiculos_origem": [
-        "Prof Ricardo Marcílio",
-        "A Bordo Notícias"
+        "Prof Ricardo Marcílio"
       ],
       "fontes_urls": [
         "https://www.youtube.com/watch?v=Xm8yIpxjXfc"
@@ -1557,23 +1565,18 @@
         "Argentina",
         "Javier Milei",
         "Donald Trump",
-        "Comércio Exterior"
+        "acordos bilaterais"
       ],
       "data_publicacao": "2026-12-05T07:00:02Z",
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza como atritos diplomáticos e medidas comerciais cruzadas afetam a estabilidade entre blocos."
-        },
-        {
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa a repercussão da diplomacia e das decisões externas sobre a economia brasileira."
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Relaciona o impacto das diretrizes internacionais com as mudanças geopolíticas no bloco sul-americano."
         }
       ],
       "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T20:22:58Z"
+      "updated_at": "2026-12-05T21:17:50Z"
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
