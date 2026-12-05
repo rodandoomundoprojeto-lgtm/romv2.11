@@ -2,23 +2,72 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-05T15:59:47Z",
-  "batch_id": "20261205-1559",
+  "updatedAt": "2026-12-05T16:18:56Z",
+  "batch_id": "20261205-1618",
   "temas_ativos": [
     {
-      "slug": "tensao-estreito-ormuz-ira-eua-impacto-global",
-      "titulo_tema": "Escalada militar no Estreito de Ormuz: Queda de caça e discursos do Irã elevam alerta geopolítico",
+      "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
+      "titulo_tema": "Nova escala reduz jornada semanal de trabalhadoras domésticas e cuidadoras",
+      "titulo_curto": "Nova escala reduz jornada semanal de trabalhadoras domésticas e cuidadoras",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 93,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T16:18:56Z",
+      "palavras_chave_busca": [
+        "trabalho doméstico",
+        "escala 5x2",
+        "jornada de trabalho",
+        "esocial"
+      ],
+      "palavras_chave": [
+        "trabalho doméstico",
+        "escala 5x2",
+        "jornada de trabalho",
+        "esocial"
+      ],
+      "gatilho_vitrine": "Segundo reportagem do InfoMoney, a nova regra que reduz o limite semanal de 44 para 42 horas para babás, cuidadoras e empregadas domésticas entra em vigor em 16 de dezembro. A medida mantém os salários integrais e obriga empregadores a ajustarem contratos e registros no eSocial.",
+      "resumo_pulso": "Segundo reportagem do InfoMoney, a nova regra que reduz o limite semanal de 44 para 42 horas para babás, cuidadoras e empregadas domésticas entra em vigor em 16 de dezembro. A medida mantém os salários integrais e obriga empregadores a ajustarem contratos e registros no eSocial.",
+      "sintese_nerd": "Exige adaptação imediata de famílias empregadoras quanto ao controle de jornada e adequação de rotinas contratuais.",
+      "impacto_pratico": "Exige adaptação imediata de famílias empregadoras quanto ao controle de jornada e adequação de rotinas contratuais.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/brasil/escala-5x2-domesticas-o-que-muda-para-patroes/"
+      ],
+      "data_publicacao": "2026-12-05T16:11:05Z",
+      "updated_at": "2026-12-05T16:18:56Z"
+    },
+    {
+      "slug": "tensao-estreito-ormuz-ira-eua-impacto-global",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T15:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Escalada militar no Estreito de Ormuz: Queda de caça e discursos do Irã elevam alerta geopolítico",
+      "sintese_nerd": "O aumento das hostilidades entre Irã e Estados Unidos perto do Estreito de Ormuz ameaça rotas críticas de escoamento de petróleo, pressionando os preços globais da energia. Para o Brasil, o cenário acende alertas sobre custos de importação e volatilidade inflacionária indireta.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Monitore as tensões no Oriente Médio e os impactos diretos na rota petrolífera global e no mercado de energia.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T15:59:47Z",
       "palavras_chave_busca": [
         "estreito de ormuz",
         "irã",
@@ -26,26 +75,26 @@
         "conflito oriente médio",
         "petróleo",
         "geopolítica global"
-      ],
-      "gatilho_vitrine": "Monitore as tensões no Oriente Médio e os impactos diretos na rota petrolífera global e no mercado de energia.",
-      "sintese_nerd": "O aumento das hostilidades entre Irã e Estados Unidos perto do Estreito de Ormuz ameaça rotas críticas de escoamento de petróleo, pressionando os preços globais da energia. Para o Brasil, o cenário acende alertas sobre custos de importação e volatilidade inflacionária indireta.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
+      ]
     },
     {
       "slug": "ajuste-fiscal-e-risco-recessao-brasil",
-      "titulo_tema": "Ajuste fiscal sob pressão: Temores de recessão aceleram debate econômico no Brasil",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-07T03:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Ajuste fiscal sob pressão: Temores de recessão aceleram debate econômico no Brasil",
+      "sintese_nerd": "A percepção de que a economia brasileira caminha para um cenário de desaceleração forçou o governo a intensificar a urgência do ajuste fiscal. A medida busca conter o endividamento público, mas gera atritos sobre o ritmo de crescimento e os investimentos estatais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Acompanhe os desdobramentos do pacote fiscal e a urgência de reformas diante do risco de desaceleração econômica.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-07T03:59:47Z",
       "palavras_chave_busca": [
         "ajuste fiscal",
         "recessão",
@@ -53,84 +102,126 @@
         "governo federal",
         "mercado financeiro",
         "pib"
-      ],
-      "gatilho_vitrine": "Acompanhe os desdobramentos do pacote fiscal e a urgência de reformas diante do risco de desaceleração econômica.",
-      "sintese_nerd": "A percepção de que a economia brasileira caminha para um cenário de desaceleração forçou o governo a intensificar a urgência do ajuste fiscal. A medida busca conter o endividamento público, mas gera atritos sobre o ritmo de crescimento e os investimentos estatais.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
+      ]
     },
     {
       "slug": "impacto-proibicao-bets-mercado-brasileiro",
-      "titulo_tema": "Restrição às apostas esportivas: Pesquisa aponta queda drástica no volume de apostadores",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T15:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Restrição às apostas esportivas: Pesquisa aponta queda drástica no volume de apostadores",
+      "sintese_nerd": "A forte repressão institucional e a proibição das apostas esportivas tradicionais mudaram rapidamente o fluxo de consumo de milhões de brasileiros, embora parte migre para plataformas clandestinas. O movimento afeta o patrocínio de grandes clubes esportivos e a arrecadação projetada.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Veja como a mudança regulatória e a proibição das bets estão alterando o comportamento do consumidor e o mercado de entretenimento.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Cultura",
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T15:59:47Z",
       "palavras_chave_busca": [
         "bets",
         "apostas esportivas",
         "proibição",
         "economia do consumo",
         "regulação"
-      ],
-      "gatilho_vitrine": "Veja como a mudança regulatória e a proibição das bets estão alterando o comportamento do consumidor e o mercado de entretenimento.",
-      "sintese_nerd": "A forte repressão institucional e a proibição das apostas esportivas tradicionais mudaram rapidamente o fluxo de consumo de milhões de brasileiros, embora parte migre para plataformas clandestinas. O movimento afeta o patrocínio de grandes clubes esportivos e a arrecadação projetada.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
+      ]
     },
     {
-      "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
+      "slug": "comboio-maria-corina-machado-alvo-pedradas-venezuela",
+      "titulo_tema": "Comboio da oposicionista María Corina Machado é atacado com pedras na Venezuela",
+      "titulo_curto": "Comboio da oposicionista María Corina Machado é atacado com pedras na Venezuela",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T15:12:32Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml"
-      ],
-      "titulo_tema": "Suprema Corte dos EUA nega recurso e ex-militar deve ser fuzilado neste sábado",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa para adiar a execução de Nidal Hasan. O ex-major, condenado pelo ataque na base de Fort Hood em 2009, deve se tornar o primeiro militar fuzilado pelas Forças Armadas dos EUA desde 1945.",
-      "sintese_nerd": "Marco histórico na aplicação de pena capital militar nos Estados Unidos.",
-      "titulo_curto": "Suprema Corte dos EUA nega recurso e ex-militar deve ser fuzilado neste sábado",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "estados unidos",
-        "suprema corte",
-        "pena capital",
-        "fort hood"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "gatilho_vitrine": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa para adiar a execução de Nidal Hasan. O ex-major, condenado pelo ataque na base de Fort Hood em 2009, deve se tornar o primeiro militar fuzilado pelas Forças Armadas dos EUA desde 1945.",
-      "impacto_pratico": "Marco histórico na aplicação de pena capital militar nos Estados Unidos.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Mundo"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "US"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 91,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T16:18:56Z",
       "palavras_chave_busca": [
-        "estados unidos",
+        "venezuela",
+        "maría corina machado",
+        "oposição",
+        "protestos"
+      ],
+      "palavras_chave": [
+        "venezuela",
+        "maría corina machado",
+        "oposição",
+        "protestos"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo, o comboio da principal liderança da oposição venezuelana, María Corina Machado, foi alvo de pedradas, garrafas e objetos arremessados por manifestantes durante deslocamento no oeste da Venezuela. Não houve registro de feridos graves e a comitiva prosseguiu viagem.",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, o comboio da principal liderança da oposição venezuelana, María Corina Machado, foi alvo de pedradas, garrafas e objetos arremessados por manifestantes durante deslocamento no oeste da Venezuela. Não houve registro de feridos graves e a comitiva prosseguiu viagem.",
+      "sintese_nerd": "O episódio acentua as tensões políticas internas na Venezuela, gerando repercussão diplomática nos países vizinhos e na América do Sul.",
+      "impacto_pratico": "O episódio acentua as tensões políticas internas na Venezuela, gerando repercussão diplomática nos países vizinhos e na América do Sul.",
+      "paises_envolvidos": [
+        "VE"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml"
+      ],
+      "data_publicacao": "2026-12-05T15:27:04Z",
+      "updated_at": "2026-12-05T16:18:56Z"
+    },
+    {
+      "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
+      "titulo_tema": "Suprema Corte dos EUA nega recurso e ex-militar é fuzilado na base de Fort Hood",
+      "titulo_curto": "Suprema Corte dos EUA nega recurso e ex-militar é fuzilado na base de Fort Hood",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T15:12:32Z",
+      "palavras_chave_busca": [
         "suprema corte",
-        "pena capital",
+        "eua",
+        "nidal hasan",
+        "fuzilamento",
         "fort hood"
-      ]
+      ],
+      "palavras_chave": [
+        "suprema corte",
+        "eua",
+        "nidal hasan",
+        "fuzilamento",
+        "fort hood"
+      ],
+      "gatilho_vitrine": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa e confirmou a execução de Nidal Hasan. O ex-major foi fuzilado na base militar de Fort Hood, no Texas, tornando-se o primeiro militar executado dessa forma pelas Forças Armadas dos EUA desde 1945.",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa e confirmou a execução de Nidal Hasan. O ex-major foi fuzilado na base militar de Fort Hood, no Texas, tornando-se o primeiro militar executado dessa forma pelas Forças Armadas dos EUA desde 1945.",
+      "sintese_nerd": "A execução histórica encerra um dos casos judiciais militares mais longos dos EUA, sem impacto direto imediato nas fronteiras ou câmbio brasileiro.",
+      "impacto_pratico": "A execução histórica encerra um dos casos judiciais militares mais longos dos EUA, sem impacto direto imediato nas fronteiras ou câmbio brasileiro.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
+      "updated_at": "2026-12-05T16:18:56Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -614,52 +705,54 @@
     },
     {
       "slug": "atrito-diplomatico-lula-milei-mercosul",
+      "titulo_tema": "Irã cobra novo acordo regional em fórum no Catar e aponta falha de objetivos dos EUA",
+      "titulo_curto": "Irã cobra novo acordo regional em fórum no Catar e aponta falha de objetivos dos EUA",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T10:51:53Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-        "https://www.tehrantimes.com/news/532830/Regional-Leaders-Meet-in-Tehran-as-U-S-Seeks-to-Isolate-Iran"
-      ],
-      "titulo_tema": "Líderes regionais se reúnem em Teerã enquanto o Líbano enfrenta protestos e impasse político",
-      "resumo_pulso": "Conforme apuração da Al Jazeera e do Tehran Times, chefes de Estado da Organização de Cooperação Econômica reuniram-se em Teerã para debater contrapesos à pressão econômica exercida pelos Estados Unidos. Simultaneamente, o Líbano enfrenta protestos massivos e divergências sobre o desarmamento do Hezbollah, com missões diplomáticas iranianas encerradas sem acordos locais conclusivos.",
-      "sintese_nerd": "A tensão no Oriente Médio e as movimentações em Teerã afetam diretamente rotas comerciais estratégicas e a estabilidade regional.",
-      "titulo_curto": "Líderes regionais se reúnem em Teerã enquanto o Líbano enfrenta protestos e impasse político",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "irã",
-        "líbano",
-        "hezbollah",
-        "geopolítica"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-05T07:00:02Z",
-      "gatilho_vitrine": "Conforme apuração da Al Jazeera e do Tehran Times, chefes de Estado da Organização de Cooperação Econômica reuniram-se em Teerã para debater contrapesos à pressão econômica exercida pelos Estados Unidos. Simultaneamente, o Líbano enfrenta protestos massivos e divergências sobre o desarmamento do Hezbollah, com missões diplomáticas iranianas encerradas sem acordos locais conclusivos.",
-      "impacto_pratico": "A tensão no Oriente Médio e as movimentações em Teerã afetam diretamente rotas comerciais estratégicas e a estabilidade regional.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "Tehran Times"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "IR",
-        "LB",
-        "US"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T07:48:00Z",
       "palavras_chave_busca": [
         "irã",
-        "líbano",
-        "hezbollah",
-        "geopolítica"
-      ]
+        "abbas araghchi",
+        "doha",
+        "estados unidos",
+        "oriente médio"
+      ],
+      "palavras_chave": [
+        "irã",
+        "abbas araghchi",
+        "doha",
+        "estados unidos",
+        "oriente médio"
+      ],
+      "gatilho_vitrine": "Segundo informações da Al Jazeera e InfoMoney, o ministro das Relações Exteriores do Irã, Abbas Araghchi, afirmou em fórum em Doha que os objetivos de guerra dos EUA falharam e defendeu uma solução negociada. Araghchi reiterou que Teerã mantém o direito de responder a alvos militares na região.",
+      "resumo_pulso": "Segundo informações da Al Jazeera e InfoMoney, o ministro das Relações Exteriores do Irã, Abbas Araghchi, afirmou em fórum em Doha que os objetivos de guerra dos EUA falharam e defendeu uma solução negociada. Araghchi reiterou que Teerã mantém o direito de responder a alvos militares na região.",
+      "sintese_nerd": "A escalada verbal no Oriente Médio eleva alertas para a segurança das rotas energéticas e estabilidade geopolítica global.",
+      "impacto_pratico": "A escalada verbal no Oriente Médio eleva alertas para a segurança das rotas energéticas e estabilidade geopolítica global.",
+      "paises_envolvidos": [
+        "IR",
+        "US",
+        "QA"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+        "https://www.infomoney.com.br/mundo/ira-acordo-encerrar-guerra-eua-pacto-regional/"
+      ],
+      "data_publicacao": "2026-12-05T07:00:02Z",
+      "updated_at": "2026-12-05T16:18:56Z"
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
@@ -803,176 +896,121 @@
         "saude",
         "economia"
       ]
-    },
-    {
-      "slug": "homem-ferido-baleado-agente-ice-texas",
-      "status": "novo",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T03:00:38Z",
-      "updated_at": "2026-12-05T03:00:38Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/04/homem-fica-gravemente-ferido-apos-ser-baleado-por-agente-do-ice-perto-de-shopping-nos-eua.ghtml"
-      ],
-      "titulo_tema": "Homem fica gravemente ferido após ser baleado por agente do ICE no Texas",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, um homem ficou gravemente ferido após ser baleado por um agente do Serviço de Imigração e Alfândega dos Estados Unidos (ICE). O disparo ocorreu durante uma abordagem de trânsito nas proximidades de um shopping em San Antonio, no Texas.",
-      "sintese_nerd": "Aumenta o debate sobre a segurança e os métodos de fiscalização migratória nos EUA.",
-      "titulo_curto": "Homem fica gravemente ferido após ser baleado por agente do ICE no Texas",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "eua",
-        "ice",
-        "imigração",
-        "texas",
-        "segurança"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-05T02:47:54Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo, um homem ficou gravemente ferido após ser baleado por um agente do Serviço de Imigração e Alfândega dos Estados Unidos (ICE). O disparo ocorreu durante uma abordagem de trânsito nas proximidades de um shopping em San Antonio, no Texas.",
-      "impacto_pratico": "Aumenta o debate sobre a segurança e os métodos de fiscalização migratória nos EUA.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "eua",
-        "ice",
-        "imigração",
-        "texas",
-        "segurança"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "tensao-estreito-ormuz-ira-eua-impacto-global",
-      "titulo_tema": "Escalada militar no Estreito de Ormuz: Queda de caça e discursos do Irã elevam alerta geopolítico",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T15:59:47Z",
-      "palavras_chave_busca": [
-        "estreito de ormuz",
-        "irã",
-        "eua",
-        "conflito oriente médio",
-        "petróleo",
-        "geopolítica global"
-      ],
-      "gatilho_vitrine": "Monitore as tensões no Oriente Médio e os impactos diretos na rota petrolífera global e no mercado de energia.",
-      "sintese_nerd": "O aumento das hostilidades entre Irã e Estados Unidos perto do Estreito de Ormuz ameaça rotas críticas de escoamento de petróleo, pressionando os preços globais da energia. Para o Brasil, o cenário acende alertas sobre custos de importação e volatilidade inflacionária indireta.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
-    },
-    {
-      "slug": "ajuste-fiscal-e-risco-recessao-brasil",
-      "titulo_tema": "Ajuste fiscal sob pressão: Temores de recessão aceleram debate econômico no Brasil",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-07T03:59:47Z",
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "recessão",
-        "economia brasileira",
-        "governo federal",
-        "mercado financeiro",
-        "pib"
-      ],
-      "gatilho_vitrine": "Acompanhe os desdobramentos do pacote fiscal e a urgência de reformas diante do risco de desaceleração econômica.",
-      "sintese_nerd": "A percepção de que a economia brasileira caminha para um cenário de desaceleração forçou o governo a intensificar a urgência do ajuste fiscal. A medida busca conter o endividamento público, mas gera atritos sobre o ritmo de crescimento e os investimentos estatais.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
-    },
-    {
-      "slug": "impacto-proibicao-bets-mercado-brasileiro",
-      "titulo_tema": "Restrição às apostas esportivas: Pesquisa aponta queda drástica no volume de apostadores",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Cultura",
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T15:59:47Z",
-      "palavras_chave_busca": [
-        "bets",
-        "apostas esportivas",
-        "proibição",
-        "economia do consumo",
-        "regulação"
-      ],
-      "gatilho_vitrine": "Veja como a mudança regulatória e a proibição das bets estão alterando o comportamento do consumidor e o mercado de entretenimento.",
-      "sintese_nerd": "A forte repressão institucional e a proibição das apostas esportivas tradicionais mudaram rapidamente o fluxo de consumo de milhões de brasileiros, embora parte migre para plataformas clandestinas. O movimento afeta o patrocínio de grandes clubes esportivos e a arrecadação projetada.",
-      "data_publicacao": "2026-12-05T15:59:47Z",
-      "updated_at": "2026-12-05T15:59:47Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T15:12:32Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml"
+      "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
+      "titulo_curto": "Nova escala reduz jornada semanal de trabalhadoras domésticas e cuidadoras",
+      "resumo_pulso": "Segundo reportagem do InfoMoney, a nova regra que reduz o limite semanal de 44 para 42 horas para babás, cuidadoras e empregadas domésticas entra em vigor em 16 de dezembro. A medida mantém os salários integrais e obriga empregadores a ajustarem contratos e registros no eSocial.",
+      "impacto_pratico": "Exige adaptação imediata de famílias empregadoras quanto ao controle de jornada e adequação de rotinas contratuais.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
       ],
-      "resumo_pulso": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa para adiar a execução de Nidal Hasan. O ex-major, condenado pelo ataque na base de Fort Hood em 2009, deve se tornar o primeiro militar fuzilado pelas Forças Armadas dos EUA desde 1945.",
-      "titulo_curto": "Suprema Corte dos EUA nega recurso e ex-militar deve ser fuzilado neste sábado",
-      "palavras_chave": [
-        "Estados Unidos",
-        "Suprema Corte",
-        "Pena Capital",
-        "Fort Hood"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "impacto_pratico": "Marco histórico na aplicação de pena capital militar nos Estados Unidos.",
+      "urgencia_score": 89,
+      "relevancia_score": 93,
       "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/brasil/escala-5x2-domesticas-o-que-muda-para-patroes/"
+      ],
+      "palavras_chave": [
+        "trabalho doméstico",
+        "escala 5x2",
+        "jornada de trabalho",
+        "eSocial"
+      ],
+      "data_publicacao": "2026-12-05T16:11:05Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza as mudanças nas leis trabalhistas e o impacto na renda das famílias."
+        }
+      ],
+      "expires_at": "2026-12-06T16:18:56Z",
+      "updated_at": "2026-12-05T16:18:56Z"
+    },
+    {
+      "slug": "comboio-maria-corina-machado-alvo-pedradas-venezuela",
+      "titulo_curto": "Comboio da oposicionista María Corina Machado é atacado com pedras na Venezuela",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, o comboio da principal liderança da oposição venezuelana, María Corina Machado, foi alvo de pedradas, garrafas e objetos arremessados por manifestantes durante deslocamento no oeste da Venezuela. Não houve registro de feridos graves e a comitiva prosseguiu viagem.",
+      "impacto_pratico": "O episódio acentua as tensões políticas internas na Venezuela, gerando repercussão diplomática nos países vizinhos e na América do Sul.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "VE"
+      ],
+      "urgencia_score": 91,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml"
+      ],
+      "palavras_chave": [
+        "Venezuela",
+        "María Corina Machado",
+        "oposição",
+        "protestos"
+      ],
+      "data_publicacao": "2026-12-05T15:27:04Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Relaciona-se com o acompanhamento de processos eleitorais e crises democráticas na região."
+        }
+      ],
+      "expires_at": "2026-12-06T16:18:56Z",
+      "updated_at": "2026-12-05T16:18:56Z"
+    },
+    {
+      "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
+      "titulo_curto": "Suprema Corte dos EUA nega recurso e ex-militar é fuzilado na base de Fort Hood",
+      "resumo_pulso": "Segundo apuração da BBC News Brasil e G1 Mundo, a Suprema Corte dos Estados Unidos negou o pedido da defesa e confirmou a execução de Nidal Hasan. O ex-major foi fuzilado na base militar de Fort Hood, no Texas, tornando-se o primeiro militar executado dessa forma pelas Forças Armadas dos EUA desde 1945.",
+      "impacto_pratico": "A execução histórica encerra um dos casos judiciais militares mais longos dos EUA, sem impacto direto imediato nas fronteiras ou câmbio brasileiro.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Mundo"
       ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US"
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml"
       ],
+      "palavras_chave": [
+        "Suprema Corte",
+        "EUA",
+        "Nidal Hasan",
+        "fuzilamento",
+        "Fort Hood"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Permite acompanhar decisões institucionais e judiciais relevantes no cenário norte-americano.",
-          "titulo_existente": "Política nos Estados Unidos"
+          "motivo_conexao": "Complementa a cobertura sobre decisões judiciais e institucionais nos Estados Unidos."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T15:12:32Z",
+      "updated_at": "2026-12-05T16:18:56Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -1400,44 +1438,45 @@
     },
     {
       "slug": "atrito-diplomatico-lula-milei-mercosul",
+      "titulo_curto": "Irã cobra novo acordo regional em fórum no Catar e aponta falha de objetivos dos EUA",
+      "resumo_pulso": "Segundo informações da Al Jazeera e InfoMoney, o ministro das Relações Exteriores do Irã, Abbas Araghchi, afirmou em fórum em Doha que os objetivos de guerra dos EUA falharam e defendeu uma solução negociada. Araghchi reiterou que Teerã mantém o direito de responder a alvos militares na região.",
+      "impacto_pratico": "A escalada verbal no Oriente Médio eleva alertas para a segurança das rotas energéticas e estabilidade geopolítica global.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T10:51:53Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-        "https://www.tehrantimes.com/news/532830/Regional-Leaders-Meet-in-Tehran-as-U-S-Seeks-to-Isolate-Iran"
-      ],
-      "resumo_pulso": "Conforme apuração da Al Jazeera e do Tehran Times, chefes de Estado da Organização de Cooperação Econômica reuniram-se em Teerã para debater contrapesos à pressão econômica exercida pelos Estados Unidos. Simultaneamente, o Líbano enfrenta protestos massivos e divergências sobre o desarmamento do Hezbollah, com missões diplomáticas iranianas encerradas sem acordos locais conclusivos.",
-      "titulo_curto": "Líderes regionais se reúnem em Teerã enquanto o Líbano enfrenta protestos e impasse político",
-      "palavras_chave": [
-        "Irã",
-        "Líbano",
-        "Hezbollah",
-        "Geopolítica"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-05T07:00:02Z",
-      "impacto_pratico": "A tensão no Oriente Médio e as movimentações em Teerã afetam diretamente rotas comerciais estratégicas e a estabilidade regional.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "Tehran Times"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "IR",
-        "LB",
-        "US"
+        "US",
+        "QA"
       ],
+      "urgencia_score": 93,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+        "https://www.infomoney.com.br/mundo/ira-acordo-encerrar-guerra-eua-pacto-regional/"
+      ],
+      "palavras_chave": [
+        "Irã",
+        "Abbas Araghchi",
+        "Doha",
+        "Estados Unidos",
+        "Oriente Médio"
+      ],
+      "data_publicacao": "2026-12-05T07:00:02Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o impacto econômico e diplomático de sanções aplicadas a nações do Oriente Médio.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Explica o contexto de pressões e restrições geopolíticas entre potências."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T07:48:00Z",
+      "updated_at": "2026-12-05T16:18:56Z"
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
@@ -1624,91 +1663,87 @@
         "CN"
       ],
       "links_internos_relacionados": []
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "caca-f16-dos-eua-cai-perto-do-estreito-de-ormuz",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T15:12:32Z",
-      "fontes_urls": [
-        "https://www.tehrantimes.com/news/532844/Iran-Isolated-Not-According-to-the-ECO-Summit",
-        "https://www.iranintl.com/en/202612055987",
-        "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
+      "slug": "tensao-estreito-ormuz-ira-eua-impacto-global",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T15:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Escalada militar no Estreito de Ormuz: Queda de caça e discursos do Irã elevam alerta geopolítico",
+      "sintese_nerd": "O aumento das hostilidades entre Irã e Estados Unidos perto do Estreito de Ormuz ameaça rotas críticas de escoamento de petróleo, pressionando os preços globais da energia. Para o Brasil, o cenário acende alertas sobre custos de importação e volatilidade inflacionária indireta.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Monitore as tensões no Oriente Médio e os impactos diretos na rota petrolífera global e no mercado de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Conforme apuração do Tehran Times e Iran International, autoridades iranianas ressaltaram na Cúpula da ECO em Teerã a resiliência contra sanções dos EUA e reafirmaram o controle estratégico sobre o Estreito de Ormuz. A movimentação ocorre em meio a debates regionais sobre segurança marítima e contrapesos econômicos.",
-      "titulo_curto": "Cúpula em Teerã e tensões no Estreito de Ormuz mobilizam diplomacia e segurança",
-      "palavras_chave": [
-        "Teerã",
-        "Estreito de Ormuz",
-        "Irã",
-        "Sanções",
-        "Geopolítica"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-05T02:00:42.489077+00:00",
-      "impacto_pratico": "Riscos potenciais para o tráfego de petroleiros e rotas energéticas internacionais no Oriente Médio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Tehran Times",
-        "Iran International",
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 18,
-      "paises_envolvidos": [
-        "IR",
-        "US",
-        "QA"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o impacto das medidas restritivas aplicadas por potências ocidentais contra o Irã.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
+      "palavras_chave_busca": [
+        "estreito de ormuz",
+        "irã",
+        "eua",
+        "conflito oriente médio",
+        "petróleo",
+        "geopolítica global"
       ]
     },
     {
-      "slug": "nvidia-adia-balanco-e-admite-falhas-em-investigacao",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T02:00:42Z",
-      "updated_at": "2026-12-05T05:30:07Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+      "slug": "ajuste-fiscal-e-risco-recessao-brasil",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-07T03:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Ajuste fiscal sob pressão: Temores de recessão aceleram debate econômico no Brasil",
+      "sintese_nerd": "A percepção de que a economia brasileira caminha para um cenário de desaceleração forçou o governo a intensificar a urgência do ajuste fiscal. A medida busca conter o endividamento público, mas gera atritos sobre o ritmo de crescimento e os investimentos estatais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Acompanhe os desdobramentos do pacote fiscal e a urgência de reformas diante do risco de desaceleração econômica.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Conforme análises do The New York Times, o escrutínio sobre lideranças de tecnologia e restrições de exportação de chips avançados gera forte debate regulatório bipartidário nos EUA e reações no exterior, alinhando-se aos reflexos na economia e cadeias globais de inteligência artificial.",
-      "titulo_curto": "Repercussão global aponta endurecimento regulatório e controle sobre semicondutores e IA",
-      "palavras_chave": [
-        "Nvidia",
-        "Semicondutores",
-        "IA",
-        "Regulação",
-        "EUA",
-        "China"
+      "palavras_chave_busca": [
+        "ajuste fiscal",
+        "recessão",
+        "economia brasileira",
+        "governo federal",
+        "mercado financeiro",
+        "pib"
+      ]
+    },
+    {
+      "slug": "impacto-proibicao-bets-mercado-brasileiro",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T15:59:47Z",
+      "updated_at": "2026-12-05T15:59:47Z",
+      "titulo_tema": "Restrição às apostas esportivas: Pesquisa aponta queda drástica no volume de apostadores",
+      "sintese_nerd": "A forte repressão institucional e a proibição das apostas esportivas tradicionais mudaram rapidamente o fluxo de consumo de milhões de brasileiros, embora parte migre para plataformas clandestinas. O movimento afeta o patrocínio de grandes clubes esportivos e a arrecadação projetada.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T15:59:47Z",
+      "gatilho_vitrine": "Veja como a mudança regulatória e a proibição das bets estão alterando o comportamento do consumidor e o mercado de entretenimento.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Politica"
       ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-05T01:54:00Z",
-      "impacto_pratico": "Afeta diretamente o mercado de semicondutores, custos de tecnologia e diretrizes regulatórias globais para IA.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times",
-        "Poder360"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US",
-        "CN",
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Conecta as restrições tecnológicas globais aos reflexos econômicos domésticos e comerciais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
-        }
+      "palavras_chave_busca": [
+        "bets",
+        "apostas esportivas",
+        "proibição",
+        "economia do consumo",
+        "regulação"
       ]
     }
   ]
