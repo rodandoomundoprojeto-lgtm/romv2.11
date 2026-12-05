@@ -2,209 +2,372 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-05T07:48:00Z",
-  "batch_id": "20261205-0747",
+  "updatedAt": "2026-12-05T08:48:04Z",
+  "batch_id": "20261205-0846",
   "temas_ativos": [
     {
-      "slug": "negociacoes-paz-ucrania-eua-russia",
+      "slug": "binance-anuncia-programa-de-us-10-milhoes-para-cripto-ia",
+      "titulo_tema": "Binance lança fundo de US$ 10 milhões para proteger criptomoedas contra ameaças de IA",
+      "titulo_curto": "Binance lança fundo de US$ 10 milhões para proteger criptomoedas contra ameaças de IA",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Esforços Diplomáticos para Negociações de Paz na Ucrânia",
-      "sintese_nerd": "Enviados especiais dos EUA e líderes europeus sinalizaram prontidão para negociações com Moscou em meio a intensos ataques de drones a infraestruturas energéticas. Esse movimento diplomático busca conter crises de suprimento global e redefinir a arquitetura de segurança na Europa Oriental.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos diplomáticos e o impacto econômico e de segurança global das tratativas entre EUA, União Europeia e Rússia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 91,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T08:48:04Z",
+      "palavras_chave_busca": [
+        "binance",
+        "criptomoedas",
+        "inteligência artificial",
+        "segurança cibernética",
+        "cifragem"
+      ],
+      "palavras_chave": [
+        "binance",
+        "criptomoedas",
+        "inteligência artificial",
+        "segurança cibernética",
+        "cifragem"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões voltado ao financiamento de pesquisas e ao desenvolvimento de ferramentas para mitigar vulnerabilidades nos sistemas de criptografia decorrentes de avanços em inteligência artificial.",
+      "resumo_pulso": "Segundo apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões voltado ao financiamento de pesquisas e ao desenvolvimento de ferramentas para mitigar vulnerabilidades nos sistemas de criptografia decorrentes de avanços em inteligência artificial.",
+      "sintese_nerd": "Investidores de criptoativos e plataformas de câmbio devem acompanhar o reforço nos padrões globais de segurança cibernética.",
+      "impacto_pratico": "Investidores de criptoativos e plataformas de câmbio devem acompanhar o reforço nos padrões globais de segurança cibernética.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
+      ],
+      "data_publicacao": "2026-12-05T08:42:44Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "ataques-russos-deixam-vitimas-em-quive",
+      "titulo_tema": "Ataques russos atingem distritos de Quive e infraestrutura em Kaniv",
+      "titulo_curto": "Ataques russos atingem distritos de Quive e infraestrutura em Kaniv",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T08:48:04Z",
       "palavras_chave_busca": [
         "ucrânia",
-        "rússia",
-        "eua",
+        "quive",
+        "kaniv",
+        "ataques aéreos",
+        "infraestrutura"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "quive",
+        "kaniv",
+        "ataques aéreos",
+        "infraestrutura"
+      ],
+      "gatilho_vitrine": "Relatórios da Ukrinform indicam que novos ataques com mísseis russos causaram mortes e feridos em diferentes distritos de Quive, além de danos materiais à infraestrutura de transporte e circulação em Kaniv.",
+      "resumo_pulso": "Relatórios da Ukrinform indicam que novos ataques com mísseis russos causaram mortes e feridos em diferentes distritos de Quive, além de danos materiais à infraestrutura de transporte e circulação em Kaniv.",
+      "sintese_nerd": "Interrupções temporárias no tráfego sobre barragens e redes de infraestrutura na Ucrânia.",
+      "impacto_pratico": "Interrupções temporárias no tráfego sobre barragens e redes de infraestrutura na Ucrânia.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html",
+        "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html"
+      ],
+      "data_publicacao": "2026-12-05T08:30:00Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "insurgentes-atacam-projeto-minerio-paquistao",
+      "titulo_tema": "Separatistas no Paquistão atacam grande projeto de mineração e fazem reféns",
+      "titulo_curto": "Separatistas no Paquistão atacam grande projeto de mineração e fazem reféns",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "urgencia_score": 92,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T08:48:04Z",
+      "palavras_chave_busca": [
+        "paquistão",
+        "baluquistão",
+        "mineração",
+        "reféns",
+        "segurança internacional"
+      ],
+      "palavras_chave": [
+        "paquistão",
+        "baluquistão",
+        "mineração",
+        "reféns",
+        "segurança internacional"
+      ],
+      "gatilho_vitrine": "Segundo autoridades locais e coberturas do The New York Times e da Al Jazeera, insurgentes no Baluquistão atacaram o complexo de mineração de Reko Diq, deixando vítimas e dezenas de reféns, enquanto operações de resgate continuam na província.",
+      "resumo_pulso": "Segundo autoridades locais e coberturas do The New York Times e da Al Jazeera, insurgentes no Baluquistão atacaram o complexo de mineração de Reko Diq, deixando vítimas e dezenas de reféns, enquanto operações de resgate continuam na província.",
+      "sintese_nerd": "Riscos logísticos e operacionais para investimentos estrangeiros em projetos estratégicos de mineração na Ásia Central.",
+      "impacto_pratico": "Riscos logísticos e operacionais para investimentos estrangeiros em projetos estratégicos de mineração na Ásia Central.",
+      "paises_envolvidos": [
+        "PK"
+      ],
+      "veiculos_origem": [
+        "The New York Times - World",
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+      ],
+      "data_publicacao": "2026-12-05T08:29:03Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "ataques-mar-negro-ameacam-cadeia-global-de-alimentos",
+      "titulo_tema": "Ataques contra navios e portos no Mar Negro ameaçam abastecimento global de trigo",
+      "titulo_curto": "Ataques contra navios e portos no Mar Negro ameaçam abastecimento global de trigo",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 93,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T08:48:04Z",
+      "palavras_chave_busca": [
+        "mar negro",
+        "trigo",
+        "cadeia global de alimentos",
+        "geopolítica",
+        "comércio internacional"
+      ],
+      "palavras_chave": [
+        "mar negro",
+        "trigo",
+        "cadeia global de alimentos",
+        "geopolítica",
+        "comércio internacional"
+      ],
+      "gatilho_vitrine": "Conforme reportagem do InfoMoney, combates recentes na região do Mar Negro colocam em risco cerca de 10 milhões de toneladas de trigo, quantidade estimada para suprir a demanda de milhões de pessoas nos mercados internacionais.",
+      "resumo_pulso": "Conforme reportagem do InfoMoney, combates recentes na região do Mar Negro colocam em risco cerca de 10 milhões de toneladas de trigo, quantidade estimada para suprir a demanda de milhões de pessoas nos mercados internacionais.",
+      "sintese_nerd": "Possível pressão inflacionária sobre produtos alimentícios básicos em diversas economias dependentes de importação.",
+      "impacto_pratico": "Possível pressão inflacionária sobre produtos alimentícios básicos em diversas economias dependentes de importação.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/"
+      ],
+      "data_publicacao": "2026-12-05T08:00:00Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "negociacoes-paz-ucrania-russia-esforco-diplomatico",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Esforço diplomático internacional para negociações de paz na Ucrânia",
+      "sintese_nerd": "A sinalização de prontidão para negociações por parte de EUA, Ucrânia e OTAN marca uma mudança tática na gestão do conflito. O impacto para o Brasil reside na possível estabilização dos preços de commodities energéticas e na reconfiguração das alianças globais que afetam o comércio exterior.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Acompanhe os desdobramentos das reuniões entre enviados dos EUA, Ucrânia e aliados para definir garantias de segurança e o futuro do conflito.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "guerra ucrania",
+        "diplomacia internacional",
+        "steve witkoff",
+        "jared kushner",
+        "acordo de paz",
         "otan",
-        "diplomacia",
-        "guerra na ucrânia",
-        "negociações de paz"
+        "seguranca global"
       ]
     },
     {
-      "slug": "crise-banco-de-brasilia-brb-e-mercado",
+      "slug": "regulamentacao-jornada-trabalho-brasil",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Crise Institucional e Alternativas de Salvamento do Banco de Brasília (BRB)",
-      "sintese_nerd": "O aprofundamento da crise no Banco de Brasília após operações ligadas ao Banco Master força o debate sobre privatização e injeção de capital estatal. O episódio gera repercussão direta na governança de instituições financeiras regionais e na confiança do mercado financeiro brasileiro.",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Regulamentação da jornada de trabalho e fim da escala 6x1",
+      "sintese_nerd": "A portaria do Ministério do Trabalho busca modernizar as condições de descanso para setores específicos, refletindo a pressão social por melhores jornadas. A medida altera custos operacionais para empresas e impacta diretamente a produtividade e o bem-estar da força de trabalho brasileira.",
       "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Entenda as implicações políticas e econômicas das propostas de reestruturação do BRB em meio a investigações e turbulências de mercado.",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Entenda as novas regras publicadas pelo Ministério do Trabalho para categorias com regimes especiais e o impacto na rotina profissional.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
+      "relevancia_score": 92,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
       "palavras_chave_busca": [
-        "brb",
-        "banco de brasília",
-        "banco master",
-        "privatização",
-        "economia",
-        "crise bancária",
-        "distrito federal"
-      ]
-    },
-    {
-      "slug": "regulamentacao-jornada-escala-6x1-ministerio-trabalho",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Regulamentação de Jornadas Especiais e Fim da Escala 6x1",
-      "sintese_nerd": "A regulamentação de jornadas especiais pelo governo federal busca adaptar o mercado de trabalho às discussões sobre o fim da escala 6x1 e novas dinâmicas trabalhistas. A medida impacta diretamente custos operacionais de empresas e a qualidade de vida de profissionais de setores como telemarketing e transportes.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Veja como a nova portaria do Ministério do Trabalho altera as regras de descanso e produtividade para setores específicos do mercado brasileiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
         "escala 6x1",
-        "ministério do trabalho",
-        "jornada de trabalho",
-        "telemarketing",
+        "ministerio do trabalho",
         "direitos trabalhistas",
-        "economia brasil"
+        "jornada de trabalho",
+        "reforma trabalhista"
       ]
     },
     {
-      "slug": "seguranca-cripografia-ameaca-ia-e-computacao-quantica",
+      "slug": "crise-banco-brasilia-brb-impactos",
       "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-10T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "O Impacto da Inteligência Artificial e Computação Quântica na Criptografia Global",
-      "sintese_nerd": "A evolução acelerada da inteligência artificial e de sistemas computacionais avançados ameaça quebrar os métodos tradicionais de criptografia e proteção de dados. Governos e corporações globais correm contra o tempo para desenvolver defesas cibernéticas quânticas e evitar colapsos sistêmicos na rede.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Compreenda como os avanços exponenciais da inteligência artificial colocam em xeque os padrões globais de segurança da internet.",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Crise institucional e financeira no Banco de Brasília (BRB)",
+      "sintese_nerd": "A crise do BRB, agravada por operações com o Banco Master, coloca em xeque a governança de bancos estatais. O caso exige atenção sobre o risco sistêmico local e as possíveis soluções de mercado ou intervenção estatal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Analise as alternativas em debate para salvar o BRB após operações controversas e o impacto no sistema financeiro regional.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Cultura",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
+        "Politica"
       ],
       "palavras_chave_busca": [
-        "inteligência artificial",
-        "criptografia",
-        "segurança digital",
-        "computação quântica",
-        "tecnologia",
-        "geopolítica tech"
+        "brb",
+        "banco de brasilia",
+        "banco master",
+        "crise bancaria",
+        "setor financeiro",
+        "privatizacao"
       ]
     },
     {
       "slug": "atrito-diplomatico-lula-milei-mercosul",
-      "titulo_tema": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
-      "titulo_curto": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "urgencia_score": 92,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T07:48:00Z",
-      "palavras_chave_busca": [
-        "mercosul",
-        "lula",
-        "milei",
-        "diplomacia"
+      "updated_at": "2026-12-05T07:48:00Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/uma-linha-vermelha-esta-sendo-cruzada-como-a-imprensa-argentina-repercutiu-o-atrito-entre-lula-e-milei-no-mercosul.ghtml"
       ],
+      "titulo_tema": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
+      "resumo_pulso": "Conforme reportagem do G1 Mundo, a imprensa argentina classificou o encontro entre os presidentes Lula e Javier Milei como tenso, citando que uma 'linha vermelha' foi cruzada. O episódio reflete as divergências ideológicas e comerciais que marcam a atual gestão do bloco sul-americano.",
+      "sintese_nerd": "O clima de tensão pode impactar futuras negociações comerciais e a estabilidade de acordos bilaterais entre Brasil e Argentina.",
+      "titulo_curto": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "mercosul",
         "lula",
         "milei",
         "diplomacia"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-12-05T07:00:02Z",
       "gatilho_vitrine": "Conforme reportagem do G1 Mundo, a imprensa argentina classificou o encontro entre os presidentes Lula e Javier Milei como tenso, citando que uma 'linha vermelha' foi cruzada. O episódio reflete as divergências ideológicas e comerciais que marcam a atual gestão do bloco sul-americano.",
-      "resumo_pulso": "Conforme reportagem do G1 Mundo, a imprensa argentina classificou o encontro entre os presidentes Lula e Javier Milei como tenso, citando que uma 'linha vermelha' foi cruzada. O episódio reflete as divergências ideológicas e comerciais que marcam a atual gestão do bloco sul-americano.",
-      "sintese_nerd": "O clima de tensão pode impactar futuras negociações comerciais e a estabilidade de acordos bilaterais entre Brasil e Argentina.",
       "impacto_pratico": "O clima de tensão pode impactar futuras negociações comerciais e a estabilidade de acordos bilaterais entre Brasil e Argentina.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 95,
       "paises_envolvidos": [
         "BR",
         "AR",
         "UY"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/uma-linha-vermelha-esta-sendo-cruzada-como-a-imprensa-argentina-repercutiu-o-atrito-entre-lula-e-milei-no-mercosul.ghtml"
-      ],
-      "data_publicacao": "2026-12-05T07:00:02Z",
-      "updated_at": "2026-12-05T07:48:00Z"
-    },
-    {
-      "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
-      "titulo_tema": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
-      "titulo_curto": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
-      "status": "novo",
-      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 96,
+      "palavras_chave_busca": [
+        "mercosul",
+        "lula",
+        "milei",
+        "diplomacia"
+      ]
+    },
+    {
+      "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 12,
       "expires_at": "2026-12-06T04:03:17Z",
-      "palavras_chave_busca": [
-        "eua",
-        "justiça militar",
-        "fuzilamento",
-        "nidal hasan"
+      "updated_at": "2026-12-05T07:48:00Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/eua-fazem-hoje-execucao-por-fuzilamento-saiba-quais-paises-adotam-o-metodo-pelo-mundo.ghtml"
       ],
+      "titulo_tema": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
+      "resumo_pulso": "O Exército dos Estados Unidos mantém programada para este sábado a execução por fuzilamento do ex-major Nidal Hasan, condenado por ataque em Fort Hood. Conforme apuração do G1 Mundo, este é um fato inédito desde a Segunda Guerra Mundial, com cobertura estrita de agências internacionais.",
+      "sintese_nerd": "A execução marca um precedente histórico no sistema de justiça militar dos EUA, sendo acompanhada por observadores internacionais.",
+      "titulo_curto": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "justiça militar",
         "fuzilamento",
         "nidal hasan"
       ],
+      "urgencia_score": 96,
+      "data_publicacao": "2026-12-05T03:00:00Z",
       "gatilho_vitrine": "O Exército dos Estados Unidos mantém programada para este sábado a execução por fuzilamento do ex-major Nidal Hasan, condenado por ataque em Fort Hood. Conforme apuração do G1 Mundo, este é um fato inédito desde a Segunda Guerra Mundial, com cobertura estrita de agências internacionais.",
-      "resumo_pulso": "O Exército dos Estados Unidos mantém programada para este sábado a execução por fuzilamento do ex-major Nidal Hasan, condenado por ataque em Fort Hood. Conforme apuração do G1 Mundo, este é um fato inédito desde a Segunda Guerra Mundial, com cobertura estrita de agências internacionais.",
-      "sintese_nerd": "A execução marca um precedente histórico no sistema de justiça militar dos EUA, sendo acompanhada por observadores internacionais.",
       "impacto_pratico": "A execução marca um precedente histórico no sistema de justiça militar dos EUA, sendo acompanhada por observadores internacionais.",
-      "paises_envolvidos": [
-        "US"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Mundo"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/eua-fazem-hoje-execucao-por-fuzilamento-saiba-quais-paises-adotam-o-metodo-pelo-mundo.ghtml"
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "US"
       ],
-      "data_publicacao": "2026-12-05T03:00:00Z",
-      "updated_at": "2026-12-05T07:48:00Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "eua",
+        "justiça militar",
+        "fuzilamento",
+        "nidal hasan"
+      ]
     },
     {
       "slug": "apreensao-de-canetas-emagrecedoras-cresce-1500-por-cento-receita",
@@ -495,46 +658,46 @@
     },
     {
       "slug": "vigilante-morto-por-pm-em-sao-paulo",
-      "titulo_tema": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
-      "titulo_curto": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
       "categoria": "Sociedade_Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 90,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T07:48:00Z",
-      "palavras_chave_busca": [
-        "são paulo",
-        "polícia militar",
-        "segurança pública"
+      "updated_at": "2026-12-05T07:48:00Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado"
       ],
+      "titulo_tema": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
+      "resumo_pulso": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
+      "sintese_nerd": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
+      "titulo_curto": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "são paulo",
         "polícia militar",
         "segurança pública"
       ],
+      "urgencia_score": 90,
+      "data_publicacao": "2026-12-04T23:58:00Z",
       "gatilho_vitrine": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
-      "resumo_pulso": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
-      "sintese_nerd": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
       "impacto_pratico": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado"
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-04T23:58:00Z",
-      "updated_at": "2026-12-05T07:48:00Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "são paulo",
+        "polícia militar",
+        "segurança pública"
+      ]
     },
     {
       "slug": "ministerio-publico-aciona-academicos-de-niteroi-discriminacao-religiosa",
@@ -722,220 +885,235 @@
         "concorrência",
         "tecnologia"
       ]
-    },
-    {
-      "slug": "rio-de-janeiro-registra-segunda-morte-por-mpox",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T23:27:21Z",
-      "updated_at": "2026-12-04T23:27:21Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox"
-      ],
-      "titulo_tema": "Secretaria de Saúde confirma segunda morte por mpox no estado do Rio de Janeiro",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, a Secretaria Estadual de Saúde do Rio de Janeiro confirmou um novo óbito decorrente do vírus mpox, marcando a segunda morte registrada pela doença no país em 2026. A vítima era um homem com condição imunossupressora pré-existente.",
-      "sintese_nerd": "Aumenta o sinal de alerta para redes de saúde pública quanto ao monitoramento e imunização de grupos vulneráveis.",
-      "titulo_curto": "Secretaria de Saúde confirma segunda morte por mpox no estado do Rio de Janeiro",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "mpox",
-        "saúde pública",
-        "rio de janeiro",
-        "óbitos"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-04T22:27:00Z",
-      "gatilho_vitrine": "Conforme apuração da Agência Brasil, a Secretaria Estadual de Saúde do Rio de Janeiro confirmou um novo óbito decorrente do vírus mpox, marcando a segunda morte registrada pela doença no país em 2026. A vítima era um homem com condição imunossupressora pré-existente.",
-      "impacto_pratico": "Aumenta o sinal de alerta para redes de saúde pública quanto ao monitoramento e imunização de grupos vulneráveis.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 91,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "mpox",
-        "saúde pública",
-        "rio de janeiro",
-        "óbitos"
-      ]
-    },
-    {
-      "slug": "brasil-e-bolivia-buscam-rotas-de-escoamento-de-producao",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T22:24:17Z",
-      "updated_at": "2026-12-04T22:24:17Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao"
-      ],
-      "titulo_tema": "Brasil e Bolívia debatem abertura de rotas logísticas para escoamento produtivo",
-      "resumo_pulso": "Segundo apuração da Agência Gov, o presidente Luiz Inácio Lula da Silva reuniu-se com o presidente boliviano Rodrigo Paz à margem da Cúpula do Mercosul para destravar projetos logísticos. O foco central envolve o acesso brasileiro ao Oceano Pacífico através de um corredor amazônico na região norte da Bolívia.",
-      "sintese_nerd": "Facilita o transporte de mercadorias e commodities brasileiras em direção aos mercados da Ásia.",
-      "titulo_curto": "Brasil e Bolívia debatem abertura de rotas logísticas para escoamento produtivo",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "bolívia",
-        "brasil",
-        "infraestrutura",
-        "comércio exterior"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-04T22:05:00Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Gov, o presidente Luiz Inácio Lula da Silva reuniu-se com o presidente boliviano Rodrigo Paz à margem da Cúpula do Mercosul para destravar projetos logísticos. O foco central envolve o acesso brasileiro ao Oceano Pacífico através de um corredor amazônico na região norte da Bolívia.",
-      "impacto_pratico": "Facilita o transporte de mercadorias e commodities brasileiras em direção aos mercados da Ásia.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR",
-        "BO"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "bolívia",
-        "brasil",
-        "infraestrutura",
-        "comércio exterior"
-      ]
-    },
-    {
-      "slug": "b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T22:24:17Z",
-      "updated_at": "2026-12-04T22:24:17Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono"
-      ],
-      "titulo_tema": "B3 e Ministério da Fazenda firmam acordo para estruturar mercado regulado de carbono",
-      "resumo_pulso": "Conforme comunicado oficial da Agência Brasil, a B3 e a Secretaria Extraordinária do Mercado de Carbono (SEMC) formalizaram um Acordo de Cooperação Técnica de dois anos em São Paulo. A parceria visa integrar infraestruturas de registro, depósito, negociação e compensação de créditos de carbono no país.",
-      "sintese_nerd": "Cria bases institucionais e regulatórias para empresas brasileiras operarem no futuro mercado de transição ecológica e descarbonização.",
-      "titulo_curto": "B3 e Ministério da Fazenda firmam acordo para estruturar mercado regulado de carbono",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "mercado de carbono",
-        "b3",
-        "ministério da fazenda",
-        "transição energética"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-04T21:49:00Z",
-      "gatilho_vitrine": "Conforme comunicado oficial da Agência Brasil, a B3 e a Secretaria Extraordinária do Mercado de Carbono (SEMC) formalizaram um Acordo de Cooperação Técnica de dois anos em São Paulo. A parceria visa integrar infraestruturas de registro, depósito, negociação e compensação de créditos de carbono no país.",
-      "impacto_pratico": "Cria bases institucionais e regulatórias para empresas brasileiras operarem no futuro mercado de transição ecológica e descarbonização.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "mercado de carbono",
-        "b3",
-        "ministério da fazenda",
-        "transição energética"
-      ]
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "atrito-diplomatico-lula-milei-mercosul",
-      "titulo_curto": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
-      "resumo_pulso": "Conforme reportagem do G1 Mundo, a imprensa argentina classificou o encontro entre os presidentes Lula e Javier Milei como tenso, citando que uma 'linha vermelha' foi cruzada. O episódio reflete as divergências ideológicas e comerciais que marcam a atual gestão do bloco sul-americano.",
-      "impacto_pratico": "O clima de tensão pode impactar futuras negociações comerciais e a estabilidade de acordos bilaterais entre Brasil e Argentina.",
+      "slug": "binance-anuncia-programa-de-us-10-milhoes-para-cripto-ia",
+      "titulo_curto": "Binance lança fundo de US$ 10 milhões para proteger criptomoedas contra ameaças de IA",
+      "resumo_pulso": "Segundo apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões voltado ao financiamento de pesquisas e ao desenvolvimento de ferramentas para mitigar vulnerabilidades nos sistemas de criptografia decorrentes de avanços em inteligência artificial.",
+      "impacto_pratico": "Investidores de criptoativos e plataformas de câmbio devem acompanhar o reforço nos padrões globais de segurança cibernética.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 91,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
+      ],
+      "palavras_chave": [
+        "Binance",
+        "criptomoedas",
+        "inteligência artificial",
+        "segurança cibernética",
+        "cifragem"
+      ],
+      "data_publicacao": "2026-12-05T08:42:44Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza o impacto de inovações financeiras e tendências de mercado na economia brasileira."
+        }
+      ],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "ataques-russos-deixam-vitimas-em-quive",
+      "titulo_curto": "Ataques russos atingem distritos de Quive e infraestrutura em Kaniv",
+      "resumo_pulso": "Relatórios da Ukrinform indicam que novos ataques com mísseis russos causaram mortes e feridos em diferentes distritos de Quive, além de danos materiais à infraestrutura de transporte e circulação em Kaniv.",
+      "impacto_pratico": "Interrupções temporárias no tráfego sobre barragens e redes de infraestrutura na Ucrânia.",
       "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
-        "BR",
-        "AR",
-        "UY"
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html",
+        "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Quive",
+        "Kaniv",
+        "ataques aéreos",
+        "infraestrutura"
+      ],
+      "data_publicacao": "2026-12-05T08:30:00Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "insurgentes-atacam-projeto-minerio-paquistao",
+      "titulo_curto": "Separatistas no Paquistão atacam grande projeto de mineração e fazem reféns",
+      "resumo_pulso": "Segundo autoridades locais e coberturas do The New York Times e da Al Jazeera, insurgentes no Baluquistão atacaram o complexo de mineração de Reko Diq, deixando vítimas e dezenas de reféns, enquanto operações de resgate continuam na província.",
+      "impacto_pratico": "Riscos logísticos e operacionais para investimentos estrangeiros em projetos estratégicos de mineração na Ásia Central.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "PK"
       ],
       "urgencia_score": 92,
-      "relevancia_score": 95,
+      "relevancia_score": 89,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "The New York Times - World",
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+      ],
+      "palavras_chave": [
+        "Paquistão",
+        "Baluquistão",
+        "mineração",
+        "reféns",
+        "segurança internacional"
+      ],
+      "data_publicacao": "2026-12-05T08:29:03Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Contextualiza a dinâmica de pressões políticas e estabilidade em regiões geopoliticamente sensíveis."
+        }
+      ],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "ataques-mar-negro-ameacam-cadeia-global-de-alimentos",
+      "titulo_curto": "Ataques contra navios e portos no Mar Negro ameaçam abastecimento global de trigo",
+      "resumo_pulso": "Conforme reportagem do InfoMoney, combates recentes na região do Mar Negro colocam em risco cerca de 10 milhões de toneladas de trigo, quantidade estimada para suprir a demanda de milhões de pessoas nos mercados internacionais.",
+      "impacto_pratico": "Possível pressão inflacionária sobre produtos alimentícios básicos em diversas economias dependentes de importação.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 93,
       "nivel_confianca": "alta",
       "ttl_horas": 24,
       "horas_em_destaque": 18,
       "veiculos_origem": [
-        "G1 Mundo"
+        "InfoMoney Mercados"
       ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/business/global/ataques-contra-navios-e-portos-no-mar-negro-ameacam-a-cadeia-global-de-alimentos/"
+      ],
+      "palavras_chave": [
+        "Mar Negro",
+        "trigo",
+        "cadeia global de alimentos",
+        "geopolítica",
+        "comércio internacional"
+      ],
+      "data_publicacao": "2026-12-05T08:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é inflação?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
+          "motivo_conexao": "Ajuda a compreender como choques de oferta em commodities alimentares impactam os índices gerais de preços."
+        }
+      ],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T08:48:04Z"
+    },
+    {
+      "slug": "atrito-diplomatico-lula-milei-mercosul",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T07:48:00Z",
+      "updated_at": "2026-12-05T07:48:00Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/05/uma-linha-vermelha-esta-sendo-cruzada-como-a-imprensa-argentina-repercutiu-o-atrito-entre-lula-e-milei-no-mercosul.ghtml"
       ],
+      "resumo_pulso": "Conforme reportagem do G1 Mundo, a imprensa argentina classificou o encontro entre os presidentes Lula e Javier Milei como tenso, citando que uma 'linha vermelha' foi cruzada. O episódio reflete as divergências ideológicas e comerciais que marcam a atual gestão do bloco sul-americano.",
+      "titulo_curto": "Imprensa argentina repercute atrito diplomático entre Lula e Milei na Cúpula do Mercosul",
       "palavras_chave": [
         "Mercosul",
         "Lula",
         "Milei",
         "Diplomacia"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-12-05T07:00:02Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Política no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa as decisões do Planalto e a política externa brasileira."
-        }
-      ],
-      "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T07:48:00Z"
-    },
-    {
-      "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
-      "titulo_curto": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
-      "resumo_pulso": "O Exército dos Estados Unidos mantém programada para este sábado a execução por fuzilamento do ex-major Nidal Hasan, condenado por ataque em Fort Hood. Conforme apuração do G1 Mundo, este é um fato inédito desde a Segunda Guerra Mundial, com cobertura estrita de agências internacionais.",
-      "impacto_pratico": "A execução marca um precedente histórico no sistema de justiça militar dos EUA, sendo acompanhada por observadores internacionais.",
-      "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US"
-      ],
-      "urgencia_score": 96,
-      "relevancia_score": 94,
+      "impacto_pratico": "O clima de tensão pode impactar futuras negociações comerciais e a estabilidade de acordos bilaterais entre Brasil e Argentina.",
       "nivel_confianca": "alta",
-      "ttl_horas": 12,
-      "horas_em_destaque": 12,
       "veiculos_origem": [
         "G1 Mundo"
       ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "BR",
+        "AR",
+        "UY"
+      ],
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Analisa as decisões do Planalto e a política externa brasileira.",
+          "titulo_existente": "Política no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 12,
+      "expires_at": "2026-12-06T04:03:17Z",
+      "updated_at": "2026-12-05T07:48:00Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/05/eua-fazem-hoje-execucao-por-fuzilamento-saiba-quais-paises-adotam-o-metodo-pelo-mundo.ghtml"
       ],
+      "resumo_pulso": "O Exército dos Estados Unidos mantém programada para este sábado a execução por fuzilamento do ex-major Nidal Hasan, condenado por ataque em Fort Hood. Conforme apuração do G1 Mundo, este é um fato inédito desde a Segunda Guerra Mundial, com cobertura estrita de agências internacionais.",
+      "titulo_curto": "EUA realizam neste sábado execução militar por fuzilamento após décadas",
       "palavras_chave": [
         "EUA",
         "Justiça Militar",
         "Fuzilamento",
         "Nidal Hasan"
       ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-12-05T03:00:00Z",
+      "impacto_pratico": "A execução marca um precedente histórico no sistema de justiça militar dos EUA, sendo acompanhada por observadores internacionais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Contextualiza o cenário político e jurídico atual nos Estados Unidos."
+          "motivo_conexao": "Contextualiza o cenário político e jurídico atual nos Estados Unidos.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-06T04:03:17Z",
-      "updated_at": "2026-12-05T07:48:00Z"
+      ]
     },
     {
       "slug": "apreensao-de-canetas-emagrecedoras-cresce-1500-por-cento-receita",
@@ -1166,33 +1344,33 @@
     },
     {
       "slug": "vigilante-morto-por-pm-em-sao-paulo",
-      "titulo_curto": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
-      "resumo_pulso": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
-      "impacto_pratico": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil"
-      ],
+      "expires_at": "2026-12-06T07:48:00Z",
+      "updated_at": "2026-12-05T07:48:00Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado"
       ],
+      "resumo_pulso": "Segundo a Agência Brasil, um vigilante foi morto por um policial militar na última quarta-feira (4) na zona norte de São Paulo. O trabalhador, que havia sido rendido por um assaltante, foi confundido com o criminoso durante a intervenção da PM.",
+      "titulo_curto": "Vigilante é morto por policial militar em São Paulo após confusão em ocorrência",
       "palavras_chave": [
         "São Paulo",
         "Polícia Militar",
         "Segurança Pública"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-04T23:58:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-06T07:48:00Z",
-      "updated_at": "2026-12-05T07:48:00Z"
+      "impacto_pratico": "O caso gerou abertura de inquérito para apurar a conduta policial e os protocolos de abordagem em situações de risco.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "ministerio-publico-aciona-academicos-de-niteroi-discriminacao-religiosa",
@@ -1451,265 +1629,86 @@
           "titulo_existente": "Investimentos em energia solar, eólica e biocombustíveis aceleram transição energética no Brasil"
         }
       ]
-    },
-    {
-      "slug": "china-testa-arma-espacial-para-abater-missil-disparado-da-terra",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T21:22:02Z",
-      "updated_at": "2026-12-04T21:22:02Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-china/china-testa-arma-espacial-para-abater-missil-disparado-da-terra/"
-      ],
-      "resumo_pulso": "Segundo reportagem do Poder360, o satélite chinês Shiyan-33 disparou com sucesso um projétil contra um míssil lançado do solo em teste realizado no final de outubro. O avanço tecnológico gera apreensão e alertas entre autoridades estratégicas dos Estados Unidos.",
-      "titulo_curto": "China testa satélite com projétil para abater míssil disparado do solo",
-      "palavras_chave": [
-        "China",
-        "Defesa",
-        "Espaço",
-        "Geopolítica"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-04T21:18:21Z",
-      "impacto_pratico": "Acelera disputas geopolíticas e tecnológicas globais, influenciando cadeias industriais de semicondutores e defesa.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 18,
-      "paises_envolvidos": [
-        "CN",
-        "US"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Relaciona disputas de poder estratégico e tecnológico entre potências globais.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
-      ]
-    },
-    {
-      "slug": "china-tenta-proibir-que-pessoas-se-apaixonem-por-robos",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T21:22:02Z",
-      "updated_at": "2026-12-04T21:22:02Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&at_campaign=rss"
-      ],
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, autoridades chinesas apresentaram propostas regulatórias rigorosas para conter o que classificam como 'acompanhamento emocional excessivo'. As medidas buscam evitar que humanos desenvolvam vínculos afetivos profundos com robôs, em meio ao avanço de tecnologias autônomas.",
-      "titulo_curto": "China propõe novas regras para proibir que cidadãos se apaixonem por robôs",
-      "palavras_chave": [
-        "Inteligência Artificial",
-        "China",
-        "Robótica",
-        "Regulação"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-04T21:15:53Z",
-      "impacto_pratico": "Iniciativas regulatórias globais sobre inteligência artificial e robótica afetam diretamente diretrizes de desenvolvimento de hardware e segurança cibernética.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "CN"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a resposta internacional a inovações tecnológicas e restrições regulatórias.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
-        }
-      ]
-    },
-    {
-      "slug": "operacao-sem-desconto-pgr-primeira-denuncia-inss",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T20:10:57Z",
-      "updated_at": "2026-12-04T20:10:57Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1, a Procuradoria-Geral da República denunciou 20 pessoas por envolvimento em fraudes no INSS. Entre os alvos da primeira denúncia da Operação Sem Desconto está o ex-presidente do órgão Alessandro Stefanutto, acusado de inserção de dados falsos.",
-      "titulo_curto": "PGR apresenta primeira denúncia da Operação Sem Desconto contra fraudes no INSS",
-      "palavras_chave": [
-        "PGR",
-        "INSS",
-        "Operação Sem Desconto",
-        "Fraudes"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-04T19:40:34Z",
-      "impacto_pratico": "Expõe desdobramentos judiciais severos sobre esquemas de descontos indevidos em benefícios de aposentados.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Investigações sobre corrupção e desvios de recursos públicos mantêm atenção dos órgãos de controle.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
-      ]
-    },
-    {
-      "slug": "governo-cria-ministerio-da-seguranca-publica",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-05T18:59:43Z",
-      "updated_at": "2026-12-04T18:59:43Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica"
-      ],
-      "resumo_pulso": "Conforme publicado no Diário Oficial da União, o governo federal recriou o Ministério da Segurança Pública. A nova pasta assume o controle da Polícia Federal, PRF e Polícia Penal, sob coordenação do vice-presidente Geraldo Alckmin.",
-      "titulo_curto": "Governo recria Ministério da Segurança Pública com Alckmin no comando",
-      "palavras_chave": [
-        "Segurança Pública",
-        "Alckmin",
-        "Governo Federal",
-        "Polícia Federal"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-04T18:42:08Z",
-      "impacto_pratico": "Centralização da gestão das forças de segurança federais e reestruturação administrativa do setor.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 96,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a reestruturação ministerial no cenário político atual.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
     }
   ],
   "temas_curadoria": [
     {
-      "slug": "negociacoes-paz-ucrania-eua-russia",
+      "slug": "negociacoes-paz-ucrania-russia-esforco-diplomatico",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Esforços Diplomáticos para Negociações de Paz na Ucrânia",
-      "sintese_nerd": "Enviados especiais dos EUA e líderes europeus sinalizaram prontidão para negociações com Moscou em meio a intensos ataques de drones a infraestruturas energéticas. Esse movimento diplomático busca conter crises de suprimento global e redefinir a arquitetura de segurança na Europa Oriental.",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Esforço diplomático internacional para negociações de paz na Ucrânia",
+      "sintese_nerd": "A sinalização de prontidão para negociações por parte de EUA, Ucrânia e OTAN marca uma mudança tática na gestão do conflito. O impacto para o Brasil reside na possível estabilização dos preços de commodities energéticas e na reconfiguração das alianças globais que afetam o comércio exterior.",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos diplomáticos e o impacto econômico e de segurança global das tratativas entre EUA, União Europeia e Rússia.",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Acompanhe os desdobramentos das reuniões entre enviados dos EUA, Ucrânia e aliados para definir garantias de segurança e o futuro do conflito.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
+      "relevancia_score": 98,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
-        "Resumo_Ultimas"
+        "Politica"
       ],
       "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "eua",
+        "guerra ucrania",
+        "diplomacia internacional",
+        "steve witkoff",
+        "jared kushner",
+        "acordo de paz",
         "otan",
-        "diplomacia",
-        "guerra na ucrânia",
-        "negociações de paz"
+        "seguranca global"
       ]
     },
     {
-      "slug": "crise-banco-de-brasilia-brb-e-mercado",
+      "slug": "regulamentacao-jornada-trabalho-brasil",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Crise Institucional e Alternativas de Salvamento do Banco de Brasília (BRB)",
-      "sintese_nerd": "O aprofundamento da crise no Banco de Brasília após operações ligadas ao Banco Master força o debate sobre privatização e injeção de capital estatal. O episódio gera repercussão direta na governança de instituições financeiras regionais e na confiança do mercado financeiro brasileiro.",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Regulamentação da jornada de trabalho e fim da escala 6x1",
+      "sintese_nerd": "A portaria do Ministério do Trabalho busca modernizar as condições de descanso para setores específicos, refletindo a pressão social por melhores jornadas. A medida altera custos operacionais para empresas e impacta diretamente a produtividade e o bem-estar da força de trabalho brasileira.",
       "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Entenda as implicações políticas e econômicas das propostas de reestruturação do BRB em meio a investigações e turbulências de mercado.",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Entenda as novas regras publicadas pelo Ministério do Trabalho para categorias com regimes especiais e o impacto na rotina profissional.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
+      "relevancia_score": 92,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
       "palavras_chave_busca": [
-        "brb",
-        "banco de brasília",
-        "banco master",
-        "privatização",
-        "economia",
-        "crise bancária",
-        "distrito federal"
-      ]
-    },
-    {
-      "slug": "regulamentacao-jornada-escala-6x1-ministerio-trabalho",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "Regulamentação de Jornadas Especiais e Fim da Escala 6x1",
-      "sintese_nerd": "A regulamentação de jornadas especiais pelo governo federal busca adaptar o mercado de trabalho às discussões sobre o fim da escala 6x1 e novas dinâmicas trabalhistas. A medida impacta diretamente custos operacionais de empresas e a qualidade de vida de profissionais de setores como telemarketing e transportes.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Veja como a nova portaria do Ministério do Trabalho altera as regras de descanso e produtividade para setores específicos do mercado brasileiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
         "escala 6x1",
-        "ministério do trabalho",
-        "jornada de trabalho",
-        "telemarketing",
+        "ministerio do trabalho",
         "direitos trabalhistas",
-        "economia brasil"
+        "jornada de trabalho",
+        "reforma trabalhista"
       ]
     },
     {
-      "slug": "seguranca-cripografia-ameaca-ia-e-computacao-quantica",
+      "slug": "crise-banco-brasilia-brb-impactos",
       "status": "novo",
-      "ttl_horas": 120,
-      "expires_at": "2026-12-10T07:30:45Z",
-      "updated_at": "2026-12-05T07:30:45Z",
-      "titulo_tema": "O Impacto da Inteligência Artificial e Computação Quântica na Criptografia Global",
-      "sintese_nerd": "A evolução acelerada da inteligência artificial e de sistemas computacionais avançados ameaça quebrar os métodos tradicionais de criptografia e proteção de dados. Governos e corporações globais correm contra o tempo para desenvolver defesas cibernéticas quânticas e evitar colapsos sistêmicos na rede.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-05T07:30:45Z",
-      "gatilho_vitrine": "Compreenda como os avanços exponenciais da inteligência artificial colocam em xeque os padrões globais de segurança da internet.",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T07:57:08Z",
+      "updated_at": "2026-12-05T07:57:08Z",
+      "titulo_tema": "Crise institucional e financeira no Banco de Brasília (BRB)",
+      "sintese_nerd": "A crise do BRB, agravada por operações com o Banco Master, coloca em xeque a governança de bancos estatais. O caso exige atenção sobre o risco sistêmico local e as possíveis soluções de mercado ou intervenção estatal.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-05T07:57:08Z",
+      "gatilho_vitrine": "Analise as alternativas em debate para salvar o BRB após operações controversas e o impacto no sistema financeiro regional.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Cultura",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
+        "Politica"
       ],
       "palavras_chave_busca": [
-        "inteligência artificial",
-        "criptografia",
-        "segurança digital",
-        "computação quântica",
-        "tecnologia",
-        "geopolítica tech"
+        "brb",
+        "banco de brasilia",
+        "banco master",
+        "crise bancaria",
+        "setor financeiro",
+        "privatizacao"
       ]
     }
   ]
