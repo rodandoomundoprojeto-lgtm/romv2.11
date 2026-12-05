@@ -2,53 +2,157 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-05T12:54:29Z",
-  "batch_id": "20261205-1254",
+  "updatedAt": "2026-12-05T13:22:49Z",
+  "batch_id": "20261205-1322",
   "temas_ativos": [
     {
-      "slug": "operacoes-na-baixada-santista-deixaram-trauma-duradouro",
-      "titulo_tema": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
-      "titulo_curto": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
+      "slug": "choques-de-precos-levam-inflacao-ao-pico-de-quatro-anos-no-brasil",
+      "titulo_tema": "Choques de preços e projeção de inflação no Brasil",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T13:22:49Z",
+      "palavras_chave_busca": [
+        "inflação brasil",
+        "choques de preços",
+        "ipca",
+        "mercado financeiro",
+        "subsídios",
+        "reforma tributária",
+        "preço do petróleo"
+      ],
+      "gatilho_vitrine": "Destacar o impacto iminente dos choques globais e domésticos no custo de vida do brasileiro e na condução da política monetária.",
+      "sintese_nerd": "Fatores como a retirada de subsídios, variações no preço do petróleo e os custos da reforma tributária pressionam o custo de vida, elevando a inflação ao patamar mais alto em quatro anos. Essa dinâmica restringe a margem de manobra do Banco Central e encarece o crédito para os consumidores e empresas no país.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "crise-do-rial-iraniano-e-impactos-geopoliticos-no-oriente-medio",
+      "titulo_tema": "Colapso do Rial do Irã e instabilidade regional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-07T01:22:49Z",
+      "palavras_chave_busca": [
+        "irã",
+        "rial iraniano",
+        "sanções dos eua",
+        "governo pezeshkian",
+        "oriente médio",
+        "crise cambial"
+      ],
+      "gatilho_vitrine": "Conectar a derrocada cambial iraniana às tensões geopolíticas globais e à volatilidade dos mercados internacionais de energia.",
+      "sintese_nerd": "A forte desvalorização do rial frente ao dólar, intensificada pelas sanções e pressões econômicas ocidentais, debilita a administração do presidente Masoud Pezeshkian e acirra os conflitos internos e regionais. Esse cenário de instabilidade no Oriente Médio afeta diretamente o fornecimento energético global e a estabilidade dos mercados de commodities.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "congresso-inicia-analise-mp-imposto-do-pecado",
+      "titulo_tema": "Análise da MP do Imposto do Pecado no Congresso",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T13:22:49Z",
+      "palavras_chave_busca": [
+        "imposto do pecado",
+        "congresso nacional",
+        "reforma tributária",
+        "medida provisória",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Monitorar a tramitação legislativa de regras fiscais que impactam diretamente o setor produtivo e o consumo interno.",
+      "sintese_nerd": "A corrida contra o tempo no Congresso para aprovar a Medida Provisória do 'imposto do pecado' reflete o esforço do governo em garantir novas fontes de arrecadação antes do encerramento do ano legislativo. A medida altera tributações sobre produtos específicos, gerando debates intensos entre o ajuste fiscal almejado e os impactos nos preços ao consumidor.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "escalada-dos-ataques-na-ucrania-e-respostas-diplomaticas",
+      "titulo_tema": "Ataques na Ucrânia e alinhamento estratégico internacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 86,
+      "rota_editoria": "/radar",
+      "relevancia_score": 87,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T13:22:49Z",
+      "palavras_chave_busca": [
+        "guerra na ucrânia",
+        "zaporizhzhia",
+        "naftogaz",
+        "apoio britânico",
+        "diplomacia internacional"
+      ],
+      "gatilho_vitrine": "Contextualizar a intensificação dos bombardeios a infraestruturas ucranianas e o papel contínuo das potências europeias na crise.",
+      "sintese_nerd": "A ofensiva russa contra instalações energéticas e áreas residenciais na Ucrânia eleva a pressão humanitária e acentua a resposta diplomática de aliados ocidentais, como o Reino Unido. Essa escalada militar compromete a segurança energética europeia e prolonga o impasse diplomático de longo prazo.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "operacoes-na-baixada-santista-deixaram-trauma-duradouro",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-06T12:54:29Z",
-      "palavras_chave_busca": [
-        "baixada santista",
-        "segurança pública",
-        "agência brasil",
-        "direitos humanos"
+      "updated_at": "2026-12-05T12:54:29Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo"
       ],
+      "titulo_tema": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
+      "resumo_pulso": "Segundo relatório divulgado pela Agência Brasil e produzido pelo Grupo de Estudos dos Novos Ilegalismos da UFF em parceria com a Defensoria Pública, as operações policiais Escudo e Verão deixaram sequelas e traumas profundos em moradores e trabalhadores de comunidades da Baixada Santista entre 2023 e 2025.",
+      "sintese_nerd": "Subsídio acadêmico e institucional para reavaliação de protocolos de segurança pública em regiões vulneráveis do estado de São Paulo.",
+      "titulo_curto": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "baixada santista",
         "segurança pública",
         "agência brasil",
         "direitos humanos"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-05T11:43:00Z",
       "gatilho_vitrine": "Segundo relatório divulgado pela Agência Brasil e produzido pelo Grupo de Estudos dos Novos Ilegalismos da UFF em parceria com a Defensoria Pública, as operações policiais Escudo e Verão deixaram sequelas e traumas profundos em moradores e trabalhadores de comunidades da Baixada Santista entre 2023 e 2025.",
-      "resumo_pulso": "Segundo relatório divulgado pela Agência Brasil e produzido pelo Grupo de Estudos dos Novos Ilegalismos da UFF em parceria com a Defensoria Pública, as operações policiais Escudo e Verão deixaram sequelas e traumas profundos em moradores e trabalhadores de comunidades da Baixada Santista entre 2023 e 2025.",
-      "sintese_nerd": "Subsídio acadêmico e institucional para reavaliação de protocolos de segurança pública em regiões vulneráveis do estado de São Paulo.",
       "impacto_pratico": "Subsídio acadêmico e institucional para reavaliação de protocolos de segurança pública em regiões vulneráveis do estado de São Paulo.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo"
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-05T11:43:00Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "baixada santista",
+        "segurança pública",
+        "agência brasil",
+        "direitos humanos"
+      ]
     },
     {
       "slug": "soro-contra-veneno-abelha-africanizada-testes-finais",
@@ -99,28 +203,20 @@
     },
     {
       "slug": "ia-acelera-conflitos-alerta-inteligencia-britanica",
-      "titulo_tema": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
-      "titulo_curto": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T11:48:25Z",
-      "palavras_chave_busca": [
-        "mi6",
-        "inteligência artificial",
-        "doha forum",
-        "geopolítica",
-        "conflitos"
+      "updated_at": "2026-12-05T12:54:29Z",
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
       ],
+      "titulo_tema": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
+      "resumo_pulso": "Segundo apurações da BBC News e do The New York Times, a chefe do serviço secreto britânico MI6, Blaise Metreweli, alertou no Fórum de Doha que as crises globais estão se fundindo e que a Inteligência Artificial está acelerando perigosamente o ritmo dos combates. O primeiro-ministro do Catar também reforçou na conferência que a diplomacia exige coragem frente ao aumento de tensões.",
+      "sintese_nerd": "Maior volatilidade nos mercados internacionais e revisão de protocolos de segurança cibernética e defesa por governos ocidentais.",
+      "titulo_curto": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "mi6",
         "inteligência artificial",
@@ -128,131 +224,33 @@
         "geopolítica",
         "conflitos"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-05T11:02:33Z",
       "gatilho_vitrine": "Segundo apurações da BBC News e do The New York Times, a chefe do serviço secreto britânico MI6, Blaise Metreweli, alertou no Fórum de Doha que as crises globais estão se fundindo e que a Inteligência Artificial está acelerando perigosamente o ritmo dos combates. O primeiro-ministro do Catar também reforçou na conferência que a diplomacia exige coragem frente ao aumento de tensões.",
-      "resumo_pulso": "Segundo apurações da BBC News e do The New York Times, a chefe do serviço secreto britânico MI6, Blaise Metreweli, alertou no Fórum de Doha que as crises globais estão se fundindo e que a Inteligência Artificial está acelerando perigosamente o ritmo dos combates. O primeiro-ministro do Catar também reforçou na conferência que a diplomacia exige coragem frente ao aumento de tensões.",
-      "sintese_nerd": "Maior volatilidade nos mercados internacionais e revisão de protocolos de segurança cibernética e defesa por governos ocidentais.",
       "impacto_pratico": "Maior volatilidade nos mercados internacionais e revisão de protocolos de segurança cibernética e defesa por governos ocidentais.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "The New York Times",
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 95,
       "paises_envolvidos": [
         "GB",
         "QA",
         "IR",
         "RU"
       ],
-      "veiculos_origem": [
-        "The New York Times",
-        "Al Jazeera English"
-      ],
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
-      ],
-      "data_publicacao": "2026-12-05T11:02:33Z",
-      "updated_at": "2026-12-05T12:54:29Z"
-    },
-    {
-      "slug": "nova-variante-mpox-chega-ao-brasil-alerta-saude",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
-      "sintese_nerd": "A confirmação da nova variante da mpox no Brasil segue o panorama global monitorado pela OMS, exigindo respostas rápidas dos sistemas de saúde pública locais. O impacto recae sobre a capacidade de contenção epidemiológica e a coordenação federal em meio a restrições orçamentárias globais para endemias.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Destaque a chegada da nova variante da mpox ao território nacional e as implicações para a vigilância sanitária do governo federal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Resumo_Ultimas",
-        "Geopolitica_Radar"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "mpox",
-        "oms",
-        "ministerio da saude",
-        "variante mpox brasil",
-        "saude publica",
-        "pandemia"
-      ]
-    },
-    {
-      "slug": "sinal-inedito-apoio-china-acoes-mercados",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "Sinal inédito de apoio da China impulsiona mercados globais",
-      "sintese_nerd": "Pacotes de estímulo sem precedentes por parte de Pequim tentam reverter pressões estruturais de desaceleração, gerando volatilidade de curto prazo nos mercados internacionais. Para o Brasil, o reflexo direto ocorre na cotação de commodities e na dinâmica comercial com o principal parceiro de exportação.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Mostre como as medidas sem precedentes de suporte econômico da China afetam os investimentos globais e as projeções para commodities e países emergentes.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "china",
-        "morgan stanley",
-        "bolsa chinesa",
-        "economia global",
-        "mercados emergentes",
-        "acoes da china"
-      ]
-    },
-    {
-      "slug": "desafio-envelhecimento-populacional-brasil-ministerio-cuidado",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-09T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "O desafio do envelhecimento populacional e as políticas de cuidado no Brasil",
-      "sintese_nerd": "A transição demográfica brasileira impõe urgência na estruturação de políticas públicas voltadas à população idosa e ao mercado de cuidados. O desafio central reside na conciliação de restrições orçamentárias com a expansão da rede de seguridade social exigida pelo envelhecimento rápido da sociedade.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Exponha o debate em torno da criação de estruturas governamentais específicas para atender à crescente população idosa do país.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "envelhecimento",
-        "politica nacional de cuidados",
-        "governo lula",
-        "populacao idosa",
-        "previdencia",
-        "demografia"
-      ]
-    },
-    {
-      "slug": "stf-derruba-adicional-icms-sergipe",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "STF derruba cobrança de adicional de ICMS em Sergipe",
-      "sintese_nerd": "A decisão do Supremo Tribunal Federal de invalidar a cobrança do adicional de ICMS em Sergipe reafirma a estrita observância ao princípio da legalidade tributária. A medida serve de precedente jurídico para outras unidades da federação que tentam elevar a carga fiscal sem respaldo em lei formal.",
-      "rota_editoria": "/politica",
-      "urgencia_score": 86,
-      "data_publicacao": "2026-12-05T10:11:04Z",
-      "gatilho_vitrine": "Informe sobre a decisão do STF declarando inconstitucional o adicional de ICMS em Sergipe por violação ao princípio da legalidade.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "icms",
-        "sergipe",
-        "legalidade tributaria",
-        "supremo tribunal federal",
-        "tributos"
+        "mi6",
+        "inteligência artificial",
+        "doha forum",
+        "geopolítica",
+        "conflitos"
       ]
     },
     {
@@ -304,28 +302,20 @@
     },
     {
       "slug": "ataques-russos-deixam-vitimas-em-quive",
-      "titulo_tema": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
-      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 98,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T08:48:04Z",
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "ataque aéreo",
-        "naftogaz",
-        "kiev"
+      "updated_at": "2026-12-05T12:54:29Z",
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-economy/4192022-russia-launches-massive-attack-on-naftogaz-facilities-in-three-regions.html",
+        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
       ],
+      "titulo_tema": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
+      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
+      "sintese_nerd": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
+      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "ucrânia",
         "rússia",
@@ -333,25 +323,33 @@
         "naftogaz",
         "kiev"
       ],
+      "urgencia_score": 98,
+      "data_publicacao": "2026-12-05T08:30:00Z",
       "gatilho_vitrine": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "sintese_nerd": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
       "impacto_pratico": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Ukrinform",
         "The Kyiv Independent",
         "InfoMoney"
       ],
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-economy/4192022-russia-launches-massive-attack-on-naftogaz-facilities-in-three-regions.html",
-        "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
       ],
-      "data_publicacao": "2026-12-05T08:30:00Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "ataque aéreo",
+        "naftogaz",
+        "kiev"
+      ]
     },
     {
       "slug": "insurgentes-atacam-projeto-minerio-paquistao",
@@ -499,28 +497,19 @@
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
-      "titulo_tema": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
-      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 93,
-      "urgencia_score": 94,
       "ttl_horas": 12,
       "expires_at": "2026-12-06T04:03:17Z",
-      "palavras_chave_busca": [
-        "eua",
-        "fuzilamento",
-        "exército",
-        "nidal hasan",
-        "justiça militar"
+      "updated_at": "2026-12-05T12:54:29Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
       ],
+      "titulo_tema": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
+      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
+      "sintese_nerd": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
+      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "fuzilamento",
@@ -528,21 +517,30 @@
         "nidal hasan",
         "justiça militar"
       ],
+      "urgencia_score": 94,
+      "data_publicacao": "2026-12-05T03:00:00Z",
       "gatilho_vitrine": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "sintese_nerd": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
       "impacto_pratico": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
-      "paises_envolvidos": [
-        "US"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Mundo"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
+      "relevancia_score": 93,
+      "paises_envolvidos": [
+        "US"
       ],
-      "data_publicacao": "2026-12-05T03:00:00Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "eua",
+        "fuzilamento",
+        "exército",
+        "nidal hasan",
+        "justiça militar"
+      ]
     },
     {
       "slug": "lula-montagem-esplanada-cúpula-mercosul",
@@ -873,43 +871,149 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "choques-de-precos-levam-inflacao-ao-pico-de-quatro-anos-no-brasil",
+      "titulo_tema": "Choques de preços e projeção de inflação no Brasil",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-07T13:22:49Z",
+      "palavras_chave_busca": [
+        "inflação brasil",
+        "choques de preços",
+        "ipca",
+        "mercado financeiro",
+        "subsídios",
+        "reforma tributária",
+        "preço do petróleo"
+      ],
+      "gatilho_vitrine": "Destacar o impacto iminente dos choques globais e domésticos no custo de vida do brasileiro e na condução da política monetária.",
+      "sintese_nerd": "Fatores como a retirada de subsídios, variações no preço do petróleo e os custos da reforma tributária pressionam o custo de vida, elevando a inflação ao patamar mais alto em quatro anos. Essa dinâmica restringe a margem de manobra do Banco Central e encarece o crédito para os consumidores e empresas no país.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "crise-do-rial-iraniano-e-impactos-geopoliticos-no-oriente-medio",
+      "titulo_tema": "Colapso do Rial do Irã e instabilidade regional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-07T01:22:49Z",
+      "palavras_chave_busca": [
+        "irã",
+        "rial iraniano",
+        "sanções dos eua",
+        "governo pezeshkian",
+        "oriente médio",
+        "crise cambial"
+      ],
+      "gatilho_vitrine": "Conectar a derrocada cambial iraniana às tensões geopolíticas globais e à volatilidade dos mercados internacionais de energia.",
+      "sintese_nerd": "A forte desvalorização do rial frente ao dólar, intensificada pelas sanções e pressões econômicas ocidentais, debilita a administração do presidente Masoud Pezeshkian e acirra os conflitos internos e regionais. Esse cenário de instabilidade no Oriente Médio afeta diretamente o fornecimento energético global e a estabilidade dos mercados de commodities.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "congresso-inicia-analise-mp-imposto-do-pecado",
+      "titulo_tema": "Análise da MP do Imposto do Pecado no Congresso",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-08T13:22:49Z",
+      "palavras_chave_busca": [
+        "imposto do pecado",
+        "congresso nacional",
+        "reforma tributária",
+        "medida provisória",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Monitorar a tramitação legislativa de regras fiscais que impactam diretamente o setor produtivo e o consumo interno.",
+      "sintese_nerd": "A corrida contra o tempo no Congresso para aprovar a Medida Provisória do 'imposto do pecado' reflete o esforço do governo em garantir novas fontes de arrecadação antes do encerramento do ano legislativo. A medida altera tributações sobre produtos específicos, gerando debates intensos entre o ajuste fiscal almejado e os impactos nos preços ao consumidor.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    },
+    {
+      "slug": "escalada-dos-ataques-na-ucrania-e-respostas-diplomaticas",
+      "titulo_tema": "Ataques na Ucrânia e alinhamento estratégico internacional",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 87,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T13:22:49Z",
+      "palavras_chave_busca": [
+        "guerra na ucrânia",
+        "zaporizhzhia",
+        "naftogaz",
+        "apoio britânico",
+        "diplomacia internacional"
+      ],
+      "gatilho_vitrine": "Contextualizar a intensificação dos bombardeios a infraestruturas ucranianas e o papel contínuo das potências europeias na crise.",
+      "sintese_nerd": "A ofensiva russa contra instalações energéticas e áreas residenciais na Ucrânia eleva a pressão humanitária e acentua a resposta diplomática de aliados ocidentais, como o Reino Unido. Essa escalada militar compromete a segurança energética europeia e prolonga o impasse diplomático de longo prazo.",
+      "data_publicacao": "2026-12-05T13:22:49Z",
+      "updated_at": "2026-12-05T13:22:49Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "operacoes-na-baixada-santista-deixaram-trauma-duradouro",
-      "titulo_curto": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
-      "resumo_pulso": "Segundo relatório divulgado pela Agência Brasil e produzido pelo Grupo de Estudos dos Novos Ilegalismos da UFF em parceria com a Defensoria Pública, as operações policiais Escudo e Verão deixaram sequelas e traumas profundos em moradores e trabalhadores de comunidades da Baixada Santista entre 2023 e 2025.",
-      "impacto_pratico": "Subsídio acadêmico e institucional para reavaliação de protocolos de segurança pública em regiões vulneráveis do estado de São Paulo.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 86,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 10,
-      "veiculos_origem": [
-        "Agência Brasil"
-      ],
+      "expires_at": "2026-12-06T12:54:29Z",
+      "updated_at": "2026-12-05T12:54:29Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo"
       ],
+      "resumo_pulso": "Segundo relatório divulgado pela Agência Brasil e produzido pelo Grupo de Estudos dos Novos Ilegalismos da UFF em parceria com a Defensoria Pública, as operações policiais Escudo e Verão deixaram sequelas e traumas profundos em moradores e trabalhadores de comunidades da Baixada Santista entre 2023 e 2025.",
+      "titulo_curto": "Estudo aponta impacto psicológico e social duradouro das Operações Escudo e Verão na Baixada Santista",
       "palavras_chave": [
         "Baixada Santista",
         "Segurança Pública",
         "Agência Brasil",
         "Direitos Humanos"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-05T11:43:00Z",
+      "impacto_pratico": "Subsídio acadêmico e institucional para reavaliação de protocolos de segurança pública em regiões vulneráveis do estado de São Paulo.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 10,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Relaciona debates sobre diretrizes de segurança pública e atuação de órgãos estatais no país."
+          "motivo_conexao": "Relaciona debates sobre diretrizes de segurança pública e atuação de órgãos estatais no país.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-06T12:54:29Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      ]
     },
     {
       "slug": "soro-contra-veneno-abelha-africanizada-testes-finais",
@@ -951,29 +1055,16 @@
     },
     {
       "slug": "ia-acelera-conflitos-alerta-inteligencia-britanica",
-      "titulo_curto": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
-      "resumo_pulso": "Segundo apurações da BBC News e do The New York Times, a chefe do serviço secreto britânico MI6, Blaise Metreweli, alertou no Fórum de Doha que as crises globais estão se fundindo e que a Inteligência Artificial está acelerando perigosamente o ritmo dos combates. O primeiro-ministro do Catar também reforçou na conferência que a diplomacia exige coragem frente ao aumento de tensões.",
-      "impacto_pratico": "Maior volatilidade nos mercados internacionais e revisão de protocolos de segurança cibernética e defesa por governos ocidentais.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "GB",
-        "QA",
-        "IR",
-        "RU"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "The New York Times",
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-06T11:48:25Z",
+      "updated_at": "2026-12-05T12:54:29Z",
       "fontes_urls": [
         "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
         "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo apurações da BBC News e do The New York Times, a chefe do serviço secreto britânico MI6, Blaise Metreweli, alertou no Fórum de Doha que as crises globais estão se fundindo e que a Inteligência Artificial está acelerando perigosamente o ritmo dos combates. O primeiro-ministro do Catar também reforçou na conferência que a diplomacia exige coragem frente ao aumento de tensões.",
+      "titulo_curto": "Chefe do MI6 alerta em Doha que convergência de conflitos e IA acelera guerras globais",
       "palavras_chave": [
         "MI6",
         "Inteligência Artificial",
@@ -981,16 +1072,29 @@
         "Geopolítica",
         "Conflitos"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-05T11:02:33Z",
+      "impacto_pratico": "Maior volatilidade nos mercados internacionais e revisão de protocolos de segurança cibernética e defesa por governos ocidentais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "The New York Times",
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "GB",
+        "QA",
+        "IR",
+        "RU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Analisa o realinhamento de alianças e o impacto de tensões estratégicas globais."
+          "motivo_conexao": "Analisa o realinhamento de alianças e o impacto de tensões estratégicas globais.",
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
         }
-      ],
-      "expires_at": "2026-12-06T11:48:25Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      ]
     },
     {
       "slug": "stf-derruba-adicional-icms-sergipe",
@@ -1070,28 +1174,16 @@
     },
     {
       "slug": "ataques-russos-deixam-vitimas-em-quive",
-      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
-      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
-      "impacto_pratico": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "urgencia_score": 98,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent",
-        "InfoMoney"
-      ],
+      "expires_at": "2026-12-06T08:48:04Z",
+      "updated_at": "2026-12-05T12:54:29Z",
       "fontes_urls": [
         "https://www.ukrinform.net/rubric-economy/4192022-russia-launches-massive-attack-on-naftogaz-facilities-in-three-regions.html",
         "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
       ],
+      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Kyiv Independent, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações do Grupo Naftogaz em três regiões e deixaram mortos e feridos em Kiev. O Estado-Maior ucraniano reporta intenso esforço de defesa aérea enquanto continua sem confirmação de convite para a cúpula do G20.",
+      "titulo_curto": "Ataques russos em larga escala deixam quatro mortos na Ucrânia e instalações energéticas são alvejadas",
       "palavras_chave": [
         "Ucrânia",
         "Rússia",
@@ -1099,16 +1191,28 @@
         "Naftogaz",
         "Kiev"
       ],
+      "urgencia_score": 98,
       "data_publicacao": "2026-12-05T08:30:00Z",
+      "impacto_pratico": "Aumento da instabilidade no fornecimento de energia na Ucrânia e alerta máximo de segurança em rotas de transporte aéreo e regional na Europa.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Ukrinform",
+        "The Kyiv Independent",
+        "InfoMoney"
+      ],
+      "relevancia_score": 96,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as pressões geopolíticas e restrições econômicas aplicadas no contexto do conflito no Leste Europeu."
+          "motivo_conexao": "Contextualiza as pressões geopolíticas e restrições econômicas aplicadas no contexto do conflito no Leste Europeu.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      ]
     },
     {
       "slug": "insurgentes-atacam-projeto-minerio-paquistao",
@@ -1224,24 +1328,15 @@
     },
     {
       "slug": "eua-fazem-neste-sabado-primeira-execucao-militar-por-fuzilamento",
-      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
-      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
-      "impacto_pratico": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 93,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-06T04:03:17Z",
+      "updated_at": "2026-12-05T12:54:29Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"
       ],
+      "resumo_pulso": "Conforme cobertura do G1 Mundo, o Exército dos Estados Unidos concluiu os trâmites para a execução por fuzilamento do ex-major Nidal Hasan na base de Fort Hood, marcada para as 16h deste sábado. O procedimento contará com a presença de cerca de 70 testemunhas, sendo o primeiro do tipo no país desde a Segunda Guerra Mundial.",
+      "titulo_curto": "Exército dos EUA finaliza preparativos para primeiro fuzilamento militar desde 1945",
       "palavras_chave": [
         "EUA",
         "Fuzilamento",
@@ -1249,16 +1344,25 @@
         "Nidal Hasan",
         "Justiça Militar"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-12-05T03:00:00Z",
+      "impacto_pratico": "Debate intenso no sistema judiciário militar norte-americano sobre os métodos de execução e direitos humanos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 93,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Contextualiza decisões institucionais e judiciais de grande repercussão nos Estados Unidos."
+          "motivo_conexao": "Contextualiza decisões institucionais e judiciais de grande repercussão nos Estados Unidos.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-06T04:03:17Z",
-      "updated_at": "2026-12-05T12:54:29Z"
+      ]
     },
     {
       "slug": "lula-montagem-esplanada-cúpula-mercosul",
@@ -1622,113 +1726,6 @@
           "motivo_conexao": "Acompanha a tramitação de pautas regulatórias estruturantes no Congresso Nacional.",
           "titulo_existente": "Política no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "nova-variante-mpox-chega-ao-brasil-alerta-saude",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-08T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
-      "sintese_nerd": "A confirmação da nova variante da mpox no Brasil segue o panorama global monitorado pela OMS, exigindo respostas rápidas dos sistemas de saúde pública locais. O impacto recae sobre a capacidade de contenção epidemiológica e a coordenação federal em meio a restrições orçamentárias globais para endemias.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Destaque a chegada da nova variante da mpox ao território nacional e as implicações para a vigilância sanitária do governo federal.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "mpox",
-        "oms",
-        "ministerio da saude",
-        "variante mpox brasil",
-        "saude publica",
-        "pandemia"
-      ]
-    },
-    {
-      "slug": "sinal-inedito-apoio-china-acoes-mercados",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "Sinal inédito de apoio da China impulsiona mercados globais",
-      "sintese_nerd": "Pacotes de estímulo sem precedentes por parte de Pequim tentam reverter pressões estruturais de desaceleração, gerando volatilidade de curto prazo nos mercados internacionais. Para o Brasil, o reflexo direto ocorre na cotação de commodities e na dinâmica comercial com o principal parceiro de exportação.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Mostre como as medidas sem precedentes de suporte econômico da China afetam os investimentos globais e as projeções para commodities e países emergentes.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "china",
-        "morgan stanley",
-        "bolsa chinesa",
-        "economia global",
-        "mercados emergentes",
-        "acoes da china"
-      ]
-    },
-    {
-      "slug": "desafio-envelhecimento-populacional-brasil-ministerio-cuidado",
-      "status": "novo",
-      "ttl_horas": 96,
-      "expires_at": "2026-12-09T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "O desafio do envelhecimento populacional e as políticas de cuidado no Brasil",
-      "sintese_nerd": "A transição demográfica brasileira impõe urgência na estruturação de políticas públicas voltadas à população idosa e ao mercado de cuidados. O desafio central reside na conciliação de restrições orçamentárias com a expansão da rede de seguridade social exigida pelo envelhecimento rápido da sociedade.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T10:37:54Z",
-      "gatilho_vitrine": "Exponha o debate em torno da criação de estruturas governamentais específicas para atender à crescente população idosa do país.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "envelhecimento",
-        "politica nacional de cuidados",
-        "governo lula",
-        "populacao idosa",
-        "previdencia",
-        "demografia"
-      ]
-    },
-    {
-      "slug": "stf-derruba-adicional-icms-sergipe",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T10:37:54Z",
-      "titulo_tema": "STF derruba cobrança de adicional de ICMS em Sergipe",
-      "sintese_nerd": "A decisão do Supremo Tribunal Federal de invalidar a cobrança do adicional de ICMS em Sergipe reafirma a estrita observância ao princípio da legalidade tributária. A medida serve de precedente jurídico para outras unidades da federação que tentam elevar a carga fiscal sem respaldo em lei formal.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-05T10:11:04Z",
-      "gatilho_vitrine": "Informe sobre a decisão do STF declarando inconstitucional o adicional de ICMS em Sergipe por violação ao princípio da legalidade.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "icms",
-        "sergipe",
-        "legalidade tributaria",
-        "supremo tribunal federal",
-        "tributos"
       ]
     }
   ]
