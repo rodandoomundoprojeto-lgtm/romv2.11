@@ -2,65 +2,91 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-06T01:48:24Z",
-  "batch_id": "20261206-0148",
+  "updatedAt": "2026-12-06T02:49:35Z",
+  "batch_id": "20261206-0249",
   "temas_ativos": [
     {
-      "slug": "cruzamento-tensao-estreito-hormuz-petroleo-mercados",
+      "slug": "tensao-estreito-hormuz-petroleo-impacto-global",
       "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-08T01:29:16Z",
-      "updated_at": "2026-12-06T01:29:16Z",
-      "titulo_tema": "Incêndio em petroleiros no Estreito de Hormuz intensifica crise energética global",
-      "sintese_nerd": "O registro de múltiplos petroleiros em chamas no Estreito de Hormuz tensiona as rotas estratégicas de escoamento de petróleo bruto, ameaçando elevar os preços globais da commodity. Para a economia brasileira, choques dessa magnitude no mercado de energia pressionam os custos de combustíveis e geram repercussões inflacionárias diretas.",
+      "expires_at": "2026-12-08T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Incêndio em petroleiros no Estreito de Hormuz acende alerta geopolítico",
+      "sintese_nerd": "O incêndio de petroleiros no Estreito de Hormuz, atribuído a rotas e embarques irregulares pelo IRGC, ameaça uma das artérias vitais do suprimento energético mundial. Para o Brasil, qualquer instabilidade severa nessa rota se traduz rapidamente em choques nos preços internacionais do petróleo e pressão sobre os combustíveis internamente.",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T01:29:16Z",
-      "gatilho_vitrine": "Monitorar o impacto imediato da escalada no Oriente Médio sobre os preços globais do petróleo e a inflação importada.",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Destacar o impacto imediato das tensões no Oriente Médio sobre os preços globais do petróleo e a inflação no Brasil.",
       "origem_pipeline": "curadoria",
       "relevancia_score": 95,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
         "estreito de hormuz",
         "petroleiros",
         "iran",
         "petroleo",
-        "mercado de energia",
-        "geopolitica"
+        "geopolitica",
+        "mercado energetico"
       ]
     },
     {
-      "slug": "ataque-hackers-chineses-ia-sistemas-fbi",
+      "slug": "hackers-chineses-ia-sistemas-fbi",
       "status": "novo",
       "ttl_horas": 72,
-      "expires_at": "2026-12-09T01:29:16Z",
-      "updated_at": "2026-12-06T01:29:16Z",
-      "titulo_tema": "Hackers chineses utilizam inteligência artificial para invasão de sistemas do FBI",
-      "sintese_nerd": "O suposto uso de ferramentas avançadas de inteligência artificial por hackers ligados a Pequim para atingir órgãos de segurança dos EUA marca uma nova fase na guerra cibernética global. O episódio eleva o alerta geopolítico sobre a vulnerabilidade de infraestruturas estatais e a necessidade de regulação e defesa tecnológica integrada.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T01:29:16Z",
-      "gatilho_vitrine": "Analisar a nova fronteira da guerra cibernética envolvendo o uso ofensivo de IA por potências estatais.",
+      "expires_at": "2026-12-09T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Hackers chineses utilizam IA para invadir sistemas de inteligência dos EUA",
+      "sintese_nerd": "O suposto uso de inteligência artificial por hackers ligados à China para burlar sistemas do FBI e de agências federais norte-americanas marca uma nova fronteira na guerra cibernética global. Essa escalada tecnológica exige revisões drásticas nas estratégias de defesa digital de governos e corporações em todo o mundo.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Enfatizar a corrida armamentista cibernética e o uso ofensivo de inteligência artificial em disputas entre superpotências.",
       "origem_pipeline": "curadoria",
       "relevancia_score": 90,
-      "categoria_primaria": "Politica",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Geopolitica_Radar",
+        "Politica",
         "Cultura"
       ],
       "palavras_chave_busca": [
         "hackers chineses",
-        "fbi",
         "inteligencia artificial",
+        "fbi",
         "ciberseguranca",
         "geopolitica tech"
       ]
     },
     {
-      "slug": "brasil-avanca-quartas-mundial-vela-rio",
-      "titulo_tema": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
-      "titulo_curto": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
+      "slug": "alta-hospitalar-jair-bolsonaro-brasilia",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-07T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Ex-presidente Jair Bolsonaro recebe alta após internação em Brasília",
+      "sintese_nerd": "Após dias internado no DF Star para tratar complicações pulmonares e intestinais, Jair Bolsonaro prosseguirá com fisioterapia e medicação em casa. O fato encerra temporariamente o ciclo de notícias médicas diretas, mantendo os olhos do cenário político nos desdobramentos de sua atuação partidária.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Atualizar o cenário político nacional com o retorno do ex-presidente ao tratamento ambulatorial em domicílio.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "jair bolsonaro",
+        "alta hospitalar",
+        "politica nacional",
+        "hospital df star",
+        "saude"
+      ]
+    },
+    {
+      "slug": "deputado-federal-jose-rocha-desaparece-trilha-bahia",
+      "titulo_tema": "Deputado federal José Rocha desaparece durante trilha de quadriciclo no oeste da Bahia",
+      "titulo_curto": "Deputado federal José Rocha desaparece durante trilha de quadriciclo no oeste da Bahia",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Cultura",
@@ -70,88 +96,44 @@
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-07T01:48:24Z",
+      "relevancia_score": 89,
+      "urgencia_score": 92,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-06T14:49:35Z",
       "palavras_chave_busca": [
-        "robert scheidt",
-        "mundial de vela",
-        "rio de janeiro",
-        "baía de guanabara"
+        "josé rocha",
+        "união brasil",
+        "bahia",
+        "coribe",
+        "desaparecimento"
       ],
       "palavras_chave": [
-        "robert scheidt",
-        "mundial de vela",
-        "rio de janeiro",
-        "baía de guanabara"
+        "josé rocha",
+        "união brasil",
+        "bahia",
+        "coribe",
+        "desaparecimento"
       ],
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
-      "resumo_pulso": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
-      "sintese_nerd": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
-      "impacto_pratico": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
+      "gatilho_vitrine": "Segundo apuração do G1 Política com informações do Corpo de Bombeiros, o deputado federal José Rocha (União Brasil) desapareceu no sábado (5) enquanto realizava uma trilha de quadriciclo no município de Coribe, na Bahia. Equipes de resgate foram mobilizadas para realizar buscas na região de difícil acesso.",
+      "resumo_pulso": "Segundo apuração do G1 Política com informações do Corpo de Bombeiros, o deputado federal José Rocha (União Brasil) desapareceu no sábado (5) enquanto realizava uma trilha de quadriciclo no município de Coribe, na Bahia. Equipes de resgate foram mobilizadas para realizar buscas na região de difícil acesso.",
+      "sintese_nerd": "Operações de busca e salvamento prosseguem na zona rural baiana com o apoio de bombeiros e autoridades locais.",
+      "impacto_pratico": "Operações de busca e salvamento prosseguem na zona rural baiana com o apoio de bombeiros e autoridades locais.",
       "paises_envolvidos": [
         "BR"
       ],
       "veiculos_origem": [
-        "Agência Brasil (EBC)"
+        "G1 Política"
       ],
       "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj"
+        "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml"
       ],
-      "data_publicacao": "2026-12-05T23:33:00Z",
-      "updated_at": "2026-12-06T01:48:24Z"
+      "data_publicacao": "2026-12-06T01:50:23Z",
+      "updated_at": "2026-12-06T02:49:35Z"
     },
     {
-      "slug": "bolsonaro-recebe-alta-apos-16-dias-internado-brasilia",
-      "titulo_tema": "Ex-presidente Jair Bolsonaro recebe alta hospitalar após 16 dias internado em Brasília",
-      "titulo_curto": "Ex-presidente Jair Bolsonaro recebe alta hospitalar após 16 dias internado em Brasília",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 93,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T23:13:47Z",
-      "palavras_chave_busca": [
-        "jair bolsonaro",
-        "alta hospitalar",
-        "df star",
-        "brasília"
-      ],
-      "palavras_chave": [
-        "jair bolsonaro",
-        "alta hospitalar",
-        "df star",
-        "brasília"
-      ],
-      "gatilho_vitrine": "Segundo apuração do G1 Política e do Poder360, o ex-presidente Jair Bolsonaro recebeu alta médica neste sábado (5) após passar 16 dias internado no hospital DF Star, em Brasília. A equipe médica destacou que ele continuará com tratamento clínico domiciliar e sessões de fisioterapia.",
-      "resumo_pulso": "Segundo apuração do G1 Política e do Poder360, o ex-presidente Jair Bolsonaro recebeu alta médica neste sábado (5) após passar 16 dias internado no hospital DF Star, em Brasília. A equipe médica destacou que ele continuará com tratamento clínico domiciliar e sessões de fisioterapia.",
-      "sintese_nerd": "Retorno ao acompanhamento médico ambulatorial e continuidade da recuperação em ambiente residencial.",
-      "impacto_pratico": "Retorno ao acompanhamento médico ambulatorial e continuidade da recuperação em ambiente residencial.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "G1 Política",
-        "Poder360"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"
-      ],
-      "data_publicacao": "2026-12-05T22:59:51Z",
-      "updated_at": "2026-12-06T01:48:24Z"
-    },
-    {
-      "slug": "lula-passa-por-cirurgias-pele-braço-palpebras-sp",
-      "titulo_tema": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
-      "titulo_curto": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
+      "slug": "ucrania-ataca-fabrica-combustivel-misseis-tver-russia",
+      "titulo_tema": "Ucrânia ataca fábrica de combustível militar na Rússia e resgata 29 cidadãos de áreas ocupadas",
+      "titulo_curto": "Ucrânia ataca fábrica de combustível militar na Rússia e resgata 29 cidadãos de áreas ocupadas",
       "status": "novo",
       "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
@@ -162,38 +144,229 @@
       ],
       "rota_editoria": "/radar",
       "relevancia_score": 92,
-      "urgencia_score": 86,
+      "urgencia_score": 94,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-06T14:49:35Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "tver",
+        "ataque com drones",
+        "evacuação civil"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "tver",
+        "ataque com drones",
+        "evacuação civil"
+      ],
+      "gatilho_vitrine": "Segundo relatórios das Forças Armadas da Ucrânia divulgados pelo The Kyiv Independent e pela agência Ukrinform, mísseis e drones ucranianos atingiram uma usina química na região russa de Tver, responsável por produzir combustível para mísseis de cruzeiro. Simultaneamente, autoridades em Kiev confirmaram o resgate de 29 cidadãos que viviam em territórios ocupados pelas forças russas.",
+      "resumo_pulso": "Segundo relatórios das Forças Armadas da Ucrânia divulgados pelo The Kyiv Independent e pela agência Ukrinform, mísseis e drones ucranianos atingiram uma usina química na região russa de Tver, responsável por produzir combustível para mísseis de cruzeiro. Simultaneamente, autoridades em Kiev confirmaram o resgate de 29 cidadãos que viviam em territórios ocupados pelas forças russas.",
+      "sintese_nerd": "O ataque visa desestabilizar a cadeia de suprimentos de munição da aviação russa, enquanto as rotas de evacuação civil exigem coordenação diplomática humanitária.",
+      "impacto_pratico": "O ataque visa desestabilizar a cadeia de suprimentos de munição da aviação russa, enquanto as rotas de evacuação civil exigem coordenação diplomática humanitária.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+        "https://www.ukrinform.net/rubric-society/4192030-another-29-ukrainian-citizens-return-to-governmentcontrolled-territory-lubinets.html"
+      ],
+      "data_publicacao": "2026-12-06T01:21:00Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "hackers-chineses-usaram-ia-para-invadir-fbi-eua",
+      "titulo_tema": "EUA investigam invasão em sistemas do FBI por hackers com uso de inteligência artificial",
+      "titulo_curto": "EUA investigam invasão em sistemas do FBI por hackers com uso de inteligência artificial",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 91,
+      "urgencia_score": 93,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-06T14:49:35Z",
+      "palavras_chave_busca": [
+        "fbi",
+        "ciberataque",
+        "inteligência artificial",
+        "china",
+        "estados unidos"
+      ],
+      "palavras_chave": [
+        "fbi",
+        "ciberataque",
+        "inteligência artificial",
+        "china",
+        "estados unidos"
+      ],
+      "gatilho_vitrine": "Conforme apuração divulgada pelo Poder360 com base em agências internacionais, autoridades de inteligência dos Estados Unidos identificaram que hackers vinculados ao governo chinês teriam utilizado ferramentas de IA para invadir sistemas confidenciais do FBI e do Departamento de Agricultura. O caso eleva o alerta no governo americano sobre a ciberespionagem automatizada.",
+      "resumo_pulso": "Conforme apuração divulgada pelo Poder360 com base em agências internacionais, autoridades de inteligência dos Estados Unidos identificaram que hackers vinculados ao governo chinês teriam utilizado ferramentas de IA para invadir sistemas confidenciais do FBI e do Departamento de Agricultura. O caso eleva o alerta no governo americano sobre a ciberespionagem automatizada.",
+      "sintese_nerd": "A detecção de intrusões via IA pode acelerar novas restrições americanas à exportação de tecnologia e semicondutores para a China.",
+      "impacto_pratico": "A detecção de intrusões via IA pode acelerar novas restrições americanas à exportação de tecnologia e semicondutores para a China.",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/"
+      ],
+      "data_publicacao": "2026-12-06T01:20:59Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "croacia-expulsa-coronel-guarda-revolucionaria-ira",
+      "titulo_tema": "Croácia expulsa coronel da Guarda Revolucionária do Irã acusado de conspirações na Europa",
+      "titulo_curto": "Croácia expulsa coronel da Guarda Revolucionária do Irã acusado de conspirações na Europa",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 90,
+      "ttl_horas": 18,
+      "expires_at": "2026-12-06T20:49:35Z",
+      "palavras_chave_busca": [
+        "croácia",
+        "irã",
+        "irgc",
+        "expulsão diplomática",
+        "europa"
+      ],
+      "palavras_chave": [
+        "croácia",
+        "irã",
+        "irgc",
+        "expulsão diplomática",
+        "europa"
+      ],
+      "gatilho_vitrine": "Conforme apuração divulgada pelo veículo Iran International, o governo da Croácia ordenou a expulsão de um coronel da Guarda Revolucionária do Irã (IRGC) que exercia função de adido militar em Zagreb. Investigações de inteligência indicam seu envolvimento na organização de operações clandestinas e sabotagens em território europeu.",
+      "resumo_pulso": "Conforme apuração divulgada pelo veículo Iran International, o governo da Croácia ordenou a expulsão de um coronel da Guarda Revolucionária do Irã (IRGC) que exercia função de adido militar em Zagreb. Investigações de inteligência indicam seu envolvimento na organização de operações clandestinas e sabotagens em território europeu.",
+      "sintese_nerd": "A medida amplia as tensões diplomáticas entre países da União Europeia e Teerã quanto ao monitoramento de agentes estatais iranianos no continente.",
+      "impacto_pratico": "A medida amplia as tensões diplomáticas entre países da União Europeia e Teerã quanto ao monitoramento de agentes estatais iranianos no continente.",
+      "paises_envolvidos": [
+        "HR",
+        "IR"
+      ],
+      "veiculos_origem": [
+        "Iran International"
+      ],
+      "fontes_urls": [
+        "https://www.iranintl.com/en/202612053301"
+      ],
+      "data_publicacao": "2026-12-06T00:14:37Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "brasil-avanca-quartas-mundial-vela-rio",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-07T01:48:24Z",
+      "updated_at": "2026-12-06T01:48:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj"
+      ],
+      "titulo_tema": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
+      "resumo_pulso": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
+      "sintese_nerd": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
+      "titulo_curto": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
+      "rota_editoria": "/cultura",
+      "palavras_chave": [
+        "robert scheidt",
+        "mundial de vela",
+        "rio de janeiro",
+        "baía de guanabara"
+      ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-05T23:33:00Z",
+      "gatilho_vitrine": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
+      "impacto_pratico": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "robert scheidt",
+        "mundial de vela",
+        "rio de janeiro",
+        "baía de guanabara"
+      ]
+    },
+    {
+      "slug": "lula-passa-por-cirurgias-pele-braço-palpebras-sp",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-06T22:16:07Z",
-      "palavras_chave_busca": [
-        "luiz inácio lula da silva",
-        "hospital sírio-libanês",
-        "saúde",
-        "são paulo"
+      "updated_at": "2026-12-06T01:48:24Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"
       ],
+      "titulo_tema": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
+      "resumo_pulso": "Conforme boletim do Hospital Sírio-Libanês e coberturas da Agência Brasil e InfoMoney, o presidente Luiz Inácio Lula da Silva foi submetido a uma cirurgia para retirada de lesão basocelular no braço direito e a uma blefaroplastia bilateral inferior. Os procedimentos ocorreram sem intercorrências.",
+      "sintese_nerd": "Retomada das atividades habituais prevista para segunda-feira (7) após repouso médico.",
+      "titulo_curto": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "luiz inácio lula da silva",
         "hospital sírio-libanês",
         "saúde",
         "são paulo"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-05T22:05:00Z",
       "gatilho_vitrine": "Conforme boletim do Hospital Sírio-Libanês e coberturas da Agência Brasil e InfoMoney, o presidente Luiz Inácio Lula da Silva foi submetido a uma cirurgia para retirada de lesão basocelular no braço direito e a uma blefaroplastia bilateral inferior. Os procedimentos ocorreram sem intercorrências.",
-      "resumo_pulso": "Conforme boletim do Hospital Sírio-Libanês e coberturas da Agência Brasil e InfoMoney, o presidente Luiz Inácio Lula da Silva foi submetido a uma cirurgia para retirada de lesão basocelular no braço direito e a uma blefaroplastia bilateral inferior. Os procedimentos ocorreram sem intercorrências.",
-      "sintese_nerd": "Retomada das atividades habituais prevista para segunda-feira (7) após repouso médico.",
       "impacto_pratico": "Retomada das atividades habituais prevista para segunda-feira (7) após repouso médico.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)",
         "InfoMoney Mercados",
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"
+      "relevancia_score": 92,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-05T22:05:00Z",
-      "updated_at": "2026-12-06T01:48:24Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "luiz inácio lula da silva",
+        "hospital sírio-libanês",
+        "saúde",
+        "são paulo"
+      ]
     },
     {
       "slug": "santarem-registra-aumento-casos-intoxicacao-fumaca",
@@ -338,49 +511,49 @@
     },
     {
       "slug": "mercado-cripto-perde-bilhoes-alerta-eua-ia",
-      "titulo_tema": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
-      "titulo_curto": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-06T18:14:47Z",
-      "palavras_chave_busca": [
-        "criptomoedas",
-        "inteligência artificial",
-        "estados unidos",
-        "mercado financeiro"
+      "updated_at": "2026-12-06T01:48:24Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
       ],
+      "titulo_tema": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
+      "resumo_pulso": "Segundo apuração do G1 Economia, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de criptografia na internet.",
+      "sintese_nerd": "Aumento da volatilidade nos mercados financeiros e necessidade de reforço em protocolos digitais de segurança.",
+      "titulo_curto": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "criptomoedas",
         "inteligência artificial",
         "estados unidos",
         "mercado financeiro"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-05T17:58:07Z",
       "gatilho_vitrine": "Segundo apuração do G1 Economia, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de criptografia na internet.",
-      "resumo_pulso": "Segundo apuração do G1 Economia, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de criptografia na internet.",
-      "sintese_nerd": "Aumento da volatilidade nos mercados financeiros e necessidade de reforço em protocolos digitais de segurança.",
       "impacto_pratico": "Aumento da volatilidade nos mercados financeiros e necessidade de reforço em protocolos digitais de segurança.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 94,
       "paises_envolvidos": [
         "US",
         "BR"
       ],
-      "veiculos_origem": [
-        "G1 Economia"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
-      ],
-      "data_publicacao": "2026-12-05T17:58:07Z",
-      "updated_at": "2026-12-06T01:48:24Z"
+      "palavras_chave_busca": [
+        "criptomoedas",
+        "inteligência artificial",
+        "estados unidos",
+        "mercado financeiro"
+      ]
     },
     {
       "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
@@ -474,53 +647,51 @@
     },
     {
       "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
+      "titulo_tema": "Trump se manifesta e apoia execução por fuzilamento de ex-major nos EUA",
+      "titulo_curto": "Trump se manifesta e apoia execução por fuzilamento de ex-major nos EUA",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T22:16:07Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
-        "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/"
-      ],
-      "titulo_tema": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, Poder360 e G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, recebendo manifestação pública de respaldo da administração de Donald Trump.",
-      "sintese_nerd": "Reacende o debate jurídico nacional e internacional sobre a aplicação da pena capital no sistema de justiça militar dos Estados Unidos.",
-      "titulo_curto": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "eua",
-        "pena de morte",
-        "fuzilamento",
-        "nidal hasan",
-        "exército americano"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "gatilho_vitrine": "Segundo apuração da BBC News Brasil, Poder360 e G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, recebendo manifestação pública de respaldo da administração de Donald Trump.",
-      "impacto_pratico": "Reacende o debate jurídico nacional e internacional sobre a aplicação da pena capital no sistema de justiça militar dos Estados Unidos.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "Poder360",
-        "G1 Mundo"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "US"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 97,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-06T15:12:32Z",
       "palavras_chave_busca": [
-        "eua",
-        "pena de morte",
-        "fuzilamento",
+        "donald trump",
         "nidal hasan",
-        "exército americano"
-      ]
+        "execução militar",
+        "estados unidos",
+        "justiça militar"
+      ],
+      "palavras_chave": [
+        "donald trump",
+        "nidal hasan",
+        "execução militar",
+        "estados unidos",
+        "justiça militar"
+      ],
+      "gatilho_vitrine": "Conforme atualização do G1 Mundo e BBC News Brasil, o presidente dos Estados Unidos, Donald Trump, manifestou respaldo público à execução por fuzilamento do ex-major Nidal Hasan, classificando a medida como um ato de justiça pelas 13 vítimas mortas em Fort Hood. A punição militar no Texas marca a primeira execução desse tipo promovida pelas Forças Armadas americanas desde 1945.",
+      "resumo_pulso": "Conforme atualização do G1 Mundo e BBC News Brasil, o presidente dos Estados Unidos, Donald Trump, manifestou respaldo público à execução por fuzilamento do ex-major Nidal Hasan, classificando a medida como um ato de justiça pelas 13 vítimas mortas em Fort Hood. A punição militar no Texas marca a primeira execução desse tipo promovida pelas Forças Armadas americanas desde 1945.",
+      "sintese_nerd": "A decisão consolida o endurecimento de penas na justiça militar americana e gera debates sobre precedentes de execuções federais sob a gestão Trump.",
+      "impacto_pratico": "A decisão consolida o endurecimento de penas na justiça militar americana e gera debates sobre precedentes de execuções federais sob a gestão Trump.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "BBC News Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/trump-se-manifesta-apos-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
+      "updated_at": "2026-12-06T02:49:35Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -708,306 +879,273 @@
         "agência brasil",
         "direitos humanos"
       ]
-    },
-    {
-      "slug": "soro-contra-veneno-abelha-africanizada-testes-finais",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T11:48:25Z",
-      "updated_at": "2026-12-05T11:48:25Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-saude/soro-contra-veneno-de-abelhas-africanizadas-chega-a-fase-final-de-testes/"
-      ],
-      "titulo_tema": "Consórcio público conclui fase final de testes de soro contra veneno de abelha africanizada",
-      "resumo_pulso": "Segundo informações do Poder360, um consórcio liderado por instituições públicas de pesquisa no Brasil concluiu os testes clínicos do primeiro soro específico contra o veneno de abelhas africanizadas. O lote do medicamento agora aguarda trâmites regulatórios para integração à rede do SUS.",
-      "sintese_nerd": "Amplia a capacidade da rede de emergência do SUS no tratamento de picadas múltiplas e ataques graves de insetos peçonhentos.",
-      "titulo_curto": "Consórcio público conclui fase final de testes de soro contra veneno de abelha africanizada",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "soro antiveneno",
-        "abelha africanizada",
-        "sus",
-        "saúde pública",
-        "pesquisa científica"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-12-05T11:33:15Z",
-      "gatilho_vitrine": "Segundo informações do Poder360, um consórcio liderado por instituições públicas de pesquisa no Brasil concluiu os testes clínicos do primeiro soro específico contra o veneno de abelhas africanizadas. O lote do medicamento agora aguarda trâmites regulatórios para integração à rede do SUS.",
-      "impacto_pratico": "Amplia a capacidade da rede de emergência do SUS no tratamento de picadas múltiplas e ataques graves de insetos peçonhentos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "soro antiveneno",
-        "abelha africanizada",
-        "sus",
-        "saúde pública",
-        "pesquisa científica"
-      ]
-    },
-    {
-      "slug": "ia-acelera-conflitos-alerta-inteligencia-britanica",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T11:48:25Z",
-      "updated_at": "2026-12-05T17:18:53Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
-      ],
-      "titulo_tema": "Chefe do MI6 alerta no Catar que convergência de conflitos globais e IA acelera guerras",
-      "resumo_pulso": "Conforme apuração do The New York Times, a chefe do serviço secreto britânico MI6 alertou que crises globais estão se fundindo, com destaque para as ameaças envolvendo Rússia e Irã. O relatório reforça que a inteligência artificial acelera o ritmo dos combates e torna os conflitos mais difíceis de encerrar.",
-      "sintese_nerd": "Acelera o escrutínio sobre regulamentações globais de inteligência artificial e segurança cibernética.",
-      "titulo_curto": "Chefe do MI6 alerta no Catar que convergência de conflitos globais e IA acelera guerras",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "mi6",
-        "inteligência artificial",
-        "geopolítica",
-        "rússia",
-        "irã"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-12-05T11:02:33Z",
-      "gatilho_vitrine": "Conforme apuração do The New York Times, a chefe do serviço secreto britânico MI6 alertou que crises globais estão se fundindo, com destaque para as ameaças envolvendo Rússia e Irã. O relatório reforça que a inteligência artificial acelera o ritmo dos combates e torna os conflitos mais difíceis de encerrar.",
-      "impacto_pratico": "Acelera o escrutínio sobre regulamentações globais de inteligência artificial e segurança cibernética.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "GB",
-        "RU",
-        "IR",
-        "QA"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "mi6",
-        "inteligência artificial",
-        "geopolítica",
-        "rússia",
-        "irã"
-      ]
-    },
-    {
-      "slug": "stf-derruba-adicional-icms-sergipe",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T19:28:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
-      ],
-      "titulo_tema": "Alexandre de Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o ministro Alexandre de Moraes pediu vista e suspendeu o julgamento no STF da ação do PSOL que questiona a lei paulista de criação de escolas cívico-militares. A discussão envolve a legalidade da atuação de policiais militares da reserva em unidades de ensino.",
-      "sintese_nerd": "A suspensão mantém temporariamente o status atual do programa em São Paulo até a retomada da votação no plenário do STF.",
-      "titulo_curto": "Alexandre de Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "stf",
-        "alexandre de moraes",
-        "escola civico militar",
-        "sao paulo"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-05T10:11:04Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil, o ministro Alexandre de Moraes pediu vista e suspendeu o julgamento no STF da ação do PSOL que questiona a lei paulista de criação de escolas cívico-militares. A discussão envolve a legalidade da atuação de policiais militares da reserva em unidades de ensino.",
-      "impacto_pratico": "A suspensão mantém temporariamente o status atual do programa em São Paulo até a retomada da votação no plenário do STF.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "alexandre de moraes",
-        "escola civico militar",
-        "sao paulo"
-      ]
-    },
-    {
-      "slug": "binance-anuncia-programa-de-us-10-milhoes-para-cripto-ia",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T09:51:15Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
-      ],
-      "titulo_tema": "Binance lança fundo de US$ 10 milhões para proteger criptoativos contra riscos de IA",
-      "resumo_pulso": "Conforme apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões para financiar o desenvolvimento de defesas em sistemas de criptografia contra ameaças trazidas por avanços em inteligência artificial. A iniciativa busca mitigar vulnerabilidades estruturais no mercado global de criptomoedas.",
-      "sintese_nerd": "Fortalecimento de protocolos de segurança para investidores e plataformas de ativos digitais.",
-      "titulo_curto": "Binance lança fundo de US$ 10 milhões para proteger criptoativos contra riscos de IA",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "binance",
-        "criptomoedas",
-        "inteligência artificial",
-        "segurança",
-        "economia"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-05T08:42:44Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões para financiar o desenvolvimento de defesas em sistemas de criptografia contra ameaças trazidas por avanços em inteligência artificial. A iniciativa busca mitigar vulnerabilidades estruturais no mercado global de criptomoedas.",
-      "impacto_pratico": "Fortalecimento de protocolos de segurança para investidores e plataformas de ativos digitais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "binance",
-        "criptomoedas",
-        "inteligência artificial",
-        "segurança",
-        "economia"
-      ]
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "brasil-avanca-quartas-mundial-vela-rio",
-      "titulo_curto": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
-      "resumo_pulso": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
-      "impacto_pratico": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
+      "slug": "deputado-federal-jose-rocha-desaparece-trilha-bahia",
+      "titulo_curto": "Deputado federal José Rocha desaparece durante trilha de quadriciclo no oeste da Bahia",
+      "resumo_pulso": "Segundo apuração do G1 Política com informações do Corpo de Bombeiros, o deputado federal José Rocha (União Brasil) desapareceu no sábado (5) enquanto realizava uma trilha de quadriciclo no município de Coribe, na Bahia. Equipes de resgate foram mobilizadas para realizar buscas na região de difícil acesso.",
+      "impacto_pratico": "Operações de busca e salvamento prosseguem na zona rural baiana com o apoio de bombeiros e autoridades locais.",
       "categoria": "Sociedade_Cultura",
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 85,
+      "urgencia_score": 92,
+      "relevancia_score": 89,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml"
+      ],
+      "palavras_chave": [
+        "José Rocha",
+        "União Brasil",
+        "Bahia",
+        "Coribe",
+        "Desaparecimento"
+      ],
+      "data_publicacao": "2026-12-06T01:50:23Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe as notícias e notas oficiais envolvendo congressistas brasileiros."
+        }
+      ],
+      "expires_at": "2026-12-06T14:49:35Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "ucrania-ataca-fabrica-combustivel-misseis-tver-russia",
+      "titulo_curto": "Ucrânia ataca fábrica de combustível militar na Rússia e resgata 29 cidadãos de áreas ocupadas",
+      "resumo_pulso": "Segundo relatórios das Forças Armadas da Ucrânia divulgados pelo The Kyiv Independent e pela agência Ukrinform, mísseis e drones ucranianos atingiram uma usina química na região russa de Tver, responsável por produzir combustível para mísseis de cruzeiro. Simultaneamente, autoridades em Kiev confirmaram o resgate de 29 cidadãos que viviam em territórios ocupados pelas forças russas.",
+      "impacto_pratico": "O ataque visa desestabilizar a cadeia de suprimentos de munição da aviação russa, enquanto as rotas de evacuação civil exigem coordenação diplomática humanitária.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+        "https://www.ukrinform.net/rubric-society/4192030-another-29-ukrainian-citizens-return-to-governmentcontrolled-territory-lubinets.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Tver",
+        "Ataque com drones",
+        "Evacuação civil"
+      ],
+      "data_publicacao": "2026-12-06T01:21:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Entenda como a guerra de desgaste militar e econômico afeta a infraestrutura das nações envolvidas."
+        }
+      ],
+      "expires_at": "2026-12-06T14:49:35Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "hackers-chineses-usaram-ia-para-invadir-fbi-eua",
+      "titulo_curto": "EUA investigam invasão em sistemas do FBI por hackers com uso de inteligência artificial",
+      "resumo_pulso": "Conforme apuração divulgada pelo Poder360 com base em agências internacionais, autoridades de inteligência dos Estados Unidos identificaram que hackers vinculados ao governo chinês teriam utilizado ferramentas de IA para invadir sistemas confidenciais do FBI e do Departamento de Agricultura. O caso eleva o alerta no governo americano sobre a ciberespionagem automatizada.",
+      "impacto_pratico": "A detecção de intrusões via IA pode acelerar novas restrições americanas à exportação de tecnologia e semicondutores para a China.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "urgencia_score": 93,
+      "relevancia_score": 91,
+      "nivel_confianca": "media",
+      "ttl_horas": 12,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/hackers-chineses-teriam-usado-ia-para-invadir-sistemas-do-fbi/"
+      ],
+      "palavras_chave": [
+        "FBI",
+        "Ciberataque",
+        "Inteligência Artificial",
+        "China",
+        "Estados Unidos"
+      ],
+      "data_publicacao": "2026-12-06T01:20:59Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política nos Estados Unidos",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Acompanhe o impacto de incidentes de segurança nacional nas diretrizes de Washington."
+        }
+      ],
+      "expires_at": "2026-12-06T14:49:35Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "croacia-expulsa-coronel-guarda-revolucionaria-ira",
+      "titulo_curto": "Croácia expulsa coronel da Guarda Revolucionária do Irã acusado de conspirações na Europa",
+      "resumo_pulso": "Conforme apuração divulgada pelo veículo Iran International, o governo da Croácia ordenou a expulsão de um coronel da Guarda Revolucionária do Irã (IRGC) que exercia função de adido militar em Zagreb. Investigações de inteligência indicam seu envolvimento na organização de operações clandestinas e sabotagens em território europeu.",
+      "impacto_pratico": "A medida amplia as tensões diplomáticas entre países da União Europeia e Teerã quanto ao monitoramento de agentes estatais iranianos no continente.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "HR",
+        "IR"
+      ],
+      "urgencia_score": 90,
       "relevancia_score": 88,
       "nivel_confianca": "alta",
-      "ttl_horas": 24,
-      "horas_em_destaque": 12,
+      "ttl_horas": 18,
+      "horas_em_destaque": 6,
       "veiculos_origem": [
-        "Agência Brasil (EBC)"
+        "Iran International"
       ],
+      "fontes_urls": [
+        "https://www.iranintl.com/en/202612053301"
+      ],
+      "palavras_chave": [
+        "Croácia",
+        "Irã",
+        "IRGC",
+        "Expulsão diplomática",
+        "Europa"
+      ],
+      "data_publicacao": "2026-12-06T00:14:37Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Entenda as medidas diplomáticas e punições estatais em casos de violação de acordos internacionais."
+        }
+      ],
+      "expires_at": "2026-12-06T20:49:35Z",
+      "updated_at": "2026-12-06T02:49:35Z"
+    },
+    {
+      "slug": "brasil-avanca-quartas-mundial-vela-rio",
+      "categoria": "Sociedade_Cultura",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-07T01:48:24Z",
+      "updated_at": "2026-12-06T01:48:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj"
       ],
+      "resumo_pulso": "Segundo apuração da Agência Brasil, a equipe brasileira liderada pelo bicampeão olímpico Robert Scheidt garantiu classificação para as quartas de final da Copa do Mundo de Vela (SSL Gold Cup) na Baía de Guanabara, no Rio de Janeiro, após terminar a fase de grupos na segunda colocação.",
+      "titulo_curto": "Com Robert Scheidt, seleção brasileira avança às quartas de final do Mundial de Vela no Rio",
       "palavras_chave": [
         "Robert Scheidt",
         "Mundial de Vela",
         "Rio de Janeiro",
         "Baía de Guanabara"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-05T23:33:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-07T01:48:24Z",
-      "updated_at": "2026-12-06T01:48:24Z"
-    },
-    {
-      "slug": "bolsonaro-recebe-alta-apos-16-dias-internado-brasilia",
-      "titulo_curto": "Ex-presidente Jair Bolsonaro recebe alta hospitalar após 16 dias internado em Brasília",
-      "resumo_pulso": "Segundo apuração do G1 Política e do Poder360, o ex-presidente Jair Bolsonaro recebeu alta médica neste sábado (5) após passar 16 dias internado no hospital DF Star, em Brasília. A equipe médica destacou que ele continuará com tratamento clínico domiciliar e sessões de fisioterapia.",
-      "impacto_pratico": "Retorno ao acompanhamento médico ambulatorial e continuidade da recuperação em ambiente residencial.",
-      "categoria": "Geopolitica_Relacoes",
+      "impacto_pratico": "Destaque para o esporte nacional e movimentação turística na capital fluminense durante o torneio internacional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 93,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": []
+    },
+    {
+      "slug": "bolsonaro-recebe-alta-apos-16-dias-internado-brasilia",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Política",
-        "Poder360"
-      ],
+      "expires_at": "2026-12-06T23:13:47Z",
+      "updated_at": "2026-12-06T01:48:24Z",
       "fontes_urls": [
         "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Política e do Poder360, o ex-presidente Jair Bolsonaro recebeu alta médica neste sábado (5) após passar 16 dias internado no hospital DF Star, em Brasília. A equipe médica destacou que ele continuará com tratamento clínico domiciliar e sessões de fisioterapia.",
+      "titulo_curto": "Ex-presidente Jair Bolsonaro recebe alta hospitalar após 16 dias internado em Brasília",
       "palavras_chave": [
         "Jair Bolsonaro",
         "alta hospitalar",
         "DF Star",
         "Brasília"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-05T22:59:51Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Política no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanhe os desdobramentos da política nacional e o cenário institucional brasileiro."
-        }
+      "impacto_pratico": "Retorno ao acompanhamento médico ambulatorial e continuidade da recuperação em ambiente residencial.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Política",
+        "Poder360"
       ],
-      "expires_at": "2026-12-06T23:13:47Z",
-      "updated_at": "2026-12-06T01:48:24Z"
-    },
-    {
-      "slug": "lula-passa-por-cirurgias-pele-braço-palpebras-sp",
-      "titulo_curto": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
-      "resumo_pulso": "Conforme boletim do Hospital Sírio-Libanês e coberturas da Agência Brasil e InfoMoney, o presidente Luiz Inácio Lula da Silva foi submetido a uma cirurgia para retirada de lesão basocelular no braço direito e a uma blefaroplastia bilateral inferior. Os procedimentos ocorreram sem intercorrências.",
-      "impacto_pratico": "Retomada das atividades habituais prevista para segunda-feira (7) após repouso médico.",
-      "categoria": "Geopolitica_Relacoes",
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 86,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe os desdobramentos da política nacional e o cenário institucional brasileiro.",
+          "titulo_existente": "Política no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "lula-passa-por-cirurgias-pele-braço-palpebras-sp",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "InfoMoney Mercados",
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-06T22:16:07Z",
+      "updated_at": "2026-12-06T01:48:24Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"
       ],
+      "resumo_pulso": "Conforme boletim do Hospital Sírio-Libanês e coberturas da Agência Brasil e InfoMoney, o presidente Luiz Inácio Lula da Silva foi submetido a uma cirurgia para retirada de lesão basocelular no braço direito e a uma blefaroplastia bilateral inferior. Os procedimentos ocorreram sem intercorrências.",
+      "titulo_curto": "Presidente Lula passa por procedimentos médicos em São Paulo e alta é prevista para segunda-feira",
       "palavras_chave": [
         "Luiz Inácio Lula da Silva",
         "Hospital Sírio-Libanês",
         "saúde",
         "São Paulo"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-05T22:05:00Z",
+      "impacto_pratico": "Retomada das atividades habituais prevista para segunda-feira (7) após repouso médico.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "InfoMoney Mercados",
+        "G1 Política"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Contextualiza a agenda do governo federal e o impacto político das agendas presidenciais."
+          "motivo_conexao": "Contextualiza a agenda do governo federal e o impacto político das agendas presidenciais.",
+          "titulo_existente": "Política no Brasil"
         }
-      ],
-      "expires_at": "2026-12-06T22:16:07Z",
-      "updated_at": "2026-12-06T01:48:24Z"
+      ]
     },
     {
       "slug": "santarem-registra-aumento-casos-intoxicacao-fumaca",
@@ -1126,41 +1264,41 @@
     },
     {
       "slug": "mercado-cripto-perde-bilhoes-alerta-eua-ia",
-      "titulo_curto": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
-      "resumo_pulso": "Segundo apuração do G1 Economia, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de criptografia na internet.",
-      "impacto_pratico": "Aumento da volatilidade nos mercados financeiros e necessidade de reforço em protocolos digitais de segurança.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "US",
-        "BR"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-06T18:14:47Z",
+      "updated_at": "2026-12-06T01:48:24Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Economia, o ecossistema global de criptomoedas registrou perdas superiores a US$ 200 bilhões em menos de 24 horas. A queda ocorreu após o governo dos Estados Unidos alertar que ferramentas de inteligência artificial identificaram falhas críticas em protocolos de criptografia na internet.",
+      "titulo_curto": "Mercado global de criptomoedas despenca após alerta dos EUA sobre falhas de segurança digital por IA",
       "palavras_chave": [
         "criptomoedas",
         "inteligência artificial",
         "Estados Unidos",
         "mercado financeiro"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-05T17:58:07Z",
+      "impacto_pratico": "Aumento da volatilidade nos mercados financeiros e necessidade de reforço em protocolos digitais de segurança.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Analisa os reflexos de oscilações globais e inflação no cenário econômico."
+          "motivo_conexao": "Analisa os reflexos de oscilações globais e inflação no cenário econômico.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-06T18:14:47Z",
-      "updated_at": "2026-12-06T01:48:24Z"
+      ]
     },
     {
       "slug": "escala-5x2-domesticas-o-que-muda-para-patroes",
@@ -1238,44 +1376,42 @@
     },
     {
       "slug": "suprema-corte-eua-negativa-adiamento-fuzilamento-nidal-hasan",
+      "titulo_curto": "Trump se manifesta e apoia execução por fuzilamento de ex-major nos EUA",
+      "resumo_pulso": "Conforme atualização do G1 Mundo e BBC News Brasil, o presidente dos Estados Unidos, Donald Trump, manifestou respaldo público à execução por fuzilamento do ex-major Nidal Hasan, classificando a medida como um ato de justiça pelas 13 vítimas mortas em Fort Hood. A punição militar no Texas marca a primeira execução desse tipo promovida pelas Forças Armadas americanas desde 1945.",
+      "impacto_pratico": "A decisão consolida o endurecimento de penas na justiça militar americana e gera debates sobre precedentes de execuções federais sob a gestão Trump.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T15:12:32Z",
-      "updated_at": "2026-12-05T22:16:07Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
-        "https://www.poder360.com.br/poder-internacional/exercito-dos-eua-executa-por-fuzilamento-ex-militar-nidal-hasan/"
-      ],
-      "resumo_pulso": "Segundo apuração da BBC News Brasil, Poder360 e G1 Mundo, o Exército dos Estados Unidos executou por fuzilamento o ex-major Nidal Hasan após o esgotamento dos recursos judiciais. Trata-se da primeira execução militar americana em décadas e a primeira por fuzilamento no país desde 1945, recebendo manifestação pública de respaldo da administração de Donald Trump.",
-      "titulo_curto": "Exército dos EUA executa por fuzilamento ex-major condenado por atentado em base militar",
-      "palavras_chave": [
-        "EUA",
-        "pena de morte",
-        "fuzilamento",
-        "Nidal Hasan",
-        "Exército americano"
-      ],
-      "urgencia_score": 97,
-      "data_publicacao": "2026-12-05T14:14:35Z",
-      "impacto_pratico": "Reacende o debate jurídico nacional e internacional sobre a aplicação da pena capital no sistema de justiça militar dos Estados Unidos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "Poder360",
-        "G1 Mundo"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 18,
       "paises_envolvidos": [
         "US"
       ],
+      "urgencia_score": 97,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "BBC News Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/trump-se-manifesta-apos-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml"
+      ],
+      "palavras_chave": [
+        "Donald Trump",
+        "Nidal Hasan",
+        "Execução militar",
+        "Estados Unidos",
+        "Justiça militar"
+      ],
+      "data_publicacao": "2026-12-05T14:14:35Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Contextualiza decisões institucionais de impacto profundo na sociedade e no sistema legal dos EUA.",
-          "titulo_existente": "Política nos Estados Unidos"
+          "motivo_conexao": "Acompanhe desdobramentos jurídicos e políticos de decisões da administração norte-americana."
         }
-      ]
+      ],
+      "expires_at": "2026-12-06T15:12:32Z",
+      "updated_at": "2026-12-06T02:49:35Z"
     },
     {
       "slug": "familias-de-vitimas-da-ditadura-recebem-certidao-corrigida",
@@ -1508,225 +1644,75 @@
           "titulo_existente": "O que é uma sanção internacional?"
         }
       ]
-    },
-    {
-      "slug": "stf-derruba-adicional-icms-sergipe",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-07T10:37:54Z",
-      "updated_at": "2026-12-05T19:28:12Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o ministro Alexandre de Moraes pediu vista e suspendeu o julgamento no STF da ação do PSOL que questiona a lei paulista de criação de escolas cívico-militares. A discussão envolve a legalidade da atuação de policiais militares da reserva em unidades de ensino.",
-      "titulo_curto": "Alexandre de Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
-      "palavras_chave": [
-        "STF",
-        "Alexandre de Moraes",
-        "escola civico militar",
-        "Sao Paulo"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-05T10:11:04Z",
-      "impacto_pratico": "A suspensão mantém temporariamente o status atual do programa em São Paulo até a retomada da votação no plenário do STF.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Corte mantém acompanhamento sobre decisões de grande impacto institucional e constitucional.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
-      ]
-    },
-    {
-      "slug": "binance-anuncia-programa-de-us-10-milhoes-para-cripto-ia",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T09:51:15Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Economia, a Binance anunciou um programa de US$ 10 milhões para financiar o desenvolvimento de defesas em sistemas de criptografia contra ameaças trazidas por avanços em inteligência artificial. A iniciativa busca mitigar vulnerabilidades estruturais no mercado global de criptomoedas.",
-      "titulo_curto": "Binance lança fundo de US$ 10 milhões para proteger criptoativos contra riscos de IA",
-      "palavras_chave": [
-        "Binance",
-        "criptomoedas",
-        "inteligência artificial",
-        "segurança",
-        "economia"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-05T08:42:44Z",
-      "impacto_pratico": "Fortalecimento de protocolos de segurança para investidores e plataformas de ativos digitais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Relaciona o impacto de inovações tecnológicas e fundos globais com o ecossistema financeiro.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "ataques-russos-deixam-vitimas-em-quive",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T15:12:32Z",
-      "fontes_urls": [
-        "https://www.ukrinform.net/rubric-ato/4192053-fire-at-critical-infrastructure-facility-in-kaniv-extinguished-after-russian-attack.html",
-        "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/",
-        "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
-      ],
-      "resumo_pulso": "Segundo relatórios atualizados da Ukrinform e The Moscow Times, novas barragens de ataques russos com dezenas de mísseis e drones atingiram instalações críticas na Ucrânia, incluindo um ataque direto em Kaniv e um drone que atingiu civis reunidos em torno de uma árvore de Natal em Zaporizhzhia, resultando em pelo menos 12 mortes.",
-      "titulo_curto": "Ataques russos atingem infraestruturas críticas e deixam 12 mortos na Ucrânia",
-      "palavras_chave": [
-        "Ucrânia",
-        "Rússia",
-        "Ataques",
-        "Zaporizhzhia",
-        "Infraestrutura Crítica"
-      ],
-      "urgencia_score": 99,
-      "data_publicacao": "2026-12-05T08:30:00Z",
-      "impacto_pratico": "Intensificação da crise energética na Ucrânia e alerta máximo para segurança de civis em regiões conflagradas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Ukrinform",
-        "The Kyiv Independent",
-        "The Moscow Times"
-      ],
-      "relevancia_score": 97,
-      "horas_em_destaque": 24,
-      "paises_envolvidos": [
-        "UA",
-        "RU"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as pressões econômicas e geopolíticas decorrentes do conflito no Leste Europeu.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
-      ]
-    },
-    {
-      "slug": "insurgentes-atacam-projeto-minerio-paquistao",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-06T08:48:04Z",
-      "updated_at": "2026-12-05T09:51:15Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-      ],
-      "resumo_pulso": "Segundo autoridades locais e coberturas do The New York Times, insurgentes na província do Baluquistão atacaram o projeto de mineração de Reko Diq. A ofensiva resultou na morte de civis e de um oficial de segurança, enquanto dezenas de pessoas continuam feitas reféns e operações de salvamento prosseguem.",
-      "titulo_curto": "Ataque separatista no Paquistão deixa vítimas e reféns em complexo de mineração",
-      "palavras_chave": [
-        "Paquistão",
-        "Baluquistão",
-        "mineração",
-        "insurgentes",
-        "reféns"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-05T08:29:03Z",
-      "impacto_pratico": "Riscos à segurança de estrangeiros e à estabilidade de investimentos industriais na Ásia Central.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "PK"
-      ],
-      "links_internos_relacionados": []
     }
   ],
   "temas_curadoria": [
     {
-      "slug": "cruzamento-tensao-estreito-hormuz-petroleo-mercados",
+      "slug": "tensao-estreito-hormuz-petroleo-impacto-global",
       "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-08T01:29:16Z",
-      "updated_at": "2026-12-06T01:29:16Z",
-      "titulo_tema": "Incêndio em petroleiros no Estreito de Hormuz intensifica crise energética global",
-      "sintese_nerd": "O registro de múltiplos petroleiros em chamas no Estreito de Hormuz tensiona as rotas estratégicas de escoamento de petróleo bruto, ameaçando elevar os preços globais da commodity. Para a economia brasileira, choques dessa magnitude no mercado de energia pressionam os custos de combustíveis e geram repercussões inflacionárias diretas.",
+      "expires_at": "2026-12-08T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Incêndio em petroleiros no Estreito de Hormuz acende alerta geopolítico",
+      "sintese_nerd": "O incêndio de petroleiros no Estreito de Hormuz, atribuído a rotas e embarques irregulares pelo IRGC, ameaça uma das artérias vitais do suprimento energético mundial. Para o Brasil, qualquer instabilidade severa nessa rota se traduz rapidamente em choques nos preços internacionais do petróleo e pressão sobre os combustíveis internamente.",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T01:29:16Z",
-      "gatilho_vitrine": "Monitorar o impacto imediato da escalada no Oriente Médio sobre os preços globais do petróleo e a inflação importada.",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Destacar o impacto imediato das tensões no Oriente Médio sobre os preços globais do petróleo e a inflação no Brasil.",
       "origem_pipeline": "curadoria",
       "relevancia_score": 95,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
         "estreito de hormuz",
         "petroleiros",
         "iran",
         "petroleo",
-        "mercado de energia",
-        "geopolitica"
+        "geopolitica",
+        "mercado energetico"
       ]
     },
     {
-      "slug": "ataque-hackers-chineses-ia-sistemas-fbi",
+      "slug": "hackers-chineses-ia-sistemas-fbi",
       "status": "novo",
       "ttl_horas": 72,
-      "expires_at": "2026-12-09T01:29:16Z",
-      "updated_at": "2026-12-06T01:29:16Z",
-      "titulo_tema": "Hackers chineses utilizam inteligência artificial para invasão de sistemas do FBI",
-      "sintese_nerd": "O suposto uso de ferramentas avançadas de inteligência artificial por hackers ligados a Pequim para atingir órgãos de segurança dos EUA marca uma nova fase na guerra cibernética global. O episódio eleva o alerta geopolítico sobre a vulnerabilidade de infraestruturas estatais e a necessidade de regulação e defesa tecnológica integrada.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T01:29:16Z",
-      "gatilho_vitrine": "Analisar a nova fronteira da guerra cibernética envolvendo o uso ofensivo de IA por potências estatais.",
+      "expires_at": "2026-12-09T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Hackers chineses utilizam IA para invadir sistemas de inteligência dos EUA",
+      "sintese_nerd": "O suposto uso de inteligência artificial por hackers ligados à China para burlar sistemas do FBI e de agências federais norte-americanas marca uma nova fronteira na guerra cibernética global. Essa escalada tecnológica exige revisões drásticas nas estratégias de defesa digital de governos e corporações em todo o mundo.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Enfatizar a corrida armamentista cibernética e o uso ofensivo de inteligência artificial em disputas entre superpotências.",
       "origem_pipeline": "curadoria",
       "relevancia_score": 90,
-      "categoria_primaria": "Politica",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Geopolitica_Radar",
+        "Politica",
         "Cultura"
       ],
       "palavras_chave_busca": [
         "hackers chineses",
-        "fbi",
         "inteligencia artificial",
+        "fbi",
         "ciberseguranca",
         "geopolitica tech"
       ]
     },
     {
-      "slug": "alta-hospitalar-jair-bolsonaro-cenario-politico",
+      "slug": "alta-hospitalar-jair-bolsonaro-brasilia",
       "status": "novo",
       "ttl_horas": 24,
-      "expires_at": "2026-12-07T01:29:16Z",
-      "updated_at": "2026-12-06T01:29:16Z",
-      "titulo_tema": "Jair Bolsonaro recebe alta médica em Brasília após 16 dias de internação",
-      "sintese_nerd": "Após um longo período de internação hospitalar para tratamento de obstrução intestinal e pneumonia, a alta do ex-presidente encerra um ciclo de cuidados intensivos e viabiliza a transição para fisioterapia domiciliar. O fato recoloca a dinâmica de saúde e articulação política do líder conservador no radar do cenário nacional.",
+      "expires_at": "2026-12-07T01:57:28Z",
+      "updated_at": "2026-12-06T01:57:28Z",
+      "titulo_tema": "Ex-presidente Jair Bolsonaro recebe alta após internação em Brasília",
+      "sintese_nerd": "Após dias internado no DF Star para tratar complicações pulmonares e intestinais, Jair Bolsonaro prosseguirá com fisioterapia e medicação em casa. O fato encerra temporariamente o ciclo de notícias médicas diretas, mantendo os olhos do cenário político nos desdobramentos de sua atuação partidária.",
       "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T01:29:16Z",
-      "gatilho_vitrine": "Acompanhar a repercussão do retorno do ex-presidente às atividades cotidianas e o andamento de sua recuperação clínica.",
+      "data_publicacao": "2026-12-06T01:57:28Z",
+      "gatilho_vitrine": "Atualizar o cenário político nacional com o retorno do ex-presidente ao tratamento ambulatorial em domicílio.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
+      "relevancia_score": 82,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Resumo_Ultimas"
@@ -1735,8 +1721,8 @@
         "jair bolsonaro",
         "alta hospitalar",
         "politica nacional",
-        "saude",
-        "df star"
+        "hospital df star",
+        "saude"
       ]
     }
   ]
