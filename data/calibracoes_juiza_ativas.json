@@ -1,37 +1,53 @@
 {
-  "batch_data": "2026-12-05",
-  "gerado_em": "2026-12-05T07:46:22.206883+00:00",
-  "modelo_juiza": "gemini-3.5-flash-lite",
+  "batch_data": "2026-12-06",
+  "gerado_em": "2026-12-06T07:47:24.493628+00:00",
+  "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade Absoluta em Tensões Regionais do Mercosul",
-      "instrucao_prompt": "Ao reportar cúpulas e encontros presidenciais sul-americanos, incluir imediatamente a repercussão diplomática e o impacto prático em fronteiras e acordos comerciais vigentes.",
+      "titulo_regra": "Filtro de Relevância Internacional e Veto a Ruídos Paroquiais",
+      "instrucao_prompt": "Rejeitar categoricamente matérias de loterias rotineiras (ex: Mega-Sena), desportos locais secundários e incidentes pessoais sem impacto institucional (ex: trilheiros perdidos). Priorizar conexões transfronteiriças, aviação, vistos, câmbio e geopolítica.",
       "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Conexão Direta com Custos de Viagem",
-      "instrucao_prompt": "Sempre que tratar de variações cambiais fortes (como o dólar acima de R$ 5,70), ancorar o texto com dicas práticas de planejamento financeiro para exploradores e viajantes internacionais.",
+      "titulo_regra": "Banimento de Metáforas Envelhecidas e Linguagem Tabuleiro",
+      "instrucao_prompt": "Proibir expressamente o uso de jargões desgastados como 'sacudir o tabuleiro', 'cenário nebuloso', 'resta saber se' ou 'em um mundo globalizado'. A argumentação deve ser direta, fria e sustentada por variáveis cambiais e jurídicas.",
       "prioridade": 4
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Precisão em Precedentes Históricos e Atribuição de Citações",
+      "instrucao_prompt": "Ao cobrir execuções e decisões penais em cortes internacionais, explicitar o contexto temporal histórico (ex: primeiro caso desde 1945) para evidenciar a magnitude jurídica do fato aos leitores.",
+      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Os reflexos econômicos do câmbio elevado para o planejamento de férias de verão no exterior",
-    "Novas regras de jornada de trabalho e o impacto na prestação de serviços turísticos e comerciais",
-    "O cenário do Mercosul após o encontro de cúpula no Uruguai e seus desdobramentos logísticos"
+    "A virada jurídica nos EUA: as repercussões institucionais e globais da primeira execução militar por fuzilamento em oito décadas.",
+    "A taxa turística do Rio em perspectiva comparada: o que a capital fluminense pode aprender com os erros e acertos de Veneza e Amsterdã.",
+    "O futuro da união aduaneira do Mercosul: cenários para o câmbio bilateral e o trânsito de cidadãos caso prevaleçam acordos individuais.",
+    "Rotas de abastecimento no Golfo sob nova mira: a escalada naval nos Emirados Árabes e a pressão sobre os fretes aéreos internacionais."
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Dólar fecha acima de R$ 5,70 e acumula alta de 3,5% na semana nos mercados",
-      "categoria": "Economia e Câmbio",
+      "titulo": "Câmara do Rio de Janeiro adia para terça-feira votação de taxa diária de R$ 15 para turistas",
+      "categoria": "Turismo e Economia Urbana",
       "nota_isencao": 96,
-      "texto_exemplo": "Segundo dados divulgados pela Agência Brasil, o mercado financeiro brasileiro encerrou o dia com a moeda norte-americana cotada acima de R$ 5,70, acumulando valorização de 3,5% na semana.",
-      "justificativa_excelencia": "Apresenta dados factuais rigorosos, linguagem sóbria e apelo direto ao leitor do Rodando o Mundo."
+      "texto_exemplo": "A Câmara Municipal do Rio de Janeiro adiou para a próxima terça-feira a votação do projeto de lei que institui uma taxa de preservação ambiental e turística de R$ 15 ao dia para visitantes sem domicílio na capital. A proposição, que emula modelos consolidados em destinos como Fernando de Noronha e cidades europeias como Veneza, divide o setor hoteleiro e transportadores. O texto estabelece mecanismos eletrônicos de cobrança integrados a meios de hospedagem e portões de entrada rodoviários e aeroportuários.",
+      "justificativa_excelencia": "Articula perfeitamente o impacto financeiro imediato para o viajante, o processo legislativo sem histeria e o paralelo com taxas turísticas globais."
+    },
+    {
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "O Xadrez do Mercosul: Tensões em Montevidéu, Pressões de Washington e o Impacto no Bolso do Viajante",
+      "categoria": "Geopolítica e Relações Internacionais",
+      "nota_isencao": 93,
+      "texto_exemplo": "Quando as capitais do Mercosul entram em rota de colisão regulatória, a fatura não tarda a se manifestar nas casas de câmbio e nas pontes de integração. As recentes divergências expostas em Montevidéu acerca de negociações unilaterais com terceiros países colocam à prova a tarifa externa comum. Para além da retórica entre Brasília e Buenos Aires, o investidor e o viajante de travessia terrestre observam com lupa a estabilidade das compensações em moedas locais e a manutenção dos regimes alfandegários facilitados.",
+      "justificativa_excelencia": "Demonstra a virtude primordial da linha editorial RoM: transformar a alta cúpula diplomática em consequências tangíveis de fronteira, circulação e moeda."
     }
   ]
 }
