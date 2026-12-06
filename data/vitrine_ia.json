@@ -2,124 +2,223 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-06T21:43:52Z",
-  "batch_id": "20261206-2143",
+  "updatedAt": "2026-12-06T22:01:11Z",
+  "batch_id": "20261206-2201",
   "temas_ativos": [
     {
-      "slug": "gambia-adama-barrow-reelected-third-term",
-      "titulo_tema": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
-      "titulo_curto": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
+      "slug": "superquarta-juros-copom-fed-impacto-mercados",
+      "titulo_tema": "Superquarta de juros no Brasil e nos EUA domina a pauta macroeconômica da semana",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
+        "Geopolitica_Radar",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-09T22:01:11Z",
+      "palavras_chave_busca": [
+        "copom",
+        "fed",
+        "taxa selic",
+        "juros eua",
+        "inflação",
+        "câmbio dólar",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto cruzado das decisões monetárias do Copom e do Federal Reserve nos investimentos e no custo de vida no Brasil.",
+      "sintese_nerd": "As decisões de política monetária do Banco Central brasileiro e do Federal Reserve moldam a liquidez global e o câmbio. O desalinhamento ou aperto nas taxas repercute diretamente no custo do crédito e na volatilidade do dólar para o consumidor e empresas no Brasil.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "stf-lei-dosimetria-impacto-pena-bolsonaro",
+      "titulo_tema": "STF apoia Lei da Dosimetria que pode reduzir penas de crimes contra a democracia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-10T22:01:11Z",
+      "palavras_chave_busca": [
+        "stf",
+        "lei da dosimetria",
+        "jair bolsonaro",
+        "poder judiciário",
+        "democracia",
+        "corte suprema"
+      ],
+      "gatilho_vitrine": "Agrupar notícias institucionais sobre as movimentações do Supremo Tribunal Federal e o redobramento de tensões políticas em torno do legado e das penas do ex-presidente.",
+      "sintese_nerd": "A validação pelo Supremo Tribunal Federal de regras de dosimetria da pena altera o cálculo de condenações por crimes contra o Estado Democrático de Direito. A medida repercute intensamente no tabuleiro político nacional e gera divergências entre o governo e a oposição.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "milei-critica-lula-reuniao-ira-argentina",
+      "titulo_tema": "Milei critica aproximação entre Brasil e Irã após encontro de Lula com Pezeshkian",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
       "rota_editoria": "/radar",
-      "relevancia_score": 87,
-      "urgencia_score": 85,
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-08T22:01:11Z",
+      "palavras_chave_busca": [
+        "javier milei",
+        "luiz inácio lula da silva",
+        "irã",
+        "diplomacia",
+        "relações exteriores",
+        "atentados buenos aires"
+      ],
+      "gatilho_vitrine": "Conectar as declarações do presidente argentino sobre a política externa brasileira com os desdobramentos diplomáticos na América do Sul.",
+      "sintese_nerd": "O acirramento verbal entre Javier Milei e o governo brasileiro expõe divergências profundas na projeção internacional dos vizinhos sul-americanos. O histórico de atentados na Argentina e as alianças globais do Brasil movimentam o xadrez diplomático regional.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "drone-ataque-torre-riyadh-houthis-oriente-medio",
+      "titulo_tema": "Ataque de drone dos houthis atinge torre icônica em Riade e eleva tensão no Golfo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-08T10:01:11Z",
+      "palavras_chave_busca": [
+        "houthis",
+        "arábia saudita",
+        "riade",
+        "oriente médio",
+        "conflito regional",
+        "petróleo"
+      ],
+      "gatilho_vitrine": "Alertar para novas escaladas militares no Oriente Médio e seus potenciais reflexos nos preços globais de commodities e energia.",
+      "sintese_nerd": "A investida dos rebeldes houthis contra alvos na capital saudita intensifica o risco de instabilidade nas rotas de energia do Oriente Médio. O cenário mantém governos globais em alerta quanto à segurança de infraestruturas estratégicas e o mercado de petróleo.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "gambia-adama-barrow-reelected-third-term",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-07T21:43:52Z",
-      "palavras_chave_busca": [
-        "gâmbia",
-        "adama barrow",
-        "eleições",
-        "áfrica ocidental"
+      "updated_at": "2026-12-06T21:43:52Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-reelected-for-third-presidential-term?traffic_source=rss"
       ],
+      "titulo_tema": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
+      "resumo_pulso": "Segundo relatórios da Al Jazeera e do The New York Times, o atual presidente da Gâmbia, Adama Barrow, foi reeleito para um terceiro mandato após conquistar 39% dos votos no pequeno país da África Ocidental, derrotando o opositor Ousainou Darboe.",
+      "sintese_nerd": "Altera projeções de transição política democrática prometidas inicialmente pelo líder gambiano.",
+      "titulo_curto": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "gâmbia",
         "adama barrow",
         "eleições",
         "áfrica ocidental"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-06T21:19:03Z",
       "gatilho_vitrine": "Segundo relatórios da Al Jazeera e do The New York Times, o atual presidente da Gâmbia, Adama Barrow, foi reeleito para um terceiro mandato após conquistar 39% dos votos no pequeno país da África Ocidental, derrotando o opositor Ousainou Darboe.",
-      "resumo_pulso": "Segundo relatórios da Al Jazeera e do The New York Times, o atual presidente da Gâmbia, Adama Barrow, foi reeleito para um terceiro mandato após conquistar 39% dos votos no pequeno país da África Ocidental, derrotando o opositor Ousainou Darboe.",
-      "sintese_nerd": "Altera projeções de transição política democrática prometidas inicialmente pelo líder gambiano.",
       "impacto_pratico": "Altera projeções de transição política democrática prometidas inicialmente pelo líder gambiano.",
-      "paises_envolvidos": [
-        "GM"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Al Jazeera English",
         "The New York Times - World"
       ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-reelected-for-third-presidential-term?traffic_source=rss"
+      "relevancia_score": 87,
+      "paises_envolvidos": [
+        "GM"
       ],
-      "data_publicacao": "2026-12-06T21:19:03Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "gâmbia",
+        "adama barrow",
+        "eleições",
+        "áfrica ocidental"
+      ]
     },
     {
       "slug": "chuvas-el-nino-equador-deslizamento-criancas",
-      "titulo_tema": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
-      "titulo_curto": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Ciencia_Clima",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 88,
       "ttl_horas": 24,
       "expires_at": "2026-12-07T21:43:52Z",
-      "palavras_chave_busca": [
-        "equador",
-        "el niño",
-        "deslizamento",
-        "chuvas intensas"
-      ],
-      "palavras_chave": [
-        "equador",
-        "el niño",
-        "deslizamento",
-        "chuvas intensas"
-      ],
-      "gatilho_vitrine": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
-      "resumo_pulso": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
-      "sintese_nerd": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
-      "impacto_pratico": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
-      "paises_envolvidos": [
-        "EC"
-      ],
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "updated_at": "2026-12-06T21:43:52Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
       ],
+      "titulo_tema": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
+      "resumo_pulso": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
+      "sintese_nerd": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
+      "titulo_curto": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "equador",
+        "el niño",
+        "deslizamento",
+        "chuvas intensas"
+      ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-06T21:17:08Z",
-      "updated_at": "2026-12-06T21:43:52Z"
-    },
-    {
-      "slug": "eua-confirmam-caca-f16-atingido-por-engano-ormuz",
-      "titulo_tema": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
-      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
+      "impacto_pratico": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "EC"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 95,
+      "palavras_chave_busca": [
+        "equador",
+        "el niño",
+        "deslizamento",
+        "chuvas intensas"
+      ]
+    },
+    {
+      "slug": "eua-confirmam-caca-f16-atingido-por-engano-ormuz",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-07T21:43:52Z",
-      "palavras_chave_busca": [
-        "f-16",
-        "eua",
-        "estreito de ormuz",
-        "centcom",
-        "acidente militar"
+      "updated_at": "2026-12-06T21:43:52Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
       ],
+      "titulo_tema": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e declarações do Comando Central dos Estados Unidos (Centcom), um caça F-16 americano que caiu próximo ao Estreito de Ormuz foi atingido por engano por outra aeronave militar dos EUA durante operações na região.",
+      "sintese_nerd": "Alerta para riscos operacionais em zonas de alta tensão militar no Oriente Médio e rotas de navegação de petróleo.",
+      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "f-16",
         "eua",
@@ -127,22 +226,31 @@
         "centcom",
         "acidente militar"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-06T21:14:22Z",
       "gatilho_vitrine": "Conforme apuração do G1 Mundo e declarações do Comando Central dos Estados Unidos (Centcom), um caça F-16 americano que caiu próximo ao Estreito de Ormuz foi atingido por engano por outra aeronave militar dos EUA durante operações na região.",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e declarações do Comando Central dos Estados Unidos (Centcom), um caça F-16 americano que caiu próximo ao Estreito de Ormuz foi atingido por engano por outra aeronave militar dos EUA durante operações na região.",
-      "sintese_nerd": "Alerta para riscos operacionais em zonas de alta tensão militar no Oriente Médio e rotas de navegação de petróleo.",
       "impacto_pratico": "Alerta para riscos operacionais em zonas de alta tensão militar no Oriente Médio e rotas de navegação de petróleo.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 94,
       "paises_envolvidos": [
         "US",
         "IR"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
-      ],
-      "data_publicacao": "2026-12-06T21:14:22Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      "palavras_chave_busca": [
+        "f-16",
+        "eua",
+        "estreito de ormuz",
+        "centcom",
+        "acidente militar"
+      ]
     },
     {
       "slug": "eua-exercito-fuzila-nidal-hasan-fort-hood",
@@ -192,134 +300,21 @@
       ]
     },
     {
-      "slug": "ajuste-fiscal-lula-saude-educacao-2026",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Governo descarta cortes na Saúde e Educação antes de pacote de ajuste fiscal",
-      "sintese_nerd": "O governo federal prepara o anúncio de um pacote de contenção de gastos públicos, mas preserva áreas essenciais como saúde e educação para evitar atritos sociais e políticos. A medida busca sinalizar responsabilidade fiscal aos mercados globais sem sacrificar investimentos básicos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Destacar impacto do pacote fiscal nos rumos da economia e das contas públicas brasileiras.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "gastos publicos",
-        "saude",
-        "educacao",
-        "governo lula",
-        "orcamento"
-      ]
-    },
-    {
-      "slug": "ataque-houthis-riad-crise-oriente-medio",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-08T07:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Ataque dos houthis atinge Riad e acirra tensões geopolíticas globais",
-      "sintese_nerd": "O grupo iemenita houthi assumiu autoria de um ataque contra a capital saudita, elevando o risco geopolítico na região do Golfo. A volatilidade impacta diretamente as cadeias de suprimento de energia e a estabilidade dos mercados financeiros internacionais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Monitorar escalada de conflitos no Oriente Médio e reflexos nos preços globais de energia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "houthis",
-        "riad",
-        "oriente medio",
-        "arabia saudita",
-        "petroleo",
-        "conflito geopolitico"
-      ]
-    },
-    {
-      "slug": "milei-critica-lula-cuspula-mercosul",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-07T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Milei ataca Lula e gera nova crise diplomática no Mercosul",
-      "sintese_nerd": "O presidente argentino Javier Milei criticou duramente o governo brasileiro e o discurso de Lula durante a Cúpula do Mercosul. O atrito ideológico enfraquece a integração do bloco sul-americano e gera incertezas sobre acordos comerciais bilaterais.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Acompanhar os desdobramentos diplomáticos entre Brasil e Argentina na pauta regional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "javier milei",
-        "lula",
-        "mercosul",
-        "diplomacia",
-        "argentina",
-        "relacoes exteriores"
-      ]
-    },
-    {
-      "slug": "ia-mercado-trabalho-forum-economico-mundial",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-09T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Fórum Econômico Mundial aponta impacto massivo da IA no emprego até 2032",
-      "sintese_nerd": "O avanço da inteligência artificial deve criar e deslocar dezenas de milhões de empregos globalmente até a próxima década, segundo o Fórum Econômico Mundial. A transição exige requalificação urgente da mão de obra para evitar exclusão digital e desemprego estrutural.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Explorar transformações globais no mercado de trabalho impulsionadas pela adoção acelerada da inteligência artificial.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "inteligencia artificial",
-        "empregos",
-        "forum economico mundial",
-        "mercado de trabalho",
-        "tecnologia",
-        "futuro do trabalho"
-      ]
-    },
-    {
       "slug": "eisenkot-forma-governo-israel-oposicao-netanyahu",
-      "titulo_tema": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
-      "titulo_curto": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 96,
-      "urgencia_score": 97,
       "ttl_horas": 24,
       "expires_at": "2026-12-07T19:49:11Z",
-      "palavras_chave_busca": [
-        "gadi eisenkot",
-        "israel",
-        "benjamin netanyahu",
-        "governo",
-        "parlamento"
+      "updated_at": "2026-12-06T21:43:52Z",
+      "fontes_urls": [
+        "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+        "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml"
       ],
+      "titulo_tema": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
+      "resumo_pulso": "Segundo apuração da Al Jazeera, do New York Times e do G1 Mundo, o líder da oposição israelense Gadi Eisenkot formalizou um acordo para submeter ao Parlamento um novo governo. A articulação visa afastar o premiê Benjamin Netanyahu do poder após semanas de intensas negociações políticas.",
+      "sintese_nerd": "Pode redirecionar a política externa e interna de Israel, alterando diretrizes estratégicas no Oriente Médio.",
+      "titulo_curto": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "gadi eisenkot",
         "israel",
@@ -327,24 +322,32 @@
         "governo",
         "parlamento"
       ],
+      "urgencia_score": 97,
+      "data_publicacao": "2026-12-06T19:26:49Z",
       "gatilho_vitrine": "Segundo apuração da Al Jazeera, do New York Times e do G1 Mundo, o líder da oposição israelense Gadi Eisenkot formalizou um acordo para submeter ao Parlamento um novo governo. A articulação visa afastar o premiê Benjamin Netanyahu do poder após semanas de intensas negociações políticas.",
-      "resumo_pulso": "Segundo apuração da Al Jazeera, do New York Times e do G1 Mundo, o líder da oposição israelense Gadi Eisenkot formalizou um acordo para submeter ao Parlamento um novo governo. A articulação visa afastar o premiê Benjamin Netanyahu do poder após semanas de intensas negociações políticas.",
-      "sintese_nerd": "Pode redirecionar a política externa e interna de Israel, alterando diretrizes estratégicas no Oriente Médio.",
       "impacto_pratico": "Pode redirecionar a política externa e interna de Israel, alterando diretrizes estratégicas no Oriente Médio.",
-      "paises_envolvidos": [
-        "IL"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Al Jazeera English",
         "The New York Times - World",
         "G1 Mundo"
       ],
-      "fontes_urls": [
-        "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-        "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml"
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "IL"
       ],
-      "data_publicacao": "2026-12-06T19:26:49Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "gadi eisenkot",
+        "israel",
+        "benjamin netanyahu",
+        "governo",
+        "parlamento"
+      ]
     },
     {
       "slug": "milei-critica-lula-mercado-sul-atritos",
@@ -884,97 +887,197 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "superquarta-juros-copom-fed-impacto-mercados",
+      "titulo_tema": "Superquarta de juros no Brasil e nos EUA domina a pauta macroeconômica da semana",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-09T22:01:11Z",
+      "palavras_chave_busca": [
+        "copom",
+        "fed",
+        "taxa selic",
+        "juros eua",
+        "inflação",
+        "câmbio dólar",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto cruzado das decisões monetárias do Copom e do Federal Reserve nos investimentos e no custo de vida no Brasil.",
+      "sintese_nerd": "As decisões de política monetária do Banco Central brasileiro e do Federal Reserve moldam a liquidez global e o câmbio. O desalinhamento ou aperto nas taxas repercute diretamente no custo do crédito e na volatilidade do dólar para o consumidor e empresas no Brasil.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "stf-lei-dosimetria-impacto-pena-bolsonaro",
+      "titulo_tema": "STF apoia Lei da Dosimetria que pode reduzir penas de crimes contra a democracia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-10T22:01:11Z",
+      "palavras_chave_busca": [
+        "stf",
+        "lei da dosimetria",
+        "jair bolsonaro",
+        "poder judiciário",
+        "democracia",
+        "corte suprema"
+      ],
+      "gatilho_vitrine": "Agrupar notícias institucionais sobre as movimentações do Supremo Tribunal Federal e o redobramento de tensões políticas em torno do legado e das penas do ex-presidente.",
+      "sintese_nerd": "A validação pelo Supremo Tribunal Federal de regras de dosimetria da pena altera o cálculo de condenações por crimes contra o Estado Democrático de Direito. A medida repercute intensamente no tabuleiro político nacional e gera divergências entre o governo e a oposição.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "milei-critica-lula-reuniao-ira-argentina",
+      "titulo_tema": "Milei critica aproximação entre Brasil e Irã após encontro de Lula com Pezeshkian",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-08T22:01:11Z",
+      "palavras_chave_busca": [
+        "javier milei",
+        "luiz inácio lula da silva",
+        "irã",
+        "diplomacia",
+        "relações exteriores",
+        "atentados buenos aires"
+      ],
+      "gatilho_vitrine": "Conectar as declarações do presidente argentino sobre a política externa brasileira com os desdobramentos diplomáticos na América do Sul.",
+      "sintese_nerd": "O acirramento verbal entre Javier Milei e o governo brasileiro expõe divergências profundas na projeção internacional dos vizinhos sul-americanos. O histórico de atentados na Argentina e as alianças globais do Brasil movimentam o xadrez diplomático regional.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    },
+    {
+      "slug": "drone-ataque-torre-riyadh-houthis-oriente-medio",
+      "titulo_tema": "Ataque de drone dos houthis atinge torre icônica em Riade e eleva tensão no Golfo",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-08T10:01:11Z",
+      "palavras_chave_busca": [
+        "houthis",
+        "arábia saudita",
+        "riade",
+        "oriente médio",
+        "conflito regional",
+        "petróleo"
+      ],
+      "gatilho_vitrine": "Alertar para novas escaladas militares no Oriente Médio e seus potenciais reflexos nos preços globais de commodities e energia.",
+      "sintese_nerd": "A investida dos rebeldes houthis contra alvos na capital saudita intensifica o risco de instabilidade nas rotas de energia do Oriente Médio. O cenário mantém governos globais em alerta quanto à segurança de infraestruturas estratégicas e o mercado de petróleo.",
+      "data_publicacao": "2026-12-06T22:01:11Z",
+      "updated_at": "2026-12-06T22:01:11Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "gambia-adama-barrow-reelected-third-term",
-      "titulo_curto": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
-      "resumo_pulso": "Segundo relatórios da Al Jazeera e do The New York Times, o atual presidente da Gâmbia, Adama Barrow, foi reeleito para um terceiro mandato após conquistar 39% dos votos no pequeno país da África Ocidental, derrotando o opositor Ousainou Darboe.",
-      "impacto_pratico": "Altera projeções de transição política democrática prometidas inicialmente pelo líder gambiano.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "GM"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 87,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "The New York Times - World"
-      ],
+      "expires_at": "2026-12-07T21:43:52Z",
+      "updated_at": "2026-12-06T21:43:52Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-reelected-for-third-presidential-term?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo relatórios da Al Jazeera e do The New York Times, o atual presidente da Gâmbia, Adama Barrow, foi reeleito para um terceiro mandato após conquistar 39% dos votos no pequeno país da África Ocidental, derrotando o opositor Ousainou Darboe.",
+      "titulo_curto": "Adama Barrow vence eleição na Gâmbia e assegura terceiro mandato presidencial",
       "palavras_chave": [
         "Gâmbia",
         "Adama Barrow",
         "Eleições",
         "África Ocidental"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-06T21:19:03Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-07T21:43:52Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      "impacto_pratico": "Altera projeções de transição política democrática prometidas inicialmente pelo líder gambiano.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "The New York Times - World"
+      ],
+      "relevancia_score": 87,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "GM"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "chuvas-el-nino-equador-deslizamento-criancas",
-      "titulo_curto": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
-      "resumo_pulso": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
-      "impacto_pratico": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "EC"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-07T21:43:52Z",
+      "updated_at": "2026-12-06T21:43:52Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
       ],
+      "resumo_pulso": "Conforme reportado pela Al Jazeera, fortes chuvas associadas ao fenômeno climático El Niño causaram um deslizamento de terra que soterrou uma residência no Equador, resultando na morte de cinco crianças. A costa equatoriana também sofre com inundações severas.",
+      "titulo_curto": "Deslizamento provocado por chuvas do El Niño soterra casa e mata cinco crianças no Equador",
       "palavras_chave": [
         "Equador",
         "El Niño",
         "Deslizamento",
         "Chuvas intensas"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-06T21:17:08Z",
+      "impacto_pratico": "Acentua alertas de emergência climática e riscos humanitários na América do Sul devido ao El Niño.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 89,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "EC"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Clima, Amazônia e Transição Energética",
           "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Ilustra os impactos severos de eventos climáticos extremos e do El Niño na região sul-americana."
+          "motivo_conexao": "Ilustra os impactos severos de eventos climáticos extremos e do El Niño na região sul-americana.",
+          "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ],
-      "expires_at": "2026-12-07T21:43:52Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      ]
     },
     {
       "slug": "eua-confirmam-caca-f16-atingido-por-engano-ormuz",
-      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e declarações do Comando Central dos Estados Unidos (Centcom), um caça F-16 americano que caiu próximo ao Estreito de Ormuz foi atingido por engano por outra aeronave militar dos EUA durante operações na região.",
-      "impacto_pratico": "Alerta para riscos operacionais em zonas de alta tensão militar no Oriente Médio e rotas de navegação de petróleo.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "IR"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-07T21:43:52Z",
+      "updated_at": "2026-12-06T21:43:52Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Mundo e declarações do Comando Central dos Estados Unidos (Centcom), um caça F-16 americano que caiu próximo ao Estreito de Ormuz foi atingido por engano por outra aeronave militar dos EUA durante operações na região.",
+      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
       "palavras_chave": [
         "F-16",
         "EUA",
@@ -982,16 +1085,26 @@
         "Centcom",
         "Acidente militar"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-06T21:14:22Z",
+      "impacto_pratico": "Alerta para riscos operacionais em zonas de alta tensão militar no Oriente Médio e rotas de navegação de petróleo.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "US",
+        "IR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Relaciona movimentações militares dos EUA e reflexos em rotas logísticas globais."
+          "motivo_conexao": "Relaciona movimentações militares dos EUA e reflexos em rotas logísticas globais.",
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
-      ],
-      "expires_at": "2026-12-07T21:43:52Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      ]
     },
     {
       "slug": "eua-exercito-fuzila-nidal-hasan-fort-hood",
@@ -1033,27 +1146,16 @@
     },
     {
       "slug": "eisenkot-forma-governo-israel-oposicao-netanyahu",
-      "titulo_curto": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
-      "resumo_pulso": "Segundo apuração da Al Jazeera, do New York Times e do G1 Mundo, o líder da oposição israelense Gadi Eisenkot formalizou um acordo para submeter ao Parlamento um novo governo. A articulação visa afastar o premiê Benjamin Netanyahu do poder após semanas de intensas negociações políticas.",
-      "impacto_pratico": "Pode redirecionar a política externa e interna de Israel, alterando diretrizes estratégicas no Oriente Médio.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "IL"
-      ],
-      "urgencia_score": 97,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "The New York Times - World",
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-07T19:49:11Z",
+      "updated_at": "2026-12-06T21:43:52Z",
       "fontes_urls": [
         "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
         "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração da Al Jazeera, do New York Times e do G1 Mundo, o líder da oposição israelense Gadi Eisenkot formalizou um acordo para submeter ao Parlamento um novo governo. A articulação visa afastar o premiê Benjamin Netanyahu do poder após semanas de intensas negociações políticas.",
+      "titulo_curto": "Opositor de Israel Gadi Eisenkot formaliza acordo para liderar novo governo e substituir Netanyahu",
       "palavras_chave": [
         "Gadi Eisenkot",
         "Israel",
@@ -1061,16 +1163,27 @@
         "Governo",
         "Parlamento"
       ],
+      "urgencia_score": 97,
       "data_publicacao": "2026-12-06T19:26:49Z",
+      "impacto_pratico": "Pode redirecionar a política externa e interna de Israel, alterando diretrizes estratégicas no Oriente Médio.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "The New York Times - World",
+        "G1 Mundo"
+      ],
+      "relevancia_score": 96,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "IL"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Cenário eleitoral e articulações partidárias movimentam disputas políticas no Brasil e nas Américas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza mudanças abruptas de liderança governamental e reconfiguração de alianças políticas."
+          "motivo_conexao": "Contextualiza mudanças abruptas de liderança governamental e reconfiguração de alianças políticas.",
+          "titulo_existente": "Cenário eleitoral e articulações partidárias movimentam disputas políticas no Brasil e nas Américas"
         }
-      ],
-      "expires_at": "2026-12-07T19:49:11Z",
-      "updated_at": "2026-12-06T21:43:52Z"
+      ]
     },
     {
       "slug": "milei-critica-lula-mercado-sul-atritos",
@@ -1676,113 +1789,6 @@
           "motivo_conexao": "Relaciona o impacto de novas rotas logísticas internacionais com a competitividade do comércio exterior sul-americano.",
           "titulo_existente": "Economia no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "ajuste-fiscal-lula-saude-educacao-2026",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Governo descarta cortes na Saúde e Educação antes de pacote de ajuste fiscal",
-      "sintese_nerd": "O governo federal prepara o anúncio de um pacote de contenção de gastos públicos, mas preserva áreas essenciais como saúde e educação para evitar atritos sociais e políticos. A medida busca sinalizar responsabilidade fiscal aos mercados globais sem sacrificar investimentos básicos.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Destacar impacto do pacote fiscal nos rumos da economia e das contas públicas brasileiras.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "gastos publicos",
-        "saude",
-        "educacao",
-        "governo lula",
-        "orcamento"
-      ]
-    },
-    {
-      "slug": "ataque-houthis-riad-crise-oriente-medio",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-08T07:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Ataque dos houthis atinge Riad e acirra tensões geopolíticas globais",
-      "sintese_nerd": "O grupo iemenita houthi assumiu autoria de um ataque contra a capital saudita, elevando o risco geopolítico na região do Golfo. A volatilidade impacta diretamente as cadeias de suprimento de energia e a estabilidade dos mercados financeiros internacionais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Monitorar escalada de conflitos no Oriente Médio e reflexos nos preços globais de energia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "houthis",
-        "riad",
-        "oriente medio",
-        "arabia saudita",
-        "petroleo",
-        "conflito geopolitico"
-      ]
-    },
-    {
-      "slug": "milei-critica-lula-cuspula-mercosul",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-07T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Milei ataca Lula e gera nova crise diplomática no Mercosul",
-      "sintese_nerd": "O presidente argentino Javier Milei criticou duramente o governo brasileiro e o discurso de Lula durante a Cúpula do Mercosul. O atrito ideológico enfraquece a integração do bloco sul-americano e gera incertezas sobre acordos comerciais bilaterais.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Acompanhar os desdobramentos diplomáticos entre Brasil e Argentina na pauta regional.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "javier milei",
-        "lula",
-        "mercosul",
-        "diplomacia",
-        "argentina",
-        "relacoes exteriores"
-      ]
-    },
-    {
-      "slug": "ia-mercado-trabalho-forum-economico-mundial",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-09T19:37:20Z",
-      "updated_at": "2026-12-06T19:37:20Z",
-      "titulo_tema": "Fórum Econômico Mundial aponta impacto massivo da IA no emprego até 2032",
-      "sintese_nerd": "O avanço da inteligência artificial deve criar e deslocar dezenas de milhões de empregos globalmente até a próxima década, segundo o Fórum Econômico Mundial. A transição exige requalificação urgente da mão de obra para evitar exclusão digital e desemprego estrutural.",
-      "rota_editoria": "/cultura",
-      "data_publicacao": "2026-12-06T19:37:20Z",
-      "gatilho_vitrine": "Explorar transformações globais no mercado de trabalho impulsionadas pela adoção acelerada da inteligência artificial.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "inteligencia artificial",
-        "empregos",
-        "forum economico mundial",
-        "mercado de trabalho",
-        "tecnologia",
-        "futuro do trabalho"
       ]
     }
   ]
