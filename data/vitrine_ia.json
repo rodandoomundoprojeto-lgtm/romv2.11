@@ -2,33 +2,104 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-07T21:54:31Z",
-  "batch_id": "20261207-2154",
+  "updatedAt": "2026-12-07T22:19:31Z",
+  "batch_id": "20261207-2219",
   "temas_ativos": [
     {
-      "slug": "anvisa-afasta-diretor-investigado-por-favorecimento",
-      "titulo_tema": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
-      "titulo_curto": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
+      "slug": "novo-pacote-fiscal-governo-lula-impacto-ibovespa-bancos",
+      "titulo_tema": "Novo Pacote Fiscal do Governo Lula e Seus Impactos na Economia e na Bolsa",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Geopolitica_Radar"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 87,
-      "urgencia_score": 85,
+      "rota_editoria": "/economia",
+      "relevancia_score": 98,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T22:19:31Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "governo lula",
+        "ibovespa",
+        "csll 25%",
+        "divida publica",
+        "pec de ajuste fiscal",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destaque na Home as análises de impacto do novo pacote fiscal de Lula nas contas públicas, na Bolsa de Valores e no setor bancário.",
+      "sintese_nerd": "O governo federal apresentou um novo pacote de ajuste fiscal e uma PEC para conter gastos e elevar receitas em cerca de R$ 100 bilhões para 2027, gerando reações imediatas e quedas no Ibovespa e em ações de bancos devido à proposta de elevação da CSLL para 25%. A medida busca estabilizar a trajetória da dívida pública, exigindo forte articulação política no Congresso para sua aprovação.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
+    },
+    {
+      "slug": "mudanca-politica-israel-eisenkot-netanyahu",
+      "titulo_tema": "Crise Política em Israel: Ascensão de Gadi Eisenkot e o Futuro de Netanyahu",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-10T22:19:31Z",
+      "palavras_chave_busca": [
+        "israel",
+        "benjamin netanyahu",
+        "gadi eisenkot",
+        "knesset",
+        "governo de israel",
+        "geopolitica oriente medio"
+      ],
+      "gatilho_vitrine": "Posicione no Radar Geopolítico os desdobramentos da formação do novo governo em Israel e o potencial fim da era Netanyahu.",
+      "sintese_nerd": "O líder da oposição israelense, Gadi Eisenkot, anunciou a formação de uma nova coalizão de governo para aprovação no Knesset, colocando em xeque a longa permanência de Benjamin Netanyahu no poder. Essa guinada institucional pode alterar drasticamente a dinâmica diplomática de Israel no Oriente Médio e repercutir nos mercados globais de energia.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
+    },
+    {
+      "slug": "reajuste-bpc-inss-janeiro",
+      "titulo_tema": "Reajuste do BPC e Benefícios do INSS para 2027",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-08T22:19:31Z",
+      "palavras_chave_busca": [
+        "inss",
+        "bpc",
+        "beneficios inss",
+        "reajuste inss",
+        "instituto nacional do seguro social"
+      ],
+      "gatilho_vitrine": "Atualize a seção de Economia com os detalhes sobre o pagamento do BPC e o calendário de reajustes previdenciários.",
+      "sintese_nerd": "O volume expressivo de buscas pelo termo reflete a apreensão de milhões de beneficiários quanto ao valor do BPC e ao cronograma de reajustes do INSS. Essa dinâmica afeta diretamente o consumo das famílias de baixa renda e pressiona o orçamento fiscal gerido pelo governo federal.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
+    },
+    {
+      "slug": "anvisa-afasta-diretor-investigado-por-favorecimento",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
       "expires_at": "2026-12-08T21:54:31Z",
-      "palavras_chave_busca": [
-        "anvisa",
-        "polícia federal",
-        "investigação",
-        "saúde",
-        "canetas emagrecedoras"
+      "updated_at": "2026-12-07T21:54:31Z",
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-brasil/anvisa-afasta-diretor-investigado-por-favorecer-empresas/"
       ],
+      "titulo_tema": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
+      "resumo_pulso": "Segundo informações do Poder360, a Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira, alvo de inquérito da Polícia Federal que investiga irregularidades e favorecimento a empresas no setor de insumos para canetas emagrecedoras. O diretor-presidente assumiu interinamente a área.",
+      "sintese_nerd": "Afeta a governança interna da agência reguladora e a fiscalização de medicamentos de alto consumo.",
+      "titulo_curto": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
+      "rota_editoria": "/cultura",
       "palavras_chave": [
         "anvisa",
         "polícia federal",
@@ -36,21 +107,30 @@
         "saúde",
         "canetas emagrecedoras"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-07T21:24:38Z",
       "gatilho_vitrine": "Segundo informações do Poder360, a Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira, alvo de inquérito da Polícia Federal que investiga irregularidades e favorecimento a empresas no setor de insumos para canetas emagrecedoras. O diretor-presidente assumiu interinamente a área.",
-      "resumo_pulso": "Segundo informações do Poder360, a Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira, alvo de inquérito da Polícia Federal que investiga irregularidades e favorecimento a empresas no setor de insumos para canetas emagrecedoras. O diretor-presidente assumiu interinamente a área.",
-      "sintese_nerd": "Afeta a governança interna da agência reguladora e a fiscalização de medicamentos de alto consumo.",
       "impacto_pratico": "Afeta a governança interna da agência reguladora e a fiscalização de medicamentos de alto consumo.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Poder360"
       ],
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-brasil/anvisa-afasta-diretor-investigado-por-favorecer-empresas/"
+      "relevancia_score": 87,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-07T21:24:38Z",
-      "updated_at": "2026-12-07T21:54:31Z"
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "anvisa",
+        "polícia federal",
+        "investigação",
+        "saúde",
+        "canetas emagrecedoras"
+      ]
     },
     {
       "slug": "mexico-aumenta-salario-minimo-2027",
@@ -146,62 +226,6 @@
       ]
     },
     {
-      "slug": "pacote-fiscal-governo-lula-cortes-gastos-iof-lci-lca",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-09T20:10:54Z",
-      "updated_at": "2026-12-07T20:10:54Z",
-      "titulo_tema": "Novo pacote de ajuste fiscal do governo Lula inclui PEC de corte de gastos e taxação de IOF em LCI e LCA",
-      "sintese_nerd": "O governo federal apresentou um novo conjunto de medidas combinando PEC de corte de gastos e elevação de receitas para estabilizar a dívida pública, gerando forte volatilidade imediata nos mercados e reação negativa temporária no Ibovespa e Tesouro Direto. A proposta altera regras tributárias e introduz a cobrança de IOF sobre títulos isentos tradicionais, impactando diretamente o planejamento de investidores e a dinâmica dos juros futuros.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T20:10:54Z",
-      "gatilho_vitrine": "Destacar na Vitrine IA e na Busca Contextual as repercussões e desdobramentos práticos do novo pacote fiscal sobre investimentos, mercado financeiro e inflação.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "cortes de gastos",
-        "iof",
-        "lci",
-        "lca",
-        "trabuco",
-        "divida publica"
-      ],
-      "urgencia_score": 91
-    },
-    {
-      "slug": "conflito-russia-ucrania-neutralizacao-tropas-kharkiv",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T08:10:54Z",
-      "updated_at": "2026-12-07T20:10:54Z",
-      "titulo_tema": "Tropas russas são neutralizadas na região de Kharkiv e Ucrânia prepara fundo de apoio empresarial",
-      "sintese_nerd": "O avanço de tropas russas repelidas na região de Kharkiv demonstra a persistência do desgaste militar no leste europeu, enquanto Kiev articula o lançamento de um fundo de suporte a negócios para mitigar riscos de guerra. O cenário geopolítico contínuo afeta diretamente cadeias globais de suprimentos e o custo de commodities essenciais no mercado internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-07T20:10:54Z",
-      "gatilho_vitrine": "Atualizar o radar geopolítico com os mais recentes confrontos no fronte leste europeu e os planos de reconstrução econômica ucranianos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "kharkiv",
-        "zelensky",
-        "guerra",
-        "fundo de apoio"
-      ]
-    },
-    {
       "slug": "senado-pode-votar-projeto-preco-fixo-livro",
       "status": "novo",
       "categoria": "Sociedade_Cultura",
@@ -250,28 +274,21 @@
     },
     {
       "slug": "governo-anuncia-novo-pacote-fiscal-ajuste",
-      "titulo_tema": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
-      "titulo_curto": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 97,
-      "urgencia_score": 96,
       "ttl_horas": 24,
       "expires_at": "2026-12-08T19:58:47Z",
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "pec",
-        "ajuste de contas",
-        "economia",
-        "governo federal"
+      "updated_at": "2026-12-07T21:54:31Z",
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+        "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+        "https://www.nexojornal.com.br/expresso/2026/12/07/novo-ajuste-fiscal-pec-do-ajuste-fiscal-governo-lula"
       ],
+      "titulo_tema": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
+      "resumo_pulso": "Segundo apuração do Poder360, do G1, do Nexo Jornal e da BBC News Brasil, o governo federal detalhou novos desdobramentos de sua proposta de ajuste fiscal projetando impacto de até R$ 645,9 bilhões até 2030. O pacote inclui a PEC de controle de despesas, redução de emendas parlamentares e taxação adicional, gerando repercussão imediata na Bolsa e debates no Congresso.",
+      "sintese_nerd": "Afeta as expectativas inflacionárias, o câmbio, o mercado de capitais e os investimentos públicos a partir de 2027.",
+      "titulo_curto": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "pacote fiscal",
         "pec",
@@ -279,13 +296,11 @@
         "economia",
         "governo federal"
       ],
+      "urgencia_score": 96,
+      "data_publicacao": "2026-12-07T19:50:30Z",
       "gatilho_vitrine": "Segundo apuração do Poder360, do G1, do Nexo Jornal e da BBC News Brasil, o governo federal detalhou novos desdobramentos de sua proposta de ajuste fiscal projetando impacto de até R$ 645,9 bilhões até 2030. O pacote inclui a PEC de controle de despesas, redução de emendas parlamentares e taxação adicional, gerando repercussão imediata na Bolsa e debates no Congresso.",
-      "resumo_pulso": "Segundo apuração do Poder360, do G1, do Nexo Jornal e da BBC News Brasil, o governo federal detalhou novos desdobramentos de sua proposta de ajuste fiscal projetando impacto de até R$ 645,9 bilhões até 2030. O pacote inclui a PEC de controle de despesas, redução de emendas parlamentares e taxação adicional, gerando repercussão imediata na Bolsa e debates no Congresso.",
-      "sintese_nerd": "Afeta as expectativas inflacionárias, o câmbio, o mercado de capitais e os investimentos públicos a partir de 2027.",
       "impacto_pratico": "Afeta as expectativas inflacionárias, o câmbio, o mercado de capitais e os investimentos públicos a partir de 2027.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Poder360",
         "G1 Economia",
@@ -293,13 +308,22 @@
         "Nexo Jornal",
         "InfoMoney"
       ],
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
-        "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
-        "https://www.nexojornal.com.br/expresso/2026/12/07/novo-ajuste-fiscal-pec-do-ajuste-fiscal-governo-lula"
+      "relevancia_score": 97,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-07T19:50:30Z",
-      "updated_at": "2026-12-07T21:54:31Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "pec",
+        "ajuste de contas",
+        "economia",
+        "governo federal"
+      ]
     },
     {
       "slug": "lei-libera-recursos-seguranca-alimentar-el-nino",
@@ -822,76 +846,102 @@
         "saúde",
         "indústria farmacêutica"
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "novo-pacote-fiscal-governo-lula-impacto-ibovespa-bancos",
+      "titulo_tema": "Novo Pacote Fiscal do Governo Lula e Seus Impactos na Economia e na Bolsa",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 98,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T22:19:31Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "governo lula",
+        "ibovespa",
+        "csll 25%",
+        "divida publica",
+        "pec de ajuste fiscal",
+        "mercado financeiro"
+      ],
+      "gatilho_vitrine": "Destaque na Home as análises de impacto do novo pacote fiscal de Lula nas contas públicas, na Bolsa de Valores e no setor bancário.",
+      "sintese_nerd": "O governo federal apresentou um novo pacote de ajuste fiscal e uma PEC para conter gastos e elevar receitas em cerca de R$ 100 bilhões para 2027, gerando reações imediatas e quedas no Ibovespa e em ações de bancos devido à proposta de elevação da CSLL para 25%. A medida busca estabilizar a trajetória da dívida pública, exigindo forte articulação política no Congresso para sua aprovação.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
     },
     {
-      "slug": "ventania-deixa-milhares-sem-luz-sp-congonhas",
+      "slug": "mudanca-politica-israel-eisenkot-netanyahu",
+      "titulo_tema": "Crise Política em Israel: Ascensão de Gadi Eisenkot e o Futuro de Netanyahu",
       "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-08T04:00:41Z",
-      "updated_at": "2026-12-07T16:00:41Z",
-      "fontes_urls": [
-        "https://www.infomoney.com.br/brasil/ventania-deixa-664-mil-imoveis-sem-luz-em-sp-e-afeta-aeroporto-de-congonhas/"
-      ],
-      "titulo_tema": "Ventania severa deixa centenas de milhares sem luz em SP e afeta aeroporto",
-      "resumo_pulso": "Conforme apuração do InfoMoney, rajadas de vento de até 75 km/h provocaram apagões que afetaram mais de 664 mil imóveis na Grande São Paulo e causaram transtornos operacionais no Aeroporto de Congonhas.",
-      "sintese_nerd": "Causa interrupção de serviços essenciais e afeta rotas de voos e deslocamentos na região metropolitana.",
-      "titulo_curto": "Ventania severa deixa centenas de milhares sem luz em SP e afeta aeroporto",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "são paulo",
-        "ventania",
-        "apagão",
-        "aeroporto de congonhas",
-        "clima"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-07T15:53:08Z",
-      "gatilho_vitrine": "Conforme apuração do InfoMoney, rajadas de vento de até 75 km/h provocaram apagões que afetaram mais de 664 mil imóveis na Grande São Paulo e causaram transtornos operacionais no Aeroporto de Congonhas.",
-      "impacto_pratico": "Causa interrupção de serviços essenciais e afeta rotas de voos e deslocamentos na região metropolitana.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 87,
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Cultura"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-10T22:19:31Z",
       "palavras_chave_busca": [
-        "são paulo",
-        "ventania",
-        "apagão",
-        "aeroporto de congonhas",
-        "clima"
-      ]
+        "israel",
+        "benjamin netanyahu",
+        "gadi eisenkot",
+        "knesset",
+        "governo de israel",
+        "geopolitica oriente medio"
+      ],
+      "gatilho_vitrine": "Posicione no Radar Geopolítico os desdobramentos da formação do novo governo em Israel e o potencial fim da era Netanyahu.",
+      "sintese_nerd": "O líder da oposição israelense, Gadi Eisenkot, anunciou a formação de uma nova coalizão de governo para aprovação no Knesset, colocando em xeque a longa permanência de Benjamin Netanyahu no poder. Essa guinada institucional pode alterar drasticamente a dinâmica diplomática de Israel no Oriente Médio e repercutir nos mercados globais de energia.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
+    },
+    {
+      "slug": "reajuste-bpc-inss-janeiro",
+      "titulo_tema": "Reajuste do BPC e Benefícios do INSS para 2027",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-08T22:19:31Z",
+      "palavras_chave_busca": [
+        "inss",
+        "bpc",
+        "beneficios inss",
+        "reajuste inss",
+        "instituto nacional do seguro social"
+      ],
+      "gatilho_vitrine": "Atualize a seção de Economia com os detalhes sobre o pagamento do BPC e o calendário de reajustes previdenciários.",
+      "sintese_nerd": "O volume expressivo de buscas pelo termo reflete a apreensão de milhões de beneficiários quanto ao valor do BPC e ao cronograma de reajustes do INSS. Essa dinâmica afeta diretamente o consumo das famílias de baixa renda e pressiona o orçamento fiscal gerido pelo governo federal.",
+      "data_publicacao": "2026-12-07T22:19:31Z",
+      "updated_at": "2026-12-07T22:19:31Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "anvisa-afasta-diretor-investigado-por-favorecimento",
-      "titulo_curto": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
-      "resumo_pulso": "Segundo informações do Poder360, a Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira, alvo de inquérito da Polícia Federal que investiga irregularidades e favorecimento a empresas no setor de insumos para canetas emagrecedoras. O diretor-presidente assumiu interinamente a área.",
-      "impacto_pratico": "Afeta a governança interna da agência reguladora e a fiscalização de medicamentos de alto consumo.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 87,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Poder360"
-      ],
+      "expires_at": "2026-12-08T21:54:31Z",
+      "updated_at": "2026-12-07T21:54:31Z",
       "fontes_urls": [
         "https://www.poder360.com.br/poder-brasil/anvisa-afasta-diretor-investigado-por-favorecer-empresas/"
       ],
+      "resumo_pulso": "Segundo informações do Poder360, a Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira, alvo de inquérito da Polícia Federal que investiga irregularidades e favorecimento a empresas no setor de insumos para canetas emagrecedoras. O diretor-presidente assumiu interinamente a área.",
+      "titulo_curto": "Anvisa afasta diretor investigado por suposto favorecimento a empresas",
       "palavras_chave": [
         "Anvisa",
         "Polícia Federal",
@@ -899,10 +949,19 @@
         "saúde",
         "canetas emagrecedoras"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-07T21:24:38Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-08T21:54:31Z",
-      "updated_at": "2026-12-07T21:54:31Z"
+      "impacto_pratico": "Afeta a governança interna da agência reguladora e a fiscalização de medicamentos de alto consumo.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "relevancia_score": 87,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "mexico-aumenta-salario-minimo-2027",
@@ -976,25 +1035,15 @@
     },
     {
       "slug": "pacote-governo-preve-taxacao-lci-lca-iof",
-      "titulo_curto": "Novo pacote fiscal prevê taxação de títulos como LCI e LCA com IOF",
-      "resumo_pulso": "Conforme apuração da Agência Brasil e do G1 Economia, o novo pacote fiscal do governo federal contempla a aplicação do Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA, com alíquota equivalente a 5% do Imposto de Renda. A medida visa ampliar a arrecadação e redefinir incentivos no mercado financeiro.",
-      "impacto_pratico": "Altera a rentabilidade de investimentos de renda fixa isentos tradicionais, impactando o mercado imobiliário e do agronegócio.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 93,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 20,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-09T20:10:54Z",
+      "updated_at": "2026-12-07T21:54:31Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
       ],
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do G1 Economia, o novo pacote fiscal do governo federal contempla a aplicação do Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA, com alíquota equivalente a 5% do Imposto de Renda. A medida visa ampliar a arrecadação e redefinir incentivos no mercado financeiro.",
+      "titulo_curto": "Novo pacote fiscal prevê taxação de títulos como LCI e LCA com IOF",
       "palavras_chave": [
         "IOF",
         "LCI",
@@ -1002,16 +1051,26 @@
         "títulos isentos",
         "fazenda"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-12-07T20:10:54Z",
+      "impacto_pratico": "Altera a rentabilidade de investimentos de renda fixa isentos tradicionais, impactando o mercado imobiliário e do agronegócio.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "G1 Economia"
+      ],
+      "relevancia_score": 93,
+      "horas_em_destaque": 20,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona as mudanças tributárias em investimentos com as metas fiscais e o comportamento do mercado."
+          "motivo_conexao": "Relaciona as mudanças tributárias em investimentos com as metas fiscais e o comportamento do mercado.",
+          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ],
-      "expires_at": "2026-12-09T20:10:54Z",
-      "updated_at": "2026-12-07T21:54:31Z"
+      ]
     },
     {
       "slug": "senado-pode-votar-projeto-preco-fixo-livro",
@@ -1047,30 +1106,17 @@
     },
     {
       "slug": "governo-anuncia-novo-pacote-fiscal-ajuste",
-      "titulo_curto": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
-      "resumo_pulso": "Segundo apuração do Poder360, do G1, do Nexo Jornal e da BBC News Brasil, o governo federal detalhou novos desdobramentos de sua proposta de ajuste fiscal projetando impacto de até R$ 645,9 bilhões até 2030. O pacote inclui a PEC de controle de despesas, redução de emendas parlamentares e taxação adicional, gerando repercussão imediata na Bolsa e debates no Congresso.",
-      "impacto_pratico": "Afeta as expectativas inflacionárias, o câmbio, o mercado de capitais e os investimentos públicos a partir de 2027.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 96,
-      "relevancia_score": 97,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "Poder360",
-        "G1 Economia",
-        "BBC News Brasil",
-        "Nexo Jornal",
-        "InfoMoney"
-      ],
+      "expires_at": "2026-12-08T19:58:47Z",
+      "updated_at": "2026-12-07T21:54:31Z",
       "fontes_urls": [
         "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
         "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
         "https://www.nexojornal.com.br/expresso/2026/12/07/novo-ajuste-fiscal-pec-do-ajuste-fiscal-governo-lula"
       ],
+      "resumo_pulso": "Segundo apuração do Poder360, do G1, do Nexo Jornal e da BBC News Brasil, o governo federal detalhou novos desdobramentos de sua proposta de ajuste fiscal projetando impacto de até R$ 645,9 bilhões até 2030. O pacote inclui a PEC de controle de despesas, redução de emendas parlamentares e taxação adicional, gerando repercussão imediata na Bolsa e debates no Congresso.",
+      "titulo_curto": "Governo detalha pacote fiscal com PEC, corte de emendas e alta da CSLL de bancos",
       "palavras_chave": [
         "pacote fiscal",
         "PEC",
@@ -1078,21 +1124,34 @@
         "economia",
         "governo federal"
       ],
+      "urgencia_score": 96,
       "data_publicacao": "2026-12-07T19:50:30Z",
+      "impacto_pratico": "Afeta as expectativas inflacionárias, o câmbio, o mercado de capitais e os investimentos públicos a partir de 2027.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Poder360",
+        "G1 Economia",
+        "BBC News Brasil",
+        "Nexo Jornal",
+        "InfoMoney"
+      ],
+      "relevancia_score": 97,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a análise sobre o impacto do novo pacote fiscal e o cenário econômico nacional."
+          "motivo_conexao": "Complementa a análise sobre o impacto do novo pacote fiscal e o cenário econômico nacional.",
+          "titulo_existente": "Economia no Brasil"
         },
         {
-          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza a revisão de gastos e o pacote fiscal do governo frente às reformas estruturais."
+          "motivo_conexao": "Contextualiza a revisão de gastos e o pacote fiscal do governo frente às reformas estruturais.",
+          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília"
         }
-      ],
-      "expires_at": "2026-12-08T19:58:47Z",
-      "updated_at": "2026-12-07T21:54:31Z"
+      ]
     },
     {
       "slug": "lei-libera-recursos-seguranca-alimentar-el-nino",
@@ -1654,63 +1713,6 @@
           "motivo_conexao": "Explica o contexto de pressões e investigações internacionais sobre governos estrangeiros.",
           "titulo_existente": "O que é uma sanção internacional?"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pacote-fiscal-governo-lula-cortes-gastos-iof-lci-lca",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-09T20:10:54Z",
-      "updated_at": "2026-12-07T20:10:54Z",
-      "titulo_tema": "Novo pacote de ajuste fiscal do governo Lula inclui PEC de corte de gastos e taxação de IOF em LCI e LCA",
-      "sintese_nerd": "O governo federal apresentou um novo conjunto de medidas combinando PEC de corte de gastos e elevação de receitas para estabilizar a dívida pública, gerando forte volatilidade imediata nos mercados e reação negativa temporária no Ibovespa e Tesouro Direto. A proposta altera regras tributárias e introduz a cobrança de IOF sobre títulos isentos tradicionais, impactando diretamente o planejamento de investidores e a dinâmica dos juros futuros.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T20:10:54Z",
-      "gatilho_vitrine": "Destacar na Vitrine IA e na Busca Contextual as repercussões e desdobramentos práticos do novo pacote fiscal sobre investimentos, mercado financeiro e inflação.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "cortes de gastos",
-        "iof",
-        "lci",
-        "lca",
-        "trabuco",
-        "divida publica"
-      ]
-    },
-    {
-      "slug": "conflito-russia-ucrania-neutralizacao-tropas-kharkiv",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T08:10:54Z",
-      "updated_at": "2026-12-07T20:10:54Z",
-      "titulo_tema": "Tropas russas são neutralizadas na região de Kharkiv e Ucrânia prepara fundo de apoio empresarial",
-      "sintese_nerd": "O avanço de tropas russas repelidas na região de Kharkiv demonstra a persistência do desgaste militar no leste europeu, enquanto Kiev articula o lançamento de um fundo de suporte a negócios para mitigar riscos de guerra. O cenário geopolítico contínuo afeta diretamente cadeias globais de suprimentos e o custo de commodities essenciais no mercado internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-07T20:10:54Z",
-      "gatilho_vitrine": "Atualizar o radar geopolítico com os mais recentes confrontos no fronte leste europeu e os planos de reconstrução econômica ucranianos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "kharkiv",
-        "zelensky",
-        "guerra",
-        "fundo de apoio"
       ]
     }
   ]
