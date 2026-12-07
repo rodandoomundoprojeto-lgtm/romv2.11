@@ -2,53 +2,159 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-07T00:58:02Z",
-  "batch_id": "20261207-0057",
+  "updatedAt": "2026-12-07T01:34:49Z",
+  "batch_id": "20261207-0134",
   "temas_ativos": [
     {
-      "slug": "us-military-boat-strike-caribbean",
-      "titulo_tema": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
-      "titulo_curto": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
+      "slug": "pressao-trump-corte-juros-fed-impacto-global",
+      "titulo_tema": "Trump pressiona por corte drástico de juros no Federal Reserve",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T01:34:49Z",
+      "palavras_chave_busca": [
+        "federal reserve",
+        "donald trump",
+        "taxa de juros",
+        "inflação eua",
+        "mercado financeiro",
+        "política monetária"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a interferência política no Banco Central norte-americano e os reflexos imediatos no câmbio e nos mercados emergentes.",
+      "sintese_nerd": "As exigências públicas de Donald Trump por um corte agressivo nas taxas de juros colocam o Federal Reserve sob forte pressão política, ignorando alertas inflacionários e gerando volatilidade nos mercados globais. Para o Brasil, essa instabilidade afeta diretamente a paridade cambial do dólar e as perspectivas para os fluxos de capital estrangeiro.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "mudanca-governo-israel-eisenkot-netanyahu",
+      "titulo_tema": "Gadi Eisenkot anuncia novo governo em Israel e mira saída de Netanyahu",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica"
       ],
       "rota_editoria": "/radar",
       "relevancia_score": 88,
-      "urgencia_score": 89,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-10T01:34:49Z",
+      "palavras_chave_busca": [
+        "israel",
+        "gadi eisenkot",
+        "benjamin netanyahu",
+        "oriente médio",
+        "parlamento israelense",
+        "geopolítica"
+      ],
+      "gatilho_vitrine": "Exibir a cobertura sobre a reconfiguração de forças políticas no Oriente Médio e os impactos potenciais nas negociações regionais.",
+      "sintese_nerd": "O anúncio de Gadi Eisenkot sobre a formação de um novo governo sinaliza uma guinada histórica e o fim potencial da longa era de Benjamin Netanyahu no poder em Israel. Essa transição altera o tabuleiro diplomático do Oriente Médio, redefinindo alianças estratégicas e posturas frente aos conflitos regionais.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "crise-financeira-ira-pressao-economica-eua",
+      "titulo_tema": "Sanções dos EUA e queda na receita do petróleo asfixiam o regime do Irã",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T01:34:49Z",
+      "palavras_chave_busca": [
+        "irã",
+        "petróleo iraniano",
+        "sanções econômicas",
+        "estados unidos",
+        "energia global",
+        "teerã"
+      ],
+      "gatilho_vitrine": "Vincular a restrição financeira ao Irã com o comportamento dos preços do petróleo e a segurança energética internacional.",
+      "sintese_nerd": "O aperto contínuo das sanções econômicas americanas secou as receitas de petróleo do Irã, comprometendo a sustentabilidade financeira do aparato de segurança de Teerã e de seus aliados. Essa asfixia econômica eleva as tensões geopolíticas no Golfo Pérsico e ameaça a estabilidade do mercado global de energia.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "atritos-mercosul-milei-criticas-lula-protecionismo",
+      "titulo_tema": "Javier Milei intensifica críticas a Lula e acusa Brasil de protecionismo no Mercosul",
+      "status": "atualizacao",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-08T13:34:49Z",
+      "palavras_chave_busca": [
+        "javier milei",
+        "luiz inácio lula da silva",
+        "mercosul",
+        "protecionismo",
+        "comércio exterior",
+        "relação brasil-argentina"
+      ],
+      "gatilho_vitrine": "Destacar as fricções diplomáticas e comerciais na América do Sul e o futuro das negociações do bloco econômico.",
+      "sintese_nerd": "As novas declarações do presidente argentino Javier Milei criticando a postura comercial do Brasil acentuam o desgaste político na liderança do Mercosul. O embate ideológico e econômico dificulta acordos multilaterais e ameaça a coesão do bloco sul-americano frente ao comércio internacional.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "us-military-boat-strike-caribbean",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-08T00:58:02Z",
-      "palavras_chave_busca": [
-        "eua",
-        "mar do caribe",
-        "ataque militar",
-        "segurança marítima"
+      "updated_at": "2026-12-07T00:58:02Z",
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
       ],
+      "titulo_tema": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
+      "resumo_pulso": "Segundo reportagem da Al Jazeera English, forças militares dos Estados Unidos conduziram novos ataques contra embarcações no Mar do Caribe, resultando na morte de duas pessoas e elevando o total de óbitos decorrentes dessa campanha para cerca de 250 desde setembro de 2025.",
+      "sintese_nerd": "A intensificação de operações militares na bacia do Caribe atrai forte escrutínio de organizações internacionais e governos da região sobre segurança marítima.",
+      "titulo_curto": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "mar do caribe",
         "ataque militar",
         "segurança marítima"
       ],
+      "urgencia_score": 89,
+      "data_publicacao": "2026-12-07T00:40:11Z",
       "gatilho_vitrine": "Segundo reportagem da Al Jazeera English, forças militares dos Estados Unidos conduziram novos ataques contra embarcações no Mar do Caribe, resultando na morte de duas pessoas e elevando o total de óbitos decorrentes dessa campanha para cerca de 250 desde setembro de 2025.",
-      "resumo_pulso": "Segundo reportagem da Al Jazeera English, forças militares dos Estados Unidos conduziram novos ataques contra embarcações no Mar do Caribe, resultando na morte de duas pessoas e elevando o total de óbitos decorrentes dessa campanha para cerca de 250 desde setembro de 2025.",
-      "sintese_nerd": "A intensificação de operações militares na bacia do Caribe atrai forte escrutínio de organizações internacionais e governos da região sobre segurança marítima.",
       "impacto_pratico": "A intensificação de operações militares na bacia do Caribe atrai forte escrutínio de organizações internacionais e governos da região sobre segurança marítima.",
-      "paises_envolvidos": [
-        "US"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Al Jazeera English"
       ],
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "US"
       ],
-      "data_publicacao": "2026-12-07T00:40:11Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "eua",
+        "mar do caribe",
+        "ataque militar",
+        "segurança marítima"
+      ]
     },
     {
       "slug": "trump-calls-for-giant-rate-cut-fed",
@@ -95,86 +201,6 @@
         "taxa de juros",
         "economia",
         "eua"
-      ]
-    },
-    {
-      "slug": "crise-politica-israel-eisenkot-netanyahu",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Gadi Eisenkot anuncia novo governo em Israel e sofre forte oposição de Netanyahu",
-      "sintese_nerd": "A articulação de um novo governo de coalizão liderado por Gadi Eisenkot ameaça a estabilidade do grupo de Benjamin Netanyahu, alterando a estratégia de segurança israelense em meio aos conflitos regionais. A guinada política no parlamento (Knesset) repercute diretamente nos mercados globais e na diplomacia internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos da mudança de liderança política em Israel e os impactos na geopolítica do Oriente Médio.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "israel",
-        "knesset",
-        "governo de israel",
-        "oriente médio"
-      ]
-    },
-    {
-      "slug": "stf-lei-de-dosimetria-impacto-condenacoes",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-09T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Supremo Tribunal Federal apoia Lei de Dosimetria que pode reduzir penas ligadas a crimes democráticos",
-      "sintese_nerd": "O respaldo do STF à nova Lei de Dosimetria redefine o cálculo das penas por crimes contra a democracia, gerando debates institucionais e possíveis reflexos nas condenações de figuras políticas de proa, como o ex-presidente Jair Bolsonaro. A medida ocorre em meio a divergências com o Executivo sobre o ritmo e rigor das punições.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Analise as repercussões jurídicas e institucionais da decisão do STF sobre a dosimetria de penas para crimes contra o Estado democrático.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "lei de dosimetria",
-        "jair bolsonaro",
-        "supremo tribunal federal",
-        "poder judiciário",
-        "democracia brasileira"
-      ]
-    },
-    {
-      "slug": "banco-do-brasil-projecoes-lucro-2027",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Banco do Brasil projeta recuperação gradual de resultados até o primeiro trimestre de 2027",
-      "sintese_nerd": "Após registrar forte oscilação trimestral em seu balanço, o Banco do Brasil adota uma postura de cautela para o próximo ciclo, projetando retomada consistente apenas a partir de 2027 e 2028. A estratégia reflete o ambiente macroeconômico de juros e o controle de risco na concessão de crédito.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Entenda os fatores econômicos e as projeções do Banco do Brasil para o mercado financeiro e os resultados corporativos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "banco do brasil",
-        "tarciana medeiros",
-        "lucro bb",
-        "mercado financeiro",
-        "economia brasileira",
-        "bancos estatais"
       ]
     },
     {
@@ -270,28 +296,19 @@
     },
     {
       "slug": "eua-confirmam-caca-f16-atingido-por-engano-ormuz",
-      "titulo_tema": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
-      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-07T21:43:52Z",
-      "palavras_chave_busca": [
-        "eua",
-        "f-16",
-        "estreito de ormuz",
-        "centcom",
-        "acidente militar"
+      "updated_at": "2026-12-07T00:58:02Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
       ],
+      "titulo_tema": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
+      "resumo_pulso": "Segundo o Comando Central dos Estados Unidos (Centcom) e reportado pelo G1 Mundo, um caça F-16 americano caiu próximo ao Estreito de Ormuz após ser atingido por engano por outra aeronave militar dos EUA. O incidente ocorre em meio à alta tensão nas rotas marítimas e aéreas da região.",
+      "sintese_nerd": "A tensão na região do Estreito de Ormuz exige cautela redobrada de companhias aéreas e marítimas que operam rotas de trânsito internacional.",
+      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "f-16",
@@ -299,22 +316,31 @@
         "centcom",
         "acidente militar"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-06T21:14:22Z",
       "gatilho_vitrine": "Segundo o Comando Central dos Estados Unidos (Centcom) e reportado pelo G1 Mundo, um caça F-16 americano caiu próximo ao Estreito de Ormuz após ser atingido por engano por outra aeronave militar dos EUA. O incidente ocorre em meio à alta tensão nas rotas marítimas e aéreas da região.",
-      "resumo_pulso": "Segundo o Comando Central dos Estados Unidos (Centcom) e reportado pelo G1 Mundo, um caça F-16 americano caiu próximo ao Estreito de Ormuz após ser atingido por engano por outra aeronave militar dos EUA. O incidente ocorre em meio à alta tensão nas rotas marítimas e aéreas da região.",
-      "sintese_nerd": "A tensão na região do Estreito de Ormuz exige cautela redobrada de companhias aéreas e marítimas que operam rotas de trânsito internacional.",
       "impacto_pratico": "A tensão na região do Estreito de Ormuz exige cautela redobrada de companhias aéreas e marítimas que operam rotas de trânsito internacional.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 94,
       "paises_envolvidos": [
         "US",
         "IR"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
-      ],
-      "data_publicacao": "2026-12-06T21:14:22Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      "palavras_chave_busca": [
+        "eua",
+        "f-16",
+        "estreito de ormuz",
+        "centcom",
+        "acidente militar"
+      ]
     },
     {
       "slug": "eua-exercito-fuzila-nidal-hasan-fort-hood",
@@ -365,28 +391,21 @@
     },
     {
       "slug": "eisenkot-forma-governo-israel-oposicao-netanyahu",
-      "titulo_tema": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
-      "titulo_curto": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 97,
-      "urgencia_score": 98,
       "ttl_horas": 24,
       "expires_at": "2026-12-07T19:49:11Z",
-      "palavras_chave_busca": [
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "israel",
-        "governo",
-        "parlamento"
+      "updated_at": "2026-12-07T00:58:02Z",
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
+        "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
       ],
+      "titulo_tema": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
+      "resumo_pulso": "Conforme apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o líder da oposição Gadi Eisenkot anunciou ter formado uma coalizão para liderar um novo governo e substituir o primeiro-ministro Benjamin Netanyahu. A iniciativa de Eisenkot, contudo, enfrenta ameaças diretas de Netanyahu, que convocou parlamentares a votarem contra a medida no Parlamento.",
+      "sintese_nerd": "A mudança na liderança de Israel pode alterar drasticamente a condução da política externa e a estratégia de segurança regional no Oriente Médio.",
+      "titulo_curto": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "gadi eisenkot",
         "benjamin netanyahu",
@@ -394,51 +413,50 @@
         "governo",
         "parlamento"
       ],
+      "urgencia_score": 98,
+      "data_publicacao": "2026-12-06T19:26:49Z",
       "gatilho_vitrine": "Conforme apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o líder da oposição Gadi Eisenkot anunciou ter formado uma coalizão para liderar um novo governo e substituir o primeiro-ministro Benjamin Netanyahu. A iniciativa de Eisenkot, contudo, enfrenta ameaças diretas de Netanyahu, que convocou parlamentares a votarem contra a medida no Parlamento.",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o líder da oposição Gadi Eisenkot anunciou ter formado uma coalizão para liderar um novo governo e substituir o primeiro-ministro Benjamin Netanyahu. A iniciativa de Eisenkot, contudo, enfrenta ameaças diretas de Netanyahu, que convocou parlamentares a votarem contra a medida no Parlamento.",
-      "sintese_nerd": "A mudança na liderança de Israel pode alterar drasticamente a condução da política externa e a estratégia de segurança regional no Oriente Médio.",
       "impacto_pratico": "A mudança na liderança de Israel pode alterar drasticamente a condução da política externa e a estratégia de segurança regional no Oriente Médio.",
-      "paises_envolvidos": [
-        "IL"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "BBC News Brasil",
         "G1 Mundo",
         "The New York Times - World",
         "InfoMoney Mercados"
       ],
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
-        "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+      "relevancia_score": 97,
+      "paises_envolvidos": [
+        "IL"
       ],
-      "data_publicacao": "2026-12-06T19:26:49Z",
-      "updated_at": "2026-12-07T00:58:02Z"
-    },
-    {
-      "slug": "milei-critica-lula-mercado-sul-atritos",
-      "titulo_tema": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
-      "titulo_curto": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
-      "status": "novo",
-      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 93,
-      "urgencia_score": 91,
+      "palavras_chave_busca": [
+        "gadi eisenkot",
+        "benjamin netanyahu",
+        "israel",
+        "governo",
+        "parlamento"
+      ]
+    },
+    {
+      "slug": "milei-critica-lula-mercado-sul-atritos",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-07T19:49:11Z",
-      "palavras_chave_busca": [
-        "javier milei",
-        "lula",
-        "mercosul",
-        "protecionismo",
-        "diplomacia"
+      "updated_at": "2026-12-07T00:58:02Z",
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
+        "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml"
       ],
+      "titulo_tema": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
+      "resumo_pulso": "Conforme apuração do InfoMoney e do G1 Política, o presidente argentino Javier Milei utilizou as redes sociais para desferir novos ataques contra o presidente Luiz Inácio Lula da Silva, acusando-o de impor políticas protecionistas que prejudicariam o bloco do Mercosul.",
+      "sintese_nerd": "A escalada de atritos verbais entre líderes sul-americanos pode complicar a cooperação comercial e as negociações conjuntas do Mercosul com blocos externos.",
+      "titulo_curto": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "javier milei",
         "lula",
@@ -446,24 +464,32 @@
         "protecionismo",
         "diplomacia"
       ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-12-06T19:17:11Z",
       "gatilho_vitrine": "Conforme apuração do InfoMoney e do G1 Política, o presidente argentino Javier Milei utilizou as redes sociais para desferir novos ataques contra o presidente Luiz Inácio Lula da Silva, acusando-o de impor políticas protecionistas que prejudicariam o bloco do Mercosul.",
-      "resumo_pulso": "Conforme apuração do InfoMoney e do G1 Política, o presidente argentino Javier Milei utilizou as redes sociais para desferir novos ataques contra o presidente Luiz Inácio Lula da Silva, acusando-o de impor políticas protecionistas que prejudicariam o bloco do Mercosul.",
-      "sintese_nerd": "A escalada de atritos verbais entre líderes sul-americanos pode complicar a cooperação comercial e as negociações conjuntas do Mercosul com blocos externos.",
       "impacto_pratico": "A escalada de atritos verbais entre líderes sul-americanos pode complicar a cooperação comercial e as negociações conjuntas do Mercosul com blocos externos.",
-      "paises_envolvidos": [
-        "AR",
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "InfoMoney Mercados",
         "G1 Política"
       ],
-      "fontes_urls": [
-        "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
-        "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml"
+      "relevancia_score": 93,
+      "paises_envolvidos": [
+        "AR",
+        "BR"
       ],
-      "data_publicacao": "2026-12-06T19:17:11Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "javier milei",
+        "lula",
+        "mercosul",
+        "protecionismo",
+        "diplomacia"
+      ]
     },
     {
       "slug": "lula-preparacao-brasil-enfrentar-el-nino",
@@ -853,98 +879,153 @@
         "donald trump",
         "economia"
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "pressao-trump-corte-juros-fed-impacto-global",
+      "titulo_tema": "Trump pressiona por corte drástico de juros no Federal Reserve",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T01:34:49Z",
+      "palavras_chave_busca": [
+        "federal reserve",
+        "donald trump",
+        "taxa de juros",
+        "inflação eua",
+        "mercado financeiro",
+        "política monetária"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a interferência política no Banco Central norte-americano e os reflexos imediatos no câmbio e nos mercados emergentes.",
+      "sintese_nerd": "As exigências públicas de Donald Trump por um corte agressivo nas taxas de juros colocam o Federal Reserve sob forte pressão política, ignorando alertas inflacionários e gerando volatilidade nos mercados globais. Para o Brasil, essa instabilidade afeta diretamente a paridade cambial do dólar e as perspectivas para os fluxos de capital estrangeiro.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
     },
     {
-      "slug": "torre-alfaisaliah-riad-atingida-drone",
+      "slug": "mudanca-governo-israel-eisenkot-netanyahu",
+      "titulo_tema": "Gadi Eisenkot anuncia novo governo em Israel e mira saída de Netanyahu",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 18,
-      "expires_at": "2026-12-07T09:42:43Z",
-      "updated_at": "2026-12-06T16:43:34Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml"
-      ],
-      "titulo_tema": "Houthis reivindicam ataque com drone que atingiu a Torre Al Faisaliah em Riad",
-      "resumo_pulso": "Segundo apuração da Reuters e da AFP reportada pelo G1 Mundo, novos desdobramentos confirmam que o grupo iemenita Houthi reivindicou a autoria do ataque com drone que atingiu a Torre Al Faisaliah em Riad. As autoridades sauditas mantêm avaliações de segurança e, até o momento, não foram reportadas vítimas fatais no local.",
-      "sintese_nerd": "Aumento do risco de instabilidade regional no Oriente Médio, exigindo cautela de viajantes e companhias aéreas com rotas na região.",
-      "titulo_curto": "Houthis reivindicam ataque com drone que atingiu a Torre Al Faisaliah em Riad",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "riad",
-        "arábia saudita",
-        "houthis",
-        "drone",
-        "ataque",
-        "geopolítica"
-      ],
-      "urgencia_score": 96,
-      "data_publicacao": "2026-12-06T15:13:14Z",
-      "gatilho_vitrine": "Segundo apuração da Reuters e da AFP reportada pelo G1 Mundo, novos desdobramentos confirmam que o grupo iemenita Houthi reivindicou a autoria do ataque com drone que atingiu a Torre Al Faisaliah em Riad. As autoridades sauditas mantêm avaliações de segurança e, até o momento, não foram reportadas vítimas fatais no local.",
-      "impacto_pratico": "Aumento do risco de instabilidade regional no Oriente Médio, exigindo cautela de viajantes e companhias aéreas com rotas na região.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Reuters",
-        "AFP"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "SA",
-        "YE",
-        "US"
-      ],
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-10T01:34:49Z",
       "palavras_chave_busca": [
-        "riad",
-        "arábia saudita",
-        "houthis",
-        "drone",
-        "ataque",
+        "israel",
+        "gadi eisenkot",
+        "benjamin netanyahu",
+        "oriente médio",
+        "parlamento israelense",
         "geopolítica"
-      ]
+      ],
+      "gatilho_vitrine": "Exibir a cobertura sobre a reconfiguração de forças políticas no Oriente Médio e os impactos potenciais nas negociações regionais.",
+      "sintese_nerd": "O anúncio de Gadi Eisenkot sobre a formação de um novo governo sinaliza uma guinada histórica e o fim potencial da longa era de Benjamin Netanyahu no poder em Israel. Essa transição altera o tabuleiro diplomático do Oriente Médio, redefinindo alianças estratégicas e posturas frente aos conflitos regionais.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "crise-financeira-ira-pressao-economica-eua",
+      "titulo_tema": "Sanções dos EUA e queda na receita do petróleo asfixiam o regime do Irã",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-09T01:34:49Z",
+      "palavras_chave_busca": [
+        "irã",
+        "petróleo iraniano",
+        "sanções econômicas",
+        "estados unidos",
+        "energia global",
+        "teerã"
+      ],
+      "gatilho_vitrine": "Vincular a restrição financeira ao Irã com o comportamento dos preços do petróleo e a segurança energética internacional.",
+      "sintese_nerd": "O aperto contínuo das sanções econômicas americanas secou as receitas de petróleo do Irã, comprometendo a sustentabilidade financeira do aparato de segurança de Teerã e de seus aliados. Essa asfixia econômica eleva as tensões geopolíticas no Golfo Pérsico e ameaça a estabilidade do mercado global de energia.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
+    },
+    {
+      "slug": "atritos-mercosul-milei-criticas-lula-protecionismo",
+      "titulo_tema": "Javier Milei intensifica críticas a Lula e acusa Brasil de protecionismo no Mercosul",
+      "status": "atualizacao",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-08T13:34:49Z",
+      "palavras_chave_busca": [
+        "javier milei",
+        "luiz inácio lula da silva",
+        "mercosul",
+        "protecionismo",
+        "comércio exterior",
+        "relação brasil-argentina"
+      ],
+      "gatilho_vitrine": "Destacar as fricções diplomáticas e comerciais na América do Sul e o futuro das negociações do bloco econômico.",
+      "sintese_nerd": "As novas declarações do presidente argentino Javier Milei criticando a postura comercial do Brasil acentuam o desgaste político na liderança do Mercosul. O embate ideológico e econômico dificulta acordos multilaterais e ameaça a coesão do bloco sul-americano frente ao comércio internacional.",
+      "data_publicacao": "2026-12-07T01:34:49Z",
+      "updated_at": "2026-12-07T01:34:49Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "us-military-boat-strike-caribbean",
-      "titulo_curto": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
-      "resumo_pulso": "Segundo reportagem da Al Jazeera English, forças militares dos Estados Unidos conduziram novos ataques contra embarcações no Mar do Caribe, resultando na morte de duas pessoas e elevando o total de óbitos decorrentes dessa campanha para cerca de 250 desde setembro de 2025.",
-      "impacto_pratico": "A intensificação de operações militares na bacia do Caribe atrai forte escrutínio de organizações internacionais e governos da região sobre segurança marítima.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-08T00:58:02Z",
+      "updated_at": "2026-12-07T00:58:02Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo reportagem da Al Jazeera English, forças militares dos Estados Unidos conduziram novos ataques contra embarcações no Mar do Caribe, resultando na morte de duas pessoas e elevando o total de óbitos decorrentes dessa campanha para cerca de 250 desde setembro de 2025.",
+      "titulo_curto": "Ataques dos EUA a embarcações no Mar do Caribe elevam número de mortes",
       "palavras_chave": [
         "EUA",
         "Mar do Caribe",
         "Ataque militar",
         "Segurança marítima"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-07T00:40:11Z",
+      "impacto_pratico": "A intensificação de operações militares na bacia do Caribe atrai forte escrutínio de organizações internacionais e governos da região sobre segurança marítima.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhe as diretrizes de segurança externa e operações militares conduzidas sob a administração dos EUA."
+          "motivo_conexao": "Acompanhe as diretrizes de segurança externa e operações militares conduzidas sob a administração dos EUA.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-08T00:58:02Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      ]
     },
     {
       "slug": "trump-calls-for-giant-rate-cut-fed",
@@ -1060,25 +1141,15 @@
     },
     {
       "slug": "eua-confirmam-caca-f16-atingido-por-engano-ormuz",
-      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
-      "resumo_pulso": "Segundo o Comando Central dos Estados Unidos (Centcom) e reportado pelo G1 Mundo, um caça F-16 americano caiu próximo ao Estreito de Ormuz após ser atingido por engano por outra aeronave militar dos EUA. O incidente ocorre em meio à alta tensão nas rotas marítimas e aéreas da região.",
-      "impacto_pratico": "A tensão na região do Estreito de Ormuz exige cautela redobrada de companhias aéreas e marítimas que operam rotas de trânsito internacional.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "IR"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-07T21:43:52Z",
+      "updated_at": "2026-12-07T00:58:02Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"
       ],
+      "resumo_pulso": "Segundo o Comando Central dos Estados Unidos (Centcom) e reportado pelo G1 Mundo, um caça F-16 americano caiu próximo ao Estreito de Ormuz após ser atingido por engano por outra aeronave militar dos EUA. O incidente ocorre em meio à alta tensão nas rotas marítimas e aéreas da região.",
+      "titulo_curto": "EUA confirmam que caça F-16 caiu após ser atingido por engano por outra aeronave em Ormuz",
       "palavras_chave": [
         "EUA",
         "F-16",
@@ -1086,16 +1157,26 @@
         "Centcom",
         "Acidente militar"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-06T21:14:22Z",
+      "impacto_pratico": "A tensão na região do Estreito de Ormuz exige cautela redobrada de companhias aéreas e marítimas que operam rotas de trânsito internacional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "US",
+        "IR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Entenda o pano de fundo de pressões econômicas e militares exercidas por potências globais em rotas estratégicas como o Estreito de Ormuz."
+          "motivo_conexao": "Entenda o pano de fundo de pressões econômicas e militares exercidas por potências globais em rotas estratégicas como o Estreito de Ormuz.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-07T21:43:52Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      ]
     },
     {
       "slug": "eua-exercito-fuzila-nidal-hasan-fort-hood",
@@ -1137,29 +1218,17 @@
     },
     {
       "slug": "eisenkot-forma-governo-israel-oposicao-netanyahu",
-      "titulo_curto": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o líder da oposição Gadi Eisenkot anunciou ter formado uma coalizão para liderar um novo governo e substituir o primeiro-ministro Benjamin Netanyahu. A iniciativa de Eisenkot, contudo, enfrenta ameaças diretas de Netanyahu, que convocou parlamentares a votarem contra a medida no Parlamento.",
-      "impacto_pratico": "A mudança na liderança de Israel pode alterar drasticamente a condução da política externa e a estratégia de segurança regional no Oriente Médio.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "IL"
-      ],
-      "urgencia_score": 98,
-      "relevancia_score": 97,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Mundo",
-        "The New York Times - World",
-        "InfoMoney Mercados"
-      ],
+      "expires_at": "2026-12-07T19:49:11Z",
+      "updated_at": "2026-12-07T00:58:02Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
         "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
         "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
       ],
+      "resumo_pulso": "Conforme apuração da BBC News Brasil, do G1 Mundo e do The New York Times, o líder da oposição Gadi Eisenkot anunciou ter formado uma coalizão para liderar um novo governo e substituir o primeiro-ministro Benjamin Netanyahu. A iniciativa de Eisenkot, contudo, enfrenta ameaças diretas de Netanyahu, que convocou parlamentares a votarem contra a medida no Parlamento.",
+      "titulo_curto": "Opositor israelense Gadi Eisenkot firma acordo para liderar novo governo e substituir Netanyahu",
       "palavras_chave": [
         "Gadi Eisenkot",
         "Benjamin Netanyahu",
@@ -1167,40 +1236,41 @@
         "Governo",
         "Parlamento"
       ],
+      "urgencia_score": 98,
       "data_publicacao": "2026-12-06T19:26:49Z",
+      "impacto_pratico": "A mudança na liderança de Israel pode alterar drasticamente a condução da política externa e a estratégia de segurança regional no Oriente Médio.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "G1 Mundo",
+        "The New York Times - World",
+        "InfoMoney Mercados"
+      ],
+      "relevancia_score": 97,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "IL"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Compreenda como transições de poder no cenário internacional redefinem alianças diplomáticas e equilíbrios geopolíticos."
+          "motivo_conexao": "Compreenda como transições de poder no cenário internacional redefinem alianças diplomáticas e equilíbrios geopolíticos.",
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
         }
-      ],
-      "expires_at": "2026-12-07T19:49:11Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      ]
     },
     {
       "slug": "milei-critica-lula-mercado-sul-atritos",
-      "titulo_curto": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
-      "resumo_pulso": "Conforme apuração do InfoMoney e do G1 Política, o presidente argentino Javier Milei utilizou as redes sociais para desferir novos ataques contra o presidente Luiz Inácio Lula da Silva, acusando-o de impor políticas protecionistas que prejudicariam o bloco do Mercosul.",
-      "impacto_pratico": "A escalada de atritos verbais entre líderes sul-americanos pode complicar a cooperação comercial e as negociações conjuntas do Mercosul com blocos externos.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "AR",
-        "BR"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 93,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "InfoMoney Mercados",
-        "G1 Política"
-      ],
+      "expires_at": "2026-12-07T19:49:11Z",
+      "updated_at": "2026-12-07T00:58:02Z",
       "fontes_urls": [
         "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
         "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do InfoMoney e do G1 Política, o presidente argentino Javier Milei utilizou as redes sociais para desferir novos ataques contra o presidente Luiz Inácio Lula da Silva, acusando-o de impor políticas protecionistas que prejudicariam o bloco do Mercosul.",
+      "titulo_curto": "Javier Milei intensifica críticas a Lula e à política comercial do Mercosul em rede social",
       "palavras_chave": [
         "Javier Milei",
         "Lula",
@@ -1208,16 +1278,27 @@
         "Protecionismo",
         "Diplomacia"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-12-06T19:17:11Z",
+      "impacto_pratico": "A escalada de atritos verbais entre líderes sul-americanos pode complicar a cooperação comercial e as negociações conjuntas do Mercosul com blocos externos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "InfoMoney Mercados",
+        "G1 Política"
+      ],
+      "relevancia_score": 93,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "AR",
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analise como divergências políticas e comerciais entre vizinhos regionais afetam acordos e expectativas econômicas."
+          "motivo_conexao": "Analise como divergências políticas e comerciais entre vizinhos regionais afetam acordos e expectativas econômicas.",
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
-      ],
-      "expires_at": "2026-12-07T19:49:11Z",
-      "updated_at": "2026-12-07T00:58:02Z"
+      ]
     },
     {
       "slug": "lula-preparacao-brasil-enfrentar-el-nino",
@@ -1706,88 +1787,6 @@
           "motivo_conexao": "Contextualiza a atuação recente da Suprema Corte sobre prerrogativas e julgamentos de grande repercussão institucional.",
           "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "crise-politica-israel-eisenkot-netanyahu",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Gadi Eisenkot anuncia novo governo em Israel e sofre forte oposição de Netanyahu",
-      "sintese_nerd": "A articulação de um novo governo de coalizão liderado por Gadi Eisenkot ameaça a estabilidade do grupo de Benjamin Netanyahu, alterando a estratégia de segurança israelense em meio aos conflitos regionais. A guinada política no parlamento (Knesset) repercute diretamente nos mercados globais e na diplomacia internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Acompanhe os desdobramentos da mudança de liderança política em Israel e os impactos na geopolítica do Oriente Médio.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "israel",
-        "knesset",
-        "governo de israel",
-        "oriente médio"
-      ]
-    },
-    {
-      "slug": "stf-lei-de-dosimetria-impacto-condenacoes",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-09T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Supremo Tribunal Federal apoia Lei de Dosimetria que pode reduzir penas ligadas a crimes democráticos",
-      "sintese_nerd": "O respaldo do STF à nova Lei de Dosimetria redefine o cálculo das penas por crimes contra a democracia, gerando debates institucionais e possíveis reflexos nas condenações de figuras políticas de proa, como o ex-presidente Jair Bolsonaro. A medida ocorre em meio a divergências com o Executivo sobre o ritmo e rigor das punições.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Analise as repercussões jurídicas e institucionais da decisão do STF sobre a dosimetria de penas para crimes contra o Estado democrático.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "stf",
-        "lei de dosimetria",
-        "jair bolsonaro",
-        "supremo tribunal federal",
-        "poder judiciário",
-        "democracia brasileira"
-      ]
-    },
-    {
-      "slug": "banco-do-brasil-projecoes-lucro-2027",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-08T22:28:44Z",
-      "updated_at": "2026-12-06T22:28:44Z",
-      "titulo_tema": "Banco do Brasil projeta recuperação gradual de resultados até o primeiro trimestre de 2027",
-      "sintese_nerd": "Após registrar forte oscilação trimestral em seu balanço, o Banco do Brasil adota uma postura de cautela para o próximo ciclo, projetando retomada consistente apenas a partir de 2027 e 2028. A estratégia reflete o ambiente macroeconômico de juros e o controle de risco na concessão de crédito.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-06T22:28:44Z",
-      "gatilho_vitrine": "Entenda os fatores econômicos e as projeções do Banco do Brasil para o mercado financeiro e os resultados corporativos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 85,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "banco do brasil",
-        "tarciana medeiros",
-        "lucro bb",
-        "mercado financeiro",
-        "economia brasileira",
-        "bancos estatais"
       ]
     }
   ]
