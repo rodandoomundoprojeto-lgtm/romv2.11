@@ -2,23 +2,72 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-08T19:19:10Z",
-  "batch_id": "20261208-1918",
+  "updatedAt": "2026-12-08T19:35:23Z",
+  "batch_id": "20261208-1934",
   "temas_ativos": [
     {
-      "slug": "pacote-fiscal-camara-vota-projeto-ajuste",
-      "titulo_tema": "Câmara avança na votação do pacote de ajuste fiscal e negocia PEC",
+      "slug": "incentivo-fiscal-capacitacao-ti-cae",
+      "titulo_tema": "CAE aprova incentivo fiscal para empresas que capacitarem jovens em tecnologia",
+      "titulo_curto": "CAE aprova incentivo fiscal para empresas que capacitarem jovens em tecnologia",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 85,
+      "urgencia_score": 80,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T19:35:23Z",
+      "palavras_chave_busca": [
+        "incentivo fiscal",
+        "ti",
+        "cae",
+        "senado"
+      ],
+      "palavras_chave": [
+        "incentivo fiscal",
+        "ti",
+        "cae",
+        "senado"
+      ],
+      "gatilho_vitrine": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou o PL 3.040/2025, que permite a dedução de até 5% do Imposto de Renda para empresas que investirem na capacitação de jovens entre 18 e 29 anos em TI. O projeto segue para a Câmara dos Deputados.",
+      "resumo_pulso": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou o PL 3.040/2025, que permite a dedução de até 5% do Imposto de Renda para empresas que investirem na capacitação de jovens entre 18 e 29 anos em TI. O projeto segue para a Câmara dos Deputados.",
+      "sintese_nerd": "Estímulo à qualificação profissional de jovens no setor de tecnologia com benefício tributário para empresas.",
+      "impacto_pratico": "Estímulo à qualificação profissional de jovens no setor de tecnologia com benefício tributário para empresas.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/08/avanca-incentivo-fiscal-a-empresa-que-capacita-empregados-jovens-em-ti"
+      ],
+      "data_publicacao": "2026-12-08T19:20:03Z",
+      "updated_at": "2026-12-08T19:35:23Z"
+    },
+    {
+      "slug": "pacote-fiscal-camara-vota-projeto-ajuste",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "Câmara avança na votação do pacote de ajuste fiscal e negocia PEC",
+      "sintese_nerd": "O avanço das negociações em torno do pacote de ajuste fiscal no Congresso altera as expectativas do mercado quanto à sustentabilidade da dívida pública. A eficácia das medidas impacta diretamente a trajetória da inflação e o custo de crédito no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Destacar impacto da tramitação do ajuste fiscal no Congresso sobre o câmbio e a expectativa do mercado brasileiro.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T19:19:10Z",
       "palavras_chave_busca": [
         "pacote fiscal",
         "ajuste fiscal",
@@ -27,26 +76,26 @@
         "mercado financeiro",
         "contas públicas",
         "gastos públicos"
-      ],
-      "gatilho_vitrine": "Destacar impacto da tramitação do ajuste fiscal no Congresso sobre o câmbio e a expectativa do mercado brasileiro.",
-      "sintese_nerd": "O avanço das negociações em torno do pacote de ajuste fiscal no Congresso altera as expectativas do mercado quanto à sustentabilidade da dívida pública. A eficácia das medidas impacta diretamente a trajetória da inflação e o custo de crédito no Brasil.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
+      ]
     },
     {
       "slug": "contrabando-chips-ia-nvidia-china-eua",
-      "titulo_tema": "EUA intensificam cerco ao contrabando de chips avançados de IA para a China",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "EUA intensificam cerco ao contrabando de chips avançados de IA para a China",
+      "sintese_nerd": "A acusação formal dos EUA contra redes de contrabando de semicondutores evidencia a severidade da guerra tecnológica global pela supremacia em inteligência artificial. O controle rigoroso sobre os chips da Nvidia afeta diretamente a cadeia de suprimentos e o desenvolvimento tecnológico mundial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Exibir a disputa tecnológica global e o cerco dos EUA sobre o fluxo de semicondutores para potências rivais.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Cultura"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T19:19:10Z",
       "palavras_chave_busca": [
         "nvidia",
         "chips de inteligência artificial",
@@ -55,26 +104,26 @@
         "guerra tecnológica",
         "semicondutores",
         "segurança nacional"
-      ],
-      "gatilho_vitrine": "Exibir a disputa tecnológica global e o cerco dos EUA sobre o fluxo de semicondutores para potências rivais.",
-      "sintese_nerd": "A acusação formal dos EUA contra redes de contrabando de semicondutores evidencia a severidade da guerra tecnológica global pela supremacia em inteligência artificial. O controle rigoroso sobre os chips da Nvidia afeta diretamente a cadeia de suprimentos e o desenvolvimento tecnológico mundial.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
+      ]
     },
     {
       "slug": "drones-ia-guerra-ucrania-tecnologia-militar",
-      "titulo_tema": "Ucrânia emprega drones interceptadores guiados por IA em combate aéreo",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "Ucrânia emprega drones interceptadores guiados por IA em combate aéreo",
+      "sintese_nerd": "O uso bem-sucedido de interceptadores guiados por inteligência artificial pela Ucrânia demonstra uma nova fronteira nos conflitos bélicos automatizados. Essa inovação redefine doutrinas militares e acelera a obsolescência de armamentos tradicionais em escala global.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Ressaltar a evolução drástica dos conflitos modernos com o uso massivo de inteligência artificial e sistemas autônomos.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Cultura",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T19:19:10Z",
       "palavras_chave_busca": [
         "ucrânia",
         "inteligência artificial",
@@ -82,11 +131,50 @@
         "guerra moderna",
         "tecnologia militar",
         "rússia"
+      ]
+    },
+    {
+      "slug": "brb-governo-df-privatizacao-federalizacao",
+      "titulo_tema": "Governo do DF solicita à Câmara Legislativa autorização para privatizar ou federalizar o BRB",
+      "titulo_curto": "Governo do DF solicita à Câmara Legislativa autorização para privatizar ou federalizar o BRB",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "gatilho_vitrine": "Ressaltar a evolução drástica dos conflitos modernos com o uso massivo de inteligência artificial e sistemas autônomos.",
-      "sintese_nerd": "O uso bem-sucedido de interceptadores guiados por inteligência artificial pela Ucrânia demonstra uma nova fronteira nos conflitos bélicos automatizados. Essa inovação redefine doutrinas militares e acelera a obsolescência de armamentos tradicionais em escala global.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
+      "rota_editoria": "/economia",
+      "relevancia_score": 82,
+      "urgencia_score": 85,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-09T07:35:23Z",
+      "palavras_chave_busca": [
+        "brb",
+        "privatização",
+        "distrito federal"
+      ],
+      "palavras_chave": [
+        "brb",
+        "privatização",
+        "distrito federal"
+      ],
+      "gatilho_vitrine": "O governo do Distrito Federal enviou projeto à Câmara Legislativa buscando aval para privatizar ou federalizar o Banco de Brasília (BRB). A medida, confirmada pelo G1, visa reestruturar a instituição financeira e pode ser votada ainda nesta semana.",
+      "resumo_pulso": "O governo do Distrito Federal enviou projeto à Câmara Legislativa buscando aval para privatizar ou federalizar o Banco de Brasília (BRB). A medida, confirmada pelo G1, visa reestruturar a instituição financeira e pode ser votada ainda nesta semana.",
+      "sintese_nerd": "Possível mudança no controle acionário e na gestão de serviços bancários do BRB no Distrito Federal.",
+      "impacto_pratico": "Possível mudança no controle acionário e na gestão de serviços bancários do BRB no Distrito Federal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml"
+      ],
+      "data_publicacao": "2026-12-08T18:29:55Z",
+      "updated_at": "2026-12-08T19:35:23Z"
     },
     {
       "slug": "credito-us-500-milhoes-transacao-energetica-senado",
@@ -753,140 +841,76 @@
         "extrema-direita",
         "ulrich siegmund"
       ]
-    },
-    {
-      "slug": "brasil-emite-primeiros-panda-bonds-china",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T12:38:39Z",
-      "updated_at": "2026-12-08T12:38:39Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml"
-      ],
-      "titulo_tema": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "resumo_pulso": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
-      "sintese_nerd": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
-      "titulo_curto": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "panda bonds",
-        "tesouro nacional",
-        "china",
-        "dívida pública"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-08T11:34:28Z",
-      "gatilho_vitrine": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
-      "impacto_pratico": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR",
-        "CN"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "panda bonds",
-        "tesouro nacional",
-        "china",
-        "dívida pública"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pacote-fiscal-camara-vota-projeto-ajuste",
-      "titulo_tema": "Câmara avança na votação do pacote de ajuste fiscal e negocia PEC",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T19:19:10Z",
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "câmara dos deputados",
-        "pec",
-        "mercado financeiro",
-        "contas públicas",
-        "gastos públicos"
-      ],
-      "gatilho_vitrine": "Destacar impacto da tramitação do ajuste fiscal no Congresso sobre o câmbio e a expectativa do mercado brasileiro.",
-      "sintese_nerd": "O avanço das negociações em torno do pacote de ajuste fiscal no Congresso altera as expectativas do mercado quanto à sustentabilidade da dívida pública. A eficácia das medidas impacta diretamente a trajetória da inflação e o custo de crédito no Brasil.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
-    },
-    {
-      "slug": "contrabando-chips-ia-nvidia-china-eua",
-      "titulo_tema": "EUA intensificam cerco ao contrabando de chips avançados de IA para a China",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T19:19:10Z",
-      "palavras_chave_busca": [
-        "nvidia",
-        "chips de inteligência artificial",
-        "china",
-        "estados unidos",
-        "guerra tecnológica",
-        "semicondutores",
-        "segurança nacional"
-      ],
-      "gatilho_vitrine": "Exibir a disputa tecnológica global e o cerco dos EUA sobre o fluxo de semicondutores para potências rivais.",
-      "sintese_nerd": "A acusação formal dos EUA contra redes de contrabando de semicondutores evidencia a severidade da guerra tecnológica global pela supremacia em inteligência artificial. O controle rigoroso sobre os chips da Nvidia afeta diretamente a cadeia de suprimentos e o desenvolvimento tecnológico mundial.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
-    },
-    {
-      "slug": "drones-ia-guerra-ucrania-tecnologia-militar",
-      "titulo_tema": "Ucrânia emprega drones interceptadores guiados por IA em combate aéreo",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Cultura",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T19:19:10Z",
-      "palavras_chave_busca": [
-        "ucrânia",
-        "inteligência artificial",
-        "drones interceptadores",
-        "guerra moderna",
-        "tecnologia militar",
-        "rússia"
-      ],
-      "gatilho_vitrine": "Ressaltar a evolução drástica dos conflitos modernos com o uso massivo de inteligência artificial e sistemas autônomos.",
-      "sintese_nerd": "O uso bem-sucedido de interceptadores guiados por inteligência artificial pela Ucrânia demonstra uma nova fronteira nos conflitos bélicos automatizados. Essa inovação redefine doutrinas militares e acelera a obsolescência de armamentos tradicionais em escala global.",
-      "data_publicacao": "2026-12-08T19:19:10Z",
-      "updated_at": "2026-12-08T19:19:10Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "incentivo-fiscal-capacitacao-ti-cae",
+      "titulo_curto": "CAE aprova incentivo fiscal para empresas que capacitarem jovens em tecnologia",
+      "resumo_pulso": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou o PL 3.040/2025, que permite a dedução de até 5% do Imposto de Renda para empresas que investirem na capacitação de jovens entre 18 e 29 anos em TI. O projeto segue para a Câmara dos Deputados.",
+      "impacto_pratico": "Estímulo à qualificação profissional de jovens no setor de tecnologia com benefício tributário para empresas.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 80,
+      "relevancia_score": 85,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/08/avanca-incentivo-fiscal-a-empresa-que-capacita-empregados-jovens-em-ti"
+      ],
+      "palavras_chave": [
+        "incentivo fiscal",
+        "TI",
+        "CAE",
+        "Senado"
+      ],
+      "data_publicacao": "2026-12-08T19:20:03Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica",
+          "url_existente": "https://www.rodandoomundo.com.br/saude",
+          "motivo_conexao": "Relaciona-se com políticas de investimento em capital humano e educação."
+        }
+      ],
+      "expires_at": "2026-12-09T19:35:23Z",
+      "updated_at": "2026-12-08T19:35:23Z"
+    },
+    {
+      "slug": "brb-governo-df-privatizacao-federalizacao",
+      "titulo_curto": "Governo do DF solicita à Câmara Legislativa autorização para privatizar ou federalizar o BRB",
+      "resumo_pulso": "O governo do Distrito Federal enviou projeto à Câmara Legislativa buscando aval para privatizar ou federalizar o Banco de Brasília (BRB). A medida, confirmada pelo G1, visa reestruturar a instituição financeira e pode ser votada ainda nesta semana.",
+      "impacto_pratico": "Possível mudança no controle acionário e na gestão de serviços bancários do BRB no Distrito Federal.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 82,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml"
+      ],
+      "palavras_chave": [
+        "BRB",
+        "privatização",
+        "Distrito Federal"
+      ],
+      "data_publicacao": "2026-12-08T18:29:55Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-09T07:35:23Z",
+      "updated_at": "2026-12-08T19:35:23Z"
+    },
     {
       "slug": "credito-us-500-milhoes-transacao-energetica-senado",
       "categoria": "Ciencia_Clima",
@@ -1604,84 +1628,90 @@
           "titulo_existente": "O que é uma sanção internacional?"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T10:12:20Z",
-      "updated_at": "2026-12-08T11:28:57Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-aposta-na-montagem-da-esplanada-para-aprovar-pacote-fiscal.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Política e de veículos de imprensa, o governo federal aposta na montagem de ministérios e na articulação com o Centrão e a Frente Ampla para superar as resistências do Congresso contra o corte de emendas e o aumento de impostos na segunda etapa do ajuste fiscal.",
-      "titulo_curto": "Governo aposta em negociações da Esplanada para avançar com pacote fiscal e enfrentar resistências no Congresso",
-      "palavras_chave": [
-        "pacote fiscal",
-        "Congresso Nacional",
-        "ajuste fiscal",
-        "Esplanada",
-        "emendas parlamentares"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-08T10:00:03Z",
-      "impacto_pratico": "Possíveis alterações na tramitação de emendas parlamentares e na alíquota de tributos sobre o setor produtivo e o agronegócio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
+      "slug": "pacote-fiscal-camara-vota-projeto-ajuste",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "Câmara avança na votação do pacote de ajuste fiscal e negocia PEC",
+      "sintese_nerd": "O avanço das negociações em torno do pacote de ajuste fiscal no Congresso altera as expectativas do mercado quanto à sustentabilidade da dívida pública. A eficácia das medidas impacta diretamente a trajetória da inflação e o custo de crédito no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Destacar impacto da tramitação do ajuste fiscal no Congresso sobre o câmbio e a expectativa do mercado brasileiro.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Complementa a análise sobre as negociações entre o Executivo e o Legislativo em torno do orçamento e do pacote fiscal.",
-          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento"
-        }
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "ajuste fiscal",
+        "câmara dos deputados",
+        "pec",
+        "mercado financeiro",
+        "contas públicas",
+        "gastos públicos"
       ]
     },
     {
-      "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-08T22:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z",
-      "fontes_urls": [
-        "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472",
-        "https://kyivindependent.com/first-russian-deported-from-estonia-after-border-closure/"
+      "slug": "contrabando-chips-ia-nvidia-china-eua",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "EUA intensificam cerco ao contrabando de chips avançados de IA para a China",
+      "sintese_nerd": "A acusação formal dos EUA contra redes de contrabando de semicondutores evidencia a severidade da guerra tecnológica global pela supremacia em inteligência artificial. O controle rigoroso sobre os chips da Nvidia afeta diretamente a cadeia de suprimentos e o desenvolvimento tecnológico mundial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Exibir a disputa tecnológica global e o cerco dos EUA sobre o fluxo de semicondutores para potências rivais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
       ],
-      "resumo_pulso": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
-      "titulo_curto": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
-      "palavras_chave": [
-        "Estônia",
-        "Rússia",
-        "Fronteira",
-        "Deportação",
-        "Segurança"
+      "palavras_chave_busca": [
+        "nvidia",
+        "chips de inteligência artificial",
+        "china",
+        "estados unidos",
+        "guerra tecnológica",
+        "semicondutores",
+        "segurança nacional"
+      ]
+    },
+    {
+      "slug": "drones-ia-guerra-ucrania-tecnologia-militar",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T19:19:10Z",
+      "updated_at": "2026-12-08T19:19:10Z",
+      "titulo_tema": "Ucrânia emprega drones interceptadores guiados por IA em combate aéreo",
+      "sintese_nerd": "O uso bem-sucedido de interceptadores guiados por inteligência artificial pela Ucrânia demonstra uma nova fronteira nos conflitos bélicos automatizados. Essa inovação redefine doutrinas militares e acelera a obsolescência de armamentos tradicionais em escala global.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T19:19:10Z",
+      "gatilho_vitrine": "Ressaltar a evolução drástica dos conflitos modernos com o uso massivo de inteligência artificial e sistemas autônomos.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Resumo_Ultimas"
       ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-08T09:40:53Z",
-      "impacto_pratico": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The Moscow Times",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 86,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "EE",
-        "RU"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Ilustra o endurecimento de medidas restritivas e geopolíticas entre estados europeus e Moscou.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
+      "palavras_chave_busca": [
+        "ucrânia",
+        "inteligência artificial",
+        "drones interceptadores",
+        "guerra moderna",
+        "tecnologia militar",
+        "rússia"
       ]
     }
   ]
