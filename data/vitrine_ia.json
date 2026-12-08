@@ -2,101 +2,207 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-08T12:38:39Z",
-  "batch_id": "20261208-1236",
+  "updatedAt": "2026-12-08T13:36:14Z",
+  "batch_id": "20261208-1336",
   "temas_ativos": [
     {
-      "slug": "extrema-direita-governo-saxonia-alemanha",
-      "titulo_tema": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
-      "titulo_curto": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
+      "slug": "pacote-fiscal-ajuste-camara-tesouro-direto",
+      "titulo_tema": "Pacote Fiscal e Impacto nas Taxas do Tesouro Direto",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T13:36:14Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "tesouro direto",
+        "pec do ajuste",
+        "juros",
+        "dívida pública",
+        "copom",
+        "fed"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto do novo pacote fiscal nas taxas de juros de longo prazo e investimentos públicos.",
+      "sintese_nerd": "O protocolo do projeto de lei do ajuste fiscal e da PEC na Câmara pressionou as taxas dos títulos públicos, elevando o Tesouro Prefixado 2032 ao maior patamar desde novembro. A incerteza fiscal combinada com as expectativas para as decisões do Copom e do Federal Reserve redefine a precificação de risco no mercado financeiro brasileiro.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "brasil-estreia-panda-bonds-yuans-china",
+      "titulo_tema": "Brasil Estreia no Mercado de Panda Bonds com Emissão em Yuans",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "urgencia_score": 95,
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T13:36:14Z",
+      "palavras_chave_busca": [
+        "panda bonds",
+        "tesouro nacional",
+        "china",
+        "yuans",
+        "dívida soberana",
+        "mercado internacional"
+      ],
+      "gatilho_vitrine": "Exibir na seção de Geopolítica e Economia as implicações da diversificação de financiamento externo do Brasil na moeda chinesa.",
+      "sintese_nerd": "A emissão pioneira de 5 bilhões de yuans em títulos soberanos na China marca uma guinada na estratégia de captação externa do Tesouro Nacional. A operação diversifica as fontes de financiamento do país e estreita os laços financeiros bilaterais no âmbito do bloco dos Brics.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "votacao-reducao-maioridade-penal-camara",
+      "titulo_tema": "Câmara Vota PEC da Redução da Maioridade Penal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T13:36:14Z",
+      "palavras_chave_busca": [
+        "maioridade penal",
+        "câmara dos deputados",
+        "pec",
+        "segurança pública",
+        "sistema prisional"
+      ],
+      "gatilho_vitrine": "Colocar no topo da editoria de Política a cobertura sobre a tramitação e as divergências em torno da redução da idade penal.",
+      "sintese_nerd": "A análise da PEC que propõe a redução da maioridade penal para 16 anos na comissão especial da Câmara divide a base governista e a oposição. O debate institucional cruza propostas de financiamento para o sistema prisional com discussões de segurança pública e direitos constitucionais.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "venezuela-capital-privado-setor-eletrico",
+      "titulo_tema": "Venezuela Busca Parceria Privada para Recuperação do Setor Elétrico",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T13:36:14Z",
+      "palavras_chave_busca": [
+        "venezuela",
+        "setor elétrico",
+        "capital privado",
+        "relações brasil-venezuela",
+        "investimentos"
+      ],
+      "gatilho_vitrine": "Destacar no Radar de Geopolitica a guinada regulatória na Venezuela e o convite a empresários brasileiros.",
+      "sintese_nerd": "A nova legislação venezuelana que abre espaço para o capital privado na recuperação de seu colapsado setor elétrico busca atrair parceiros estratégicos, incluindo o Brasil. A medida representa uma tentativa de reconfiguração econômica diante de anos de sanções e isolamento internacional.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "extrema-direita-governo-saxonia-alemanha",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 12,
       "expires_at": "2026-12-09T00:38:39Z",
-      "palavras_chave_busca": [
-        "alemanha",
-        "afd",
-        "extrema-direita",
-        "saxônia-anhalt"
+      "updated_at": "2026-12-08T12:38:39Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
       ],
+      "titulo_tema": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
+      "resumo_pulso": "O partido Alternativa para a Alemanha (AfD) formalizou a posse de Ulrich Siegmund como governador do estado da Saxônia-Anhalt. Este é um marco histórico, sendo a primeira vez que a extrema-direita assume o comando de um governo regional alemão desde o fim da era nazista.",
+      "sintese_nerd": "Possível mudança na dinâmica política interna da Alemanha e repercussões na estabilidade da coalizão nacional.",
+      "titulo_curto": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "alemanha",
         "afd",
         "extrema-direita",
         "saxônia-anhalt"
       ],
+      "urgencia_score": 95,
+      "data_publicacao": "2026-12-08T12:26:18Z",
       "gatilho_vitrine": "O partido Alternativa para a Alemanha (AfD) formalizou a posse de Ulrich Siegmund como governador do estado da Saxônia-Anhalt. Este é um marco histórico, sendo a primeira vez que a extrema-direita assume o comando de um governo regional alemão desde o fim da era nazista.",
-      "resumo_pulso": "O partido Alternativa para a Alemanha (AfD) formalizou a posse de Ulrich Siegmund como governador do estado da Saxônia-Anhalt. Este é um marco histórico, sendo a primeira vez que a extrema-direita assume o comando de um governo regional alemão desde o fim da era nazista.",
-      "sintese_nerd": "Possível mudança na dinâmica política interna da Alemanha e repercussões na estabilidade da coalizão nacional.",
       "impacto_pratico": "Possível mudança na dinâmica política interna da Alemanha e repercussões na estabilidade da coalizão nacional.",
-      "paises_envolvidos": [
-        "DE"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Mundo",
         "BBC News Brasil",
         "The New York Times"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
+      "relevancia_score": 92,
+      "paises_envolvidos": [
+        "DE"
       ],
-      "data_publicacao": "2026-12-08T12:26:18Z",
-      "updated_at": "2026-12-08T12:38:39Z"
-    },
-    {
-      "slug": "brasil-emite-primeiros-panda-bonds-china",
-      "titulo_tema": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "titulo_curto": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "urgencia_score": 85,
+      "palavras_chave_busca": [
+        "alemanha",
+        "afd",
+        "extrema-direita",
+        "saxônia-anhalt"
+      ]
+    },
+    {
+      "slug": "brasil-emite-primeiros-panda-bonds-china",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T12:38:39Z",
-      "palavras_chave_busca": [
-        "panda bonds",
-        "tesouro nacional",
-        "china",
-        "dívida pública"
+      "updated_at": "2026-12-08T12:38:39Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml"
       ],
+      "titulo_tema": "Brasil realiza primeira emissão de títulos da dívida pública na China",
+      "resumo_pulso": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
+      "sintese_nerd": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
+      "titulo_curto": "Brasil realiza primeira emissão de títulos da dívida pública na China",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "panda bonds",
         "tesouro nacional",
         "china",
         "dívida pública"
       ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-08T11:34:28Z",
       "gatilho_vitrine": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
-      "resumo_pulso": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
-      "sintese_nerd": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
       "impacto_pratico": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 88,
       "paises_envolvidos": [
         "BR",
         "CN"
       ],
-      "veiculos_origem": [
-        "G1 Economia"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml"
-      ],
-      "data_publicacao": "2026-12-08T11:34:28Z",
-      "updated_at": "2026-12-08T12:38:39Z"
+      "palavras_chave_busca": [
+        "panda bonds",
+        "tesouro nacional",
+        "china",
+        "dívida pública"
+      ]
     },
     {
       "slug": "alta-csll-lucros-bancos-goldman",
@@ -143,111 +249,6 @@
         "pacote fiscal",
         "goldman sachs",
         "lucros"
-      ]
-    },
-    {
-      "slug": "superavit-china-cupula-xi-trump",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Superávit comercial da China e expectativas para cúpula Xi-Trump",
-      "sintese_nerd": "O superávit recorde de US$ 1,16 trilhão da China coloca pressão máxima sobre a próxima cúpula com Trump em Miami. O desequilíbrio comercial é o principal ponto de atrito que pode desencadear novas rodadas de tarifas globais e afetar o câmbio brasileiro.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Analise o impacto do desequilíbrio comercial chinês nas negociações de alto nível com a nova administração americana.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "china",
-        "eua",
-        "xi jinping",
-        "donald trump",
-        "comércio global",
-        "geopolítica",
-        "superávit"
-      ]
-    },
-    {
-      "slug": "ajuste-fiscal-faria-lima-impacto",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Propostas de ajuste fiscal e revisão de gastos públicos",
-      "sintese_nerd": "O mercado financeiro defende uma revisão estrutural nos indexadores de gastos, como o salário mínimo, para conter a dívida pública. A medida gera um embate direto entre a necessidade de solvência fiscal e a manutenção de programas sociais essenciais.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Entenda a proposta de corte de R$ 3 trilhões em 10 anos e seus efeitos na política social e no mercado financeiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "faria lima",
-        "salário mínimo",
-        "gastos públicos",
-        "economia brasileira",
-        "pib"
-      ]
-    },
-    {
-      "slug": "tensao-ucrania-polonia-defesa",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Zelensky propõe que aliados abatam mísseis russos sobre países vizinhos",
-      "sintese_nerd": "A proposta de Zelensky para que caças de países parceiros interceptem mísseis russos sobre a Polônia eleva o risco de envolvimento direto da OTAN no conflito. O cenário aumenta a instabilidade geopolítica global e pressiona os preços de energia e commodities.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Acompanhe a escalada diplomática e militar após a sugestão de intervenção aérea de aliados em território vizinho à Ucrânia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "zelensky",
-        "polônia",
-        "otan",
-        "conflito"
-      ]
-    },
-    {
-      "slug": "acordo-comercial-canada-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Canadá sinaliza interesse em acordo comercial com Brasil ou Mercosul",
-      "sintese_nerd": "Em busca de reduzir a dependência econômica dos EUA, o Canadá abre portas para uma aproximação comercial com o Mercosul. A iniciativa pode abrir novos mercados para o agronegócio e a indústria brasileira, dependendo das negociações diplomáticas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "O Canadá busca diversificar mercados para reduzir dependência dos EUA; veja o que isso significa para o Brasil.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "canadá",
-        "brasil",
-        "mercosul",
-        "acordo comercial",
-        "exportação",
-        "diplomacia"
       ]
     },
     {
@@ -867,83 +868,191 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "pacote-fiscal-ajuste-camara-tesouro-direto",
+      "titulo_tema": "Pacote Fiscal e Impacto nas Taxas do Tesouro Direto",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T13:36:14Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "tesouro direto",
+        "pec do ajuste",
+        "juros",
+        "dívida pública",
+        "copom",
+        "fed"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto do novo pacote fiscal nas taxas de juros de longo prazo e investimentos públicos.",
+      "sintese_nerd": "O protocolo do projeto de lei do ajuste fiscal e da PEC na Câmara pressionou as taxas dos títulos públicos, elevando o Tesouro Prefixado 2032 ao maior patamar desde novembro. A incerteza fiscal combinada com as expectativas para as decisões do Copom e do Federal Reserve redefine a precificação de risco no mercado financeiro brasileiro.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "brasil-estreia-panda-bonds-yuans-china",
+      "titulo_tema": "Brasil Estreia no Mercado de Panda Bonds com Emissão em Yuans",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T13:36:14Z",
+      "palavras_chave_busca": [
+        "panda bonds",
+        "tesouro nacional",
+        "china",
+        "yuans",
+        "dívida soberana",
+        "mercado internacional"
+      ],
+      "gatilho_vitrine": "Exibir na seção de Geopolítica e Economia as implicações da diversificação de financiamento externo do Brasil na moeda chinesa.",
+      "sintese_nerd": "A emissão pioneira de 5 bilhões de yuans em títulos soberanos na China marca uma guinada na estratégia de captação externa do Tesouro Nacional. A operação diversifica as fontes de financiamento do país e estreita os laços financeiros bilaterais no âmbito do bloco dos Brics.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "votacao-reducao-maioridade-penal-camara",
+      "titulo_tema": "Câmara Vota PEC da Redução da Maioridade Penal",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Cultura",
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T13:36:14Z",
+      "palavras_chave_busca": [
+        "maioridade penal",
+        "câmara dos deputados",
+        "pec",
+        "segurança pública",
+        "sistema prisional"
+      ],
+      "gatilho_vitrine": "Colocar no topo da editoria de Política a cobertura sobre a tramitação e as divergências em torno da redução da idade penal.",
+      "sintese_nerd": "A análise da PEC que propõe a redução da maioridade penal para 16 anos na comissão especial da Câmara divide a base governista e a oposição. O debate institucional cruza propostas de financiamento para o sistema prisional com discussões de segurança pública e direitos constitucionais.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    },
+    {
+      "slug": "venezuela-capital-privado-setor-eletrico",
+      "titulo_tema": "Venezuela Busca Parceria Privada para Recuperação do Setor Elétrico",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T13:36:14Z",
+      "palavras_chave_busca": [
+        "venezuela",
+        "setor elétrico",
+        "capital privado",
+        "relações brasil-venezuela",
+        "investimentos"
+      ],
+      "gatilho_vitrine": "Destacar no Radar de Geopolitica a guinada regulatória na Venezuela e o convite a empresários brasileiros.",
+      "sintese_nerd": "A nova legislação venezuelana que abre espaço para o capital privado na recuperação de seu colapsado setor elétrico busca atrair parceiros estratégicos, incluindo o Brasil. A medida representa uma tentativa de reconfiguração econômica diante de anos de sanções e isolamento internacional.",
+      "data_publicacao": "2026-12-08T13:36:14Z",
+      "updated_at": "2026-12-08T13:36:14Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "extrema-direita-governo-saxonia-alemanha",
-      "titulo_curto": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
-      "resumo_pulso": "O partido Alternativa para a Alemanha (AfD) formalizou a posse de Ulrich Siegmund como governador do estado da Saxônia-Anhalt. Este é um marco histórico, sendo a primeira vez que a extrema-direita assume o comando de um governo regional alemão desde o fim da era nazista.",
-      "impacto_pratico": "Possível mudança na dinâmica política interna da Alemanha e repercussões na estabilidade da coalizão nacional.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "DE"
-      ],
-      "urgencia_score": 95,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo",
-        "BBC News Brasil",
-        "The New York Times"
-      ],
+      "expires_at": "2026-12-09T00:38:39Z",
+      "updated_at": "2026-12-08T12:38:39Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
       ],
+      "resumo_pulso": "O partido Alternativa para a Alemanha (AfD) formalizou a posse de Ulrich Siegmund como governador do estado da Saxônia-Anhalt. Este é um marco histórico, sendo a primeira vez que a extrema-direita assume o comando de um governo regional alemão desde o fim da era nazista.",
+      "titulo_curto": "Extrema-direita assume governo estadual na Alemanha pela primeira vez desde 1945",
       "palavras_chave": [
         "Alemanha",
         "AfD",
         "Extrema-direita",
         "Saxônia-Anhalt"
       ],
+      "urgencia_score": 95,
       "data_publicacao": "2026-12-08T12:26:18Z",
+      "impacto_pratico": "Possível mudança na dinâmica política interna da Alemanha e repercussões na estabilidade da coalizão nacional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "BBC News Brasil",
+        "The New York Times"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "DE"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Eleições e Democracia no Mundo",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Analisa o impacto da ascensão de partidos de extrema-direita em democracias consolidadas."
+          "motivo_conexao": "Analisa o impacto da ascensão de partidos de extrema-direita em democracias consolidadas.",
+          "titulo_existente": "Eleições e Democracia no Mundo"
         }
-      ],
-      "expires_at": "2026-12-09T00:38:39Z",
-      "updated_at": "2026-12-08T12:38:39Z"
+      ]
     },
     {
       "slug": "brasil-emite-primeiros-panda-bonds-china",
-      "titulo_curto": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "resumo_pulso": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
-      "impacto_pratico": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR",
-        "CN"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-09T12:38:39Z",
+      "updated_at": "2026-12-08T12:38:39Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml"
       ],
+      "resumo_pulso": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública.",
+      "titulo_curto": "Brasil realiza primeira emissão de títulos da dívida pública na China",
       "palavras_chave": [
         "Panda Bonds",
         "Tesouro Nacional",
         "China",
         "Dívida Pública"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-08T11:34:28Z",
+      "impacto_pratico": "Diversificação da dívida pública e fortalecimento das relações financeiras bilaterais entre Brasil e China.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR",
+        "CN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza a estratégia de financiamento e gestão da dívida pública brasileira."
+          "motivo_conexao": "Contextualiza a estratégia de financiamento e gestão da dívida pública brasileira.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-09T12:38:39Z",
-      "updated_at": "2026-12-08T12:38:39Z"
+      ]
     },
     {
       "slug": "alta-csll-lucros-bancos-goldman",
@@ -1593,113 +1702,6 @@
         "BR"
       ],
       "links_internos_relacionados": []
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "superavit-china-cupula-xi-trump",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Superávit comercial da China e expectativas para cúpula Xi-Trump",
-      "sintese_nerd": "O superávit recorde de US$ 1,16 trilhão da China coloca pressão máxima sobre a próxima cúpula com Trump em Miami. O desequilíbrio comercial é o principal ponto de atrito que pode desencadear novas rodadas de tarifas globais e afetar o câmbio brasileiro.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Analise o impacto do desequilíbrio comercial chinês nas negociações de alto nível com a nova administração americana.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "china",
-        "eua",
-        "xi jinping",
-        "donald trump",
-        "comércio global",
-        "geopolítica",
-        "superávit"
-      ]
-    },
-    {
-      "slug": "ajuste-fiscal-faria-lima-impacto",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Propostas de ajuste fiscal e revisão de gastos públicos",
-      "sintese_nerd": "O mercado financeiro defende uma revisão estrutural nos indexadores de gastos, como o salário mínimo, para conter a dívida pública. A medida gera um embate direto entre a necessidade de solvência fiscal e a manutenção de programas sociais essenciais.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Entenda a proposta de corte de R$ 3 trilhões em 10 anos e seus efeitos na política social e no mercado financeiro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "faria lima",
-        "salário mínimo",
-        "gastos públicos",
-        "economia brasileira",
-        "pib"
-      ]
-    },
-    {
-      "slug": "tensao-ucrania-polonia-defesa",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Zelensky propõe que aliados abatam mísseis russos sobre países vizinhos",
-      "sintese_nerd": "A proposta de Zelensky para que caças de países parceiros interceptem mísseis russos sobre a Polônia eleva o risco de envolvimento direto da OTAN no conflito. O cenário aumenta a instabilidade geopolítica global e pressiona os preços de energia e commodities.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "Acompanhe a escalada diplomática e militar após a sugestão de intervenção aérea de aliados em território vizinho à Ucrânia.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "zelensky",
-        "polônia",
-        "otan",
-        "conflito"
-      ]
-    },
-    {
-      "slug": "acordo-comercial-canada-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:42:17Z",
-      "updated_at": "2026-12-08T10:42:17Z",
-      "titulo_tema": "Canadá sinaliza interesse em acordo comercial com Brasil ou Mercosul",
-      "sintese_nerd": "Em busca de reduzir a dependência econômica dos EUA, o Canadá abre portas para uma aproximação comercial com o Mercosul. A iniciativa pode abrir novos mercados para o agronegócio e a indústria brasileira, dependendo das negociações diplomáticas.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T10:42:17Z",
-      "gatilho_vitrine": "O Canadá busca diversificar mercados para reduzir dependência dos EUA; veja o que isso significa para o Brasil.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "canadá",
-        "brasil",
-        "mercosul",
-        "acordo comercial",
-        "exportação",
-        "diplomacia"
-      ]
     }
   ]
 }
