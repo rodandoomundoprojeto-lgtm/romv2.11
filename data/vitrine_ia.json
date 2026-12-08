@@ -2,78 +2,175 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-08T01:01:09Z",
-  "batch_id": "20261208-0101",
+  "updatedAt": "2026-12-08T01:35:25Z",
+  "batch_id": "20261208-0134",
   "temas_ativos": [
     {
-      "slug": "nasa-revela-primeiras-imagens-telescopio-roman",
-      "titulo_tema": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
-      "titulo_curto": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
+      "slug": "pacote-fiscal-lula-impacto-economia-brasil",
+      "titulo_tema": "Pacote de ajuste fiscal: o desafio de R$ 645 bilhões",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Ciencia_Clima",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 98,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T01:35:25Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "ajuste fiscal",
+        "governo lula",
+        "orcamento 2026",
+        "iof",
+        "csll",
+        "congresso nacional"
+      ],
+      "gatilho_vitrine": "Analise o impacto das novas medidas fiscais e a resistência no Congresso.",
+      "sintese_nerd": "O governo busca R$ 645 bilhões em ajuste fiscal até 2030 via cortes e novos impostos, como a taxação de LCI/LCA e CSLL bancária. A eficácia dessas medidas depende da articulação política no Congresso para evitar o colapso do orçamento.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "tensao-iran-israel-geopolitica-global",
+      "titulo_tema": "Escalada no Oriente Médio: Irã e Israel em momento crítico",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "urgencia_score": 80,
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T01:35:25Z",
+      "palavras_chave_busca": [
+        "iran",
+        "israel",
+        "conflito oriente medio",
+        "geopolitica",
+        "guerra",
+        "donald trump"
+      ],
+      "gatilho_vitrine": "Monitore a escalada militar e as implicações diplomáticas globais.",
+      "sintese_nerd": "A tensão entre Irã e Israel atinge novo patamar com ameaças de combate direto e a janela de dois anos para mudanças estratégicas sob a administração Trump. O cenário gera incerteza nos mercados globais de energia e segurança internacional.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "crise-interna-pl-bolsonarismo",
+      "titulo_tema": "Crise no PL: Valdemar Costa Neto e o racha com a família Bolsonaro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-08T13:35:25Z",
+      "palavras_chave_busca": [
+        "pl",
+        "valdemar costa neto",
+        "flavio bolsonaro",
+        "nikolas ferreira",
+        "bolsonarismo",
+        "politica brasileira"
+      ],
+      "gatilho_vitrine": "Acompanhe os desdobramentos da crise interna no maior partido de oposição.",
+      "sintese_nerd": "O racha entre a cúpula do PL e a família Bolsonaro, evidenciado por críticas públicas e unfollows nas redes, sinaliza uma reconfiguração na direita brasileira. A viagem de Valdemar aos EUA busca conter a fragmentação do capital político bolsonarista.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "descoberta-floresta-marinha-abrolhos",
+      "titulo_tema": "Descoberta científica: maior floresta marinha tropical no Brasil",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T01:35:25Z",
+      "palavras_chave_busca": [
+        "abrolhos",
+        "floresta marinha",
+        "meio ambiente",
+        "mudancas climaticas",
+        "biodiversidade",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Destaque a importância ambiental e científica da nova descoberta no litoral brasileiro.",
+      "sintese_nerd": "A identificação de uma floresta marinha de 14.500 km² em Abrolhos representa um marco para a conservação global. O ecossistema atua como um sumidouro de carbono vital, reforçando a posição do Brasil nas discussões climáticas.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "nasa-revela-primeiras-imagens-telescopio-roman",
+      "status": "novo",
+      "categoria": "Ciencia_Clima",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T01:01:09Z",
-      "palavras_chave_busca": [
-        "nasa",
-        "telescópio roman",
-        "astronomia",
-        "ciência"
-      ],
-      "palavras_chave": [
-        "nasa",
-        "telescópio roman",
-        "astronomia",
-        "ciência"
-      ],
-      "gatilho_vitrine": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
-      "resumo_pulso": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
-      "sintese_nerd": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
-      "impacto_pratico": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
-      "paises_envolvidos": [
-        "US"
-      ],
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "updated_at": "2026-12-08T01:01:09Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
       ],
+      "titulo_tema": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
+      "resumo_pulso": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
+      "sintese_nerd": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
+      "titulo_curto": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "nasa",
+        "telescópio roman",
+        "astronomia",
+        "ciência"
+      ],
+      "urgencia_score": 80,
       "data_publicacao": "2026-12-08T00:26:24Z",
-      "updated_at": "2026-12-08T01:01:09Z"
-    },
-    {
-      "slug": "policia-australia-prende-homem-espionagem-china",
-      "titulo_tema": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
-      "titulo_curto": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
-      "status": "novo",
+      "gatilho_vitrine": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
+      "impacto_pratico": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
       "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 85,
+      "paises_envolvidos": [
+        "US"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "urgencia_score": 86,
+      "palavras_chave_busca": [
+        "nasa",
+        "telescópio roman",
+        "astronomia",
+        "ciência"
+      ]
+    },
+    {
+      "slug": "policia-australia-prende-homem-espionagem-china",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T01:01:09Z",
-      "palavras_chave_busca": [
-        "austrália",
-        "china",
-        "espionagem",
-        "segurança",
-        "indo-pacífico"
+      "updated_at": "2026-12-08T01:01:09Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml"
       ],
+      "titulo_tema": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
+      "resumo_pulso": "Conforme reportado pelo G1 Mundo e pela Reuters, a Polícia Federal da Austrália prendeu um homem de 40 anos em Sydney sob a acusação de coletar informações estratégicas em favor do serviço de inteligência chinês.",
+      "sintese_nerd": "Evidencia o acirramento das tensões de segurança e contrainteligência na região do Indo-Pacífico.",
+      "titulo_curto": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "austrália",
         "china",
@@ -81,47 +178,47 @@
         "segurança",
         "indo-pacífico"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-08T00:24:40Z",
       "gatilho_vitrine": "Conforme reportado pelo G1 Mundo e pela Reuters, a Polícia Federal da Austrália prendeu um homem de 40 anos em Sydney sob a acusação de coletar informações estratégicas em favor do serviço de inteligência chinês.",
-      "resumo_pulso": "Conforme reportado pelo G1 Mundo e pela Reuters, a Polícia Federal da Austrália prendeu um homem de 40 anos em Sydney sob a acusação de coletar informações estratégicas em favor do serviço de inteligência chinês.",
-      "sintese_nerd": "Evidencia o acirramento das tensões de segurança e contrainteligência na região do Indo-Pacífico.",
       "impacto_pratico": "Evidencia o acirramento das tensões de segurança e contrainteligência na região do Indo-Pacífico.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
       "paises_envolvidos": [
         "AU",
         "CN"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml"
-      ],
-      "data_publicacao": "2026-12-08T00:24:40Z",
-      "updated_at": "2026-12-08T01:01:09Z"
-    },
-    {
-      "slug": "eua-preparam-suspensao-ajuda-ucrania-shutdown",
-      "titulo_tema": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
-      "titulo_curto": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
-      "status": "novo",
-      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "urgencia_score": 93,
+      "palavras_chave_busca": [
+        "austrália",
+        "china",
+        "espionagem",
+        "segurança",
+        "indo-pacífico"
+      ]
+    },
+    {
+      "slug": "eua-preparam-suspensao-ajuda-ucrania-shutdown",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T01:01:09Z",
-      "palavras_chave_busca": [
-        "eua",
-        "ucrânia",
-        "shutdown",
-        "defesa",
-        "geopolítica"
+      "updated_at": "2026-12-08T01:01:09Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml"
       ],
+      "titulo_tema": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
+      "resumo_pulso": "Segundo apurações do G1 Mundo e do The Wall Street Journal, o secretário de Defesa dos EUA, Pete Hegseth, prepara a suspensão da assistência militar à Ucrânia e a retirada de milhares de soldados da Europa caso o Congresso não aprove o orçamento até sexta-feira.",
+      "sintese_nerd": "Altera o cenário de segurança e o equilíbrio geopolítico na Europa, além de pressionar as negociações diplomáticas internacionais.",
+      "titulo_curto": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "eua",
         "ucrânia",
@@ -129,48 +226,48 @@
         "defesa",
         "geopolítica"
       ],
+      "urgencia_score": 93,
+      "data_publicacao": "2026-12-08T00:06:06Z",
       "gatilho_vitrine": "Segundo apurações do G1 Mundo e do The Wall Street Journal, o secretário de Defesa dos EUA, Pete Hegseth, prepara a suspensão da assistência militar à Ucrânia e a retirada de milhares de soldados da Europa caso o Congresso não aprove o orçamento até sexta-feira.",
-      "resumo_pulso": "Segundo apurações do G1 Mundo e do The Wall Street Journal, o secretário de Defesa dos EUA, Pete Hegseth, prepara a suspensão da assistência militar à Ucrânia e a retirada de milhares de soldados da Europa caso o Congresso não aprove o orçamento até sexta-feira.",
-      "sintese_nerd": "Altera o cenário de segurança e o equilíbrio geopolítico na Europa, além de pressionar as negociações diplomáticas internacionais.",
       "impacto_pratico": "Altera o cenário de segurança e o equilíbrio geopolítico na Europa, além de pressionar as negociações diplomáticas internacionais.",
-      "paises_envolvidos": [
-        "US",
-        "UA"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "G1 Mundo",
         "The Wall Street Journal"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml"
+      "relevancia_score": 95,
+      "paises_envolvidos": [
+        "US",
+        "UA"
       ],
-      "data_publicacao": "2026-12-08T00:06:06Z",
-      "updated_at": "2026-12-08T01:01:09Z"
-    },
-    {
-      "slug": "pix-bate-recorde-historico-330-milhoes-transacoes",
-      "titulo_tema": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
-      "titulo_curto": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 92,
+      "palavras_chave_busca": [
+        "eua",
+        "ucrânia",
+        "shutdown",
+        "defesa",
+        "geopolítica"
+      ]
+    },
+    {
+      "slug": "pix-bate-recorde-historico-330-milhoes-transacoes",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T01:01:09Z",
-      "palavras_chave_busca": [
-        "pix",
-        "banco central",
-        "recorde",
-        "economia",
-        "transações"
+      "updated_at": "2026-12-08T01:01:09Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
       ],
+      "titulo_tema": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o sistema de pagamentos instantâneos do Banco Central superou a marca inédita de 330,5 milhões de transações em 24 horas no último dia 4 de dezembro, movimentando R$ 188,2 bilhões.",
+      "sintese_nerd": "Confirma a consolidação definitiva do Pix como principal meio de pagamento do país, mantendo a estabilidade operacional mesmo diante de volumes massivos.",
+      "titulo_curto": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "pix",
         "banco central",
@@ -178,21 +275,30 @@
         "economia",
         "transações"
       ],
+      "urgencia_score": 92,
+      "data_publicacao": "2026-12-07T23:52:00Z",
       "gatilho_vitrine": "Segundo dados oficiais divulgados pela Agência Brasil, o sistema de pagamentos instantâneos do Banco Central superou a marca inédita de 330,5 milhões de transações em 24 horas no último dia 4 de dezembro, movimentando R$ 188,2 bilhões.",
-      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o sistema de pagamentos instantâneos do Banco Central superou a marca inédita de 330,5 milhões de transações em 24 horas no último dia 4 de dezembro, movimentando R$ 188,2 bilhões.",
-      "sintese_nerd": "Confirma a consolidação definitiva do Pix como principal meio de pagamento do país, mantendo a estabilidade operacional mesmo diante de volumes massivos.",
       "impacto_pratico": "Confirma a consolidação definitiva do Pix como principal meio de pagamento do país, mantendo a estabilidade operacional mesmo diante de volumes massivos.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-07T23:52:00Z",
-      "updated_at": "2026-12-08T01:01:09Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "pix",
+        "banco central",
+        "recorde",
+        "economia",
+        "transações"
+      ]
     },
     {
       "slug": "embratur-repassa-recursos-escolas-samba-rio-2027",
@@ -237,86 +343,6 @@
         "carnaval",
         "rio de janeiro",
         "cultura"
-      ]
-    },
-    {
-      "slug": "novo-pacote-fiscal-ajuste-2027-impacto-mercados",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-09T22:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Novo Pacote Fiscal e Proposta de Ajuste para 2027",
-      "sintese_nerd": "O governo federal apresentou um novo pacote de ajuste fiscal focado em limitar o crescimento das despesas públicas e elevar tributos como a CSLL sobre bancos, gerando forte reação negativa nos mercados financeiros e queda na Bolsa. A medida busca estabilizar a trajetória da dívida pública até o final da década, mas impõe desafios imediatos à lucratividade corporativa e ao humor dos investidores.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Exibir destaque principal na editoria de Economia conectando as novas regras fiscais, elevação da CSLL e repercussão imediata na Bolsa e nos bancos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal 2027",
-        "csll",
-        "limite de gastos",
-        "divida publica",
-        "ibovespa",
-        "governo lula"
-      ]
-    },
-    {
-      "slug": "banco-central-anuncia-leiloes-linha-dolar",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-08T22:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Banco Central Anuncia Leilões de Linha para Controlar Câmbio",
-      "sintese_nerd": "Diante das pressões cambiais e volatilidade nos mercados decorrentes do cenário macroeconômico e fiscal, o Banco Central anunciou leilões de linha de até US$ 2 bilhões. A medida visa prover liquidez ao mercado de câmbio brasileiro e conter movimentos especulativos sobre a cotação do dólar.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Posicionar como destaque secundário na home para informar investidores e o público geral sobre a intervenção cambial do Banco Central.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "banco central",
-        "leilao de linha",
-        "dolar",
-        "cambio",
-        "reservas internacionais"
-      ]
-    },
-    {
-      "slug": "fim-negociacoes-tesla-spacex-impacto-wall-street",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T10:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Fim das Negociações de Fusão entre Tesla e SpaceX",
-      "sintese_nerd": "O encerramento das negociações para uma possível fusão entre Tesla e SpaceX gerou forte volatilidade e queda acentuada nas ações das companhias em Wall Street. O impasse reflete o ceticismo de investidores quanto à governança e às sinergias pretendidas entre as empresas de tecnologia e energia de Elon Musk.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Destacar na seção de Geopolitica e Economia Global para contextualizar o impacto da quebra de acordo nas bolsas internacionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "tesla",
-        "spacex",
-        "elon musk",
-        "wall street",
-        "acoes tsla",
-        "mercado americano"
       ]
     },
     {
@@ -794,59 +820,157 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "pacote-fiscal-lula-impacto-economia-brasil",
+      "titulo_tema": "Pacote de ajuste fiscal: o desafio de R$ 645 bilhões",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 98,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T01:35:25Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "ajuste fiscal",
+        "governo lula",
+        "orcamento 2026",
+        "iof",
+        "csll",
+        "congresso nacional"
+      ],
+      "gatilho_vitrine": "Analise o impacto das novas medidas fiscais e a resistência no Congresso.",
+      "sintese_nerd": "O governo busca R$ 645 bilhões em ajuste fiscal até 2030 via cortes e novos impostos, como a taxação de LCI/LCA e CSLL bancária. A eficácia dessas medidas depende da articulação política no Congresso para evitar o colapso do orçamento.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "tensao-iran-israel-geopolitica-global",
+      "titulo_tema": "Escalada no Oriente Médio: Irã e Israel em momento crítico",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T01:35:25Z",
+      "palavras_chave_busca": [
+        "iran",
+        "israel",
+        "conflito oriente medio",
+        "geopolitica",
+        "guerra",
+        "donald trump"
+      ],
+      "gatilho_vitrine": "Monitore a escalada militar e as implicações diplomáticas globais.",
+      "sintese_nerd": "A tensão entre Irã e Israel atinge novo patamar com ameaças de combate direto e a janela de dois anos para mudanças estratégicas sob a administração Trump. O cenário gera incerteza nos mercados globais de energia e segurança internacional.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "crise-interna-pl-bolsonarismo",
+      "titulo_tema": "Crise no PL: Valdemar Costa Neto e o racha com a família Bolsonaro",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-08T13:35:25Z",
+      "palavras_chave_busca": [
+        "pl",
+        "valdemar costa neto",
+        "flavio bolsonaro",
+        "nikolas ferreira",
+        "bolsonarismo",
+        "politica brasileira"
+      ],
+      "gatilho_vitrine": "Acompanhe os desdobramentos da crise interna no maior partido de oposição.",
+      "sintese_nerd": "O racha entre a cúpula do PL e a família Bolsonaro, evidenciado por críticas públicas e unfollows nas redes, sinaliza uma reconfiguração na direita brasileira. A viagem de Valdemar aos EUA busca conter a fragmentação do capital político bolsonarista.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    },
+    {
+      "slug": "descoberta-floresta-marinha-abrolhos",
+      "titulo_tema": "Descoberta científica: maior floresta marinha tropical no Brasil",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T01:35:25Z",
+      "palavras_chave_busca": [
+        "abrolhos",
+        "floresta marinha",
+        "meio ambiente",
+        "mudancas climaticas",
+        "biodiversidade",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Destaque a importância ambiental e científica da nova descoberta no litoral brasileiro.",
+      "sintese_nerd": "A identificação de uma floresta marinha de 14.500 km² em Abrolhos representa um marco para a conservação global. O ecossistema atua como um sumidouro de carbono vital, reforçando a posição do Brasil nas discussões climáticas.",
+      "data_publicacao": "2026-12-08T01:35:25Z",
+      "updated_at": "2026-12-08T01:35:25Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "nasa-revela-primeiras-imagens-telescopio-roman",
-      "titulo_curto": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
-      "resumo_pulso": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
-      "impacto_pratico": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
       "categoria": "Ciencia_Clima",
-      "paises_envolvidos": [
-        "US"
-      ],
-      "urgencia_score": 80,
-      "relevancia_score": 85,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-09T01:01:09Z",
+      "updated_at": "2026-12-08T01:01:09Z",
       "fontes_urls": [
         "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
       ],
+      "resumo_pulso": "Segundo informações da Al Jazeera English, a NASA publicou imagens inéditas capturadas pelo Telescópio Espacial Roman, revelando detalhes do centro da Via Láctea e de galáxias distantes.",
+      "titulo_curto": "NASA divulga as primeiras imagens capturadas pelo Telescópio Espacial Roman",
       "palavras_chave": [
         "NASA",
         "Telescópio Roman",
         "Astronomia",
         "Ciência"
       ],
+      "urgencia_score": 80,
       "data_publicacao": "2026-12-08T00:26:24Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-09T01:01:09Z",
-      "updated_at": "2026-12-08T01:01:09Z"
+      "impacto_pratico": "Avanço tecnológico relevante para a pesquisa científica e astronomia global.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 85,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "US"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "policia-australia-prende-homem-espionagem-china",
-      "titulo_curto": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
-      "resumo_pulso": "Conforme reportado pelo G1 Mundo e pela Reuters, a Polícia Federal da Austrália prendeu um homem de 40 anos em Sydney sob a acusação de coletar informações estratégicas em favor do serviço de inteligência chinês.",
-      "impacto_pratico": "Evidencia o acirramento das tensões de segurança e contrainteligência na região do Indo-Pacífico.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "AU",
-        "CN"
-      ],
-      "urgencia_score": 86,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-09T01:01:09Z",
+      "updated_at": "2026-12-08T01:01:09Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml"
       ],
+      "resumo_pulso": "Conforme reportado pelo G1 Mundo e pela Reuters, a Polícia Federal da Austrália prendeu um homem de 40 anos em Sydney sob a acusação de coletar informações estratégicas em favor do serviço de inteligência chinês.",
+      "titulo_curto": "Polícia da Austrália prende cidadão suspeito de espionagem para a inteligência da China",
       "palavras_chave": [
         "Austrália",
         "China",
@@ -854,33 +978,32 @@
         "Segurança",
         "Indo-Pacífico"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-08T00:24:40Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-09T01:01:09Z",
-      "updated_at": "2026-12-08T01:01:09Z"
+      "impacto_pratico": "Evidencia o acirramento das tensões de segurança e contrainteligência na região do Indo-Pacífico.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "AU",
+        "CN"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "eua-preparam-suspensao-ajuda-ucrania-shutdown",
-      "titulo_curto": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
-      "resumo_pulso": "Segundo apurações do G1 Mundo e do The Wall Street Journal, o secretário de Defesa dos EUA, Pete Hegseth, prepara a suspensão da assistência militar à Ucrânia e a retirada de milhares de soldados da Europa caso o Congresso não aprove o orçamento até sexta-feira.",
-      "impacto_pratico": "Altera o cenário de segurança e o equilíbrio geopolítico na Europa, além de pressionar as negociações diplomáticas internacionais.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "UA"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 95,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The Wall Street Journal"
-      ],
+      "expires_at": "2026-12-09T01:01:09Z",
+      "updated_at": "2026-12-08T01:01:09Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml"
       ],
+      "resumo_pulso": "Segundo apurações do G1 Mundo e do The Wall Street Journal, o secretário de Defesa dos EUA, Pete Hegseth, prepara a suspensão da assistência militar à Ucrânia e a retirada de milhares de soldados da Europa caso o Congresso não aprove o orçamento até sexta-feira.",
+      "titulo_curto": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown'",
       "palavras_chave": [
         "EUA",
         "Ucrânia",
@@ -888,37 +1011,39 @@
         "Defesa",
         "Geopolítica"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-08T00:06:06Z",
+      "impacto_pratico": "Altera o cenário de segurança e o equilíbrio geopolítico na Europa, além de pressionar as negociações diplomáticas internacionais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "The Wall Street Journal"
+      ],
+      "relevancia_score": 95,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "US",
+        "UA"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Analisa os reflexos das decisões orçamentárias e legislativas de Washington na política externa."
+          "motivo_conexao": "Analisa os reflexos das decisões orçamentárias e legislativas de Washington na política externa.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-09T01:01:09Z",
-      "updated_at": "2026-12-08T01:01:09Z"
+      ]
     },
     {
       "slug": "pix-bate-recorde-historico-330-milhoes-transacoes",
-      "titulo_curto": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
-      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o sistema de pagamentos instantâneos do Banco Central superou a marca inédita de 330,5 milhões de transações em 24 horas no último dia 4 de dezembro, movimentando R$ 188,2 bilhões.",
-      "impacto_pratico": "Confirma a consolidação definitiva do Pix como principal meio de pagamento do país, mantendo a estabilidade operacional mesmo diante de volumes massivos.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 92,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-09T01:01:09Z",
+      "updated_at": "2026-12-08T01:01:09Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
       ],
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o sistema de pagamentos instantâneos do Banco Central superou a marca inédita de 330,5 milhões de transações em 24 horas no último dia 4 de dezembro, movimentando R$ 188,2 bilhões.",
+      "titulo_curto": "Pix bate recorde histórico e supera 330 milhões de transações em um único dia",
       "palavras_chave": [
         "Pix",
         "Banco Central",
@@ -926,16 +1051,25 @@
         "Economia",
         "Transações"
       ],
+      "urgencia_score": 92,
       "data_publicacao": "2026-12-07T23:52:00Z",
+      "impacto_pratico": "Confirma a consolidação definitiva do Pix como principal meio de pagamento do país, mantendo a estabilidade operacional mesmo diante de volumes massivos.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a análise sobre o impacto dos meios de pagamento digitais na atividade econômica interna."
+          "motivo_conexao": "Complementa a análise sobre o impacto dos meios de pagamento digitais na atividade econômica interna.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-09T01:01:09Z",
-      "updated_at": "2026-12-08T01:01:09Z"
+      ]
     },
     {
       "slug": "embratur-repassa-recursos-escolas-samba-rio-2027",
@@ -1380,88 +1514,6 @@
           "motivo_conexao": "Apresenta o contexto dos eventos climáticos extremos e suas repercussões na economia e agricultura.",
           "titulo_existente": "Clima, Amazônia e Transição Energética"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "novo-pacote-fiscal-ajuste-2027-impacto-mercados",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-09T22:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Novo Pacote Fiscal e Proposta de Ajuste para 2027",
-      "sintese_nerd": "O governo federal apresentou um novo pacote de ajuste fiscal focado em limitar o crescimento das despesas públicas e elevar tributos como a CSLL sobre bancos, gerando forte reação negativa nos mercados financeiros e queda na Bolsa. A medida busca estabilizar a trajetória da dívida pública até o final da década, mas impõe desafios imediatos à lucratividade corporativa e ao humor dos investidores.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Exibir destaque principal na editoria de Economia conectando as novas regras fiscais, elevação da CSLL e repercussão imediata na Bolsa e nos bancos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal 2027",
-        "csll",
-        "limite de gastos",
-        "divida publica",
-        "ibovespa",
-        "governo lula"
-      ]
-    },
-    {
-      "slug": "banco-central-anuncia-leiloes-linha-dolar",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-08T22:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Banco Central Anuncia Leilões de Linha para Controlar Câmbio",
-      "sintese_nerd": "Diante das pressões cambiais e volatilidade nos mercados decorrentes do cenário macroeconômico e fiscal, o Banco Central anunciou leilões de linha de até US$ 2 bilhões. A medida visa prover liquidez ao mercado de câmbio brasileiro e conter movimentos especulativos sobre a cotação do dólar.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Posicionar como destaque secundário na home para informar investidores e o público geral sobre a intervenção cambial do Banco Central.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "palavras_chave_busca": [
-        "banco central",
-        "leilao de linha",
-        "dolar",
-        "cambio",
-        "reservas internacionais"
-      ]
-    },
-    {
-      "slug": "fim-negociacoes-tesla-spacex-impacto-wall-street",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T10:41:38Z",
-      "updated_at": "2026-12-07T22:41:38Z",
-      "titulo_tema": "Fim das Negociações de Fusão entre Tesla e SpaceX",
-      "sintese_nerd": "O encerramento das negociações para uma possível fusão entre Tesla e SpaceX gerou forte volatilidade e queda acentuada nas ações das companhias em Wall Street. O impasse reflete o ceticismo de investidores quanto à governança e às sinergias pretendidas entre as empresas de tecnologia e energia de Elon Musk.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-07T22:41:38Z",
-      "gatilho_vitrine": "Destacar na seção de Geopolitica e Economia Global para contextualizar o impacto da quebra de acordo nas bolsas internacionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "tesla",
-        "spacex",
-        "elon musk",
-        "wall street",
-        "acoes tsla",
-        "mercado americano"
       ]
     }
   ]
