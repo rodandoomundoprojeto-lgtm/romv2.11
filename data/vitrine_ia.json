@@ -2,286 +2,277 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-08T10:12:20Z",
-  "batch_id": "20261208-1011",
+  "updatedAt": "2026-12-08T10:24:16Z",
+  "batch_id": "20261208-1023",
   "temas_ativos": [
     {
-      "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
-      "titulo_tema": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
-      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
+      "slug": "pacote-fiscal-2027-faria-lima-corte-gastos-congresso",
+      "titulo_tema": "Novo Pacote Fiscal de R$ 100 Bilhões e as Pressões do Mercado por Ajuste Fiscal Estrutural",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:24:16Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "ajuste fiscal",
+        "faria lima",
+        "corte de gastos",
+        "luiz carlos trabuco",
+        "despesas obrigatorias",
+        "emendas parlamentares"
+      ],
+      "gatilho_vitrine": "SELECIONAR_NOTICIAS_PACOTE_FISCAL_CORTE_GASTOS",
+      "sintese_nerd": "A proposta de contenção fiscal prevê limitar despesas obrigatórias e taxar aplicações do agro e construção civil, enquanto o mercado financeiro defende cortes estruturais desvinculados do crescimento do PIB. O embate iminente no Congresso promete ditar a trajetória da inflação, dos juros da Selic e da confiança dos investidores no Brasil.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "guerra-ucrania-ataques-energia-fronteira-estonia-russia",
+      "titulo_tema": "Escalada na Ucrânia com Ataques à Rede Elétrica e Fechamento de Fronteiras pela Estônia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 91,
-      "urgencia_score": 89,
+      "relevancia_score": 89,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T10:24:16Z",
+      "palavras_chave_busca": [
+        "guerra na ucrania",
+        "infraestrutura de energia",
+        "estonia fronteira russia",
+        "poltava ataques",
+        "seguranca europeia",
+        "otan conflito"
+      ],
+      "gatilho_vitrine": "SELECIONAR_COBERTURA_CONFLITO_RUSSIA_UCRANIA_ENERGIA",
+      "sintese_nerd": "A intensificação dos bombardeios russos contra a infraestrutura energética em 11 regiões ucranianas coincide com medidas defensivas no Leste Europeu, como a deportação e fechamento de postos fronteiriços na Estônia. O agravamento do conflito com a chegada do inverno pressiona a segurança europeia e afeta a volatilidade do mercado global de combustíveis e commodities.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "consorcio-ia-nvidia-openai-microsoft-padronizacao-agentes",
+      "titulo_tema": "Nvidia, OpenAI e Microsoft Formam Consórcio para Conectar Agentes de Inteligência Artificial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:24:16Z",
+      "palavras_chave_busca": [
+        "inteligencia artificial",
+        "nvidia openai microsoft",
+        "agentes de ia",
+        "consorcio tech",
+        "big techs",
+        "regulacao digital"
+      ],
+      "gatilho_vitrine": "SELECIONAR_ARTIGOS_TECNOLOGIA_IA_MERCADO_GLOBAL",
+      "sintese_nerd": "As líderes globais do setor de tecnologia fecharam uma aliança histórica para padronizar a interoperabilidade entre sistemas autônomos de IA, preservando a privacidade das memórias e dados. A movimentação consolida a hegemonia das Big Techs americanas e aciona alertas regulatórios na União Europeia e no Brasil sobre concentração de mercado.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "canada-proposta-acordo-comercial-mercosul-brasil",
+      "titulo_tema": "Canadá Propõe Acordo Comercial com Brasil e Mercosul para Reduzir Dependência dos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 82,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-12T10:24:16Z",
+      "palavras_chave_busca": [
+        "canada acordo comercial",
+        "mercosul canada",
+        "brasil canada comercio",
+        "tarifas eua",
+        "politica externa",
+        "trocas comerciais"
+      ],
+      "gatilho_vitrine": "SELECIONAR_NOTICIAS_COMERCIO_EXTERIOR_MERCOSUL_CANADA",
+      "sintese_nerd": "Buscando blindar sua economia do avanço protecionista norte-americano, o primeiro-ministro canadense manifestou interesse direto em fechar acordos de livre comércio com o Brasil ou o bloco do Mercosul. O movimento abre espaço para a expansão de exportações do agronegócio e bens de capital da América do Sul rumo ao mercado norte-americano.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 12,
       "expires_at": "2026-12-08T22:12:20Z",
-      "palavras_chave_busca": [
-        "alemanha",
-        "afd",
-        "saxônia-anhalt",
-        "extrema direita",
-        "política europeia"
-      ],
-      "palavras_chave": [
-        "alemanha",
-        "afd",
-        "saxônia-anhalt",
-        "extrema direita",
-        "política europeia"
-      ],
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "sintese_nerd": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
-      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
-      "paises_envolvidos": [
-        "DE"
-      ],
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml",
         "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
       ],
+      "titulo_tema": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
+      "sintese_nerd": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
+      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
+      "rota_editoria": "/radar",
+      "palavras_chave": [
+        "alemanha",
+        "afd",
+        "saxônia-anhalt",
+        "extrema direita",
+        "política europeia"
+      ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-08T10:06:39Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
+      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "The New York Times"
+      ],
+      "relevancia_score": 91,
+      "paises_envolvidos": [
+        "DE"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "alemanha",
+        "afd",
+        "saxônia-anhalt",
+        "extrema direita",
+        "política europeia"
+      ]
     },
     {
       "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
-      "titulo_tema": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
-      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 90,
       "ttl_horas": 24,
       "expires_at": "2026-12-09T10:12:20Z",
-      "palavras_chave_busca": [
-        "ajuste fiscal",
-        "salário mínimo",
-        "faria lima",
-        "economia",
-        "gastos públicos"
-      ],
-      "palavras_chave": [
-        "ajuste fiscal",
-        "salário mínimo",
-        "faria lima",
-        "economia",
-        "gastos públicos"
-      ],
-      "gatilho_vitrine": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "sintese_nerd": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
-      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
       ],
+      "titulo_tema": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
+      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
+      "sintese_nerd": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
+      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
+      "rota_editoria": "/economia",
+      "palavras_chave": [
+        "ajuste fiscal",
+        "salário mínimo",
+        "faria lima",
+        "economia",
+        "gastos públicos"
+      ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-08T10:00:03Z",
-      "updated_at": "2026-12-08T10:12:20Z"
-    },
-    {
-      "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
-      "titulo_tema": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
-      "titulo_curto": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
+      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Mobilidade_Fronteiras",
+      "veiculos_origem": [
+        "BBC News Brasil"
+      ],
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 86,
-      "urgencia_score": 85,
+      "palavras_chave_busca": [
+        "ajuste fiscal",
+        "salário mínimo",
+        "faria lima",
+        "economia",
+        "gastos públicos"
+      ]
+    },
+    {
+      "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
+      "status": "novo",
+      "categoria": "Mobilidade_Fronteiras",
       "ttl_horas": 12,
       "expires_at": "2026-12-08T22:12:20Z",
-      "palavras_chave_busca": [
-        "estônia",
-        "rússia",
-        "fronteira",
-        "deportação",
-        "segurança"
-      ],
-      "palavras_chave": [
-        "estônia",
-        "rússia",
-        "fronteira",
-        "deportação",
-        "segurança"
-      ],
-      "gatilho_vitrine": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
-      "resumo_pulso": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
-      "sintese_nerd": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
-      "impacto_pratico": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
-      "paises_envolvidos": [
-        "EE",
-        "RU"
-      ],
-      "veiculos_origem": [
-        "The Moscow Times",
-        "The Kyiv Independent"
-      ],
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472",
         "https://kyivindependent.com/first-russian-deported-from-estonia-after-border-closure/"
       ],
-      "data_publicacao": "2026-12-08T09:40:53Z",
-      "updated_at": "2026-12-08T10:12:20Z"
-    },
-    {
-      "slug": "ue-barreiras-ambientais-agronegocio-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "União Europeia impõe novas barreiras ambientais e agronegócio acusa protecionismo",
-      "sintese_nerd": "A aplicação rigorosa de leis socioambientais pela UE a partir de dezembro é classificada pelo governo brasileiro como protecionismo disfarçado. A medida ameaça bilhões de dólares em exportações agrícolas e força a diplomacia brasileira a reavaliar acordos e buscar novos mercados no Sul Global.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Exibir no topo da Vitrine IA com foco nos impactos no agronegócio e na balança comercial brasileira.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "uniao europeia",
-        "agronegocio brasil",
-        "barreiras ambientais",
-        "protecionismo europeu",
-        "exportacao carne de frango",
-        "lei de desmatamento ue"
-      ]
-    },
-    {
-      "slug": "super-quarta-copom-fed-juros-pacote-fiscal",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T20:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Super Quarta: Copom equilibra aperto do Fed e reações ao pacote fiscal do governo",
-      "sintese_nerd": "O Banco Central do Brasil avalia a manutenção do aperto monetário perante a desaceleração do PIB e as pressões trazidas pelos juros nos Estados Unidos. A leitura de risco do mercado em relação à eficácia do pacote fiscal do governo federal mantém o câmbio pressionado e a renda fixa em patamares elevados.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Impulsionar busca contextual e destaque editorial sobre decisões de juros e mercado de capitais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "copom",
-        "taxa selic",
-        "federal reserve fed",
-        "pacote fiscal",
-        "juros altos brasil",
-        "pib brasileiro",
-        "dolar e cambio"
-      ]
-    },
-    {
-      "slug": "cancelamento-fusao-tesla-spacex-mercado-tecnologico",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Desistência de fusão entre Tesla e SpaceX expõe limites corporativos no setor de tecnologia",
-      "sintese_nerd": "O recuo na fusão das duas gigantes de mais de US$ 1 trilhão reflete entraves regulatórios e receios de acionistas quanto ao excesso de concentração de poder corporativo. O episódio evidencia o momento de reajuste do setor de veículos elétricos e aeroespacial em meio à competição geopolítica global.",
+      "titulo_tema": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
+      "resumo_pulso": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
+      "sintese_nerd": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
+      "titulo_curto": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Agrupar matérias sobre tecnologia global, transição energética e mercado de capitais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
+      "palavras_chave": [
+        "estônia",
+        "rússia",
+        "fronteira",
+        "deportação",
+        "segurança"
       ],
-      "palavras_chave_busca": [
-        "tesla spacex fusao",
-        "elon musk",
-        "carros eletricos",
-        "corrida espacial privada",
-        "acoes tesla",
-        "governança corporativa"
-      ]
-    },
-    {
-      "slug": "racha-pl-disputas-internas-direita-eleicoes",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Tritos internos no PL acentuam disputas por protagonismo na oposição",
-      "sintese_nerd": "Divergências públicas entre lideranças influentes da oposição revelam disputas de espaço e narrativa pelo controle das bandeiras conservadoras. A atuação da cúpula partidária busca mitigar desgastes internos que possam comprometer a coesão de alianças para os próximos ciclos eleitorais.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Ativar recomendação temática para conteúdos de política nacional e estratégias eleitorais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 78,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "partido liberal pl",
-        "eduardo bolsonaro",
-        "nikolas ferreira",
-        "carlos bolsonaro",
-        "valdemar costa neto",
-        "oposicao no congresso"
-      ]
-    },
-    {
-      "slug": "secretario-mapa-acusa-ue-tratamento-discriminatorio",
-      "titulo_tema": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
-      "titulo_curto": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
-      "status": "novo",
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-08T09:40:53Z",
+      "gatilho_vitrine": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
+      "impacto_pratico": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
+      "veiculos_origem": [
+        "The Moscow Times",
+        "The Kyiv Independent"
+      ],
+      "relevancia_score": 86,
+      "paises_envolvidos": [
+        "EE",
+        "RU"
+      ],
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "urgencia_score": 88,
+      "palavras_chave_busca": [
+        "estônia",
+        "rússia",
+        "fronteira",
+        "deportação",
+        "segurança"
+      ]
+    },
+    {
+      "slug": "secretario-mapa-acusa-ue-tratamento-discriminatorio",
+      "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
       "expires_at": "2026-12-09T10:12:20Z",
-      "palavras_chave_busca": [
-        "união europeia",
-        "agronegócio",
-        "protecionismo",
-        "exportações",
-        "ministério da agricultura"
+      "updated_at": "2026-12-08T10:12:20Z",
+      "fontes_urls": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml"
       ],
+      "titulo_tema": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
+      "resumo_pulso": "Segundo entrevista do secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, publicada pelo G1 Economia, a União Europeia adota um tratamento discriminatório contra o Brasil ao impor barreiras ambientais que funcionam como barreiras protecionistas às exportações.",
+      "sintese_nerd": "Afeta diretamente o agronegócio nacional e as exportações brasileiras de carne de frango, mel e produtos de áreas florestais.",
+      "titulo_curto": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "união europeia",
         "agronegócio",
@@ -289,22 +280,31 @@
         "exportações",
         "ministério da agricultura"
       ],
+      "urgencia_score": 88,
+      "data_publicacao": "2026-12-08T08:00:01Z",
       "gatilho_vitrine": "Segundo entrevista do secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, publicada pelo G1 Economia, a União Europeia adota um tratamento discriminatório contra o Brasil ao impor barreiras ambientais que funcionam como barreiras protecionistas às exportações.",
-      "resumo_pulso": "Segundo entrevista do secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, publicada pelo G1 Economia, a União Europeia adota um tratamento discriminatório contra o Brasil ao impor barreiras ambientais que funcionam como barreiras protecionistas às exportações.",
-      "sintese_nerd": "Afeta diretamente o agronegócio nacional e as exportações brasileiras de carne de frango, mel e produtos de áreas florestais.",
       "impacto_pratico": "Afeta diretamente o agronegócio nacional e as exportações brasileiras de carne de frango, mel e produtos de áreas florestais.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 92,
       "paises_envolvidos": [
         "BR",
         "EU"
       ],
-      "veiculos_origem": [
-        "G1 Economia"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml"
-      ],
-      "data_publicacao": "2026-12-08T08:00:01Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      "palavras_chave_busca": [
+        "união europeia",
+        "agronegócio",
+        "protecionismo",
+        "exportações",
+        "ministério da agricultura"
+      ]
     },
     {
       "slug": "new-york-times-processa-spacex-treinamento-ia",
@@ -872,29 +872,128 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "pacote-fiscal-2027-faria-lima-corte-gastos-congresso",
+      "titulo_tema": "Novo Pacote Fiscal de R$ 100 Bilhões e as Pressões do Mercado por Ajuste Fiscal Estrutural",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:24:16Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "ajuste fiscal",
+        "faria lima",
+        "corte de gastos",
+        "luiz carlos trabuco",
+        "despesas obrigatorias",
+        "emendas parlamentares"
+      ],
+      "gatilho_vitrine": "SELECIONAR_NOTICIAS_PACOTE_FISCAL_CORTE_GASTOS",
+      "sintese_nerd": "A proposta de contenção fiscal prevê limitar despesas obrigatórias e taxar aplicações do agro e construção civil, enquanto o mercado financeiro defende cortes estruturais desvinculados do crescimento do PIB. O embate iminente no Congresso promete ditar a trajetória da inflação, dos juros da Selic e da confiança dos investidores no Brasil.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "guerra-ucrania-ataques-energia-fronteira-estonia-russia",
+      "titulo_tema": "Escalada na Ucrânia com Ataques à Rede Elétrica e Fechamento de Fronteiras pela Estônia",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 89,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T10:24:16Z",
+      "palavras_chave_busca": [
+        "guerra na ucrania",
+        "infraestrutura de energia",
+        "estonia fronteira russia",
+        "poltava ataques",
+        "seguranca europeia",
+        "otan conflito"
+      ],
+      "gatilho_vitrine": "SELECIONAR_COBERTURA_CONFLITO_RUSSIA_UCRANIA_ENERGIA",
+      "sintese_nerd": "A intensificação dos bombardeios russos contra a infraestrutura energética em 11 regiões ucranianas coincide com medidas defensivas no Leste Europeu, como a deportação e fechamento de postos fronteiriços na Estônia. O agravamento do conflito com a chegada do inverno pressiona a segurança europeia e afeta a volatilidade do mercado global de combustíveis e commodities.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "consorcio-ia-nvidia-openai-microsoft-padronizacao-agentes",
+      "titulo_tema": "Nvidia, OpenAI e Microsoft Formam Consórcio para Conectar Agentes de Inteligência Artificial",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:24:16Z",
+      "palavras_chave_busca": [
+        "inteligencia artificial",
+        "nvidia openai microsoft",
+        "agentes de ia",
+        "consorcio tech",
+        "big techs",
+        "regulacao digital"
+      ],
+      "gatilho_vitrine": "SELECIONAR_ARTIGOS_TECNOLOGIA_IA_MERCADO_GLOBAL",
+      "sintese_nerd": "As líderes globais do setor de tecnologia fecharam uma aliança histórica para padronizar a interoperabilidade entre sistemas autônomos de IA, preservando a privacidade das memórias e dados. A movimentação consolida a hegemonia das Big Techs americanas e aciona alertas regulatórios na União Europeia e no Brasil sobre concentração de mercado.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    },
+    {
+      "slug": "canada-proposta-acordo-comercial-mercosul-brasil",
+      "titulo_tema": "Canadá Propõe Acordo Comercial com Brasil e Mercosul para Reduzir Dependência dos EUA",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 82,
+      "ttl_horas": 96,
+      "expires_at": "2026-12-12T10:24:16Z",
+      "palavras_chave_busca": [
+        "canada acordo comercial",
+        "mercosul canada",
+        "brasil canada comercio",
+        "tarifas eua",
+        "politica externa",
+        "trocas comerciais"
+      ],
+      "gatilho_vitrine": "SELECIONAR_NOTICIAS_COMERCIO_EXTERIOR_MERCOSUL_CANADA",
+      "sintese_nerd": "Buscando blindar sua economia do avanço protecionista norte-americano, o primeiro-ministro canadense manifestou interesse direto em fechar acordos de livre comércio com o Brasil ou o bloco do Mercosul. O movimento abre espaço para a expansão de exportações do agronegócio e bens de capital da América do Sul rumo ao mercado norte-americano.",
+      "data_publicacao": "2026-12-08T10:24:16Z",
+      "updated_at": "2026-12-08T10:24:16Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
-      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "DE"
-      ],
-      "urgencia_score": 89,
-      "relevancia_score": 91,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
+      "expires_at": "2026-12-08T22:12:20Z",
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml",
         "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
       ],
+      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
+      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
       "palavras_chave": [
         "Alemanha",
         "AfD",
@@ -902,37 +1001,38 @@
         "Extrema direita",
         "Política europeia"
       ],
+      "urgencia_score": 89,
       "data_publicacao": "2026-12-08T10:06:39Z",
+      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "The New York Times"
+      ],
+      "relevancia_score": 91,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "DE"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Relaciona o avanço e o bloqueio de forças políticas nacionalistas com o contexto democrático global."
+          "motivo_conexao": "Relaciona o avanço e o bloqueio de forças políticas nacionalistas com o contexto democrático global.",
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
         }
-      ],
-      "expires_at": "2026-12-08T22:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      ]
     },
     {
       "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
-      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 90,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 20,
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
+      "expires_at": "2026-12-09T10:12:20Z",
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
       ],
+      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
+      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
       "palavras_chave": [
         "Ajuste fiscal",
         "Salário mínimo",
@@ -940,40 +1040,38 @@
         "Economia",
         "Gastos públicos"
       ],
+      "urgencia_score": 90,
       "data_publicacao": "2026-12-08T10:00:03Z",
+      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 20,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é inflação?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Ajuda a compreender o debate sobre despesas públicas, orçamento e indexadores econômicos."
+          "motivo_conexao": "Ajuda a compreender o debate sobre despesas públicas, orçamento e indexadores econômicos.",
+          "titulo_existente": "O que é inflação?"
         }
-      ],
-      "expires_at": "2026-12-09T10:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      ]
     },
     {
       "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
-      "titulo_curto": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
-      "resumo_pulso": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
-      "impacto_pratico": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
       "categoria": "Mobilidade_Fronteiras",
-      "paises_envolvidos": [
-        "EE",
-        "RU"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 86,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "The Moscow Times",
-        "The Kyiv Independent"
-      ],
+      "expires_at": "2026-12-08T22:12:20Z",
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472",
         "https://kyivindependent.com/first-russian-deported-from-estonia-after-border-closure/"
       ],
+      "resumo_pulso": "Segundo reportagens da The Moscow Times e do The Kyiv Independent, a Estônia executou a deportação do primeiro cidadão russo desde o fechamento total das passagens terrestres de fronteira decretado no início de dezembro devido a incidentes de segurança e ameaças híbridas.",
+      "titulo_curto": "Estônia realiza primeira deportação de cidadão russo após fechamento de postos de fronteira",
       "palavras_chave": [
         "Estônia",
         "Rússia",
@@ -981,38 +1079,39 @@
         "Deportação",
         "Segurança"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-08T09:40:53Z",
+      "impacto_pratico": "Acentua o isolamento fronteiriço entre os países bálticos e a Rússia, impactando o trânsito de pessoas na região.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "The Moscow Times",
+        "The Kyiv Independent"
+      ],
+      "relevancia_score": 86,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "EE",
+        "RU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Ilustra o endurecimento de medidas restritivas e geopolíticas entre estados europeus e Moscou."
+          "motivo_conexao": "Ilustra o endurecimento de medidas restritivas e geopolíticas entre estados europeus e Moscou.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-08T22:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      ]
     },
     {
       "slug": "secretario-mapa-acusa-ue-tratamento-discriminatorio",
-      "titulo_curto": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
-      "resumo_pulso": "Segundo entrevista do secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, publicada pelo G1 Economia, a União Europeia adota um tratamento discriminatório contra o Brasil ao impor barreiras ambientais que funcionam como barreiras protecionistas às exportações.",
-      "impacto_pratico": "Afeta diretamente o agronegócio nacional e as exportações brasileiras de carne de frango, mel e produtos de áreas florestais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR",
-        "EU"
-      ],
-      "urgencia_score": 88,
-      "relevancia_score": 92,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 18,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-09T10:12:20Z",
+      "updated_at": "2026-12-08T10:12:20Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml"
       ],
+      "resumo_pulso": "Segundo entrevista do secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, publicada pelo G1 Economia, a União Europeia adota um tratamento discriminatório contra o Brasil ao impor barreiras ambientais que funcionam como barreiras protecionistas às exportações.",
+      "titulo_curto": "Governo brasileiro acusa União Europeia de usar pauta ambiental como protecionismo comercial",
       "palavras_chave": [
         "União Europeia",
         "Agronegócio",
@@ -1020,16 +1119,26 @@
         "Exportações",
         "Ministério da Agricultura"
       ],
+      "urgencia_score": 88,
       "data_publicacao": "2026-12-08T08:00:01Z",
+      "impacto_pratico": "Afeta diretamente o agronegócio nacional e as exportações brasileiras de carne de frango, mel e produtos de áreas florestais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 92,
+      "horas_em_destaque": 18,
+      "paises_envolvidos": [
+        "BR",
+        "EU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Economia no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza os impactos das relações comerciais internacionais na economia brasileira."
+          "motivo_conexao": "Contextualiza os impactos das relações comerciais internacionais na economia brasileira.",
+          "titulo_existente": "Economia no Brasil"
         }
-      ],
-      "expires_at": "2026-12-09T10:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z"
+      ]
     },
     {
       "slug": "new-york-times-processa-spacex-treinamento-ia",
@@ -1591,115 +1700,6 @@
           "motivo_conexao": "Relaciona as mudanças tributárias em investimentos com as metas fiscais e o comportamento do mercado.",
           "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "ue-barreiras-ambientais-agronegocio-brasil",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "União Europeia impõe novas barreiras ambientais e agronegócio acusa protecionismo",
-      "sintese_nerd": "A aplicação rigorosa de leis socioambientais pela UE a partir de dezembro é classificada pelo governo brasileiro como protecionismo disfarçado. A medida ameaça bilhões de dólares em exportações agrícolas e força a diplomacia brasileira a reavaliar acordos e buscar novos mercados no Sul Global.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Exibir no topo da Vitrine IA com foco nos impactos no agronegócio e na balança comercial brasileira.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "uniao europeia",
-        "agronegocio brasil",
-        "barreiras ambientais",
-        "protecionismo europeu",
-        "exportacao carne de frango",
-        "lei de desmatamento ue"
-      ]
-    },
-    {
-      "slug": "super-quarta-copom-fed-juros-pacote-fiscal",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-09T20:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Super Quarta: Copom equilibra aperto do Fed e reações ao pacote fiscal do governo",
-      "sintese_nerd": "O Banco Central do Brasil avalia a manutenção do aperto monetário perante a desaceleração do PIB e as pressões trazidas pelos juros nos Estados Unidos. A leitura de risco do mercado em relação à eficácia do pacote fiscal do governo federal mantém o câmbio pressionado e a renda fixa em patamares elevados.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Impulsionar busca contextual e destaque editorial sobre decisões de juros e mercado de capitais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "copom",
-        "taxa selic",
-        "federal reserve fed",
-        "pacote fiscal",
-        "juros altos brasil",
-        "pib brasileiro",
-        "dolar e cambio"
-      ]
-    },
-    {
-      "slug": "cancelamento-fusao-tesla-spacex-mercado-tecnologico",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Desistência de fusão entre Tesla e SpaceX expõe limites corporativos no setor de tecnologia",
-      "sintese_nerd": "O recuo na fusão das duas gigantes de mais de US$ 1 trilhão reflete entraves regulatórios e receios de acionistas quanto ao excesso de concentração de poder corporativo. O episódio evidencia o momento de reajuste do setor de veículos elétricos e aeroespacial em meio à competição geopolítica global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Agrupar matérias sobre tecnologia global, transição energética e mercado de capitais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 80,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "tesla spacex fusao",
-        "elon musk",
-        "carros eletricos",
-        "corrida espacial privada",
-        "acoes tesla",
-        "governança corporativa"
-      ]
-    },
-    {
-      "slug": "racha-pl-disputas-internas-direita-eleicoes",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T08:07:26Z",
-      "updated_at": "2026-12-08T08:07:26Z",
-      "titulo_tema": "Tritos internos no PL acentuam disputas por protagonismo na oposição",
-      "sintese_nerd": "Divergências públicas entre lideranças influentes da oposição revelam disputas de espaço e narrativa pelo controle das bandeiras conservadoras. A atuação da cúpula partidária busca mitigar desgastes internos que possam comprometer a coesão de alianças para os próximos ciclos eleitorais.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-08T08:07:26Z",
-      "gatilho_vitrine": "Ativar recomendação temática para conteúdos de política nacional e estratégias eleitorais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 78,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "palavras_chave_busca": [
-        "partido liberal pl",
-        "eduardo bolsonaro",
-        "nikolas ferreira",
-        "carlos bolsonaro",
-        "valdemar costa neto",
-        "oposicao no congresso"
       ]
     }
   ]
