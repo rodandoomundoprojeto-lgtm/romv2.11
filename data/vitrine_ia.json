@@ -2,211 +2,256 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-08T10:24:16Z",
-  "batch_id": "20261208-1023",
+  "updatedAt": "2026-12-08T11:28:57Z",
+  "batch_id": "20261208-1128",
   "temas_ativos": [
     {
-      "slug": "pacote-fiscal-2027-faria-lima-corte-gastos-congresso",
-      "titulo_tema": "Novo Pacote Fiscal de R$ 100 Bilhões e as Pressões do Mercado por Ajuste Fiscal Estrutural",
+      "slug": "alta-csll-lucros-bancos-goldman",
+      "titulo_tema": "Proposta de alta da CSLL pode reduzir em até R$ 8,3 bilhões os lucros dos bancos em 2027",
+      "titulo_curto": "Proposta de alta da CSLL pode reduzir em até R$ 8,3 bilhões os lucros dos bancos em 2027",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 89,
+      "urgencia_score": 87,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T11:28:57Z",
+      "palavras_chave_busca": [
+        "csll",
+        "bancos",
+        "pacote fiscal",
+        "goldman sachs",
+        "lucros"
+      ],
+      "palavras_chave": [
+        "csll",
+        "bancos",
+        "pacote fiscal",
+        "goldman sachs",
+        "lucros"
+      ],
+      "gatilho_vitrine": "Conforme apuração do InfoMoney com base em cálculos do Goldman Sachs, a elevação da alíquota da CSLL de 20% para 25%, integrada ao novo pacote fiscal do governo federal, deverá impactar expressivamente os resultados do setor bancário brasileiro em 2027.",
+      "resumo_pulso": "Conforme apuração do InfoMoney com base em cálculos do Goldman Sachs, a elevação da alíquota da CSLL de 20% para 25%, integrada ao novo pacote fiscal do governo federal, deverá impactar expressivamente os resultados do setor bancário brasileiro em 2027.",
+      "sintese_nerd": "Ajuste nas projeções de rentabilidade de instituições financeiras listadas na bolsa de valores brasileira.",
+      "impacto_pratico": "Ajuste nas projeções de rentabilidade de instituições financeiras listadas na bolsa de valores brasileira.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mercados/alta-da-csll-pode-cortar-ate-r-83-bi-dos-lucros-dos-bancos-em-2027-calcula-goldman/"
+      ],
+      "data_publicacao": "2026-12-08T11:25:38Z",
+      "updated_at": "2026-12-08T11:28:57Z"
+    },
+    {
+      "slug": "superavit-china-cupula-xi-trump",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Superávit comercial da China e expectativas para cúpula Xi-Trump",
+      "sintese_nerd": "O superávit recorde de US$ 1,16 trilhão da China coloca pressão máxima sobre a próxima cúpula com Trump em Miami. O desequilíbrio comercial é o principal ponto de atrito que pode desencadear novas rodadas de tarifas globais e afetar o câmbio brasileiro.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Analise o impacto do desequilíbrio comercial chinês nas negociações de alto nível com a nova administração americana.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "china",
+        "eua",
+        "xi jinping",
+        "donald trump",
+        "comércio global",
+        "geopolítica",
+        "superávit"
+      ]
+    },
+    {
+      "slug": "ajuste-fiscal-faria-lima-impacto",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Propostas de ajuste fiscal e revisão de gastos públicos",
+      "sintese_nerd": "O mercado financeiro defende uma revisão estrutural nos indexadores de gastos, como o salário mínimo, para conter a dívida pública. A medida gera um embate direto entre a necessidade de solvência fiscal e a manutenção de programas sociais essenciais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Entenda a proposta de corte de R$ 3 trilhões em 10 anos e seus efeitos na política social e no mercado financeiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:24:16Z",
       "palavras_chave_busca": [
-        "pacote fiscal",
         "ajuste fiscal",
         "faria lima",
-        "corte de gastos",
-        "luiz carlos trabuco",
-        "despesas obrigatorias",
-        "emendas parlamentares"
-      ],
-      "gatilho_vitrine": "SELECIONAR_NOTICIAS_PACOTE_FISCAL_CORTE_GASTOS",
-      "sintese_nerd": "A proposta de contenção fiscal prevê limitar despesas obrigatórias e taxar aplicações do agro e construção civil, enquanto o mercado financeiro defende cortes estruturais desvinculados do crescimento do PIB. O embate iminente no Congresso promete ditar a trajetória da inflação, dos juros da Selic e da confiança dos investidores no Brasil.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
+        "salário mínimo",
+        "gastos públicos",
+        "economia brasileira",
+        "pib"
+      ]
     },
     {
-      "slug": "guerra-ucrania-ataques-energia-fronteira-estonia-russia",
-      "titulo_tema": "Escalada na Ucrânia com Ataques à Rede Elétrica e Fechamento de Fronteiras pela Estônia",
+      "slug": "tensao-ucrania-polonia-defesa",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Zelensky propõe que aliados abatam mísseis russos sobre países vizinhos",
+      "sintese_nerd": "A proposta de Zelensky para que caças de países parceiros interceptem mísseis russos sobre a Polônia eleva o risco de envolvimento direto da OTAN no conflito. O cenário aumenta a instabilidade geopolítica global e pressiona os preços de energia e commodities.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Acompanhe a escalada diplomática e militar após a sugestão de intervenção aérea de aliados em território vizinho à Ucrânia.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zelensky",
+        "polônia",
+        "otan",
+        "conflito"
+      ]
+    },
+    {
+      "slug": "acordo-comercial-canada-brasil",
+      "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:24:16Z",
-      "palavras_chave_busca": [
-        "guerra na ucrania",
-        "infraestrutura de energia",
-        "estonia fronteira russia",
-        "poltava ataques",
-        "seguranca europeia",
-        "otan conflito"
-      ],
-      "gatilho_vitrine": "SELECIONAR_COBERTURA_CONFLITO_RUSSIA_UCRANIA_ENERGIA",
-      "sintese_nerd": "A intensificação dos bombardeios russos contra a infraestrutura energética em 11 regiões ucranianas coincide com medidas defensivas no Leste Europeu, como a deportação e fechamento de postos fronteiriços na Estônia. O agravamento do conflito com a chegada do inverno pressiona a segurança europeia e afeta a volatilidade do mercado global de combustíveis e commodities.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
-    },
-    {
-      "slug": "consorcio-ia-nvidia-openai-microsoft-padronizacao-agentes",
-      "titulo_tema": "Nvidia, OpenAI e Microsoft Formam Consórcio para Conectar Agentes de Inteligência Artificial",
-      "status": "novo",
+      "expires_at": "2026-12-10T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Canadá sinaliza interesse em acordo comercial com Brasil ou Mercosul",
+      "sintese_nerd": "Em busca de reduzir a dependência econômica dos EUA, o Canadá abre portas para uma aproximação comercial com o Mercosul. A iniciativa pode abrir novos mercados para o agronegócio e a indústria brasileira, dependendo das negociações diplomáticas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "O Canadá busca diversificar mercados para reduzir dependência dos EUA; veja o que isso significa para o Brasil.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:24:16Z",
       "palavras_chave_busca": [
-        "inteligencia artificial",
-        "nvidia openai microsoft",
-        "agentes de ia",
-        "consorcio tech",
-        "big techs",
-        "regulacao digital"
-      ],
-      "gatilho_vitrine": "SELECIONAR_ARTIGOS_TECNOLOGIA_IA_MERCADO_GLOBAL",
-      "sintese_nerd": "As líderes globais do setor de tecnologia fecharam uma aliança histórica para padronizar a interoperabilidade entre sistemas autônomos de IA, preservando a privacidade das memórias e dados. A movimentação consolida a hegemonia das Big Techs americanas e aciona alertas regulatórios na União Europeia e no Brasil sobre concentração de mercado.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
-    },
-    {
-      "slug": "canada-proposta-acordo-comercial-mercosul-brasil",
-      "titulo_tema": "Canadá Propõe Acordo Comercial com Brasil e Mercosul para Reduzir Dependência dos EUA",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 82,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-12T10:24:16Z",
-      "palavras_chave_busca": [
-        "canada acordo comercial",
-        "mercosul canada",
-        "brasil canada comercio",
-        "tarifas eua",
-        "politica externa",
-        "trocas comerciais"
-      ],
-      "gatilho_vitrine": "SELECIONAR_NOTICIAS_COMERCIO_EXTERIOR_MERCOSUL_CANADA",
-      "sintese_nerd": "Buscando blindar sua economia do avanço protecionista norte-americano, o primeiro-ministro canadense manifestou interesse direto em fechar acordos de livre comércio com o Brasil ou o bloco do Mercosul. O movimento abre espaço para a expansão de exportações do agronegócio e bens de capital da América do Sul rumo ao mercado norte-americano.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
+        "canadá",
+        "brasil",
+        "mercosul",
+        "acordo comercial",
+        "exportação",
+        "diplomacia"
+      ]
     },
     {
       "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
+      "titulo_tema": "Direita radical enfrenta novo bloqueio em votação para formar governo regional na Alemanha",
+      "titulo_curto": "Direita radical enfrenta novo bloqueio em votação para formar governo regional na Alemanha",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 90,
       "ttl_horas": 12,
       "expires_at": "2026-12-08T22:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml",
-        "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+      "palavras_chave_busca": [
+        "alemanha",
+        "saxônia-anhalt",
+        "afd",
+        "extrema-direita",
+        "governo regional"
       ],
-      "titulo_tema": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "sintese_nerd": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
-      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "alemanha",
-        "afd",
         "saxônia-anhalt",
-        "extrema direita",
-        "política europeia"
+        "afd",
+        "extrema-direita",
+        "governo regional"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-08T10:06:39Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 91,
+      "gatilho_vitrine": "Segundo atualizações da BBC News Brasil e do The New York Times, os partidos tradicionais alemães mantêm a mobilização e barram a tentativa do partido Alternativa para a Alemanha (AfD) de assumir o governo estadual na Saxônia-Anhalt.",
+      "resumo_pulso": "Segundo atualizações da BBC News Brasil e do The New York Times, os partidos tradicionais alemães mantêm a mobilização e barram a tentativa do partido Alternativa para a Alemanha (AfD) de assumir o governo estadual na Saxônia-Anhalt.",
+      "sintese_nerd": "Sinaliza a ressalva do cordão sanitário político na Alemanha contra a ascensão institucional da extrema-direita em governos estaduais.",
+      "impacto_pratico": "Sinaliza a ressalva do cordão sanitário político na Alemanha contra a ascensão institucional da extrema-direita em governos estaduais.",
       "paises_envolvidos": [
         "DE"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "The New York Times"
       ],
-      "palavras_chave_busca": [
-        "alemanha",
-        "afd",
-        "saxônia-anhalt",
-        "extrema direita",
-        "política europeia"
-      ]
+      "fontes_urls": [
+        "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+        "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "data_publicacao": "2026-12-08T10:06:39Z",
+      "updated_at": "2026-12-08T11:28:57Z"
     },
     {
       "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
+      "titulo_tema": "Governo aposta em negociações da Esplanada para avançar com pacote fiscal e enfrentar resistências no Congresso",
+      "titulo_curto": "Governo aposta em negociações da Esplanada para avançar com pacote fiscal e enfrentar resistências no Congresso",
       "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T10:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titulo_tema": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "sintese_nerd": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
-      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "ajuste fiscal",
-        "salário mínimo",
-        "faria lima",
-        "economia",
-        "gastos públicos"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-08T10:00:03Z",
-      "gatilho_vitrine": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 94,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 92,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-09T10:12:20Z",
       "palavras_chave_busca": [
+        "pacote fiscal",
+        "congresso nacional",
         "ajuste fiscal",
-        "salário mínimo",
-        "faria lima",
-        "economia",
-        "gastos públicos"
-      ]
+        "esplanada",
+        "emendas parlamentares"
+      ],
+      "palavras_chave": [
+        "pacote fiscal",
+        "congresso nacional",
+        "ajuste fiscal",
+        "esplanada",
+        "emendas parlamentares"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Política e de veículos de imprensa, o governo federal aposta na montagem de ministérios e na articulação com o Centrão e a Frente Ampla para superar as resistências do Congresso contra o corte de emendas e o aumento de impostos na segunda etapa do ajuste fiscal.",
+      "resumo_pulso": "Conforme apuração do G1 Política e de veículos de imprensa, o governo federal aposta na montagem de ministérios e na articulação com o Centrão e a Frente Ampla para superar as resistências do Congresso contra o corte de emendas e o aumento de impostos na segunda etapa do ajuste fiscal.",
+      "sintese_nerd": "Possíveis alterações na tramitação de emendas parlamentares e na alíquota de tributos sobre o setor produtivo e o agronegócio.",
+      "impacto_pratico": "Possíveis alterações na tramitação de emendas parlamentares e na alíquota de tributos sobre o setor produtivo e o agronegócio.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-aposta-na-montagem-da-esplanada-para-aprovar-pacote-fiscal.ghtml"
+      ],
+      "data_publicacao": "2026-12-08T10:00:03Z",
+      "updated_at": "2026-12-08T11:28:57Z"
     },
     {
       "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
@@ -822,243 +867,124 @@
         "netanyahu",
         "geopolítica"
       ]
-    },
-    {
-      "slug": "brasil-e-paises-assinam-declaracao-regras-guerra",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-08T22:57:30Z",
-      "updated_at": "2026-12-07T23:55:40Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/07/brasil-e-outros-132-paises-assinam-declaracao-para-defender-regras-de-guerra.ghtml",
-        "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
-      ],
-      "titulo_tema": "Brasil e mais de 130 nações formalizam pacto na Jordânia em defesa das leis internacionais de guerra",
-      "resumo_pulso": "Segundo apurações do G1 Mundo e da Al Jazeera English, o Brasil e mais de 130 países assinaram na Jordânia uma declaração conjunta visando reforçar o cumprimento das normas humanitárias internacionais em zonas de conflito e mitigar violações globais.",
-      "sintese_nerd": "Reforça o compromisso diplomático brasileiro com o direito internacional humanitário.",
-      "titulo_curto": "Brasil e mais de 130 nações formalizam pacto na Jordânia em defesa das leis internacionais de guerra",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "regras de guerra",
-        "brasil",
-        "jordânia",
-        "diplomacia"
-      ],
-      "urgencia_score": 87,
-      "data_publicacao": "2026-12-07T21:52:34Z",
-      "gatilho_vitrine": "Segundo apurações do G1 Mundo e da Al Jazeera English, o Brasil e mais de 130 países assinaram na Jordânia uma declaração conjunta visando reforçar o cumprimento das normas humanitárias internacionais em zonas de conflito e mitigar violações globais.",
-      "impacto_pratico": "Reforça o compromisso diplomático brasileiro com o direito internacional humanitário.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "BR",
-        "JO"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "regras de guerra",
-        "brasil",
-        "jordânia",
-        "diplomacia"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pacote-fiscal-2027-faria-lima-corte-gastos-congresso",
-      "titulo_tema": "Novo Pacote Fiscal de R$ 100 Bilhões e as Pressões do Mercado por Ajuste Fiscal Estrutural",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:24:16Z",
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "ajuste fiscal",
-        "faria lima",
-        "corte de gastos",
-        "luiz carlos trabuco",
-        "despesas obrigatorias",
-        "emendas parlamentares"
-      ],
-      "gatilho_vitrine": "SELECIONAR_NOTICIAS_PACOTE_FISCAL_CORTE_GASTOS",
-      "sintese_nerd": "A proposta de contenção fiscal prevê limitar despesas obrigatórias e taxar aplicações do agro e construção civil, enquanto o mercado financeiro defende cortes estruturais desvinculados do crescimento do PIB. O embate iminente no Congresso promete ditar a trajetória da inflação, dos juros da Selic e da confiança dos investidores no Brasil.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
-    },
-    {
-      "slug": "guerra-ucrania-ataques-energia-fronteira-estonia-russia",
-      "titulo_tema": "Escalada na Ucrânia com Ataques à Rede Elétrica e Fechamento de Fronteiras pela Estônia",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-10T10:24:16Z",
-      "palavras_chave_busca": [
-        "guerra na ucrania",
-        "infraestrutura de energia",
-        "estonia fronteira russia",
-        "poltava ataques",
-        "seguranca europeia",
-        "otan conflito"
-      ],
-      "gatilho_vitrine": "SELECIONAR_COBERTURA_CONFLITO_RUSSIA_UCRANIA_ENERGIA",
-      "sintese_nerd": "A intensificação dos bombardeios russos contra a infraestrutura energética em 11 regiões ucranianas coincide com medidas defensivas no Leste Europeu, como a deportação e fechamento de postos fronteiriços na Estônia. O agravamento do conflito com a chegada do inverno pressiona a segurança europeia e afeta a volatilidade do mercado global de combustíveis e commodities.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
-    },
-    {
-      "slug": "consorcio-ia-nvidia-openai-microsoft-padronizacao-agentes",
-      "titulo_tema": "Nvidia, OpenAI e Microsoft Formam Consórcio para Conectar Agentes de Inteligência Artificial",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 86,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-11T10:24:16Z",
-      "palavras_chave_busca": [
-        "inteligencia artificial",
-        "nvidia openai microsoft",
-        "agentes de ia",
-        "consorcio tech",
-        "big techs",
-        "regulacao digital"
-      ],
-      "gatilho_vitrine": "SELECIONAR_ARTIGOS_TECNOLOGIA_IA_MERCADO_GLOBAL",
-      "sintese_nerd": "As líderes globais do setor de tecnologia fecharam uma aliança histórica para padronizar a interoperabilidade entre sistemas autônomos de IA, preservando a privacidade das memórias e dados. A movimentação consolida a hegemonia das Big Techs americanas e aciona alertas regulatórios na União Europeia e no Brasil sobre concentração de mercado.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
-    },
-    {
-      "slug": "canada-proposta-acordo-comercial-mercosul-brasil",
-      "titulo_tema": "Canadá Propõe Acordo Comercial com Brasil e Mercosul para Reduzir Dependência dos EUA",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 82,
-      "ttl_horas": 96,
-      "expires_at": "2026-12-12T10:24:16Z",
-      "palavras_chave_busca": [
-        "canada acordo comercial",
-        "mercosul canada",
-        "brasil canada comercio",
-        "tarifas eua",
-        "politica externa",
-        "trocas comerciais"
-      ],
-      "gatilho_vitrine": "SELECIONAR_NOTICIAS_COMERCIO_EXTERIOR_MERCOSUL_CANADA",
-      "sintese_nerd": "Buscando blindar sua economia do avanço protecionista norte-americano, o primeiro-ministro canadense manifestou interesse direto em fechar acordos de livre comércio com o Brasil ou o bloco do Mercosul. O movimento abre espaço para a expansão de exportações do agronegócio e bens de capital da América do Sul rumo ao mercado norte-americano.",
-      "data_publicacao": "2026-12-08T10:24:16Z",
-      "updated_at": "2026-12-08T10:24:16Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-08T22:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/08/extrema-direita-falha-1a-votacao-governo-saxonia-alemanha.ghtml",
-        "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo e do The New York Times, o partido Alternativa para a Alemanha (AfD) falhou em uma votação no Parlamento estadual nesta terça-feira (8) para assumir o governo da Saxônia-Anhalt, marcando um bloqueio por partidos tradicionais na primeira tentativa da legenda de comandar um estado alemão.",
-      "titulo_curto": "Extrema direita falha em primeira votação para assumir governo estadual na Alemanha",
-      "palavras_chave": [
-        "Alemanha",
-        "AfD",
-        "Saxônia-Anhalt",
-        "Extrema direita",
-        "Política europeia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-08T10:06:39Z",
-      "impacto_pratico": "Cria barreiras políticas imediatas para o avanço da extrema direita no cenário regional europeu, com novas votações previstas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "DE"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Relaciona o avanço e o bloqueio de forças políticas nacionalistas com o contexto democrático global.",
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
-        }
-      ]
-    },
-    {
-      "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
+      "slug": "alta-csll-lucros-bancos-goldman",
+      "titulo_curto": "Proposta de alta da CSLL pode reduzir em até R$ 8,3 bilhões os lucros dos bancos em 2027",
+      "resumo_pulso": "Conforme apuração do InfoMoney com base em cálculos do Goldman Sachs, a elevação da alíquota da CSLL de 20% para 25%, integrada ao novo pacote fiscal do governo federal, deverá impactar expressivamente os resultados do setor bancário brasileiro em 2027.",
+      "impacto_pratico": "Ajuste nas projeções de rentabilidade de instituições financeiras listadas na bolsa de valores brasileira.",
       "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T10:12:20Z",
-      "updated_at": "2026-12-08T10:12:20Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
-      ],
-      "resumo_pulso": "Conforme apuração da BBC News Brasil, agentes do mercado financeiro brasileiro estruturaram uma proposta de ajuste fiscal de R$ 3 trilhões em dez anos, que prevê a revisão de benefícios sociais e a desindexação de pisos como o salário mínimo, passando a adotar apenas a correção pela inflação.",
-      "titulo_curto": "Mercado financeiro propõe ajuste fiscal de R$ 3 trilhões com revisão de benefícios e salário mínimo",
-      "palavras_chave": [
-        "Ajuste fiscal",
-        "Salário mínimo",
-        "Faria Lima",
-        "Economia",
-        "Gastos públicos"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-08T10:00:03Z",
-      "impacto_pratico": "Potencial impacto de longo prazo sobre o poder de compra de aposentados, pensionistas e beneficiários de programas sociais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 20,
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 87,
+      "relevancia_score": 89,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mercados/alta-da-csll-pode-cortar-ate-r-83-bi-dos-lucros-dos-bancos-em-2027-calcula-goldman/"
+      ],
+      "palavras_chave": [
+        "CSLL",
+        "bancos",
+        "pacote fiscal",
+        "Goldman Sachs",
+        "lucros"
+      ],
+      "data_publicacao": "2026-12-08T11:25:38Z",
       "links_internos_relacionados": [
         {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Ajuda a compreender o debate sobre despesas públicas, orçamento e indexadores econômicos.",
-          "titulo_existente": "O que é inflação?"
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza as medidas fiscais e o impacto sobre o mercado financeiro e contas públicas."
         }
-      ]
+      ],
+      "expires_at": "2026-12-09T11:28:57Z",
+      "updated_at": "2026-12-08T11:28:57Z"
+    },
+    {
+      "slug": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
+      "titulo_curto": "Direita radical enfrenta novo bloqueio em votação para formar governo regional na Alemanha",
+      "resumo_pulso": "Segundo atualizações da BBC News Brasil e do The New York Times, os partidos tradicionais alemães mantêm a mobilização e barram a tentativa do partido Alternativa para a Alemanha (AfD) de assumir o governo estadual na Saxônia-Anhalt.",
+      "impacto_pratico": "Sinaliza a ressalva do cordão sanitário político na Alemanha contra a ascensão institucional da extrema-direita em governos estaduais.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "DE"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "The New York Times"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+        "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "palavras_chave": [
+        "Alemanha",
+        "Saxônia-Anhalt",
+        "AfD",
+        "extrema-direita",
+        "governo regional"
+      ],
+      "data_publicacao": "2026-12-08T10:06:39Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Aprofunda o entendimento sobre o cenário político europeu e barreiras institucionais."
+        }
+      ],
+      "expires_at": "2026-12-08T22:12:20Z",
+      "updated_at": "2026-12-08T11:28:57Z"
+    },
+    {
+      "slug": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
+      "titulo_curto": "Governo aposta em negociações da Esplanada para avançar com pacote fiscal e enfrentar resistências no Congresso",
+      "resumo_pulso": "Conforme apuração do G1 Política e de veículos de imprensa, o governo federal aposta na montagem de ministérios e na articulação com o Centrão e a Frente Ampla para superar as resistências do Congresso contra o corte de emendas e o aumento de impostos na segunda etapa do ajuste fiscal.",
+      "impacto_pratico": "Possíveis alterações na tramitação de emendas parlamentares e na alíquota de tributos sobre o setor produtivo e o agronegócio.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 92,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-aposta-na-montagem-da-esplanada-para-aprovar-pacote-fiscal.ghtml"
+      ],
+      "palavras_chave": [
+        "pacote fiscal",
+        "Congresso Nacional",
+        "ajuste fiscal",
+        "Esplanada",
+        "emendas parlamentares"
+      ],
+      "data_publicacao": "2026-12-08T10:00:03Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Complementa a análise sobre as negociações entre o Executivo e o Legislativo em torno do orçamento e do pacote fiscal."
+        }
+      ],
+      "expires_at": "2026-12-09T10:12:20Z",
+      "updated_at": "2026-12-08T11:28:57Z"
     },
     {
       "slug": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
@@ -1662,44 +1588,112 @@
           "titulo_existente": "Política nos Estados Unidos"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "superavit-china-cupula-xi-trump",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Superávit comercial da China e expectativas para cúpula Xi-Trump",
+      "sintese_nerd": "O superávit recorde de US$ 1,16 trilhão da China coloca pressão máxima sobre a próxima cúpula com Trump em Miami. O desequilíbrio comercial é o principal ponto de atrito que pode desencadear novas rodadas de tarifas globais e afetar o câmbio brasileiro.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Analise o impacto do desequilíbrio comercial chinês nas negociações de alto nível com a nova administração americana.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "china",
+        "eua",
+        "xi jinping",
+        "donald trump",
+        "comércio global",
+        "geopolítica",
+        "superávit"
+      ]
     },
     {
-      "slug": "pacote-governo-preve-taxacao-lci-lca-iof",
-      "categoria": "Economia_Comercio",
+      "slug": "ajuste-fiscal-faria-lima-impacto",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-11T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Propostas de ajuste fiscal e revisão de gastos públicos",
+      "sintese_nerd": "O mercado financeiro defende uma revisão estrutural nos indexadores de gastos, como o salário mínimo, para conter a dívida pública. A medida gera um embate direto entre a necessidade de solvência fiscal e a manutenção de programas sociais essenciais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Entenda a proposta de corte de R$ 3 trilhões em 10 anos e seus efeitos na política social e no mercado financeiro.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "ajuste fiscal",
+        "faria lima",
+        "salário mínimo",
+        "gastos públicos",
+        "economia brasileira",
+        "pib"
+      ]
+    },
+    {
+      "slug": "tensao-ucrania-polonia-defesa",
+      "status": "novo",
       "ttl_horas": 24,
-      "expires_at": "2026-12-09T20:10:54Z",
-      "updated_at": "2026-12-07T21:54:31Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+      "expires_at": "2026-12-09T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Zelensky propõe que aliados abatam mísseis russos sobre países vizinhos",
+      "sintese_nerd": "A proposta de Zelensky para que caças de países parceiros interceptem mísseis russos sobre a Polônia eleva o risco de envolvimento direto da OTAN no conflito. O cenário aumenta a instabilidade geopolítica global e pressiona os preços de energia e commodities.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "Acompanhe a escalada diplomática e militar após a sugestão de intervenção aérea de aliados em território vizinho à Ucrânia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas"
       ],
-      "resumo_pulso": "Conforme apuração da Agência Brasil e do G1 Economia, o novo pacote fiscal do governo federal contempla a aplicação do Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA, com alíquota equivalente a 5% do Imposto de Renda. A medida visa ampliar a arrecadação e redefinir incentivos no mercado financeiro.",
-      "titulo_curto": "Novo pacote fiscal prevê taxação de títulos como LCI e LCA com IOF",
-      "palavras_chave": [
-        "IOF",
-        "LCI",
-        "LCA",
-        "títulos isentos",
-        "fazenda"
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zelensky",
+        "polônia",
+        "otan",
+        "conflito"
+      ]
+    },
+    {
+      "slug": "acordo-comercial-canada-brasil",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-10T10:42:17Z",
+      "updated_at": "2026-12-08T10:42:17Z",
+      "titulo_tema": "Canadá sinaliza interesse em acordo comercial com Brasil ou Mercosul",
+      "sintese_nerd": "Em busca de reduzir a dependência econômica dos EUA, o Canadá abre portas para uma aproximação comercial com o Mercosul. A iniciativa pode abrir novos mercados para o agronegócio e a indústria brasileira, dependendo das negociações diplomáticas.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-08T10:42:17Z",
+      "gatilho_vitrine": "O Canadá busca diversificar mercados para reduzir dependência dos EUA; veja o que isso significa para o Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-07T20:10:54Z",
-      "impacto_pratico": "Altera a rentabilidade de investimentos de renda fixa isentos tradicionais, impactando o mercado imobiliário e do agronegócio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Economia"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 20,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Relaciona as mudanças tributárias em investimentos com as metas fiscais e o comportamento do mercado.",
-          "titulo_existente": "Banco Central e mercado financeiro acompanham inflação de serviços, câmbio e metas fiscais"
-        }
+      "palavras_chave_busca": [
+        "canadá",
+        "brasil",
+        "mercosul",
+        "acordo comercial",
+        "exportação",
+        "diplomacia"
       ]
     }
   ]
