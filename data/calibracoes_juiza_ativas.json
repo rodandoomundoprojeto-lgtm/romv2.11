@@ -1,38 +1,60 @@
 {
-  "batch_data": "2026-12-08",
-  "gerado_em": "2026-12-08T07:53:50.109969+00:00",
-  "modelo_juiza": "gemini-3.5-flash-lite",
+  "batch_data": "2026-12-09",
+  "gerado_em": "2026-12-09T08:42:46.404728+00:00",
+  "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
+      "alvo_agente": "todos",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Vedação de Fusão de Nomes Próprios Políticos",
+      "instrucao_prompt": "Cheque rigorosamente o nome e a titularidade dos presidentes e relatores do Congresso Nacional. É inadmissível inventar figuras híbridas como 'Arthur Motta'. Valide individualmente se o agente é Hugo Motta, Arthur Lira ou outro parlamentar.",
+      "prioridade": 5
+    },
+    {
       "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Combate à Redundância de Pautas Fiscais",
-      "instrucao_prompt": "Evite duplicar colunas editoriais com o mesmo escopo macroeconômico em janelas inferiores a 12 horas. Se o tema já foi exaurido no Pulso ou Coluna anterior, traga um ângulo inédito focado no impacto cambial ou no bolso do explorador.",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Teto Monotemático para Ajuste Fiscal",
+      "instrucao_prompt": "Fica proibido submeter mais de uma coluna no mesmo ciclo sobre o trâmite legislativo do pacote fiscal. Quando o tema econômico for incontornável, priorize o impacto prático nas taxas de câmbio (Dólar/Euro), poder de compra e viagens internacionais.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pesquisador_factual",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Inclusão Obrigatória de Fontes de Tecnologia e Justiça Global",
-      "instrucao_prompt": "Monitorar ativamente processos judiciais envolvendo gigantes tecnológicas (como disputas de direitos autorais de IAs e mídias globais), integrando-os rapidamente ao radar de pautas do RoM.",
-      "prioridade": 5
+      "titulo_regra": "Consistência de Notícias em Andamento e Rito Europeu",
+      "instrucao_prompt": "Em votações parlamentares no exterior (ex: Alemanha, França), distinga explicitamente 'votação regional inconclusiva/bloqueio' de 'posse consumada de governo'. Não publique despachos contraditórios sem explicar a reversão factual.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "todos",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Expurgo de Fórmulas Retóricas Clichês",
+      "instrucao_prompt": "Elimine terminantemente muletas textuais como 'Contudo, é fundamental notar que', 'Cenário nebuloso', 'Em um mundo globalizado' e 'O labirinto entre X e Y'. Inicie parágrafos com teses diretas e dados concretos.",
+      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "O impacto das novas regras de restrição de redes sociais para menores na Europa e o reflexo em leis similares no Brasil",
-    "A disputa jurídica entre grandes veículos de imprensa e o ecossistema de inteligência artificial de Elon Musk",
-    "O balanço cambial brasileiro diante da volatilidade do pacote fiscal e o comportamento do dólar para turismo",
-    "Segurança em rotas internacionais e a preservação de infraestruturas críticas em zonas de conflito"
+    "A Doutrina dos Terceiros Países: Como a nova onda de deportações dos EUA redefine o trânsito migratório e o turismo nas Américas",
+    "Fronteiras de Gelo: A resposta finlandesa às rotas clandestinas de deserção russa e o impacto nos corredores terrestres da Europa",
+    "Panda Bonds em Prática: O que a estreia do Tesouro em títulos chineses significa para o câmbio Dólar-Real no bolso do brasileiro",
+    "Reunião do Copom e Juros Globais: O diferencial de taxas na decisão de 13,75% e seu efeito direto nas cotações para viagens ao exterior"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Governo britânico confirma proibição de redes sociais para menores de 16 anos em maio de 2027",
-      "categoria": "Mundo & Comportamento",
+      "titulo": "Brasil realiza primeira emissão de títulos da dívida pública na China",
+      "categoria": "Economia & Geopolítica",
       "nota_isencao": 95,
-      "texto_exemplo": "Conforme apuração da BBC News Brasil e G1 Mundo, o governo do Reino Unido oficializou a proibição de contas em redes sociais para menores de 16 anos a partir de 26 de maio de 2027. As plataformas deverão definir até abril se enquadram-se na nova regulamentação sob risco de sanções severas.",
-      "justificativa_excelencia": "Modelo ideal de síntese informativa internacional, unindo clareza regulatória, precisão de prazos e relevância direta para famílias globais."
+      "texto_exemplo": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública e ampliando a liquidez em moeda asiática.",
+      "justificativa_excelencia": "Modelo de síntese informativa precisa, sem adjetivações vazias, contextualizando o montante nominal e a relevância estratégica da diversificação financeira global."
+    },
+    {
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "O Labirinto Digital: Entre a Jurisprudência Brasileira e o Consórcio das Big Techs",
+      "categoria": "Tecnologia & Direito",
+      "nota_isencao": 93,
+      "texto_exemplo": "O ano de 2026 marca um ponto de inflexão na governança da inteligência artificial. De um lado, o Judiciário brasileiro, liderado pelo STJ, consolidou critérios sobre o uso de dados protegidos por direitos autorais para o treinamento de modelos generativos, buscando assegurar remuneração equitativa sem asfixiar a inovação técnica.",
+      "justificativa_excelencia": "Equilíbrio exemplar entre a defesa dos direitos de propriedade intelectual e a viabilidade dos investimentos tecnológicos de ponta, com linguagem refinada e analítica."
     }
   ]
 }
