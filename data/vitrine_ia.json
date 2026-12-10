@@ -2,23 +2,169 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-09T21:07:27Z",
-  "batch_id": "20261209-2107",
+  "updatedAt": "2026-12-10T07:51:33Z",
+  "batch_id": "20261210-0751",
   "temas_ativos": [
     {
-      "slug": "fed-eleva-juros-eua-impacto-selic-cambio-2027",
-      "titulo_tema": "Fed eleva juros nos EUA e sinaliza aperto monetário prolongado para 2027",
+      "slug": "tempestade-paraguai-vitimas-energia",
+      "titulo_tema": "Tempestade severa atinge capital do Paraguai e deixa ao menos 12 mortos e blecaute",
+      "titulo_curto": "Tempestade severa atinge capital do Paraguai e deixa ao menos 12 mortos e blecaute",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 82,
+      "urgencia_score": 85,
+      "ttl_horas": 8,
+      "expires_at": "2026-12-10T15:51:33Z",
+      "palavras_chave_busca": [
+        "paraguay",
+        "assunção",
+        "tempestade",
+        "clima"
+      ],
+      "palavras_chave": [
+        "paraguay",
+        "assunção",
+        "tempestade",
+        "clima"
+      ],
+      "gatilho_vitrine": "De acordo com informações da Al Jazeera, tempestades violentas atingiram a cidade de Assunção, no Paraguai, resultando na morte de pelo menos 12 pessoas e deixando grande parte da capital sem fornecimento de energia elétrica.",
+      "resumo_pulso": "De acordo com informações da Al Jazeera, tempestades violentas atingiram a cidade de Assunção, no Paraguai, resultando na morte de pelo menos 12 pessoas e deixando grande parte da capital sem fornecimento de energia elétrica.",
+      "sintese_nerd": "Afeta a infraestrutura urbana local, serviços essenciais e a mobilidade na região central do Paraguai.",
+      "impacto_pratico": "Afeta a infraestrutura urbana local, serviços essenciais e a mobilidade na região central do Paraguai.",
+      "paises_envolvidos": [
+        "PY"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+      ],
+      "data_publicacao": "2026-12-10T07:06:52Z",
+      "updated_at": "2026-12-10T07:51:33Z"
+    },
+    {
+      "slug": "camara-aprova-pacote-fiscal-governo-senado",
+      "titulo_tema": "Câmara aprova projeto do pacote fiscal do governo e texto segue para análise do Senado",
+      "titulo_curto": "Câmara aprova projeto do pacote fiscal do governo e texto segue para análise do Senado",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 94,
+      "urgencia_score": 95,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-10T19:51:33Z",
+      "palavras_chave_busca": [
+        "pacote fiscal",
+        "câmara dos deputados",
+        "cide-digital",
+        "csll",
+        "ajuste fiscal"
+      ],
+      "palavras_chave": [
+        "pacote fiscal",
+        "câmara dos deputados",
+        "cide-digital",
+        "csll",
+        "ajuste fiscal"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil e do JOTA, o plenário da Câmara dos Deputados concluiu a votação do projeto de lei que integra o pacote fiscal do governo federal. A proposta introduz a tributação de 5% sobre receitas brutas de grandes plataformas digitais via Cide-Digital e eleva a CSLL dos bancos de 20% para 25%.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do JOTA, o plenário da Câmara dos Deputados concluiu a votação do projeto de lei que integra o pacote fiscal do governo federal. A proposta introduz a tributação de 5% sobre receitas brutas de grandes plataformas digitais via Cide-Digital e eleva a CSLL dos bancos de 20% para 25%.",
+      "sintese_nerd": "A medida impacta diretamente a carga tributária de grandes empresas de tecnologia e instituições financeiras, com reflexos esperados na arrecadação pública e nas discussões orçamentárias.",
+      "impacto_pratico": "A medida impacta diretamente a carga tributária de grandes empresas de tecnologia e instituições financeiras, com reflexos esperados na arrecadação pública e nas discussões orçamentárias.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "Agência Senado",
+        "JOTA Info"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+      ],
+      "data_publicacao": "2026-12-10T04:39:18Z",
+      "updated_at": "2026-12-10T07:51:33Z"
+    },
+    {
+      "slug": "parlamento-israel-vota-formacao-governo-netanyahu",
+      "titulo_tema": "Parlamento de Israel vota formação de novo governo em tentativa de encerrar era Netanyahu",
+      "titulo_curto": "Parlamento de Israel vota formação de novo governo em tentativa de encerrar era Netanyahu",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 90,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-10T19:51:33Z",
+      "palavras_chave_busca": [
+        "israel",
+        "knesset",
+        "benjamin netanyahu",
+        "gadi eisenkot",
+        "geopolítica"
+      ],
+      "palavras_chave": [
+        "israel",
+        "knesset",
+        "benjamin netanyahu",
+        "gadi eisenkot",
+        "geopolítica"
+      ],
+      "gatilho_vitrine": "Segundo cobertura do G1 Mundo, o Parlamento israelense (Knesset) realiza votação para definir um novo governo após articulações da oposição liderada por Gadi Eisenkot. A movimentação ameaça encerrar o longo ciclo político de Benjamin Netanyahu no poder.",
+      "resumo_pulso": "Segundo cobertura do G1 Mundo, o Parlamento israelense (Knesset) realiza votação para definir um novo governo após articulações da oposição liderada por Gadi Eisenkot. A movimentação ameaça encerrar o longo ciclo político de Benjamin Netanyahu no poder.",
+      "sintese_nerd": "A transição de governo em Israel pode alterar profundamente a condução de conflitos regionais e as diretrizes diplomáticas no Oriente Médio.",
+      "impacto_pratico": "A transição de governo em Israel pode alterar profundamente a condução de conflitos regionais e as diretrizes diplomáticas no Oriente Médio.",
+      "paises_envolvidos": [
+        "IL"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml"
+      ],
+      "data_publicacao": "2026-12-10T03:00:00Z",
+      "updated_at": "2026-12-10T07:51:33Z"
+    },
+    {
+      "slug": "fed-eleva-juros-eua-impacto-selic-cambio-2027",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-11T21:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Fed eleva juros nos EUA e sinaliza aperto monetário prolongado para 2027",
+      "sintese_nerd": "O Federal Reserve elevou os juros para a faixa de 4% a 4% e projetou novos apertos para 2027 devido à persistência inflacionária, o que pressiona o câmbio global e limita o espaço para cortes na taxa Selic pelo Banco Central brasileiro. A alta dos rendimentos nos Estados Unidos atrai capital estrangeiro e encarece o crédito interno, exigindo cautela redobrada dos investidores e formuladores de políticas fiscais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Exibir destaque máximo sobre a decisão do Federal Reserve e seus reflexos imediatos no mercado financeiro brasileiro e na taxa Selic.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar",
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-11T21:07:27Z",
       "palavras_chave_busca": [
         "fed",
         "juros nos eua",
@@ -27,25 +173,25 @@
         "inflação",
         "banco central",
         "política monetária"
-      ],
-      "gatilho_vitrine": "Exibir destaque máximo sobre a decisão do Federal Reserve e seus reflexos imediatos no mercado financeiro brasileiro e na taxa Selic.",
-      "sintese_nerd": "O Federal Reserve elevou os juros para a faixa de 4% a 4% e projetou novos apertos para 2027 devido à persistência inflacionária, o que pressiona o câmbio global e limita o espaço para cortes na taxa Selic pelo Banco Central brasileiro. A alta dos rendimentos nos Estados Unidos atrai capital estrangeiro e encarece o crédito interno, exigindo cautela redobrada dos investidores e formuladores de políticas fiscais.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
+      ]
     },
     {
       "slug": "cmo-aprova-ldo-2027-meta-fiscal",
-      "titulo_tema": "Comissão Mista de Orçamento aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-11T09:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Comissão Mista de Orçamento aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
+      "sintese_nerd": "A aprovação do texto-base da LDO de 2027 com meta fiscal de R$ 73,2 bilhões consolida novos mecanismos de contenção de gastos pelo Congresso para ancorar as contas públicas. Essa sinalização fiscal interna interage diretamente com o cenário de juros externos elevados, ditando o ritmo de confiança dos agentes econômicos no Brasil.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Destacar a aprovação da Lei de Diretrizes Orçamentárias e suas implicâncias para o controle de gastos e estabilidade macroeconômica.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-11T09:07:27Z",
       "palavras_chave_busca": [
         "ldo 2027",
         "congresso",
@@ -53,25 +199,25 @@
         "orçamento",
         "gastos públicos",
         "cmo"
-      ],
-      "gatilho_vitrine": "Destacar a aprovação da Lei de Diretrizes Orçamentárias e suas implicâncias para o controle de gastos e estabilidade macroeconômica.",
-      "sintese_nerd": "A aprovação do texto-base da LDO de 2027 com meta fiscal de R$ 73,2 bilhões consolida novos mecanismos de contenção de gastos pelo Congresso para ancorar as contas públicas. Essa sinalização fiscal interna interage diretamente com o cenário de juros externos elevados, ditando o ritmo de confiança dos agentes econômicos no Brasil.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
+      ]
     },
     {
       "slug": "usda-investigacao-antitruste-jbs-national-beef",
-      "titulo_tema": "Departamento de Agricultura dos EUA inicia investigação antitruste contra JBS",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-10T21:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Departamento de Agricultura dos EUA inicia investigação antitruste contra JBS",
+      "sintese_nerd": "O USDA abriu uma investigação de amplo alcance sob a Lei de Abatedouros e Mercados de Gado de 1921 para apurar práticas de mercado da JBS e da National Beef nos EUA. O escrutínio regulatório internacional impõe desafios de governança e compliance para corporações brasileiras com forte atuação no exterior.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Cobrir o desdobramento da investigação regulatória internacional envolvendo gigantes do setor de proteína animal.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T21:07:27Z",
       "palavras_chave_busca": [
         "jbs",
         "usda",
@@ -79,58 +225,6 @@
         "national beef",
         "agronegócio",
         "estados unidos"
-      ],
-      "gatilho_vitrine": "Cobrir o desdobramento da investigação regulatória internacional envolvendo gigantes do setor de proteína animal.",
-      "sintese_nerd": "O USDA abriu uma investigação de amplo alcance sob a Lei de Abatedouros e Mercados de Gado de 1921 para apurar práticas de mercado da JBS e da National Beef nos EUA. O escrutínio regulatório internacional impõe desafios de governança e compliance para corporações brasileiras com forte atuação no exterior.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
-    },
-    {
-      "slug": "meta-perde-acao-judicial-ue-publicidade-direcionada",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-10T06:18:17Z",
-      "updated_at": "2026-12-09T18:18:17Z",
-      "fontes_urls": [
-        "https://www.infomoney.com.br/business/meta-perde-acao-judicial-contra-proibicao-da-ue-a-publicidade-direcionada/"
-      ],
-      "titulo_tema": "Meta perde ação judicial sobre restrições à publicidade direcionada na União Europeia",
-      "resumo_pulso": "Conforme reportagem do InfoMoney, autoridades judiciais da União Europeia mantiveram a proibição referente à coleta e ao uso de dados pessoais de usuários do Facebook e Instagram sem consentimento expresso. O veredito ratifica os questionamentos regulatórios iniciados por órgãos europeus de proteção de dados.",
-      "sintese_nerd": "A decisão impõe mudanças regulatórias severas ao modelo de negócios das redes sociais no mercado comunitário europeu.",
-      "titulo_curto": "Meta perde ação judicial sobre restrições à publicidade direcionada na União Europeia",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "meta",
-        "união europeia",
-        "publicidade direcionada",
-        "proteção de dados",
-        "instagram"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-09T18:15:13Z",
-      "gatilho_vitrine": "Conforme reportagem do InfoMoney, autoridades judiciais da União Europeia mantiveram a proibição referente à coleta e ao uso de dados pessoais de usuários do Facebook e Instagram sem consentimento expresso. O veredito ratifica os questionamentos regulatórios iniciados por órgãos europeus de proteção de dados.",
-      "impacto_pratico": "A decisão impõe mudanças regulatórias severas ao modelo de negócios das redes sociais no mercado comunitário europeu.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "InfoMoney"
-      ],
-      "relevancia_score": 87,
-      "paises_envolvidos": [
-        "EU",
-        "US"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "meta",
-        "união europeia",
-        "publicidade direcionada",
-        "proteção de dados",
-        "instagram"
       ]
     },
     {
@@ -227,446 +321,123 @@
         "china",
         "mísseis"
       ]
-    },
-    {
-      "slug": "congresso-e-governo-acordo-corte-emendas",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T04:23:28Z",
-      "updated_at": "2026-12-09T18:18:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-        "https://www.infomoney.com.br/politica/hugo-motta-sobre-pacote-fiscal-camara-dara-continuidade-ao-debate-hoje/"
-      ],
-      "titulo_tema": "Congresso articula corte de R$ 11,5 bilhões em emendas de bancada no pacote fiscal",
-      "resumo_pulso": "Segundo apuração do G1 Política e do InfoMoney, a cúpula do Congresso Nacional reajustou os termos das negociações para cortar R$ 11,5 bilhões em emendas de bancada na PEC do pacote fiscal. O presidente da Câmara, Hugo Motta, confirmou a continuidade da deliberação no plenário após a apresentação do parecer pelo relator Cláudio Cajado.",
-      "sintese_nerd": "A alteração no percentual reduz a economia fiscal originalmente pretendida pelo governo federal, redefinindo o volume de repasses a estados e municípios.",
-      "titulo_curto": "Congresso articula corte de R$ 11,5 bilhões em emendas de bancada no pacote fiscal",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "pacote fiscal",
-        "emendas de bancada",
-        "hugo motta",
-        "cláudio cajado",
-        "congresso"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-09T03:06:49Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Política e do InfoMoney, a cúpula do Congresso Nacional reajustou os termos das negociações para cortar R$ 11,5 bilhões em emendas de bancada na PEC do pacote fiscal. O presidente da Câmara, Hugo Motta, confirmou a continuidade da deliberação no plenário após a apresentação do parecer pelo relator Cláudio Cajado.",
-      "impacto_pratico": "A alteração no percentual reduz a economia fiscal originalmente pretendida pelo governo federal, redefinindo o volume de repasses a estados e municípios.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política",
-        "InfoMoney"
-      ],
-      "relevancia_score": 94,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "emendas de bancada",
-        "hugo motta",
-        "cláudio cajado",
-        "congresso"
-      ]
-    },
-    {
-      "slug": "senado-aprova-liberacao-credito-defesa-civil",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T01:10:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-liberacao-de-dinheiro-para-acoes-de-protecao-e-defesa-civil"
-      ],
-      "titulo_tema": "Senado aprova crédito de R$ 300 milhões para ações de proteção e defesa civil",
-      "resumo_pulso": "Segundo apuração da Agência Senado, o Plenário aprovou nesta terça-feira (8) a medida provisória que abre um crédito de R$ 300 milhões voltado a ações de proteção e defesa civil em todo o país, mitigando prejuízos causados por fortes chuvas e secas prolongadas.",
-      "sintese_nerd": "Liberação imediata de recursos federais para apoio a municípios afetados por desastres climáticos e estiagem.",
-      "titulo_curto": "Senado aprova crédito de R$ 300 milhões para ações de proteção e defesa civil",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "senado",
-        "defesa civil",
-        "crédito extraordinário",
-        "chuvas e secas"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-09T00:44:16Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Senado, o Plenário aprovou nesta terça-feira (8) a medida provisória que abre um crédito de R$ 300 milhões voltado a ações de proteção e defesa civil em todo o país, mitigando prejuízos causados por fortes chuvas e secas prolongadas.",
-      "impacto_pratico": "Liberação imediata de recursos federais para apoio a municípios afetados por desastres climáticos e estiagem.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "senado",
-        "defesa civil",
-        "crédito extraordinário",
-        "chuvas e secas"
-      ]
-    },
-    {
-      "slug": "missil-atinge-torre-em-riade-arabia-saudita",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T02:39:21Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/08/missil-atinge-torre-iconica-na-capital-da-arabia-saudita-apos-ameaca-dos-houthis.ghtml",
-        "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
-      ],
-      "titulo_tema": "Míssil atinge edifício icônico em Riade após ameaça de rebeldes houthis",
-      "resumo_pulso": "Novas informações confirmam que o impacto na Kingdom Centre Tower ocorreu na madrugada de quarta-feira (9). O ataque, atribuído a rebeldes houthis, reforça a capacidade de atingir alvos profundos na capital saudita, segundo o G1 Mundo e o The New York Times.",
-      "sintese_nerd": "Aumento da tensão geopolítica no Oriente Médio e possíveis impactos na segurança de infraestruturas críticas na região.",
-      "titulo_curto": "Míssil atinge edifício icônico em Riade após ameaça de rebeldes houthis",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "riade",
-        "houthis",
-        "arábia saudita",
-        "geopolítica"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-09T00:44:09Z",
-      "gatilho_vitrine": "Novas informações confirmam que o impacto na Kingdom Centre Tower ocorreu na madrugada de quarta-feira (9). O ataque, atribuído a rebeldes houthis, reforça a capacidade de atingir alvos profundos na capital saudita, segundo o G1 Mundo e o The New York Times.",
-      "impacto_pratico": "Aumento da tensão geopolítica no Oriente Médio e possíveis impactos na segurança de infraestruturas críticas na região.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "SA",
-        "YE"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "riade",
-        "houthis",
-        "arábia saudita",
-        "geopolítica"
-      ]
-    },
-    {
-      "slug": "senado-aprova-regras-contra-falsificacao-alimentos-cigarros",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T01:10:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara"
-      ],
-      "titulo_tema": "Senado aprova projeto que endurece punições para falsificação de alimentos e bebidas",
-      "resumo_pulso": "Conforme apuração da Agência Senado, o Plenário aprovou o projeto de lei que torna mais severas as regras e sanções contra a falsificação e adulteração de alimentos, bebidas, suplementos e cigarros. O texto segue agora de volta para análise da Câmara dos Deputados.",
-      "sintese_nerd": "Aumento da fiscalização sanitária e penalidades mais duras para crimes de falsificação de produtos de consumo em massa.",
-      "titulo_curto": "Senado aprova projeto que endurece punições para falsificação de alimentos e bebidas",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "senado",
-        "falsificação",
-        "segurança alimentar",
-        "câmara dos deputados"
-      ],
-      "urgencia_score": 86,
-      "data_publicacao": "2026-12-09T00:37:49Z",
-      "gatilho_vitrine": "Conforme apuração da Agência Senado, o Plenário aprovou o projeto de lei que torna mais severas as regras e sanções contra a falsificação e adulteração de alimentos, bebidas, suplementos e cigarros. O texto segue agora de volta para análise da Câmara dos Deputados.",
-      "impacto_pratico": "Aumento da fiscalização sanitária e penalidades mais duras para crimes de falsificação de produtos de consumo em massa.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 87,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "senado",
-        "falsificação",
-        "segurança alimentar",
-        "câmara dos deputados"
-      ]
-    },
-    {
-      "slug": "senado-aprova-emprestimos-internacionais-uniao-estados-municipios",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T23:55:08Z",
-      "updated_at": "2026-12-08T23:55:08Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-pedidos-de-emprestimo-internacional-para-uniao-estados-municipios"
-      ],
-      "titulo_tema": "Plenário do Senado aprova nove projetos de empréstimo internacional",
-      "resumo_pulso": "Segundo apuração da Agência Senado, o Plenário aprovou nove projetos de resolução autorizando a contratação de empréstimos internacionais por parte da União, estados e municípios, após aval prévio da Comissão de Assuntos Econômicos (CAE). Os textos seguem agora para promulgação.",
-      "sintese_nerd": "Liberação de recursos externos para investimentos em infraestrutura e modernização fiscal de entes federativos.",
-      "titulo_curto": "Plenário do Senado aprova nove projetos de empréstimo internacional",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "senado federal",
-        "empréstimos internacionais",
-        "cae",
-        "economia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-08T23:38:43Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Senado, o Plenário aprovou nove projetos de resolução autorizando a contratação de empréstimos internacionais por parte da União, estados e municípios, após aval prévio da Comissão de Assuntos Econômicos (CAE). Os textos seguem agora para promulgação.",
-      "impacto_pratico": "Liberação de recursos externos para investimentos em infraestrutura e modernização fiscal de entes federativos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "senado federal",
-        "empréstimos internacionais",
-        "cae",
-        "economia"
-      ]
-    },
-    {
-      "slug": "editora-globo-encerra-jornal-extra",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T22:55:06Z",
-      "updated_at": "2026-12-08T22:55:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra"
-      ],
-      "titulo_tema": "Editora Globo anuncia o fim da circulação impressa do jornal Extra",
-      "resumo_pulso": "Segundo comunicado oficial da Editora Globo divulgado pela Agência Brasil, o tradicional jornal popular carioca Extra deixará de circular após 28 anos de atividades. A última edição impressa será publicada no próximo domingo (13), acompanhada de demissões na redação.",
-      "sintese_nerd": "Encerramento de um dos principais veículos impressos populares do Rio de Janeiro, refletindo transformações no mercado de mídia.",
-      "titulo_curto": "Editora Globo anuncia o fim da circulação impressa do jornal Extra",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "jornal extra",
-        "editora globo",
-        "imprensa",
-        "rio de janeiro"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-08T22:07:00Z",
-      "gatilho_vitrine": "Segundo comunicado oficial da Editora Globo divulgado pela Agência Brasil, o tradicional jornal popular carioca Extra deixará de circular após 28 anos de atividades. A última edição impressa será publicada no próximo domingo (13), acompanhada de demissões na redação.",
-      "impacto_pratico": "Encerramento de um dos principais veículos impressos populares do Rio de Janeiro, refletindo transformações no mercado de mídia.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "jornal extra",
-        "editora globo",
-        "imprensa",
-        "rio de janeiro"
-      ]
-    },
-    {
-      "slug": "pacote-fiscal-camara-aprova-urgencia-taxacao-big-techs",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T22:55:06Z",
-      "updated_at": "2026-12-09T04:23:28Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
-      ],
-      "titulo_tema": "Câmara aprova urgência para PL que taxa big techs no pacote fiscal",
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o plenário da Câmara dos Deputados aprovou por 318 votos a 153 o regime de urgência para o projeto de lei 6155/2026. A medida acelera a tramitação de parte das propostas de ajuste fiscal do governo federal.",
-      "sintese_nerd": "Acelera a discussão de regras tributárias que podem impactar o modelo de negócios de grandes empresas de tecnologia operando no país.",
-      "titulo_curto": "Câmara aprova urgência para PL que taxa big techs no pacote fiscal",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "pacote fiscal",
-        "câmara dos deputados",
-        "big techs",
-        "tributação"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-08T10:12:17.265095+00:00",
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil, o plenário da Câmara dos Deputados aprovou por 318 votos a 153 o regime de urgência para o projeto de lei 6155/2026. A medida acelera a tramitação de parte das propostas de ajuste fiscal do governo federal.",
-      "impacto_pratico": "Acelera a discussão de regras tributárias que podem impactar o modelo de negócios de grandes empresas de tecnologia operando no país.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "Poder360"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pacote fiscal",
-        "câmara dos deputados",
-        "big techs",
-        "tributação"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "fed-eleva-juros-eua-impacto-selic-cambio-2027",
-      "titulo_tema": "Fed eleva juros nos EUA e sinaliza aperto monetário prolongado para 2027",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar",
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-11T21:07:27Z",
-      "palavras_chave_busca": [
-        "fed",
-        "juros nos eua",
-        "selic",
-        "câmbio",
-        "inflação",
-        "banco central",
-        "política monetária"
-      ],
-      "gatilho_vitrine": "Exibir destaque máximo sobre a decisão do Federal Reserve e seus reflexos imediatos no mercado financeiro brasileiro e na taxa Selic.",
-      "sintese_nerd": "O Federal Reserve elevou os juros para a faixa de 4% a 4% e projetou novos apertos para 2027 devido à persistência inflacionária, o que pressiona o câmbio global e limita o espaço para cortes na taxa Selic pelo Banco Central brasileiro. A alta dos rendimentos nos Estados Unidos atrai capital estrangeiro e encarece o crédito interno, exigindo cautela redobrada dos investidores e formuladores de políticas fiscais.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
-    },
-    {
-      "slug": "cmo-aprova-ldo-2027-meta-fiscal",
-      "titulo_tema": "Comissão Mista de Orçamento aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-11T09:07:27Z",
-      "palavras_chave_busca": [
-        "ldo 2027",
-        "congresso",
-        "meta fiscal",
-        "orçamento",
-        "gastos públicos",
-        "cmo"
-      ],
-      "gatilho_vitrine": "Destacar a aprovação da Lei de Diretrizes Orçamentárias e suas implicâncias para o controle de gastos e estabilidade macroeconômica.",
-      "sintese_nerd": "A aprovação do texto-base da LDO de 2027 com meta fiscal de R$ 73,2 bilhões consolida novos mecanismos de contenção de gastos pelo Congresso para ancorar as contas públicas. Essa sinalização fiscal interna interage diretamente com o cenário de juros externos elevados, ditando o ritmo de confiança dos agentes econômicos no Brasil.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
-    },
-    {
-      "slug": "usda-investigacao-antitruste-jbs-national-beef",
-      "titulo_tema": "Departamento de Agricultura dos EUA inicia investigação antitruste contra JBS",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T21:07:27Z",
-      "palavras_chave_busca": [
-        "jbs",
-        "usda",
-        "antitruste",
-        "national beef",
-        "agronegócio",
-        "estados unidos"
-      ],
-      "gatilho_vitrine": "Cobrir o desdobramento da investigação regulatória internacional envolvendo gigantes do setor de proteína animal.",
-      "sintese_nerd": "O USDA abriu uma investigação de amplo alcance sob a Lei de Abatedouros e Mercados de Gado de 1921 para apurar práticas de mercado da JBS e da National Beef nos EUA. O escrutínio regulatório internacional impõe desafios de governança e compliance para corporações brasileiras com forte atuação no exterior.",
-      "data_publicacao": "2026-12-09T21:07:27Z",
-      "updated_at": "2026-12-09T21:07:27Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "meta-perde-acao-judicial-ue-publicidade-direcionada",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-10T06:18:17Z",
-      "updated_at": "2026-12-09T18:18:17Z",
-      "fontes_urls": [
-        "https://www.infomoney.com.br/business/meta-perde-acao-judicial-contra-proibicao-da-ue-a-publicidade-direcionada/"
-      ],
-      "resumo_pulso": "Conforme reportagem do InfoMoney, autoridades judiciais da União Europeia mantiveram a proibição referente à coleta e ao uso de dados pessoais de usuários do Facebook e Instagram sem consentimento expresso. O veredito ratifica os questionamentos regulatórios iniciados por órgãos europeus de proteção de dados.",
-      "titulo_curto": "Meta perde ação judicial sobre restrições à publicidade direcionada na União Europeia",
-      "palavras_chave": [
-        "Meta",
-        "União Europeia",
-        "publicidade direcionada",
-        "proteção de dados",
-        "Instagram"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-09T18:15:13Z",
-      "impacto_pratico": "A decisão impõe mudanças regulatórias severas ao modelo de negócios das redes sociais no mercado comunitário europeu.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "InfoMoney"
-      ],
-      "relevancia_score": 87,
-      "horas_em_destaque": 6,
+      "slug": "tempestade-paraguai-vitimas-energia",
+      "titulo_curto": "Tempestade severa atinge capital do Paraguai e deixa ao menos 12 mortos e blecaute",
+      "resumo_pulso": "De acordo com informações da Al Jazeera, tempestades violentas atingiram a cidade de Assunção, no Paraguai, resultando na morte de pelo menos 12 pessoas e deixando grande parte da capital sem fornecimento de energia elétrica.",
+      "impacto_pratico": "Afeta a infraestrutura urbana local, serviços essenciais e a mobilidade na região central do Paraguai.",
+      "categoria": "Mobilidade_Fronteiras",
       "paises_envolvidos": [
-        "EU",
-        "US"
+        "PY"
       ],
-      "links_internos_relacionados": []
+      "urgencia_score": 85,
+      "relevancia_score": 82,
+      "nivel_confianca": "alta",
+      "ttl_horas": 8,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+      ],
+      "palavras_chave": [
+        "Paraguay",
+        "Assunção",
+        "Tempestade",
+        "Clima"
+      ],
+      "data_publicacao": "2026-12-10T07:06:52Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-10T15:51:33Z",
+      "updated_at": "2026-12-10T07:51:33Z"
+    },
+    {
+      "slug": "camara-aprova-pacote-fiscal-governo-senado",
+      "titulo_curto": "Câmara aprova projeto do pacote fiscal do governo e texto segue para análise do Senado",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do JOTA, o plenário da Câmara dos Deputados concluiu a votação do projeto de lei que integra o pacote fiscal do governo federal. A proposta introduz a tributação de 5% sobre receitas brutas de grandes plataformas digitais via Cide-Digital e eleva a CSLL dos bancos de 20% para 25%.",
+      "impacto_pratico": "A medida impacta diretamente a carga tributária de grandes empresas de tecnologia e instituições financeiras, com reflexos esperados na arrecadação pública e nas discussões orçamentárias.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "Agência Senado",
+        "JOTA Info"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado"
+      ],
+      "palavras_chave": [
+        "Pacote Fiscal",
+        "Câmara dos Deputados",
+        "Cide-Digital",
+        "CSLL",
+        "Ajuste Fiscal"
+      ],
+      "data_publicacao": "2026-12-10T04:39:18Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Complementa a leitura sobre a tramitação de medidas econômicas estruturantes no Congresso Nacional."
+        },
+        {
+          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Contextualiza o avanço de novas propostas de tributação e ajuste fiscal no cenário brasileiro."
+        }
+      ],
+      "expires_at": "2026-12-10T19:51:33Z",
+      "updated_at": "2026-12-10T07:51:33Z"
+    },
+    {
+      "slug": "parlamento-israel-vota-formacao-governo-netanyahu",
+      "titulo_curto": "Parlamento de Israel vota formação de novo governo em tentativa de encerrar era Netanyahu",
+      "resumo_pulso": "Segundo cobertura do G1 Mundo, o Parlamento israelense (Knesset) realiza votação para definir um novo governo após articulações da oposição liderada por Gadi Eisenkot. A movimentação ameaça encerrar o longo ciclo político de Benjamin Netanyahu no poder.",
+      "impacto_pratico": "A transição de governo em Israel pode alterar profundamente a condução de conflitos regionais e as diretrizes diplomáticas no Oriente Médio.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "IL"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 90,
+      "nivel_confianca": "media",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml"
+      ],
+      "palavras_chave": [
+        "Israel",
+        "Knesset",
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Geopolítica"
+      ],
+      "data_publicacao": "2026-12-10T03:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Ajuda a compreender o pano de fundo de pressões diplomáticas e conflitos no Oriente Médio."
+        }
+      ],
+      "expires_at": "2026-12-10T19:51:33Z",
+      "updated_at": "2026-12-10T07:51:33Z"
     },
     {
       "slug": "ccj-senado-aprova-marco-legal-sistema-pagamentos",
@@ -744,270 +515,87 @@
           "titulo_existente": "Política nos Estados Unidos"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "congresso-e-governo-acordo-corte-emendas",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T04:23:28Z",
-      "updated_at": "2026-12-09T18:18:17Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-        "https://www.infomoney.com.br/politica/hugo-motta-sobre-pacote-fiscal-camara-dara-continuidade-ao-debate-hoje/"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Política e do InfoMoney, a cúpula do Congresso Nacional reajustou os termos das negociações para cortar R$ 11,5 bilhões em emendas de bancada na PEC do pacote fiscal. O presidente da Câmara, Hugo Motta, confirmou a continuidade da deliberação no plenário após a apresentação do parecer pelo relator Cláudio Cajado.",
-      "titulo_curto": "Congresso articula corte de R$ 11,5 bilhões em emendas de bancada no pacote fiscal",
-      "palavras_chave": [
-        "pacote fiscal",
-        "emendas de bancada",
-        "Hugo Motta",
-        "Cláudio Cajado",
-        "Congresso"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-09T03:06:49Z",
-      "impacto_pratico": "A alteração no percentual reduz a economia fiscal originalmente pretendida pelo governo federal, redefinindo o volume de repasses a estados e municípios.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política",
-        "InfoMoney"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Detalha o funcionamento e as regras de distribuição das emendas parlamentares no Orçamento da União.",
-          "titulo_existente": "O que é o Orçamento?"
-        }
-      ]
-    },
-    {
-      "slug": "senado-aprova-liberacao-credito-defesa-civil",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T01:10:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-liberacao-de-dinheiro-para-acoes-de-protecao-e-defesa-civil"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Senado, o Plenário aprovou nesta terça-feira (8) a medida provisória que abre um crédito de R$ 300 milhões voltado a ações de proteção e defesa civil em todo o país, mitigando prejuízos causados por fortes chuvas e secas prolongadas.",
-      "titulo_curto": "Senado aprova crédito de R$ 300 milhões para ações de proteção e defesa civil",
-      "palavras_chave": [
-        "Senado",
-        "Defesa Civil",
-        "Crédito Extraordinário",
-        "Chuvas e Secas"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-09T00:44:16Z",
-      "impacto_pratico": "Liberação imediata de recursos federais para apoio a municípios afetados por desastres climáticos e estiagem.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Contextualiza eventos climáticos extremos e medidas de adaptação e mitigação no Brasil.",
-          "titulo_existente": "Clima, Amazônia e Transição Energética"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Explica o funcionamento da alocação de créditos extraordinários pelo governo federal.",
-          "titulo_existente": "O que é o Orçamento?"
-        }
-      ]
-    },
-    {
-      "slug": "missil-atinge-torre-em-riade-arabia-saudita",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T02:39:21Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/08/missil-atinge-torre-iconica-na-capital-da-arabia-saudita-apos-ameaca-dos-houthis.ghtml",
-        "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
-      ],
-      "resumo_pulso": "Novas informações confirmam que o impacto na Kingdom Centre Tower ocorreu na madrugada de quarta-feira (9). O ataque, atribuído a rebeldes houthis, reforça a capacidade de atingir alvos profundos na capital saudita, segundo o G1 Mundo e o The New York Times.",
-      "titulo_curto": "Míssil atinge edifício icônico em Riade após ameaça de rebeldes houthis",
-      "palavras_chave": [
-        "Riade",
-        "Houthis",
-        "Arábia Saudita",
-        "Geopolítica"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-09T00:44:09Z",
-      "impacto_pratico": "Aumento da tensão geopolítica no Oriente Médio e possíveis impactos na segurança de infraestruturas críticas na região.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "SA",
-        "YE"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as respostas diplomáticas e econômicas a ataques de grupos rebeldes.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
-      ]
-    },
-    {
-      "slug": "senado-aprova-regras-contra-falsificacao-alimentos-cigarros",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-10T01:10:37Z",
-      "updated_at": "2026-12-09T01:10:37Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara"
-      ],
-      "resumo_pulso": "Conforme apuração da Agência Senado, o Plenário aprovou o projeto de lei que torna mais severas as regras e sanções contra a falsificação e adulteração de alimentos, bebidas, suplementos e cigarros. O texto segue agora de volta para análise da Câmara dos Deputados.",
-      "titulo_curto": "Senado aprova projeto que endurece punições para falsificação de alimentos e bebidas",
-      "palavras_chave": [
-        "Senado",
-        "Falsificação",
-        "Segurança Alimentar",
-        "Câmara dos Deputados"
-      ],
-      "urgencia_score": 86,
-      "data_publicacao": "2026-12-09T00:37:49Z",
-      "impacto_pratico": "Aumento da fiscalização sanitária e penalidades mais duras para crimes de falsificação de produtos de consumo em massa.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 87,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha o trâmite de pautas legislativas relevantes entre Senado e Câmara.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "senado-aprova-emprestimos-internacionais-uniao-estados-municipios",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T23:55:08Z",
-      "updated_at": "2026-12-08T23:55:08Z",
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-pedidos-de-emprestimo-internacional-para-uniao-estados-municipios"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Senado, o Plenário aprovou nove projetos de resolução autorizando a contratação de empréstimos internacionais por parte da União, estados e municípios, após aval prévio da Comissão de Assuntos Econômicos (CAE). Os textos seguem agora para promulgação.",
-      "titulo_curto": "Plenário do Senado aprova nove projetos de empréstimo internacional",
-      "palavras_chave": [
-        "Senado Federal",
-        "empréstimos internacionais",
-        "CAE",
-        "economia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-08T23:38:43Z",
-      "impacto_pratico": "Liberação de recursos externos para investimentos em infraestrutura e modernização fiscal de entes federativos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Mostra a articulação entre o Senado e o governo na aprovação de pautas econômicas e financeiras.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "editora-globo-encerra-jornal-extra",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T22:55:06Z",
-      "updated_at": "2026-12-08T22:55:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra"
-      ],
-      "resumo_pulso": "Segundo comunicado oficial da Editora Globo divulgado pela Agência Brasil, o tradicional jornal popular carioca Extra deixará de circular após 28 anos de atividades. A última edição impressa será publicada no próximo domingo (13), acompanhada de demissões na redação.",
-      "titulo_curto": "Editora Globo anuncia o fim da circulação impressa do jornal Extra",
-      "palavras_chave": [
-        "Jornal Extra",
-        "Editora Globo",
-        "imprensa",
-        "Rio de Janeiro"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-08T22:07:00Z",
-      "impacto_pratico": "Encerramento de um dos principais veículos impressos populares do Rio de Janeiro, refletindo transformações no mercado de mídia.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": []
-    },
-    {
-      "slug": "pacote-fiscal-camara-aprova-urgencia-taxacao-big-techs",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-09T22:55:06Z",
-      "updated_at": "2026-12-09T04:23:28Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o plenário da Câmara dos Deputados aprovou por 318 votos a 153 o regime de urgência para o projeto de lei 6155/2026. A medida acelera a tramitação de parte das propostas de ajuste fiscal do governo federal.",
-      "titulo_curto": "Câmara aprova urgência para PL que taxa big techs no pacote fiscal",
-      "palavras_chave": [
-        "pacote fiscal",
-        "Câmara dos Deputados",
-        "big techs",
-        "tributação"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-08T10:12:17.265095+00:00",
-      "impacto_pratico": "Acelera a discussão de regras tributárias que podem impactar o modelo de negócios de grandes empresas de tecnologia operando no país.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "Poder360"
-      ],
+      "slug": "fed-eleva-juros-eua-impacto-selic-cambio-2027",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-11T21:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Fed eleva juros nos EUA e sinaliza aperto monetário prolongado para 2027",
+      "sintese_nerd": "O Federal Reserve elevou os juros para a faixa de 4% a 4% e projetou novos apertos para 2027 devido à persistência inflacionária, o que pressiona o câmbio global e limita o espaço para cortes na taxa Selic pelo Banco Central brasileiro. A alta dos rendimentos nos Estados Unidos atrai capital estrangeiro e encarece o crédito interno, exigindo cautela redobrada dos investidores e formuladores de políticas fiscais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Exibir destaque máximo sobre a decisão do Federal Reserve e seus reflexos imediatos no mercado financeiro brasileiro e na taxa Selic.",
+      "origem_pipeline": "curadoria",
       "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza o avanço das pautas de ajuste fiscal e tributação no Congresso.",
-          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília"
-        }
+      "palavras_chave_busca": [
+        "fed",
+        "juros nos eua",
+        "selic",
+        "câmbio",
+        "inflação",
+        "banco central",
+        "política monetária"
+      ]
+    },
+    {
+      "slug": "cmo-aprova-ldo-2027-meta-fiscal",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-11T09:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Comissão Mista de Orçamento aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
+      "sintese_nerd": "A aprovação do texto-base da LDO de 2027 com meta fiscal de R$ 73,2 bilhões consolida novos mecanismos de contenção de gastos pelo Congresso para ancorar as contas públicas. Essa sinalização fiscal interna interage diretamente com o cenário de juros externos elevados, ditando o ritmo de confiança dos agentes econômicos no Brasil.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Destacar a aprovação da Lei de Diretrizes Orçamentárias e suas implicâncias para o controle de gastos e estabilidade macroeconômica.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ldo 2027",
+        "congresso",
+        "meta fiscal",
+        "orçamento",
+        "gastos públicos",
+        "cmo"
+      ]
+    },
+    {
+      "slug": "usda-investigacao-antitruste-jbs-national-beef",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-10T21:07:27Z",
+      "updated_at": "2026-12-09T21:07:27Z",
+      "titulo_tema": "Departamento de Agricultura dos EUA inicia investigação antitruste contra JBS",
+      "sintese_nerd": "O USDA abriu uma investigação de amplo alcance sob a Lei de Abatedouros e Mercados de Gado de 1921 para apurar práticas de mercado da JBS e da National Beef nos EUA. O escrutínio regulatório internacional impõe desafios de governança e compliance para corporações brasileiras com forte atuação no exterior.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-09T21:07:27Z",
+      "gatilho_vitrine": "Cobrir o desdobramento da investigação regulatória internacional envolvendo gigantes do setor de proteína animal.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "jbs",
+        "usda",
+        "antitruste",
+        "national beef",
+        "agronegócio",
+        "estados unidos"
       ]
     }
   ]
