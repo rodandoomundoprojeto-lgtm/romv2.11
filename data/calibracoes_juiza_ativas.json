@@ -1,60 +1,52 @@
 {
-  "batch_data": "2026-12-09",
-  "gerado_em": "2026-12-09T08:42:46.404728+00:00",
+  "batch_data": "2026-12-10",
+  "gerado_em": "2026-12-10T23:20:10.146781+00:00",
   "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Vedação de Fusão de Nomes Próprios Políticos",
-      "instrucao_prompt": "Cheque rigorosamente o nome e a titularidade dos presidentes e relatores do Congresso Nacional. É inadmissível inventar figuras híbridas como 'Arthur Motta'. Valide individualmente se o agente é Hugo Motta, Arthur Lira ou outro parlamentar.",
+      "titulo_regra": "Atualização mandatória da liderança em Israel",
+      "instrucao_prompt": "Cessar referências a Gadi Eisenkot como mero candidato ou oposicionista em votação. Tratar Eisenkot como primeiro-ministro empossado de Israel e focar nos primeiros atos de governo e repercussões diplomáticas.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Diferenciação precisa no rito do Pacote Fiscal",
+      "instrucao_prompt": "Diferenciar rigorosamente o Projeto de Lei Ordinária (tributação de big techs e CSLL bancária) da Proposta de Emenda à Constituição (PEC do Ajuste Fiscal). Não aglutinar a tramitação de ambos como se fossem o mesmo instrumento legislativo.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Teto Monotemático para Ajuste Fiscal",
-      "instrucao_prompt": "Fica proibido submeter mais de uma coluna no mesmo ciclo sobre o trâmite legislativo do pacote fiscal. Quando o tema econômico for incontornável, priorize o impacto prático nas taxas de câmbio (Dólar/Euro), poder de compra e viagens internacionais.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Consistência de Notícias em Andamento e Rito Europeu",
-      "instrucao_prompt": "Em votações parlamentares no exterior (ex: Alemanha, França), distinga explicitamente 'votação regional inconclusiva/bloqueio' de 'posse consumada de governo'. Não publique despachos contraditórios sem explicar a reversão factual.",
-      "prioridade": 4
+      "titulo_regra": "Ponte prática obrigatória em expansão bancária internacional",
+      "instrucao_prompt": "Ao cobrir a autorização do FDIC para o Itaú nos EUA, priorize os impactos operacionais ao viajante: facilidade de conversão de moeda, taxas de saque no exterior, concorrência com contas internacionais digitais e remessas.",
+      "prioridade": 3
     },
     {
       "alvo_agente": "todos",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Fórmulas Retóricas Clichês",
-      "instrucao_prompt": "Elimine terminantemente muletas textuais como 'Contudo, é fundamental notar que', 'Cenário nebuloso', 'Em um mundo globalizado' e 'O labirinto entre X e Y'. Inicie parágrafos com teses diretas e dados concretos.",
+      "titulo_regra": "Expurgo de analogias desgastadas sobre mercados",
+      "instrucao_prompt": "Fica terminantemente vedado o uso de expressões vazias como 'revezamento cambial', 'cenário nebuloso' e 'dias contados'. Aponte números percentuais concretos, dados de fechamento e fontes primárias verificáveis.",
       "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "A Doutrina dos Terceiros Países: Como a nova onda de deportações dos EUA redefine o trânsito migratório e o turismo nas Américas",
-    "Fronteiras de Gelo: A resposta finlandesa às rotas clandestinas de deserção russa e o impacto nos corredores terrestres da Europa",
-    "Panda Bonds em Prática: O que a estreia do Tesouro em títulos chineses significa para o câmbio Dólar-Real no bolso do brasileiro",
-    "Reunião do Copom e Juros Globais: O diferencial de taxas na decisão de 13,75% e seu efeito direto nas cotações para viagens ao exterior"
+    "A Era Eisenkot em Israel: Primeiros decretos, comissão do 7 de Outubro e reações diplomáticas globais",
+    "Itaú nos EUA com aval do FDIC: A batalha das contas globais e o bolso do viajante brasileiro",
+    "O desfecho do Pacote Fiscal no Congresso: Efeitos imediatos no câmbio turismo e nas compras internacionais",
+    "Cerco aos Vistos no Reino Unido: As novas barreiras para viajantes internacionais e o endurecimento das fronteiras"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "categoria": "Economia & Geopolítica",
-      "nota_isencao": 95,
-      "texto_exemplo": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública e ampliando a liquidez em moeda asiática.",
-      "justificativa_excelencia": "Modelo de síntese informativa precisa, sem adjetivações vazias, contextualizando o montante nominal e a relevância estratégica da diversificação financeira global."
-    },
-    {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "O Labirinto Digital: Entre a Jurisprudência Brasileira e o Consórcio das Big Techs",
-      "categoria": "Tecnologia & Direito",
-      "nota_isencao": 93,
-      "texto_exemplo": "O ano de 2026 marca um ponto de inflexão na governança da inteligência artificial. De um lado, o Judiciário brasileiro, liderado pelo STJ, consolidou critérios sobre o uso de dados protegidos por direitos autorais para o treinamento de modelos generativos, buscando assegurar remuneração equitativa sem asfixiar a inovação técnica.",
-      "justificativa_excelencia": "Equilíbrio exemplar entre a defesa dos direitos de propriedade intelectual e a viabilidade dos investimentos tecnológicos de ponta, com linguagem refinada e analítica."
+      "titulo": "A Provação da PEC do Ajuste Fiscal no Senado e o Revezamento Cambial entre Brasília e Washington",
+      "categoria": "Geopolítica & Economia Global",
+      "nota_isencao": 88,
+      "texto_exemplo": "A aprovação do texto-base da PEC 26/2026 pelo Senado Federal introduz gatilhos automáticos de contenção de despesas vinculados à trajetória da dívida pública bruta em relação ao PIB. Para o explorador global e o investidor transfronteiriço, a equação não se resume à disciplina orçamentária de Brasília: a compressão do prêmio de risco local coincide com a pressão dos rendimentos dos Treasuries norte-americanos, modulando diretamente o poder de compra do Real frente ao Dólar nas cotações de turismo e comércio exterior.",
+      "justificativa_excelencia": "Demonstra maturidade ímpar ao transformar um debate árido de técnica orçamentária nacional em uma análise elucidativa sobre impacto cambial e poder de compra transfronteiriço."
     }
   ]
 }

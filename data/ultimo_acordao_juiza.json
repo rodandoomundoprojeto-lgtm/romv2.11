@@ -1,401 +1,143 @@
 {
-  "batch_data": "2026-12-09",
+  "batch_data": "2026-12-10",
   "modelo_juiza": "gemini-3.8-flash",
-  "total_avaliados": 29,
-  "media_isencao": 84.8,
-  "media_qualidade_nerd": 76.2,
-  "alucinacoes_detectadas": 2,
-  "cliches_detectados": 6,
+  "total_avaliados": 4,
+  "media_isencao": 91.25,
+  "media_qualidade_nerd": 83.75,
+  "alucinacoes_detectadas": 0,
+  "cliches_detectados": 1,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno conclui a sessão ordinária de 9 de dezembro de 2026 reconhecendo a presteza no acompanhamento da pauta institucional de Brasília e de episódios geopolíticos agudos, todavia manifesta veemente descontentamento com a hipertrofia monotemática em torno do ajuste fiscal doméstico e a reiterada omissão das lentes de impacto prático ao viajante e explorador global. Enquanto o noticiário legislativo consumiu quase 60% da capacidade produtiva com variações redundantes da mesma votação de urgência, eventos capitais de fronteira e desdobramentos de migração internacional foram negligenciados pela redação matutina.\n\nIdentificou-se falha factual com hibridização indevida de dados na coluna editorial que cita 'Arthur Motta' — fusão inaceitável de lideranças parlamentares — além de erro de filiação partidária no pulso sobre maioridade penal. Registre-se, igualmente, a contradição entre dois despachos sucessivos sobre a Saxônia-Anhalt na Alemanha, denotando precipitação na absorção de fios de agência sem a devida contextualização analítica do rito eleitoral regional.\n\nFicam ordenadas calibrações mandatórias imediatas para desarmar clichês retóricos, frear duplicidades de pautas fiscais repetidas e direcionar o foco prioritário da manhã para a crise de deportações dos EUA para terceiros países e os fluxos de fronteira no Leste Europeu.",
+  "resumo_acordao": "O Tribunal Noturno constata solidez factual e rigor analítico nas entregas do ciclo, com média de isenção fixada em 91,25 pontos e ausência de alucinações empíricas. O corpo redacional demonstrou capacidade de sintetizar tensões legislativas complexas e catástrofes climáticas regionais sob uma ótica institucional equilibrada.\n\nContudo, impõe-se a ressalva quanto ao descompasso temporal e à timidez analítica da cobertura internacional: enquanto o Pulso noticiava a votação do Knesset em tempo verbal prospectivo, os acontecimentos da virada da noite consumaram a posse de Gadi Eisenkot como 15º premiê de Israel, desfecho histórico que exigia atualização mandatória imediata. Ademais, detectou-se certa hesitação em conectar os desdobramentos de política fiscal com impactos tangíveis na moeda e nas viagens internacionais na esteira das notícias factuais curtas.\n\nFicam homologadas novas diretrizes imperativas para os prompts operacionais, determinando que as equipes de linha de frente recalibrem com urgência a transição de poder no Oriente Médio e aprofundem o viés pragmático da expansão bancária brasileira no exterior.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "pacote-fiscal-camara-aprova-urgencia-taxacao-big-techs",
-      "nota_isencao": 92,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 78,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura factual correta e sóbria do rito legislativo; faltou detalhar o impacto repassado ao consumidor final de serviços digitais."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "congresso-e-governo-acordo-corte-emendas",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 74,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto equilibrado e bem ancorado em números consolidados, sem concessões a partidarismos."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "policia-investiga-ameaca-bomba-resort-trump-florida",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Notícia preliminar tratada com sobriedade razoável, porém peca pelo tom de urgência antes de confirmação de artefato real."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-aprova-liberacao-credito-defesa-civil",
+      "identificador": "tempestade-paraguai-vitimas-energia",
       "nota_isencao": 95,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Síntese institucional impecável e estritamente factual respaldada na fonte primária."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "missil-atinge-torre-em-riade-arabia-saudita",
-      "nota_isencao": 88,
       "nota_factual": 92,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente correlação com a segurança física em centros metropolitanos e tráfego de viajantes no Oriente Médio."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-aprova-regras-contra-falsificacao-alimentos-cigarros",
-      "nota_isencao": 92,
-      "nota_factual": 95,
       "nota_estilo_nerd": 78,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto direto e informativo sobre mudança regulatória com impacto no consumidor e no comércio legal."
+      "parecer_resumido": "Texto sóbrio e fiel aos despachos internacionais, mas carece de contextualização logística sobre travessia de fronteiras e impactos em rotas terrestres do Mercosul."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "contraventor-vinicius-drumond-executado-rio",
-      "nota_isencao": 84,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Matéria puramente policial local sem a devida conexão analítica com segurança urbana ou turismo no Rio."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-aprova-emprestimos-internacionais-uniao-estados-municipios",
-      "nota_isencao": 94,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro institucional prudente; poderia especificar a destinação regional dos créditos multilaterais."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "editora-globo-encerra-jornal-extra",
-      "nota_isencao": 90,
+      "identificador": "camara-aprova-pacote-fiscal-governo-senado",
+      "nota_isencao": 92,
       "nota_factual": 95,
       "nota_estilo_nerd": 82,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro histórico relevante sobre a transformação da imprensa impressa brasileira, tratado com precisão."
+      "parecer_resumido": "Excelente precisão na nomenclatura tributária (Cide-Digital e CSLL), mantendo perfeita neutralidade institucional entre Executivo e Legislativo."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "boulos-defende-orcamento-participativo-nacional",
-      "nota_isencao": 82,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 70,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Declaração repercutida sem o contraponto necessário de viabilidade técnica no regramento orçamentário."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "comissao-aprova-reducao-maioridade-penal-16-anos",
-      "nota_isencao": 86,
-      "nota_factual": 78,
-      "nota_estilo_nerd": 72,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Incorre em erro factual ao atribuir ao relator a legenda 'PL-PE' em vez do seu partido 'União Brasil'."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "incentivo-fiscal-capacitacao-ti-cae",
-      "nota_isencao": 93,
-      "nota_factual": 95,
+      "identificador": "parlamento-israel-vota-formacao-governo-netanyahu",
+      "nota_isencao": 90,
+      "nota_factual": 85,
       "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa abordagem sobre formação técnica de mão de obra e atratividade competitiva para o setor digital."
+      "parecer_resumido": "Cobertura factual correta no momento da publicação, mas que envelheceu na madrugada com a posse definitiva de Eisenkot; requer despacho atualizador."
     },
     {
-      "origem_tipo": "noticia_quente",
-      "identificador": "brb-governo-df-privatizacao-federalizacao",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 70,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura institucional adequada, mantendo neutralidade entre as teses de privatização e federalização."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "maranhao-emprestimo-bid-modernizacao-fiscal",
-      "nota_isencao": 92,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 74,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Claro e correto no valor de US$ 52,9 milhões e respectiva destinação técnica fiscal."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "franca-manobra-orcamento-sem-votacao-parlamento",
+      "origem_tipo": "coluna_editorial",
+      "identificador": "aprovacao-pec-ajuste-fiscal-senado-impacto-mercado-dolar",
       "nota_isencao": 88,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa leitura da tensão institucional francesa; faltou citar o artigo 49.3 da Constituição explicitamente."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "credito-us-500-milhoes-transacao-energetica-senado",
-      "nota_isencao": 92,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 78,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato fiel da aprovação do empréstimo BIRD-Caixa voltado à transição ecológica urbana."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-projeto-punicao-bancos-contas",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 76,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Trata adequadamente do recuo do relator sem partidarizar o embate entre sistema financeiro e classe política."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "extrema-direita-governo-saxonia-alemanha",
-      "nota_isencao": 76,
-      "nota_factual": 72,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Conflita frontalmente com o despacho posterior de bloqueio parlamentar; houve confusão entre votação e posse efetiva."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "brasil-emite-primeiros-panda-bonds-china",
-      "nota_isencao": 95,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente peça de geopolítica e finanças globais; explica perfeitamente a diversificação cambial em iuanes."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "alta-csll-lucros-bancos-goldman",
-      "nota_isencao": 91,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cálculo técnico bem esmiuçado a partir do relatório do Goldman Sachs sem alarmismo financeiro."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "faria-lima-propoe-corte-trilhoes-ajuste-fiscal",
-      "nota_isencao": 75,
-      "nota_factual": 80,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Grave descompasso entre o slug temático e o corpo do texto, além de duplicação literal de matéria já publicada."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "secretario-mapa-acusa-ue-tratamento-discriminatorio",
-      "nota_isencao": 88,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 84,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registra fidedignamente a posição do Ministério da Agricultura diante das exigências ambientais da União Europeia."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "extrema-direita-falha-votacao-governo-saxonia-alemanha",
-      "nota_isencao": 87,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Correção tácita necessária sobre o impasse político na Saxônia, detalhando o cordão sanitário dos partidos."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "estonia-deporta-primeiro-cidadao-russo-apos-fechamento-fronteira",
-      "nota_isencao": 92,
       "nota_factual": 94,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Item geopolítico de alto interesse sobre regras de trânsito e fechamento de postos fronteiriços no Báltico."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "ajuste-fiscal-congresso-dezembro-2026",
-      "nota_isencao": 86,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 78,
+      "nota_estilo_nerd": 95,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Análise escorreita, mas recorre ao vício estilístico 'contudo, é fundamental notar que' e satura a pauta fiscal."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "monetizacao-ia-ajuste-fiscal-congresso",
-      "nota_isencao": 84,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 83,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Justaposição forçada entre regulação de IA e ajuste fiscal brasileiro; repete fórmula de encerramento batida."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "regulacao-ia-pacote-fiscal-brasil-2026",
-      "nota_isencao": 85,
-      "nota_factual": 89,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa tentativa de demonstrar impacto no bolso, mas peca pela circularidade temática com colunas do mesmo turno."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "pacote-ajuste-fiscal-congresso-orcamento-2026",
-      "nota_isencao": 70,
-      "nota_factual": 65,
-      "nota_estilo_nerd": 72,
-      "teve_alucinacao": true,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Grave alucinação nominal ao citar a liderança da Câmara por 'Arthur Motta', confundindo Arthur Lira e Hugo Motta."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "judicializacao-propriedade-intelectual-ia-consorcio-tech-2026",
-      "nota_isencao": 93,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto denso e sofisticado articulando decisões judiciais no STJ e propriedade intelectual de modelos de linguagem."
+      "parecer_resumido": "Coluna densa e exemplar no cruzamento macroeconômico com câmbio para viajantes, pecando apenas pelo uso da metáfora clichê 'revezamento cambial entre Brasília e Washington'."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Deportação recorde dos EUA para terceiros países não originários",
+      "tema": "Posse e discurso inicial de Gadi Eisenkot como Primeiro-Ministro de Israel",
       "regiao_ou_paises": [
-        "Estados Unidos",
-        "América Latina"
+        "Israel",
+        "Palestina",
+        "Oriente Médio"
       ],
-      "por_que_era_importante": "Relatório da Refugees International revela que quase 30 mil imigrantes foram removidos para nações terceiras na gestão Trump, alterando drasticamente o direito de asilo e os fluxos de viagens e fronteiras nas Américas.",
-      "sugestao_pauta_urgente": "Analisar a doutrina de terceiros países seguros e as novas barreiras de trânsito aéreo e migratório para viajantes e requerentes de visto brasileiros."
+      "por_que_era_importante": "O fim formal de quase duas décadas da era Netanyahu altera todo o tabuleiro geopolítico no Levante, com anúncio de comissão investigativa sobre o 7 de Outubro e reações imediatas da Autoridade Palestina.",
+      "sugestao_pauta_urgente": "Cobrir o perfil de Eisenkot, as reações internacionais e as repercussões imediatas na segurança de voos civis e rotas diplomáticas no Oriente Médio."
     },
     {
-      "tema": "Rotas de deserção militar russa via fronteira florestal da Finlândia",
+      "tema": "Aprovação regulatória do FDIC para o Itaú abrir banco de varejo nos EUA",
       "regiao_ou_paises": [
-        "Rússia",
-        "Finlândia",
-        "União Europeia"
+        "Brasil",
+        "Estados Unidos"
       ],
-      "por_que_era_importante": "A proliferação de guias digitais ('TripAdvisor da deserção') e o endurecimento da guarda fronteiriça finlandesa redefinem as dinâmicas de segurança e fechamento da divisa oriental da União Europeia.",
-      "sugestao_pauta_urgente": "Mapear o cerco fronteiriço nórdico e as restrições logísticas de mobilidade terrestre em vigor entre a UE e a Rússia para viajantes internacionais."
+      "por_que_era_importante": "A penetração do maior banco privado latino-americano no sistema financeiro dos EUA possui impacto direto em contas globais, tarifas de remessa, spread cambial e serviços para brasileiros no exterior.",
+      "sugestao_pauta_urgente": "Analisar a concorrência bancária transfronteiriça e o impacto tarifário prático para correntistas nômades e viajantes frequentes aos EUA."
     },
     {
-      "tema": "Ciberataque massivo habilitado por IA contra varejo australiano",
+      "tema": "Reino Unido impõe bloqueio a vistos de visitantes para eritreus",
       "regiao_ou_paises": [
-        "Austrália",
-        "Oceania"
+        "Reino Unido",
+        "Eritreia"
       ],
-      "por_que_era_importante": "Vazamento de 14 milhões de contas na rede Woolworths demonstra a escalada de ofensivas cibernéticas automatizadas por IA contra infraestruturas comerciais críticas.",
-      "sugestao_pauta_urgente": "Investigar a segurança de dados e credenciais financeiras de consumidores e expatriados frente ao novo patamar de invasões operadas por IA generativa."
+      "por_que_era_importante": "Reflete o endurecimento generalizado da política migratória britânica e estabelece precedentes para novas restrições de trânsito em passaportes do Sul Global.",
+      "sugestao_pauta_urgente": "Explorar o cerco aos vistos de trânsito no Reino Unido e o efeito dominó na livre circulação internacional."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Vedação de Fusão de Nomes Próprios Políticos",
-      "instrucao_prompt": "Cheque rigorosamente o nome e a titularidade dos presidentes e relatores do Congresso Nacional. É inadmissível inventar figuras híbridas como 'Arthur Motta'. Valide individualmente se o agente é Hugo Motta, Arthur Lira ou outro parlamentar.",
+      "titulo_regra": "Atualização mandatória da liderança em Israel",
+      "instrucao_prompt": "Cessar referências a Gadi Eisenkot como mero candidato ou oposicionista em votação. Tratar Eisenkot como primeiro-ministro empossado de Israel e focar nos primeiros atos de governo e repercussões diplomáticas.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Diferenciação precisa no rito do Pacote Fiscal",
+      "instrucao_prompt": "Diferenciar rigorosamente o Projeto de Lei Ordinária (tributação de big techs e CSLL bancária) da Proposta de Emenda à Constituição (PEC do Ajuste Fiscal). Não aglutinar a tramitação de ambos como se fossem o mesmo instrumento legislativo.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Teto Monotemático para Ajuste Fiscal",
-      "instrucao_prompt": "Fica proibido submeter mais de uma coluna no mesmo ciclo sobre o trâmite legislativo do pacote fiscal. Quando o tema econômico for incontornável, priorize o impacto prático nas taxas de câmbio (Dólar/Euro), poder de compra e viagens internacionais.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Consistência de Notícias em Andamento e Rito Europeu",
-      "instrucao_prompt": "Em votações parlamentares no exterior (ex: Alemanha, França), distinga explicitamente 'votação regional inconclusiva/bloqueio' de 'posse consumada de governo'. Não publique despachos contraditórios sem explicar a reversão factual.",
-      "prioridade": 4
+      "titulo_regra": "Ponte prática obrigatória em expansão bancária internacional",
+      "instrucao_prompt": "Ao cobrir a autorização do FDIC para o Itaú nos EUA, priorize os impactos operacionais ao viajante: facilidade de conversão de moeda, taxas de saque no exterior, concorrência com contas internacionais digitais e remessas.",
+      "prioridade": 3
     },
     {
       "alvo_agente": "todos",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Fórmulas Retóricas Clichês",
-      "instrucao_prompt": "Elimine terminantemente muletas textuais como 'Contudo, é fundamental notar que', 'Cenário nebuloso', 'Em um mundo globalizado' e 'O labirinto entre X e Y'. Inicie parágrafos com teses diretas e dados concretos.",
+      "titulo_regra": "Expurgo de analogias desgastadas sobre mercados",
+      "instrucao_prompt": "Fica terminantemente vedado o uso de expressões vazias como 'revezamento cambial', 'cenário nebuloso' e 'dias contados'. Aponte números percentuais concretos, dados de fechamento e fontes primárias verificáveis.",
       "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Brasil realiza primeira emissão de títulos da dívida pública na China",
-      "categoria": "Economia & Geopolítica",
-      "nota_isencao": 95,
-      "texto_exemplo": "O Tesouro Nacional anunciou a captação de até 5 bilhões de iuanes (cerca de R$ 4,27 bilhões) através da emissão de 'Panda Bonds'. A operação marca a estreia do Brasil no mercado financeiro chinês, diversificando as fontes de financiamento da dívida pública e ampliando a liquidez em moeda asiática.",
-      "justificativa_excelencia": "Modelo de síntese informativa precisa, sem adjetivações vazias, contextualizando o montante nominal e a relevância estratégica da diversificação financeira global."
-    },
-    {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "O Labirinto Digital: Entre a Jurisprudência Brasileira e o Consórcio das Big Techs",
-      "categoria": "Tecnologia & Direito",
-      "nota_isencao": 93,
-      "texto_exemplo": "O ano de 2026 marca um ponto de inflexão na governança da inteligência artificial. De um lado, o Judiciário brasileiro, liderado pelo STJ, consolidou critérios sobre o uso de dados protegidos por direitos autorais para o treinamento de modelos generativos, buscando assegurar remuneração equitativa sem asfixiar a inovação técnica.",
-      "justificativa_excelencia": "Equilíbrio exemplar entre a defesa dos direitos de propriedade intelectual e a viabilidade dos investimentos tecnológicos de ponta, com linguagem refinada e analítica."
+      "titulo": "A Provação da PEC do Ajuste Fiscal no Senado e o Revezamento Cambial entre Brasília e Washington",
+      "categoria": "Geopolítica & Economia Global",
+      "nota_isencao": 88,
+      "texto_exemplo": "A aprovação do texto-base da PEC 26/2026 pelo Senado Federal introduz gatilhos automáticos de contenção de despesas vinculados à trajetória da dívida pública bruta em relação ao PIB. Para o explorador global e o investidor transfronteiriço, a equação não se resume à disciplina orçamentária de Brasília: a compressão do prêmio de risco local coincide com a pressão dos rendimentos dos Treasuries norte-americanos, modulando diretamente o poder de compra do Real frente ao Dólar nas cotações de turismo e comércio exterior.",
+      "justificativa_excelencia": "Demonstra maturidade ímpar ao transformar um debate árido de técnica orçamentária nacional em uma análise elucidativa sobre impacto cambial e poder de compra transfronteiriço."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "The Moscow Times",
-      "peso_anterior": 3,
-      "novo_peso": 4,
-      "motivo": "Demonstrou rapidez e precisão na cobertura de medidas de fronteira nos países bálticos."
-    },
-    {
-      "fonte_nome": "G1 Política",
+      "fonte_nome": "G1 Mundo",
       "peso_anterior": 4,
       "novo_peso": 4,
-      "motivo": "Manteve regularidade factual no detalhamento das emendas orçamentárias e movimentações partidárias."
+      "motivo": "Cobertura ágil e precisa da sucessão israelense durante o plantão noturno, mantendo bom equilíbrio factual."
+    },
+    {
+      "fonte_nome": "Agência Brasil (EBC)",
+      "peso_anterior": 5,
+      "novo_peso": 5,
+      "motivo": "Referência absoluta para matérias primárias de Estado, saúde pública e institucionalidade com dados verificados."
     }
   ],
   "pautas_ouro_dia": [
-    "A Doutrina dos Terceiros Países: Como a nova onda de deportações dos EUA redefine o trânsito migratório e o turismo nas Américas",
-    "Fronteiras de Gelo: A resposta finlandesa às rotas clandestinas de deserção russa e o impacto nos corredores terrestres da Europa",
-    "Panda Bonds em Prática: O que a estreia do Tesouro em títulos chineses significa para o câmbio Dólar-Real no bolso do brasileiro",
-    "Reunião do Copom e Juros Globais: O diferencial de taxas na decisão de 13,75% e seu efeito direto nas cotações para viagens ao exterior"
+    "A Era Eisenkot em Israel: Primeiros decretos, comissão do 7 de Outubro e reações diplomáticas globais",
+    "Itaú nos EUA com aval do FDIC: A batalha das contas globais e o bolso do viajante brasileiro",
+    "O desfecho do Pacote Fiscal no Congresso: Efeitos imediatos no câmbio turismo e nas compras internacionais",
+    "Cerco aos Vistos no Reino Unido: As novas barreiras para viajantes internacionais e o endurecimento das fronteiras"
   ]
 }
