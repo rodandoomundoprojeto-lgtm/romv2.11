@@ -1,143 +1,174 @@
 {
-  "batch_data": "2026-12-10",
+  "batch_data": "2026-12-11",
   "modelo_juiza": "gemini-3.8-flash",
-  "total_avaliados": 4,
-  "media_isencao": 91.25,
-  "media_qualidade_nerd": 83.75,
+  "total_avaliados": 7,
+  "media_isencao": 91.86,
+  "media_qualidade_nerd": 87.43,
   "alucinacoes_detectadas": 0,
   "cliches_detectados": 1,
-  "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno constata solidez factual e rigor analítico nas entregas do ciclo, com média de isenção fixada em 91,25 pontos e ausência de alucinações empíricas. O corpo redacional demonstrou capacidade de sintetizar tensões legislativas complexas e catástrofes climáticas regionais sob uma ótica institucional equilibrada.\n\nContudo, impõe-se a ressalva quanto ao descompasso temporal e à timidez analítica da cobertura internacional: enquanto o Pulso noticiava a votação do Knesset em tempo verbal prospectivo, os acontecimentos da virada da noite consumaram a posse de Gadi Eisenkot como 15º premiê de Israel, desfecho histórico que exigia atualização mandatória imediata. Ademais, detectou-se certa hesitação em conectar os desdobramentos de política fiscal com impactos tangíveis na moeda e nas viagens internacionais na esteira das notícias factuais curtas.\n\nFicam homologadas novas diretrizes imperativas para os prompts operacionais, determinando que as equipes de linha de frente recalibrem com urgência a transição de poder no Oriente Médio e aprofundem o viés pragmático da expansão bancária brasileira no exterior.",
+  "veredito_geral": "excelente",
+  "resumo_acordao": "O Tribunal Noturno do portal Rodando o Mundo conclui a auditoria do ciclo de 11 de dezembro de 2026 reconhecendo a robustez analítica e a disciplina factual das IAs operárias. A cobertura dos desdobramentos fiscais em Brasília e da virada política em Israel destacou-se pela precisão técnica, sobriedade institucional e ausência total de extrapolações ou alucinações de dados. As colunas de fôlego demonstraram notável maturidade ao distinguir a tramitação ordinária da efetiva promulgação da Emenda Constitucional 143/2026.\n\nRessalva-se, contudo, a necessidade de estreitar a sintonia temporal na esteira rápida dos pulsos noticiosos. Enquanto as colunas analíticas já trabalhavam sobre a promulgação consumada da EC 143/2026, pulsos matinais mantiveram em circulação o status inicial de tramitação na Câmara sem a imediata costura evolutiva do fato. Ademais, matérias de impacto direto no viajante, como a aprovação da taxa de turismo no Rio de Janeiro, careceram de benchmarking internacional mais denso, restringindo-se à reprodução factual da câmara municipal.\n\nPor fim, para a abertura do novo ciclo matinal, a redação deve lançar sua lente global sobre movimentações geopolíticas críticas deixadas em ponto cego na madrugada, em especial a pressão explícita do governo norte-americano para exilar a cúpula do regime cubano na Turquia e o tombo de 6% no barril de petróleo no mercado futuro. A corte editorial ratifica a excelência do padrão informativo e expede as instruções de calibração vigentes para o plantão.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "tempestade-paraguai-vitimas-energia",
-      "nota_isencao": 95,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 78,
+      "identificador": "inflacao-novembro-2026-el-nino",
+      "nota_isencao": 93,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 84,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto sóbrio e fiel aos despachos internacionais, mas carece de contextualização logística sobre travessia de fronteiras e impactos em rotas terrestres do Mercosul."
+      "parecer_resumido": "Texto sóbrio e fiel aos índices do IPCA/IBGE divulgados via Agência Brasil. Faltou aprofundar o reflexo do encarecimento da alimentação básica nos custos operacionais de hospitalidade e alimentação fora do domicílio para viajantes."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "camara-aprova-pacote-fiscal-governo-senado",
+      "identificador": "camara-inicia-analise-da-pec-do-ajuste-fiscal",
       "nota_isencao": 92,
-      "nota_factual": 95,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Cobertura institucional adequada, porém atropelada pela rápida promulgação da matéria horas depois. Exige atualização de status para não manter o leitor preso à fase de tramitação já superada."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "camara-do-rio-aprova-taxa-diaria-para-turistas",
+      "nota_isencao": 88,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 80,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Tratou a taxação com certo tom burocrático e passivo. Perdeu a oportunidade de enriquecer o texto com paralelos pragmáticos sobre o modelo de Veneza, Amsterdã e a tendência global de sobretaxas ao turismo de massa."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "gadi-eisenkot-assume-como-primeiro-ministro-de-israel",
+      "nota_isencao": 96,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 92,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente equilíbrio geopolítico ao narrar a transição de governo e a retomada das detenções administrativas na Cisjordânia sem partidarismos, contextualizando a nova correlação de forças na região."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "stf-envia-relatorios-da-pf-sobre-ministros-para-pgr",
+      "nota_isencao": 90,
+      "nota_factual": 93,
       "nota_estilo_nerd": 82,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente precisão na nomenclatura tributária (Cide-Digital e CSLL), mantendo perfeita neutralidade institucional entre Executivo e Legislativo."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "parlamento-israel-vota-formacao-governo-netanyahu",
-      "nota_isencao": 90,
-      "nota_factual": 85,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura factual correta no momento da publicação, mas que envelheceu na madrugada com a posse definitiva de Eisenkot; requer despacho atualizador."
+      "parecer_resumido": "Concisão jurídica correta ao relatar o despacho de envio à PGR sem juízos prévios de culpabilidade, mantendo o estrito rigor dos fatos processuais."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "aprovacao-pec-ajuste-fiscal-senado-impacto-mercado-dolar",
-      "nota_isencao": 88,
-      "nota_factual": 94,
+      "identificador": "promulgacao-ec-143-2026-ajuste-fiscal-tributacao-techs-bancos",
+      "nota_isencao": 92,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 93,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Análise densa e erudita sobre a arquitetura dos gatilhos fiscais da EC 143/2026, conectando com exatidão os nomes dos relatores e a mecânica das restrições de gastos públicos."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "pacote-ajuste-fiscal-pl-6155-pec-26-congresso-2026",
+      "nota_isencao": 92,
+      "nota_factual": 96,
       "nota_estilo_nerd": 95,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Coluna densa e exemplar no cruzamento macroeconômico com câmbio para viajantes, pecando apenas pelo uso da metáfora clichê 'revezamento cambial entre Brasília e Washington'."
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Trabalho pedagógico de alto valor editorial, desarmando a confusão legislativa entre projeto de lei ordinário e emenda constitucional com foco nos reflexos cambiais e fiscais."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Posse e discurso inicial de Gadi Eisenkot como Primeiro-Ministro de Israel",
+      "tema": "Pressão dos EUA para exílio de líderes de Cuba na Turquia",
       "regiao_ou_paises": [
-        "Israel",
-        "Palestina",
+        "Estados Unidos",
+        "Cuba",
+        "Turquia"
+      ],
+      "por_que_era_importante": "Revelação diplomática crucial exposta pelo The New York Times indicando proposta direta de transição política forçada no Caribe, fato de impacto geopolítico sísmico para a América Latina e fluxos de viagem regionais.",
+      "sugestao_pauta_urgente": "Analisar as rotas de negociação secreta entre Washington, Havana e Ancara e o risco de ruptura nas fronteiras marítimas caribenhas."
+    },
+    {
+      "tema": "Queda de 6% no petróleo internacional e alívio no câmbio",
+      "regiao_ou_paises": [
+        "Global",
+        "Brasil",
         "Oriente Médio"
       ],
-      "por_que_era_importante": "O fim formal de quase duas décadas da era Netanyahu altera todo o tabuleiro geopolítico no Levante, com anúncio de comissão investigativa sobre o 7 de Outubro e reações imediatas da Autoridade Palestina.",
-      "sugestao_pauta_urgente": "Cobrir o perfil de Eisenkot, as reações internacionais e as repercussões imediatas na segurança de voos civis e rotas diplomáticas no Oriente Médio."
+      "por_que_era_importante": "O petróleo despencou cerca de 6% com o alívio nas tensões regionais e o Dólar cedeu para R$ 5,75 no fechamento. Trata-se de binômio determinante para custos de querosene de aviação, passagens aéreas e planejamento de viagens de brasileiros.",
+      "sugestao_pauta_urgente": "Cruzamento analítico entre a trégua das cotações de barril no exterior e o impacto projetado nos preços de tarifas aéreas para o primeiro trimestre de 2027."
     },
     {
-      "tema": "Aprovação regulatória do FDIC para o Itaú abrir banco de varejo nos EUA",
+      "tema": "Ataque a tiros em centro islâmico em Milwaukee (EUA)",
       "regiao_ou_paises": [
-        "Brasil",
         "Estados Unidos"
       ],
-      "por_que_era_importante": "A penetração do maior banco privado latino-americano no sistema financeiro dos EUA possui impacto direto em contas globais, tarifas de remessa, spread cambial e serviços para brasileiros no exterior.",
-      "sugestao_pauta_urgente": "Analisar a concorrência bancária transfronteiriça e o impacto tarifário prático para correntistas nômades e viajantes frequentes aos EUA."
-    },
-    {
-      "tema": "Reino Unido impõe bloqueio a vistos de visitantes para eritreus",
-      "regiao_ou_paises": [
-        "Reino Unido",
-        "Eritreia"
-      ],
-      "por_que_era_importante": "Reflete o endurecimento generalizado da política migratória britânica e estabelece precedentes para novas restrições de trânsito em passaportes do Sul Global.",
-      "sugestao_pauta_urgente": "Explorar o cerco aos vistos de trânsito no Reino Unido e o efeito dominó na livre circulação internacional."
+      "por_que_era_importante": "Incidente grave de segurança pública envolvendo comunidade religiosa em solo norte-americano, monitorado amplamente pela imprensa global com reflexos em alertas de segurança urbana.",
+      "sugestao_pauta_urgente": "Síntese factual do ocorrido no Islamic Dawah Center com verificação de motivação oficial e orientações consulares."
     }
   ],
   "calibracoes_geradas": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Atualização mandatória da liderança em Israel",
-      "instrucao_prompt": "Cessar referências a Gadi Eisenkot como mero candidato ou oposicionista em votação. Tratar Eisenkot como primeiro-ministro empossado de Israel e focar nos primeiros atos de governo e repercussões diplomáticas.",
+      "titulo_regra": "Atualização mandatória de status legislativo do ajuste fiscal",
+      "instrucao_prompt": "Cessar qualquer menção à PEC 26/2026 como 'em tramitação na Câmara'. A matéria foi integralmente promulgada em sessão solene pelo Congresso como Emenda Constitucional 143/2026. Atualizar imediatamente o vocabulário normativo.",
       "prioridade": 5
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Diferenciação precisa no rito do Pacote Fiscal",
-      "instrucao_prompt": "Diferenciar rigorosamente o Projeto de Lei Ordinária (tributação de big techs e CSLL bancária) da Proposta de Emenda à Constituição (PEC do Ajuste Fiscal). Não aglutinar a tramitação de ambos como se fossem o mesmo instrumento legislativo.",
-      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Ponte prática obrigatória em expansão bancária internacional",
-      "instrucao_prompt": "Ao cobrir a autorização do FDIC para o Itaú nos EUA, priorize os impactos operacionais ao viajante: facilidade de conversão de moeda, taxas de saque no exterior, concorrência com contas internacionais digitais e remessas.",
-      "prioridade": 3
+      "titulo_regra": "Conexão de microtaxas locais com precedentes de 'overtourism' mundial",
+      "instrucao_prompt": "Ao abordar taxas municipais de turismo (como a nova tarifa diária de R$ 20 no Rio de Janeiro), não limitar a peça ao rito burocrático da câmara. Traçar sempre o paralelo comparativo com os modelos de Veneza, Amsterdã e Bali, avaliando elasticidade de demanda do viajante.",
+      "prioridade": 4
     },
     {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de analogias desgastadas sobre mercados",
-      "instrucao_prompt": "Fica terminantemente vedado o uso de expressões vazias como 'revezamento cambial', 'cenário nebuloso' e 'dias contados'. Aponte números percentuais concretos, dados de fechamento e fontes primárias verificáveis.",
-      "prioridade": 3
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Acompanhamento de fontes consulares e diplomáticas em Cuba e EUA",
+      "instrucao_prompt": "Tratar as informações sobre as propostas de exílio da cúpula cubana na Turquia estritamente como revelações apuradas por veículos internacionais de referência, destacando a recusa de Havana e evitando afirmações categóricas sobre desfecho de transição política.",
+      "prioridade": 4
     }
   ],
   "golden_exemplars": [
     {
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Gadi Eisenkot anuncia retomada de detenções administrativas contra colonos extremistas",
+      "categoria": "Geopolítica / Oriente Médio",
+      "nota_isencao": 96,
+      "texto_exemplo": "Em seus primeiros atos como primeiro-ministro de Israel, Gadi Eisenkot anunciou a retomada da capacidade militar de realizar detenções administrativas contra colonos extremistas na Cisjordânia. Segundo o The New York Times e a Al Jazeera, a medida busca conter a violência na região e marca uma mudança de postura em relação à gestão anterior de Benjamin Netanyahu.",
+      "justificativa_excelencia": "Modelo perfeito de sobriedade factual. Atribui expressamente as fontes internacionais de lados distintos do espectro, não utiliza adjetivos vazios e elucida o contraste institucional sem juízos de valor ideológicos."
+    },
+    {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "A Provação da PEC do Ajuste Fiscal no Senado e o Revezamento Cambial entre Brasília e Washington",
-      "categoria": "Geopolítica & Economia Global",
-      "nota_isencao": 88,
-      "texto_exemplo": "A aprovação do texto-base da PEC 26/2026 pelo Senado Federal introduz gatilhos automáticos de contenção de despesas vinculados à trajetória da dívida pública bruta em relação ao PIB. Para o explorador global e o investidor transfronteiriço, a equação não se resume à disciplina orçamentária de Brasília: a compressão do prêmio de risco local coincide com a pressão dos rendimentos dos Treasuries norte-americanos, modulando diretamente o poder de compra do Real frente ao Dólar nas cotações de turismo e comércio exterior.",
-      "justificativa_excelencia": "Demonstra maturidade ímpar ao transformar um debate árido de técnica orçamentária nacional em uma análise elucidativa sobre impacto cambial e poder de compra transfronteiriço."
+      "titulo": "As duas faces do ajuste fiscal: a diferenciação decisiva entre o PL 6155/2026 e a PEC 26/2026",
+      "categoria": "Economia & Políticas Públicas",
+      "nota_isencao": 92,
+      "texto_exemplo": "A tramitação das medidas de reequilíbrio das contas públicas no Congresso Nacional exige uma diferenciação jurídica e legislativa rigorosa entre os dois instrumentos aprovados em dezembro de 2026. A aglutinação simplista das propostas obscurece os ritos e os impactos específicos praticados por cada norma sobre a economia e o mercado financeiro.",
+      "justificativa_excelencia": "Demonstra o DNA analítico do RoM: esclarece conceitos complexos para o cidadão informado, dissipa o ruído simplista das redes sociais e constrói autoridade técnica com precisão formal impecável."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "G1 Mundo",
-      "peso_anterior": 4,
-      "novo_peso": 4,
-      "motivo": "Cobertura ágil e precisa da sucessão israelense durante o plantão noturno, mantendo bom equilíbrio factual."
-    },
-    {
       "fonte_nome": "Agência Brasil (EBC)",
       "peso_anterior": 5,
       "novo_peso": 5,
-      "motivo": "Referência absoluta para matérias primárias de Estado, saúde pública e institucionalidade com dados verificados."
+      "motivo": "Mantido no teto máximo pela consistência em tempo real na cobertura dos atos oficiais do Executivo e Legislativo, fornecendo textos base sem contaminação retórica."
+    },
+    {
+      "fonte_nome": "Al Jazeera English",
+      "peso_anterior": 4,
+      "novo_peso": 4,
+      "motivo": "Fonte primária ágil e indispensável para a triangulação de eventos globais de ruptura e cobertura da Ásia e Oriente Médio nas madrugadas brasileiras."
     }
   ],
   "pautas_ouro_dia": [
-    "A Era Eisenkot em Israel: Primeiros decretos, comissão do 7 de Outubro e reações diplomáticas globais",
-    "Itaú nos EUA com aval do FDIC: A batalha das contas globais e o bolso do viajante brasileiro",
-    "O desfecho do Pacote Fiscal no Congresso: Efeitos imediatos no câmbio turismo e nas compras internacionais",
-    "Cerco aos Vistos no Reino Unido: As novas barreiras para viajantes internacionais e o endurecimento das fronteiras"
+    "Geopolítica Caribenha: A pressão dos EUA para o exílio da cúpula de Cuba na Turquia e as consequências para fronteiras e voos",
+    "Mercados Globais: Tombo de 6% no barril de petróleo e dólar a R$ 5,75 — o alívio que pode chegar ao preço das passagens aéreas",
+    "Turismo Urbano sob Taxação: O Rio de Janeiro aprova taxa de R$ 20 por dia e replica a fórmula de contenção de Veneza e Amsterdã",
+    "Transição no Trabalho: Portaria da jornada 5x2 x manifestação da PGR no STF — a contagem regressiva para a escala 6x1"
   ]
 }
