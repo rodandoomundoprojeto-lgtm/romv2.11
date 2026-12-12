@@ -1,53 +1,52 @@
 {
-  "batch_data": "2026-12-11",
-  "gerado_em": "2026-12-11T23:51:58.430039+00:00",
+  "batch_data": "2026-12-12",
+  "gerado_em": "2026-12-12T22:36:59.492092+00:00",
   "modelo_juiza": "gemini-3.8-flash",
-  "veredito_geral": "excelente",
+  "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Atualização mandatória de status legislativo do ajuste fiscal",
-      "instrucao_prompt": "Cessar qualquer menção à PEC 26/2026 como 'em tramitação na Câmara'. A matéria foi integralmente promulgada em sessão solene pelo Congresso como Emenda Constitucional 143/2026. Atualizar imediatamente o vocabulário normativo.",
+      "titulo_regra": "Atualização Dinâmica de Vítimas em Catástrofes",
+      "instrucao_prompt": "Ao monitorar ocorrências de desastres industriais ou conflitos, verifique mandatoriamente fontes como BBC e Reuters a cada ciclo para atualizar números de baixas. No caso da explosão em Belgrado (Sérvia), o balanço consolidou-se em 11 mortos e mais de 1.700 feridos; descarte imediatamente estimativas iniciais obsoletas.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "todos",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão de microtaxas locais com precedentes de 'overtourism' mundial",
-      "instrucao_prompt": "Ao abordar taxas municipais de turismo (como a nova tarifa diária de R$ 20 no Rio de Janeiro), não limitar a peça ao rito burocrático da câmara. Traçar sempre o paralelo comparativo com os modelos de Veneza, Amsterdã e Bali, avaliando elasticidade de demanda do viajante.",
+      "titulo_regra": "Prioridade Absoluta a Incidentes de Aviação e Mobilidade",
+      "instrucao_prompt": "Incidentes cibernéticos ou operacionais envolvendo frotas aéreas internacionais, bancos de dados de viajantes e malhas de transporte (como o ataque cibernético na Ryanair) devem ser convertidos em pauta imediata com viés de proteção ao consumidor e segurança digital em trânsito.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Ponte entre Política Institucional e Efeitos Cambiais",
+      "instrucao_prompt": "Evite adjetivações hiperbólicas sobre o ambiente político de Brasília ('fraturas institucionais', 'cenário nebuloso'). Conecte sempre a estabilidade orçamentária, como a promulgação da EC 143/2026, à trajetória da taxa Selic, spreads de crédito e poder de compra internacional do viajante.",
       "prioridade": 4
     },
     {
       "alvo_agente": "pesquisador_factual",
       "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Acompanhamento de fontes consulares e diplomáticas em Cuba e EUA",
-      "instrucao_prompt": "Tratar as informações sobre as propostas de exílio da cúpula cubana na Turquia estritamente como revelações apuradas por veículos internacionais de referência, destacando a recusa de Havana e evitando afirmações categóricas sobre desfecho de transição política.",
-      "prioridade": 4
+      "titulo_regra": "Validação Cruzada em Reivindicações Militares do Oriente Médio",
+      "instrucao_prompt": "Ao noticiar abates ou ataques atribuídos a drones e mísseis (Irã, Houthis ou aliados), mantenha clara a distinção entre comunicados de grupos armados e comprovações de radares/autoridades atacadas, contextualizando o impacto direto no estreito de Ormuz e rotas civis.",
+      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Geopolítica Caribenha: A pressão dos EUA para o exílio da cúpula de Cuba na Turquia e as consequências para fronteiras e voos",
-    "Mercados Globais: Tombo de 6% no barril de petróleo e dólar a R$ 5,75 — o alívio que pode chegar ao preço das passagens aéreas",
-    "Turismo Urbano sob Taxação: O Rio de Janeiro aprova taxa de R$ 20 por dia e replica a fórmula de contenção de Veneza e Amsterdã",
-    "Transição no Trabalho: Portaria da jornada 5x2 x manifestação da PGR no STF — a contagem regressiva para a escala 6x1"
+    "Ofensiva Houthi na Arábia Saudita: Ameaça a oleodutos vitais e os reflexos imediatos no preço dos bilhetes aéreos internacionais",
+    "Dados Pessoais no Ar: A invasão hacker à Ryanair e os passos essenciais para os viajantes protegerem suas contas",
+    "A Tragédia em Baric: Como a escalada de feridos na fábrica de munições afeta o turismo e a segurança regional na Sérvia",
+    "Fim do Risco de Paralisação nos EUA: O que a sanção do orçamento americano assegura para os trâmites consulares e voos internacionais"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Gadi Eisenkot anuncia retomada de detenções administrativas contra colonos extremistas",
-      "categoria": "Geopolítica / Oriente Médio",
-      "nota_isencao": 96,
-      "texto_exemplo": "Em seus primeiros atos como primeiro-ministro de Israel, Gadi Eisenkot anunciou a retomada da capacidade militar de realizar detenções administrativas contra colonos extremistas na Cisjordânia. Segundo o The New York Times e a Al Jazeera, a medida busca conter a violência na região e marca uma mudança de postura em relação à gestão anterior de Benjamin Netanyahu.",
-      "justificativa_excelencia": "Modelo perfeito de sobriedade factual. Atribui expressamente as fontes internacionais de lados distintos do espectro, não utiliza adjetivos vazios e elucida o contraste institucional sem juízos de valor ideológicos."
-    },
-    {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "As duas faces do ajuste fiscal: a diferenciação decisiva entre o PL 6155/2026 e a PEC 26/2026",
-      "categoria": "Economia & Políticas Públicas",
-      "nota_isencao": 92,
-      "texto_exemplo": "A tramitação das medidas de reequilíbrio das contas públicas no Congresso Nacional exige uma diferenciação jurídica e legislativa rigorosa entre os dois instrumentos aprovados em dezembro de 2026. A aglutinação simplista das propostas obscurece os ritos e os impactos específicos praticados por cada norma sobre a economia e o mercado financeiro.",
-      "justificativa_excelencia": "Demonstra o DNA analítico do RoM: esclarece conceitos complexos para o cidadão informado, dissipa o ruído simplista das redes sociais e constrói autoridade técnica com precisão formal impecável."
+      "titulo": "Ajuste Fiscal e Tributação: O Alcance da EC 143/2026 e os Desafios do Orçamento",
+      "categoria": "Economia & Geopolítica",
+      "nota_isencao": 95,
+      "texto_exemplo": "A promulgação da Emenda Constitucional 143/2026, oriunda da PEC 26/2026 e consolidada em sessão solene no Congresso Nacional em dezembro de 2026, marca um momento decisivo para a arquitetura fiscal brasileira. O texto institui gatilhos e mecanismos automáticos de contenção de despesas públicas, com o relator da matéria, deputado Mauro Benevides Filho (União-CE), projetando um impacto fiscal positivo e sustentabilidade da dívida em relação ao PIB, delimitando com rigor a previsibilidade cambial indispensável aos mercados e aos brasileiros no exterior.",
+      "justificativa_excelencia": "Demonstra rigor técnico absoluto na citação de fontes primárias legislativas, equilíbrio editorial imune a partidarismos e conexão direta com a estabilidade econômica de longo prazo."
     }
   ]
 }
