@@ -2,22 +2,275 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-11T23:36:06Z",
-  "batch_id": "20261211-2335",
+  "updatedAt": "2026-12-12T08:42:14Z",
+  "batch_id": "20261212-0841",
   "temas_ativos": [
     {
-      "slug": "congresso-promulga-emenda-constitucional-ajuste-fiscal",
-      "titulo_tema": "Congresso promulga Emenda Constitucional do Ajuste Fiscal com novas travas de despesas",
+      "slug": "explosoes-fabrica-explosivos-servia-belgrado",
+      "titulo_tema": "Explosões em fábrica de explosivos na Sérvia deixam mais de 700 feridos",
+      "titulo_curto": "Explosões em fábrica de explosivos na Sérvia deixam mais de 700 feridos",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 95,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-12T20:42:14Z",
+      "palavras_chave_busca": [
+        "sérvia",
+        "belgrado",
+        "prva iskra",
+        "explosão industrial",
+        "emergência"
+      ],
+      "palavras_chave": [
+        "sérvia",
+        "belgrado",
+        "prva iskra",
+        "explosão industrial",
+        "emergência"
+      ],
+      "gatilho_vitrine": "Uma série de fortes explosões atingiu um complexo industrial de munições e químicos em Baric, nas proximidades de Belgrado, Sérvia, deixando ao menos 700 feridos na manhã deste sábado. Autoridades locais ordenaram a evacuação imediata de residentes próximos enquanto equipes de emergência tentam conter os focos de incêndio.",
+      "resumo_pulso": "Uma série de fortes explosões atingiu um complexo industrial de munições e químicos em Baric, nas proximidades de Belgrado, Sérvia, deixando ao menos 700 feridos na manhã deste sábado. Autoridades locais ordenaram a evacuação imediata de residentes próximos enquanto equipes de emergência tentam conter os focos de incêndio.",
+      "sintese_nerd": "Interrupção no tráfego rodoviário regional e riscos de contaminação química na periferia de Belgrado, afetando a mobilidade e serviços locais.",
+      "impacto_pratico": "Interrupção no tráfego rodoviário regional e riscos de contaminação química na periferia de Belgrado, afetando a mobilidade e serviços locais.",
+      "paises_envolvidos": [
+        "RS"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml"
+      ],
+      "data_publicacao": "2026-12-12T08:35:15Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "reforma-tributaria-impacto-inflacao-servicos-2027",
+      "titulo_tema": "Regulamentação da Reforma Tributária gera alertas sobre impacto nos preços de serviços para 2027",
+      "titulo_curto": "Regulamentação da Reforma Tributária gera alertas sobre impacto nos preços de serviços para 2027",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "urgencia_score": 78,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-13T08:42:14Z",
+      "palavras_chave_busca": [
+        "reforma tributária",
+        "inflação",
+        "serviços",
+        "ipca",
+        "economia brasileira"
+      ],
+      "palavras_chave": [
+        "reforma tributária",
+        "inflação",
+        "serviços",
+        "ipca",
+        "economia brasileira"
+      ],
+      "gatilho_vitrine": "Após a sanção presidencial do texto regulamentador da reforma tributária, analistas do setor financeiro indicam que a migração de carga fiscal pode encarecer serviços no curto prazo, pressionando a inflação em 2027. Apesar das incertezas na transição, economistas ponderam que a unificação de impostos tende a aumentar a eficiência produtiva no longo prazo.",
+      "resumo_pulso": "Após a sanção presidencial do texto regulamentador da reforma tributária, analistas do setor financeiro indicam que a migração de carga fiscal pode encarecer serviços no curto prazo, pressionando a inflação em 2027. Apesar das incertezas na transição, economistas ponderam que a unificação de impostos tende a aumentar a eficiência produtiva no longo prazo.",
+      "sintese_nerd": "Possível realinhamento de custos em contratos de serviços privados, mensalidades e fretes a partir do início da transição tributária.",
+      "impacto_pratico": "Possível realinhamento de custos em contratos de serviços privados, mensalidades e fretes a partir do início da transição tributária.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml"
+      ],
+      "data_publicacao": "2026-12-12T08:00:01Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "ira-afirma-derrubar-drones-autonomos-eua",
+      "titulo_tema": "Irã afirma ter abatido três drones de combate autônomos dos EUA no sul do país",
+      "titulo_curto": "Irã afirma ter abatido três drones de combate autônomos dos EUA no sul do país",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "urgencia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-12T20:42:14Z",
+      "palavras_chave_busca": [
+        "irã",
+        "estados unidos",
+        "irgc",
+        "red dragon",
+        "drones",
+        "guerra eletrônica"
+      ],
+      "palavras_chave": [
+        "irã",
+        "estados unidos",
+        "irgc",
+        "red dragon",
+        "drones",
+        "guerra eletrônica"
+      ],
+      "gatilho_vitrine": "Segundo comunicados divulgados pela Guarda Revolucionária do Irã (IRGC), forças de guerra eletrônica interceptaram e capturaram três drones norte-americanos do modelo Red Dragon no sul do território iraniano. As autoridades americanas e observadores independentes ainda não confirmaram a perda dos equipamentos, mantendo o incidente sob ressalva analítica.",
+      "resumo_pulso": "Segundo comunicados divulgados pela Guarda Revolucionária do Irã (IRGC), forças de guerra eletrônica interceptaram e capturaram três drones norte-americanos do modelo Red Dragon no sul do território iraniano. As autoridades americanas e observadores independentes ainda não confirmaram a perda dos equipamentos, mantendo o incidente sob ressalva analítica.",
+      "sintese_nerd": "Aumento da tensão militar no Golfo Pérsico, com possíveis reflexos na cotação internacional do petróleo e rotas de navegação comercial.",
+      "impacto_pratico": "Aumento da tensão militar no Golfo Pérsico, com possíveis reflexos na cotação internacional do petróleo e rotas de navegação comercial.",
+      "paises_envolvidos": [
+        "IR",
+        "US"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Iran International"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/12/ira-diz-ter-derrubado-3-drones-dragao-vermelho-bomba-autonoma-dos-eua-conheca-o-armamento.ghtml"
+      ],
+      "data_publicacao": "2026-12-12T07:00:00Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "transicao-governo-pt-mantem-saude-educacao-2027",
+      "titulo_tema": "Governo ajusta composição de ministérios para 2027 mantendo Saúde e Educação sob gestão do PT",
+      "titulo_curto": "Governo ajusta composição de ministérios para 2027 mantendo Saúde e Educação sob gestão do PT",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 84,
+      "urgencia_score": 72,
+      "ttl_horas": 18,
+      "expires_at": "2026-12-13T02:42:14Z",
+      "palavras_chave_busca": [
+        "esplanada dos ministérios",
+        "mec",
+        "ministério da saúde",
+        "alexandre padilha",
+        "rafael fonteles",
+        "governo federal"
+      ],
+      "palavras_chave": [
+        "esplanada dos ministérios",
+        "mec",
+        "ministério da saúde",
+        "alexandre padilha",
+        "rafael fonteles",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Conforme apuração dos bastidores de Brasília pela imprensa nacional, a definição da equipe ministerial para 2027 deve confirmar a permanência de Alexandre Padilha na Saúde e a indicação de Rafael Fonteles para a Educação. A manutenção dessas pastas garante ao partido do presidente o gerenciamento das maiores fatias orçamentárias federais.",
+      "resumo_pulso": "Conforme apuração dos bastidores de Brasília pela imprensa nacional, a definição da equipe ministerial para 2027 deve confirmar a permanência de Alexandre Padilha na Saúde e a indicação de Rafael Fonteles para a Educação. A manutenção dessas pastas garante ao partido do presidente o gerenciamento das maiores fatias orçamentárias federais.",
+      "sintese_nerd": "Definição das diretrizes de gestão dos maiores orçamentos sociais do país para a próxima gestão federal.",
+      "impacto_pratico": "Definição das diretrizes de gestão dos maiores orçamentos sociais do país para a próxima gestão federal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política",
+        "Nexo Jornal"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
+        "https://www.nexojornal.com.br/especial/2026/12/12/ministros-lula-2027-anunciados-provaveis"
+      ],
+      "data_publicacao": "2026-12-12T05:00:00Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "tse-diplomacao-lula-alckmin-reeleicao-2026",
+      "titulo_tema": "TSE realiza cerimônia solene de diplomação do presidente Lula e do vice Geraldo Alckmin",
+      "titulo_curto": "TSE realiza cerimônia solene de diplomação do presidente Lula e do vice Geraldo Alckmin",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 80,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-13T08:42:14Z",
+      "palavras_chave_busca": [
+        "diplomação",
+        "tse",
+        "lula",
+        "alckmin",
+        "eleições 2026",
+        "congresso nacional"
+      ],
+      "palavras_chave": [
+        "diplomação",
+        "tse",
+        "lula",
+        "alckmin",
+        "eleições 2026",
+        "congresso nacional"
+      ],
+      "gatilho_vitrine": "Em sessão solene no Tribunal Superior Eleitoral com a presença dos presidentes da Câmara e do Senado, foi realizada a diplomação oficial de Luiz Inácio Lula da Silva e Geraldo Alckmin. O ato formal conclui a etapa eleitoral do pleito de 2026 e habilita os diplomados para a posse perante o Congresso Nacional em janeiro de 2027.",
+      "resumo_pulso": "Em sessão solene no Tribunal Superior Eleitoral com a presença dos presidentes da Câmara e do Senado, foi realizada a diplomação oficial de Luiz Inácio Lula da Silva e Geraldo Alckmin. O ato formal conclui a etapa eleitoral do pleito de 2026 e habilita os diplomados para a posse perante o Congresso Nacional em janeiro de 2027.",
+      "sintese_nerd": "Finalização do rito eleitoral e confirmação do cronograma institucional para a posse do novo mandato executivo.",
+      "impacto_pratico": "Finalização do rito eleitoral e confirmação do cronograma institucional para a posse do novo mandato executivo.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "TV Senado",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.youtube.com/shorts/XQ5agLwfWh8"
+      ],
+      "data_publicacao": "2026-12-12T01:00:03Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "congresso-promulga-emenda-constitucional-ajuste-fiscal",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-14T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Congresso promulga Emenda Constitucional do Ajuste Fiscal com novas travas de despesas",
+      "sintese_nerd": "A promulgação da Emenda Constitucional 143 estabelece regras rígidas de contenção de gastos públicos a partir de 2027 para sinalizar solidez fiscal ao mercado. Paralelamente, o texto reinstitui o financiamento privado de campanhas eleitorais após 11 anos, alterando a dinâmica de poder entre empresas e partidos políticos no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Destacar na Home o impacto do novo arcabouço fiscal promulgado e o retorno do financiamento empresarial de campanhas.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-14T23:36:06Z",
       "palavras_chave_busca": [
         "ajuste fiscal",
         "ec 143",
@@ -26,25 +279,25 @@
         "teto de gastos",
         "financiamento privado de campanha",
         "orcamento 2027"
-      ],
-      "gatilho_vitrine": "Destacar na Home o impacto do novo arcabouço fiscal promulgado e o retorno do financiamento empresarial de campanhas.",
-      "sintese_nerd": "A promulgação da Emenda Constitucional 143 estabelece regras rígidas de contenção de gastos públicos a partir de 2027 para sinalizar solidez fiscal ao mercado. Paralelamente, o texto reinstitui o financiamento privado de campanhas eleitorais após 11 anos, alterando a dinâmica de poder entre empresas e partidos políticos no Brasil.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "maior-troca-prisioneiros-guerra-russia-ucrania-trump-zelensky",
-      "titulo_tema": "Rússia e Ucrânia anunciam maior troca de prisioneiros do conflito sob intermediação de Trump",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-13T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Rússia e Ucrânia anunciam maior troca de prisioneiros do conflito sob intermediação de Trump",
+      "sintese_nerd": "O acordo para libertar 3.404 prisioneiros de guerra representa o maior movimento humanitário e diplomático desde o início da invasão russa. A mediação direta de Washington sinaliza uma mudança de postura da diplomacia americana para forçar negociações de paz na Europa.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Posicionar no topo do Radar Geopolítico como avanço diplomático crucial no conflito do Leste Europeu.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-13T23:36:06Z",
       "palavras_chave_busca": [
         "guerra na ucrania",
         "troca de prisioneiros",
@@ -53,25 +306,25 @@
         "vladimir putin",
         "diplomacia dos eua",
         "geopolitica europeia"
-      ],
-      "gatilho_vitrine": "Posicionar no topo do Radar Geopolítico como avanço diplomático crucial no conflito do Leste Europeu.",
-      "sintese_nerd": "O acordo para libertar 3.404 prisioneiros de guerra representa o maior movimento humanitário e diplomático desde o início da invasão russa. A mediação direta de Washington sinaliza uma mudança de postura da diplomacia americana para forçar negociações de paz na Europa.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "pgr-pede-stf-adiamento-transicao-escala-cinco-por-dois",
-      "titulo_tema": "PGR solicita ao STF mais tempo de transição para início da escala 5x2 no país",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-13T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "PGR solicita ao STF mais tempo de transição para início da escala 5x2 no país",
+      "sintese_nerd": "A manifestação do Procurador-Geral da República busca dilatar o prazo de adequação das empresas antes da obrigatoriedade do primeiro corte da carga horária. O impasse no STF contrapõe o impacto financeiro de curto prazo nos setores produtivos e a garantia dos direitos trabalhistas aprovados.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Impulsionar busca contextual e destacar desdobramentos jurídicos da redução da jornada semanal de trabalho.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-13T23:36:06Z",
       "palavras_chave_busca": [
         "escala 5x2",
         "jornada de trabalho",
@@ -80,25 +333,25 @@
         "reducao de jornada",
         "direitos trabalhistas",
         "clt"
-      ],
-      "gatilho_vitrine": "Impulsionar busca contextual e destacar desdobramentos jurídicos da redução da jornada semanal de trabalho.",
-      "sintese_nerd": "A manifestação do Procurador-Geral da República busca dilatar o prazo de adequação das empresas antes da obrigatoriedade do primeiro corte da carga horária. O impasse no STF contrapõe o impacto financeiro de curto prazo nos setores produtivos e a garantia dos direitos trabalhistas aprovados.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "fed-sinaliza-novas-altas-juros-impacto-cambio-brasil",
-      "titulo_tema": "Dirigente do Fed defende novos aumentos de juros nos EUA para conter inflação resistente",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-13T11:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Dirigente do Fed defende novos aumentos de juros nos EUA para conter inflação resistente",
+      "sintese_nerd": "A indicação de que o Federal Reserve precisará subir os juros até três vezes reforça a perspectiva de aperto monetário prolongado nos EUA. Para o Brasil, juros americanos elevados pressionam a cotação do dólar e limitam a margem de manobra do Banco Central para reduzir a Selic.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Exibir na seção de Economia com foco no efeito sobre a taxa de câmbio e a atratividade do real.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 84,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 84,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-13T11:36:06Z",
       "palavras_chave_busca": [
         "federal reserve",
         "lisa cook",
@@ -107,172 +360,234 @@
         "inflacao global",
         "copom",
         "politica monetaria"
+      ]
+    }
+  ],
+  "noticias_quentes": [
+    {
+      "slug": "explosoes-fabrica-explosivos-servia-belgrado",
+      "titulo_curto": "Explosões em fábrica de explosivos na Sérvia deixam mais de 700 feridos",
+      "resumo_pulso": "Uma série de fortes explosões atingiu um complexo industrial de munições e químicos em Baric, nas proximidades de Belgrado, Sérvia, deixando ao menos 700 feridos na manhã deste sábado. Autoridades locais ordenaram a evacuação imediata de residentes próximos enquanto equipes de emergência tentam conter os focos de incêndio.",
+      "impacto_pratico": "Interrupção no tráfego rodoviário regional e riscos de contaminação química na periferia de Belgrado, afetando a mobilidade e serviços locais.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "RS"
       ],
-      "gatilho_vitrine": "Exibir na seção de Economia com foco no efeito sobre a taxa de câmbio e a atratividade do real.",
-      "sintese_nerd": "A indicação de que o Federal Reserve precisará subir os juros até três vezes reforça a perspectiva de aperto monetário prolongado nos EUA. Para o Brasil, juros americanos elevados pressionam a cotação do dólar e limitam a margem de manobra do Banco Central para reduzir a Selic.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      "urgencia_score": 95,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml"
+      ],
+      "palavras_chave": [
+        "Sérvia",
+        "Belgrado",
+        "Prva Iskra",
+        "explosão industrial",
+        "emergência"
+      ],
+      "data_publicacao": "2026-12-12T08:35:15Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-12T20:42:14Z",
+      "updated_at": "2026-12-12T08:42:14Z"
     },
     {
-      "slug": "inflacao-novembro-2026-el-nino",
-      "status": "novo",
+      "slug": "reforma-tributaria-impacto-inflacao-servicos-2027",
+      "titulo_curto": "Regulamentação da Reforma Tributária gera alertas sobre impacto nos preços de serviços para 2027",
+      "resumo_pulso": "Após a sanção presidencial do texto regulamentador da reforma tributária, analistas do setor financeiro indicam que a migração de carga fiscal pode encarecer serviços no curto prazo, pressionando a inflação em 2027. Apesar das incertezas na transição, economistas ponderam que a unificação de impostos tende a aumentar a eficiência produtiva no longo prazo.",
+      "impacto_pratico": "Possível realinhamento de custos em contratos de serviços privados, mensalidades e fretes a partir do início da transição tributária.",
       "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-12T05:01:23Z",
-      "updated_at": "2026-12-11T17:01:23Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-e-ciclo-do-gado-afetam-precos-e-dominam-inflacao-de-novembro"
-      ],
-      "titulo_tema": "Inflação oficial fecha novembro em 0,36% pressionada por alimentos",
-      "resumo_pulso": "A inflação oficial atingiu 0,36% em novembro, impulsionada pelos efeitos do fenômeno El Niño e pelo ciclo da pecuária, segundo a Agência Brasil. O preço do tomate, por exemplo, registrou alta de 43,36% no período, evidenciando o impacto climático nos custos das famílias brasileiras.",
-      "sintese_nerd": "Aumento no custo de vida imediato para o consumidor, especialmente em itens de hortifruti e proteína animal.",
-      "titulo_curto": "Inflação oficial fecha novembro em 0,36% pressionada por alimentos",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "inflação",
-        "el niño",
-        "economia",
-        "ipca"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-11T15:58:00Z",
-      "gatilho_vitrine": "A inflação oficial atingiu 0,36% em novembro, impulsionada pelos efeitos do fenômeno El Niño e pelo ciclo da pecuária, segundo a Agência Brasil. O preço do tomate, por exemplo, registrou alta de 43,36% no período, evidenciando o impacto climático nos custos das famílias brasileiras.",
-      "impacto_pratico": "Aumento no custo de vida imediato para o consumidor, especialmente em itens de hortifruti e proteína animal.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
       "paises_envolvidos": [
         "BR"
       ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "urgencia_score": 78,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
       ],
-      "palavras_chave_busca": [
-        "inflação",
-        "el niño",
-        "economia",
-        "ipca"
-      ]
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml"
+      ],
+      "palavras_chave": [
+        "Reforma Tributária",
+        "Inflação",
+        "Serviços",
+        "IPCA",
+        "Economia Brasileira"
+      ],
+      "data_publicacao": "2026-12-12T08:00:01Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é inflação?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
+          "motivo_conexao": "Entenda como repasses tributários afetam o índice oficial de preços e as taxas de juros."
+        },
+        {
+          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Acompanhe os desdobramentos normativos e as discussões entre o setor produtivo e a Fazenda."
+        }
+      ],
+      "expires_at": "2026-12-13T08:42:14Z",
+      "updated_at": "2026-12-12T08:42:14Z"
     },
     {
-      "slug": "camara-inicia-analise-da-pec-do-ajuste-fiscal",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-12T01:16:19Z",
-      "updated_at": "2026-12-11T01:16:19Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-        "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/"
+      "slug": "ira-afirma-derrubar-drones-autonomos-eua",
+      "titulo_curto": "Irã afirma ter abatido três drones de combate autônomos dos EUA no sul do país",
+      "resumo_pulso": "Segundo comunicados divulgados pela Guarda Revolucionária do Irã (IRGC), forças de guerra eletrônica interceptaram e capturaram três drones norte-americanos do modelo Red Dragon no sul do território iraniano. As autoridades americanas e observadores independentes ainda não confirmaram a perda dos equipamentos, mantendo o incidente sob ressalva analítica.",
+      "impacto_pratico": "Aumento da tensão militar no Golfo Pérsico, com possíveis reflexos na cotação internacional do petróleo e rotas de navegação comercial.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "IR",
+        "US"
       ],
-      "titulo_tema": "Câmara começa a analisar PEC do ajuste fiscal com projeção de economia de R$ 70 bi",
-      "resumo_pulso": "A Câmara dos Deputados iniciou a análise da Proposta de Emenda à Constituição (PEC 26/2026) que altera regras fiscais e orçamentárias. Segundo a Agência Brasil e o InfoMoney, o texto aprovado pelo Senado projeta uma contenção fiscal de até R$ 70 bilhões em 2027 por meio de acionamento automático de gatilhos fiscais.",
-      "sintese_nerd": "Alterações no planejamento de investimentos federais e na execução de despesas obrigatórias a partir de 2027.",
-      "titulo_curto": "Câmara começa a analisar PEC do ajuste fiscal com projeção de economia de R$ 70 bi",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "pec fiscal",
-        "câmara dos deputados",
-        "ajuste fiscal",
-        "dívida pública",
-        "orçamento"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-11T00:54:18Z",
-      "gatilho_vitrine": "A Câmara dos Deputados iniciou a análise da Proposta de Emenda à Constituição (PEC 26/2026) que altera regras fiscais e orçamentárias. Segundo a Agência Brasil e o InfoMoney, o texto aprovado pelo Senado projeta uma contenção fiscal de até R$ 70 bilhões em 2027 por meio de acionamento automático de gatilhos fiscais.",
-      "impacto_pratico": "Alterações no planejamento de investimentos federais e na execução de despesas obrigatórias a partir de 2027.",
-      "origem_pipeline": "pulso",
+      "urgencia_score": 88,
+      "relevancia_score": 85,
+      "nivel_confianca": "preliminar",
+      "ttl_horas": 12,
+      "horas_em_destaque": 6,
       "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "InfoMoney Mercados",
+        "G1 Mundo",
+        "Iran International"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/12/ira-diz-ter-derrubado-3-drones-dragao-vermelho-bomba-autonoma-dos-eua-conheca-o-armamento.ghtml"
+      ],
+      "palavras_chave": [
+        "Irã",
+        "Estados Unidos",
+        "IRGC",
+        "Red Dragon",
+        "drones",
+        "guerra eletrônica"
+      ],
+      "data_publicacao": "2026-12-12T07:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Compreenda as tensões diplomáticas e sanções aplicadas a atores estratégicos no Oriente Médio."
+        }
+      ],
+      "expires_at": "2026-12-12T20:42:14Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "transicao-governo-pt-mantem-saude-educacao-2027",
+      "titulo_curto": "Governo ajusta composição de ministérios para 2027 mantendo Saúde e Educação sob gestão do PT",
+      "resumo_pulso": "Conforme apuração dos bastidores de Brasília pela imprensa nacional, a definição da equipe ministerial para 2027 deve confirmar a permanência de Alexandre Padilha na Saúde e a indicação de Rafael Fonteles para a Educação. A manutenção dessas pastas garante ao partido do presidente o gerenciamento das maiores fatias orçamentárias federais.",
+      "impacto_pratico": "Definição das diretrizes de gestão dos maiores orçamentos sociais do país para a próxima gestão federal.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 72,
+      "relevancia_score": 84,
+      "nivel_confianca": "media",
+      "ttl_horas": 18,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "G1 Política",
         "Nexo Jornal"
       ],
-      "relevancia_score": 94,
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
+        "https://www.nexojornal.com.br/especial/2026/12/12/ministros-lula-2027-anunciados-provaveis"
+      ],
+      "palavras_chave": [
+        "Esplanada dos Ministérios",
+        "MEC",
+        "Ministério da Saúde",
+        "Alexandre Padilha",
+        "Rafael Fonteles",
+        "Governo Federal"
+      ],
+      "data_publicacao": "2026-12-12T05:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é o Orçamento?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Entenda como são divididas as verbas públicas federais entre os diferentes ministérios."
+        }
+      ],
+      "expires_at": "2026-12-13T02:42:14Z",
+      "updated_at": "2026-12-12T08:42:14Z"
+    },
+    {
+      "slug": "tse-diplomacao-lula-alckmin-reeleicao-2026",
+      "titulo_curto": "TSE realiza cerimônia solene de diplomação do presidente Lula e do vice Geraldo Alckmin",
+      "resumo_pulso": "Em sessão solene no Tribunal Superior Eleitoral com a presença dos presidentes da Câmara e do Senado, foi realizada a diplomação oficial de Luiz Inácio Lula da Silva e Geraldo Alckmin. O ato formal conclui a etapa eleitoral do pleito de 2026 e habilita os diplomados para a posse perante o Congresso Nacional em janeiro de 2027.",
+      "impacto_pratico": "Finalização do rito eleitoral e confirmação do cronograma institucional para a posse do novo mandato executivo.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "BR"
       ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "pec fiscal",
-        "câmara dos deputados",
-        "ajuste fiscal",
-        "dívida pública",
-        "orçamento"
-      ]
-    },
-    {
-      "slug": "gadi-eisenkot-assume-como-primeiro-ministro-de-israel",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
+      "urgencia_score": 80,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "expires_at": "2026-12-12T01:16:19Z",
-      "updated_at": "2026-12-11T17:01:23Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-        "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titulo_tema": "Gadi Eisenkot anuncia retomada de detenções administrativas contra colonos extremistas",
-      "resumo_pulso": "Em seus primeiros atos como primeiro-ministro de Israel, Gadi Eisenkot anunciou a retomada da capacidade militar de realizar detenções administrativas contra colonos extremistas na Cisjordânia. Segundo o The New York Times e a Al Jazeera, a medida busca conter a violência na região e marca uma mudança de postura em relação à gestão anterior de Benjamin Netanyahu.",
-      "sintese_nerd": "Possível redução de tensões na Cisjordânia, com monitoramento de reações de grupos de colonos e impactos na estabilidade regional.",
-      "titulo_curto": "Gadi Eisenkot anuncia retomada de detenções administrativas contra colonos extremistas",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "israel",
-        "gadi eisenkot",
-        "cisjordânia",
-        "geopolítica"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-11T00:51:06Z",
-      "gatilho_vitrine": "Em seus primeiros atos como primeiro-ministro de Israel, Gadi Eisenkot anunciou a retomada da capacidade militar de realizar detenções administrativas contra colonos extremistas na Cisjordânia. Segundo o The New York Times e a Al Jazeera, a medida busca conter a violência na região e marca uma mudança de postura em relação à gestão anterior de Benjamin Netanyahu.",
-      "impacto_pratico": "Possível redução de tensões na Cisjordânia, com monitoramento de reações de grupos de colonos e impactos na estabilidade regional.",
-      "origem_pipeline": "pulso",
+      "horas_em_destaque": 12,
       "veiculos_origem": [
-        "The New York Times",
-        "Al Jazeera",
-        "BBC News Brasil"
+        "TV Senado",
+        "Poder360"
       ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "IL",
-        "PS"
+      "fontes_urls": [
+        "https://www.youtube.com/shorts/XQ5agLwfWh8"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "palavras_chave": [
+        "Diplomação",
+        "TSE",
+        "Lula",
+        "Alckmin",
+        "Eleições 2026",
+        "Congresso Nacional"
       ],
-      "palavras_chave_busca": [
-        "israel",
-        "gadi eisenkot",
-        "cisjordânia",
-        "geopolítica"
-      ]
+      "data_publicacao": "2026-12-12T01:00:03Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Confira a cobertura completa do encerramento do processo eleitoral e o calendário de transição."
+        },
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Veja a repercussão da diplomação entre os Poderes e as bancadas partidárias."
+        }
+      ],
+      "expires_at": "2026-12-13T08:42:14Z",
+      "updated_at": "2026-12-12T08:42:14Z"
     }
   ],
   "temas_curadoria": [
     {
       "slug": "congresso-promulga-emenda-constitucional-ajuste-fiscal",
-      "titulo_tema": "Congresso promulga Emenda Constitucional do Ajuste Fiscal com novas travas de despesas",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-14T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Congresso promulga Emenda Constitucional do Ajuste Fiscal com novas travas de despesas",
+      "sintese_nerd": "A promulgação da Emenda Constitucional 143 estabelece regras rígidas de contenção de gastos públicos a partir de 2027 para sinalizar solidez fiscal ao mercado. Paralelamente, o texto reinstitui o financiamento privado de campanhas eleitorais após 11 anos, alterando a dinâmica de poder entre empresas e partidos políticos no Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Destacar na Home o impacto do novo arcabouço fiscal promulgado e o retorno do financiamento empresarial de campanhas.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-14T23:36:06Z",
       "palavras_chave_busca": [
         "ajuste fiscal",
         "ec 143",
@@ -281,25 +596,25 @@
         "teto de gastos",
         "financiamento privado de campanha",
         "orcamento 2027"
-      ],
-      "gatilho_vitrine": "Destacar na Home o impacto do novo arcabouço fiscal promulgado e o retorno do financiamento empresarial de campanhas.",
-      "sintese_nerd": "A promulgação da Emenda Constitucional 143 estabelece regras rígidas de contenção de gastos públicos a partir de 2027 para sinalizar solidez fiscal ao mercado. Paralelamente, o texto reinstitui o financiamento privado de campanhas eleitorais após 11 anos, alterando a dinâmica de poder entre empresas e partidos políticos no Brasil.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "maior-troca-prisioneiros-guerra-russia-ucrania-trump-zelensky",
-      "titulo_tema": "Rússia e Ucrânia anunciam maior troca de prisioneiros do conflito sob intermediação de Trump",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-13T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Rússia e Ucrânia anunciam maior troca de prisioneiros do conflito sob intermediação de Trump",
+      "sintese_nerd": "O acordo para libertar 3.404 prisioneiros de guerra representa o maior movimento humanitário e diplomático desde o início da invasão russa. A mediação direta de Washington sinaliza uma mudança de postura da diplomacia americana para forçar negociações de paz na Europa.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Posicionar no topo do Radar Geopolítico como avanço diplomático crucial no conflito do Leste Europeu.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-13T23:36:06Z",
       "palavras_chave_busca": [
         "guerra na ucrania",
         "troca de prisioneiros",
@@ -308,25 +623,25 @@
         "vladimir putin",
         "diplomacia dos eua",
         "geopolitica europeia"
-      ],
-      "gatilho_vitrine": "Posicionar no topo do Radar Geopolítico como avanço diplomático crucial no conflito do Leste Europeu.",
-      "sintese_nerd": "O acordo para libertar 3.404 prisioneiros de guerra representa o maior movimento humanitário e diplomático desde o início da invasão russa. A mediação direta de Washington sinaliza uma mudança de postura da diplomacia americana para forçar negociações de paz na Europa.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "pgr-pede-stf-adiamento-transicao-escala-cinco-por-dois",
-      "titulo_tema": "PGR solicita ao STF mais tempo de transição para início da escala 5x2 no país",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-13T23:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "PGR solicita ao STF mais tempo de transição para início da escala 5x2 no país",
+      "sintese_nerd": "A manifestação do Procurador-Geral da República busca dilatar o prazo de adequação das empresas antes da obrigatoriedade do primeiro corte da carga horária. O impasse no STF contrapõe o impacto financeiro de curto prazo nos setores produtivos e a garantia dos direitos trabalhistas aprovados.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Impulsionar busca contextual e destacar desdobramentos jurídicos da redução da jornada semanal de trabalho.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-13T23:36:06Z",
       "palavras_chave_busca": [
         "escala 5x2",
         "jornada de trabalho",
@@ -335,25 +650,25 @@
         "reducao de jornada",
         "direitos trabalhistas",
         "clt"
-      ],
-      "gatilho_vitrine": "Impulsionar busca contextual e destacar desdobramentos jurídicos da redução da jornada semanal de trabalho.",
-      "sintese_nerd": "A manifestação do Procurador-Geral da República busca dilatar o prazo de adequação das empresas antes da obrigatoriedade do primeiro corte da carga horária. O impasse no STF contrapõe o impacto financeiro de curto prazo nos setores produtivos e a garantia dos direitos trabalhistas aprovados.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
+      ]
     },
     {
       "slug": "fed-sinaliza-novas-altas-juros-impacto-cambio-brasil",
-      "titulo_tema": "Dirigente do Fed defende novos aumentos de juros nos EUA para conter inflação resistente",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-13T11:36:06Z",
+      "updated_at": "2026-12-11T23:36:06Z",
+      "titulo_tema": "Dirigente do Fed defende novos aumentos de juros nos EUA para conter inflação resistente",
+      "sintese_nerd": "A indicação de que o Federal Reserve precisará subir os juros até três vezes reforça a perspectiva de aperto monetário prolongado nos EUA. Para o Brasil, juros americanos elevados pressionam a cotação do dólar e limitam a margem de manobra do Banco Central para reduzir a Selic.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-11T23:36:06Z",
+      "gatilho_vitrine": "Exibir na seção de Economia com foco no efeito sobre a taxa de câmbio e a atratividade do real.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 84,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 84,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-13T11:36:06Z",
       "palavras_chave_busca": [
         "federal reserve",
         "lisa cook",
@@ -362,137 +677,6 @@
         "inflacao global",
         "copom",
         "politica monetaria"
-      ],
-      "gatilho_vitrine": "Exibir na seção de Economia com foco no efeito sobre a taxa de câmbio e a atratividade do real.",
-      "sintese_nerd": "A indicação de que o Federal Reserve precisará subir os juros até três vezes reforça a perspectiva de aperto monetário prolongado nos EUA. Para o Brasil, juros americanos elevados pressionam a cotação do dólar e limitam a margem de manobra do Banco Central para reduzir a Selic.",
-      "data_publicacao": "2026-12-11T23:36:06Z",
-      "updated_at": "2026-12-11T23:36:06Z"
-    }
-  ],
-  "noticias_quentes": [
-    {
-      "slug": "inflacao-novembro-2026-el-nino",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-12T05:01:23Z",
-      "updated_at": "2026-12-11T17:01:23Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-e-ciclo-do-gado-afetam-precos-e-dominam-inflacao-de-novembro"
-      ],
-      "resumo_pulso": "A inflação oficial atingiu 0,36% em novembro, impulsionada pelos efeitos do fenômeno El Niño e pelo ciclo da pecuária, segundo a Agência Brasil. O preço do tomate, por exemplo, registrou alta de 43,36% no período, evidenciando o impacto climático nos custos das famílias brasileiras.",
-      "titulo_curto": "Inflação oficial fecha novembro em 0,36% pressionada por alimentos",
-      "palavras_chave": [
-        "Inflação",
-        "El Niño",
-        "Economia",
-        "IPCA"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-11T15:58:00Z",
-      "impacto_pratico": "Aumento no custo de vida imediato para o consumidor, especialmente em itens de hortifruti e proteína animal.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
-          "motivo_conexao": "Explica os mecanismos de cálculo do IPCA e como fatores externos influenciam os preços.",
-          "titulo_existente": "O que é inflação?"
-        }
-      ]
-    },
-    {
-      "slug": "camara-inicia-analise-da-pec-do-ajuste-fiscal",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-12T01:16:19Z",
-      "updated_at": "2026-12-11T01:16:19Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-        "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/"
-      ],
-      "resumo_pulso": "A Câmara dos Deputados iniciou a análise da Proposta de Emenda à Constituição (PEC 26/2026) que altera regras fiscais e orçamentárias. Segundo a Agência Brasil e o InfoMoney, o texto aprovado pelo Senado projeta uma contenção fiscal de até R$ 70 bilhões em 2027 por meio de acionamento automático de gatilhos fiscais.",
-      "titulo_curto": "Câmara começa a analisar PEC do ajuste fiscal com projeção de economia de R$ 70 bi",
-      "palavras_chave": [
-        "PEC fiscal",
-        "Câmara dos Deputados",
-        "Ajuste fiscal",
-        "Dívida pública",
-        "Orçamento"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-11T00:54:18Z",
-      "impacto_pratico": "Alterações no planejamento de investimentos federais e na execução de despesas obrigatórias a partir de 2027.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "InfoMoney Mercados",
-        "Nexo Jornal"
-      ],
-      "relevancia_score": 94,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Explica o funcionamento do planejamento de gastos públicos afetado pelas regras da nova PEC fiscal.",
-          "titulo_existente": "O que é o Orçamento?"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Oferece cobertura contextualizada sobre diretrizes orçamentárias e metas de equilíbrio das contas públicas.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "gadi-eisenkot-assume-como-primeiro-ministro-de-israel",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-12T01:16:19Z",
-      "updated_at": "2026-12-11T17:01:23Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-        "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss"
-      ],
-      "resumo_pulso": "Em seus primeiros atos como primeiro-ministro de Israel, Gadi Eisenkot anunciou a retomada da capacidade militar de realizar detenções administrativas contra colonos extremistas na Cisjordânia. Segundo o The New York Times e a Al Jazeera, a medida busca conter a violência na região e marca uma mudança de postura em relação à gestão anterior de Benjamin Netanyahu.",
-      "titulo_curto": "Gadi Eisenkot anuncia retomada de detenções administrativas contra colonos extremistas",
-      "palavras_chave": [
-        "Israel",
-        "Gadi Eisenkot",
-        "Cisjordânia",
-        "Geopolítica"
-      ],
-      "urgencia_score": 98,
-      "data_publicacao": "2026-12-11T00:51:06Z",
-      "impacto_pratico": "Possível redução de tensões na Cisjordânia, com monitoramento de reações de grupos de colonos e impactos na estabilidade regional.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times",
-        "Al Jazeera",
-        "BBC News Brasil"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "IL",
-        "PS"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza como pressões diplomáticas e restrições são utilizadas em conflitos regionais.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
       ]
     }
   ]
