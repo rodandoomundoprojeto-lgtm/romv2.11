@@ -1,52 +1,45 @@
 {
-  "batch_data": "2026-12-12",
-  "gerado_em": "2026-12-12T22:36:59.492092+00:00",
+  "batch_data": "2026-12-13",
+  "gerado_em": "2026-12-13T22:06:00.643192+00:00",
   "modelo_juiza": "gemini-3.8-flash",
-  "veredito_geral": "aprovado_com_ressalvas",
+  "veredito_geral": "excelente",
   "calibracoes": [
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Atualização Dinâmica de Vítimas em Catástrofes",
-      "instrucao_prompt": "Ao monitorar ocorrências de desastres industriais ou conflitos, verifique mandatoriamente fontes como BBC e Reuters a cada ciclo para atualizar números de baixas. No caso da explosão em Belgrado (Sérvia), o balanço consolidou-se em 11 mortos e mais de 1.700 feridos; descarte imediatamente estimativas iniciais obsoletas.",
-      "prioridade": 5
-    },
     {
       "alvo_agente": "todos",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade Absoluta a Incidentes de Aviação e Mobilidade",
-      "instrucao_prompt": "Incidentes cibernéticos ou operacionais envolvendo frotas aéreas internacionais, bancos de dados de viajantes e malhas de transporte (como o ataque cibernético na Ryanair) devem ser convertidos em pauta imediata com viés de proteção ao consumidor e segurança digital em trânsito.",
+      "titulo_regra": "Conexão Obrigatória com Câmbio e Mobilidade",
+      "instrucao_prompt": "Ao reportar cúpulas diplomáticas ou grandes deliberações estatais, explicite em ao menos um parágrafo as consequências práticas para o explorador global: oscilação das moedas de referência, seguros, rotas aéreas ou regras de permanência.",
       "prioridade": 4
+    },
+    {
+      "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Diplomacia em Movimento: Eixo Trump-Eisenkot",
+      "instrucao_prompt": "Priorizar os desdobramentos diplomáticos de Gadi Eisenkot fora de Israel, cruzando as sinalizações da Flórida e de Bruxelas para além dos protestos internos em Tel Aviv.",
+      "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Ponte entre Política Institucional e Efeitos Cambiais",
-      "instrucao_prompt": "Evite adjetivações hiperbólicas sobre o ambiente político de Brasília ('fraturas institucionais', 'cenário nebuloso'). Conecte sempre a estabilidade orçamentária, como a promulgação da EC 143/2026, à trajetória da taxa Selic, spreads de crédito e poder de compra internacional do viajante.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Validação Cruzada em Reivindicações Militares do Oriente Médio",
-      "instrucao_prompt": "Ao noticiar abates ou ataques atribuídos a drones e mísseis (Irã, Houthis ou aliados), mantenha clara a distinção entre comunicados de grupos armados e comprovações de radares/autoridades atacadas, contextualizando o impacto direto no estreito de Ormuz e rotas civis.",
+      "titulo_regra": "Expurgo de Jargões Burocráticos Forenses",
+      "instrucao_prompt": "Eliminar o tom meramente processual em pautas jurídicas ou legislativas; substitua citações burocráticas secas por análises de impacto econômico real, produtividade e reflexo no custo de vida transfronteiriço.",
       "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Ofensiva Houthi na Arábia Saudita: Ameaça a oleodutos vitais e os reflexos imediatos no preço dos bilhetes aéreos internacionais",
-    "Dados Pessoais no Ar: A invasão hacker à Ryanair e os passos essenciais para os viajantes protegerem suas contas",
-    "A Tragédia em Baric: Como a escalada de feridos na fábrica de munições afeta o turismo e a segurança regional na Sérvia",
-    "Fim do Risco de Paralisação nos EUA: O que a sanção do orçamento americano assegura para os trâmites consulares e voos internacionais"
+    "Cúpula Trump-Eisenkot na Flórida: o rearranjo geopolítico entre Washington, Tel Aviv e Bruxelas",
+    "Abertura do mercado chinês para 7 frigoríficos brasileiros: o reflexo no fluxo cambial e no Real",
+    "Alerta nos aeroportos americanos: o rigor migratório do ICE e os cuidados para turistas brasileiros no Natal",
+    "Julgamento da jornada 5x2 no STF: o desenho do voto de Dino e as consequências operacionais para a cadeia de turismo e serviços"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Ajuste Fiscal e Tributação: O Alcance da EC 143/2026 e os Desafios do Orçamento",
-      "categoria": "Economia & Geopolítica",
-      "nota_isencao": 95,
-      "texto_exemplo": "A promulgação da Emenda Constitucional 143/2026, oriunda da PEC 26/2026 e consolidada em sessão solene no Congresso Nacional em dezembro de 2026, marca um momento decisivo para a arquitetura fiscal brasileira. O texto institui gatilhos e mecanismos automáticos de contenção de despesas públicas, com o relator da matéria, deputado Mauro Benevides Filho (União-CE), projetando um impacto fiscal positivo e sustentabilidade da dívida em relação ao PIB, delimitando com rigor a previsibilidade cambial indispensável aos mercados e aos brasileiros no exterior.",
-      "justificativa_excelencia": "Demonstra rigor técnico absoluto na citação de fontes primárias legislativas, equilíbrio editorial imune a partidarismos e conexão direta com a estabilidade econômica de longo prazo."
+      "titulo": "Escalada no Oriente Médio: Reivindicação de ataques dos Houthis à Arábia Saudita e os riscos para a energia global",
+      "categoria": "Geopolítica & Energia",
+      "nota_isencao": 94,
+      "texto_exemplo": "A recente investida contra os terminais energéticos sauditas e o oleoduto Leste-Oeste transcende a disputa bélica local ao atingir a espinha dorsal logística que abastece a Europa e a Ásia. Em vez de adentrar polarizações retóricas, a matéria expõe com clareza o repasse imediato aos contratos futuros do Brent, o encarecimento de apólices navais no Mar Vermelho e a inevitável pressão sobre as tarifas de transporte internacional.",
+      "justificativa_excelencia": "Demonstra domínio analítico estrito, ancoragem em dados logísticos verificáveis e total fidelidade à identidade do RoM ao conectar a crise à economia do viajante e explorador global."
     }
   ]
 }
