@@ -1,206 +1,167 @@
 {
-  "batch_data": "2026-12-13",
+  "batch_data": "2026-12-15",
   "modelo_juiza": "gemini-3.8-flash",
-  "total_avaliados": 11,
-  "media_isencao": 91.3,
-  "media_qualidade_nerd": 82.3,
+  "total_avaliados": 7,
+  "media_isencao": 88.4,
+  "media_qualidade_nerd": 81.3,
   "alucinacoes_detectadas": 0,
   "cliches_detectados": 1,
-  "veredito_geral": "excelente",
-  "resumo_acordao": "O Tribunal Editorial Noturno examinou a integralidade da esteira de produção das últimas 24 horas e reconhece o elevado rigor factual e a postura sóbria empregada pelos pipelines operários. A cobertura dos eventos no Oriente Médio — notadamente a ascensão do gabinete de Gadi Eisenkot em Israel e as ofensivas balísticas Houthi na Península Arábica — evidenciou prudência investigativa, pluralidade de fontes internacionais e total ausência de imputações precipitadas ou alucinações terminológicas.\n\nContudo, este colegiado ressalva a necessidade premente de aprofundar a Lente Rodando o Mundo nas matérias de viés doméstico e regulatório. Casos como o contencioso trabalhista no Supremo Tribunal Federal e os trâmites do G20 exigem amarração analítica imediata com os impactos cambiais, a mobilidade humana e o planejamento prático de quem transita globalmente, evitando que o portal resvale em reprodução burocrática de agências convencionais.\n\nPara o ciclo matutino que se descortina, fica determinada a priorização de desdobramentos críticos ignorados pela ronda diurna anterior, com ênfase no encontro bilateral iminente entre o ex-presidente Trump e a nova liderança israelense na Flórida, a liberação sanitária aduaneira chinesa a frigoríficos nacionais e a enérgica retórica de fiscalização migratória do ICE em território norte-americano.",
+  "veredito_geral": "aprovado_com_ressalvas",
+  "resumo_acordao": "Vistos e relatados os autos da produção editorial do ciclo de 14 a 15 de dezembro de 2026. A redação automatizada operou com higidez factual exemplar, não tendo sido constatada qualquer alucinação de dados, extrapolação inverídica ou ruptura gravosa da fidelidade documental. A cobertura de crises geopolíticas no Golfo Pérsico e os desdobramentos diplomáticos em Miami mantiveram padrão sóbrio de verificação.\n\nContudo, este Tribunal Editorial impõe ressalvas substanciais quanto ao direcionamento de pauta e à sensibilidade de relevância global. A esteira da redação incorreu em miopia ao cobrir rotinas judiciais domésticas de baixo impacto existencial (como incidentes processuais do STF) e deixar escapar acontecimentos de magnitude histórica mundial ocorridos na mesma janela temporal, notadamente o falecimento do líder indígena de renome internacional Cacique Raoni Metuktire e o movimento geopolítico de anistia ampla na Venezuela com novos arranjos de segurança regional.\n\nDetermina-se a calibração imediata dos módulos de priorização temática (Pulso 30m e Colunista) para reforçar o filtro do viajante explorador e a leitura humanística das dinâmicas globais, expurgando trivialidades do juridiquês brasiliense sem conexão com o escopo internacional do portal.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "israel-eisenkot-inquerito-outubro-protestos",
+      "identificador": "g20-miami-trump-articulacao-diplomatica",
       "nota_isencao": 92,
       "nota_factual": 95,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura equilibrada e sóbria da transição política em Tel Aviv; faltou apontar repercussões para corredores aéreos no Levante."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "eua-eleicoes-louisiana-maioria-democrata-camara",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 76,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Exposição correta da contabilidade legislativa americana, mas excessivamente técnica e desprovida do viés prático de impacto orçamentário e cambial."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "estudo-atois-perda-terras-elevacao-mar",
-      "nota_isencao": 93,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 84,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente tradução de dados climáticos para geografia de atóis; articulação consistente com o futuro de destinos insulares globais."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lula-embarca-g20-miami-reuniao-xi-jinping",
-      "nota_isencao": 92,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato protocolar preciso da diplomacia presidencial; necessita maior densidade sobre a agenda comercial bilateral Brasil-China."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "israel-protestos-oposicao-governo-gadi-eisenkot",
-      "nota_isencao": 90,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 81,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro competente da contestação civil urbana sem adesão a paixões partidárias, mantendo neutralidade descritiva."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "houthis-ataques-infraestrutura-arabia-saudita",
-      "nota_isencao": 94,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 89,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento cirúrgico de reivindicações militares e riscos de escoamento no Mar Vermelho, alinhado à inteligência do portal."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "canada-india-acordo-bilionario-livre-comercio",
-      "nota_isencao": 95,
-      "nota_factual": 93,
       "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem exemplar de geopolítica tarifária entre potências do Commonwealth, destacando fluxo de bens e serviços."
+      "parecer_resumido": "Cobertura equilibrada e suportada por fontes respeitadas (NYT e Foreign Policy); cumpriu o papel de contextualizar o tabuleiro multilateral."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "stf-agu-defende-manutencao-data-escala-5x2",
-      "nota_isencao": 89,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 75,
+      "identificador": "moraes-nega-suspensao-denuncia-flavio-bolsonaro",
+      "nota_isencao": 85,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 60,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Texto protocolar que reproduz o jargão forense sem contextualizar o impacto nos setores de hospitalidade e serviços."
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Texto factual e isento, porém com baixíssima aderência ao público do Rodando o Mundo; matéria de rotina jurídica nacional sem apelo global."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "explosao-fabrica-servia-belgrado-vitimas",
-      "nota_isencao": 94,
+      "identificador": "solicitacao-passaporte-govbr",
+      "nota_isencao": 95,
+      "nota_factual": 98,
+      "nota_estilo_nerd": 96,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Serviço público de utilidade direta e indispensável ao viajante brasileiro; comunicação límpida, pragmática e aderente à linha editorial."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "cmo-eleva-receita-orcamento-2027",
+      "nota_isencao": 88,
       "nota_factual": 92,
       "nota_estilo_nerd": 78,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura factual contida diante de tragédia humana relevante no leste europeu, evitando adjetivos sensacionalistas."
+      "parecer_resumido": "Números auditados com rigor, mas faltou traduzir explicitamente o reflexo da taxação de plataformas digitais no bolso do consumidor e nos serviços remotos globais."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "stf-julgamento-jornada-trabalho-5x2-decisao-dino",
-      "nota_isencao": 91,
+      "origem_tipo": "noticia_quente",
+      "identificador": "ira-ataca-base-eua-kuwait-tensoes-golfe",
+      "nota_isencao": 90,
       "nota_factual": 94,
-      "nota_estilo_nerd": 83,
+      "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Análise madura da transição regulatória e segurança jurídica, embora careça de projeções quanto à competitividade externa."
+      "parecer_resumido": "Excelente cobertura de risco geopolítico com impacto imediato em tráfego aéreo internacional e cotação do petróleo."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "cuba-preparo-militar-ameaca-eua-trump",
+      "nota_isencao": 82,
+      "nota_factual": 85,
+      "nota_estilo_nerd": 80,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Tratamento baseado em fonte única de agregação política; o uso do termo 'especulações' no resumo demandava ancoragem documental mais rígida."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "houthis-atacam-instalacoes-arabia-saudita-tensao-oriente-medio",
-      "nota_isencao": 94,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 91,
+      "identificador": "cenario-politico-economico-dezembro-2026",
+      "nota_isencao": 87,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 77,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Peça editorial de altíssimo gabarito, correlacionando agressão tática a prêmios de seguro marítimo e combustível de aviação."
+      "parecer_resumido": "Análise macroeconômica robusta, contudo truncada na transmissão do texto e presa ao viés financeiro da Faria Lima sem aprofundar o câmbio para viagens internacionais."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Encontro Bilateral Trump-Eisenkot na Flórida e Rearticulação Transatlântica com a UE",
-      "regiao_ou_paises": [
-        "Estados Unidos",
-        "Israel",
-        "União Europeia"
-      ],
-      "por_que_era_importante": "A convergência entre o novo premiê israelense e lideranças ocidentais redefine o xadrez do Oriente Médio, as rotas civis e a estabilidade de segurança para viajantes internacionais.",
-      "sugestao_pauta_urgente": "Cobrir o desenho do encontro na Flórida e as declarações de Ursula von der Leyen sob a ótica da reabertura de diálogo e descompressão regional."
-    },
-    {
-      "tema": "Habilitação Chinesa de Sete Novos Frigoríficos Brasileiros pela GACC",
+      "tema": "Falecimento e legado internacional do Cacique Raoni Metuktire",
       "regiao_ou_paises": [
         "Brasil",
-        "China"
+        "França",
+        "Comunidade Internacional"
       ],
-      "por_que_era_importante": "A autorização aduaneira expande a balança comercial em momento de cúpula internacional, exercendo pressão positiva direta no fluxo cambial do Real frente ao Dólar.",
-      "sugestao_pauta_urgente": "Analisar a ampliação exportadora com a China às vésperas da reunião Lula-Xi Jinping no G20 e suas consequências no poder de compra cambial."
+      "por_que_era_importante": "Raoni era a maior referência viva da diplomacia indígena e ambiental brasileira no exterior, com luto oficial decretado no Brasil e manifestações de líderes mundiais como Emmanuel Macron.",
+      "sugestao_pauta_urgente": "Perfil em obituário analítico sobre a projeção global do ambientalismo brasileiro e os reflexos na imagem diplomática do país no exterior."
     },
     {
-      "tema": "Campanha de Tolerância Zero do ICE e Fiscalização Natalina nos EUA",
+      "tema": "Decreto de anistia e indulto para 1.200 presos na Venezuela e sinalização militar com EUA",
+      "regiao_ou_paises": [
+        "Venezuela",
+        "Estados Unidos",
+        "América do Sul"
+      ],
+      "por_que_era_importante": "Mudança sensível no equilíbrio político do continente com libertação expressiva de dissidentes e acordos estratégicos bilaterais que afetam fronteiras e fluxos migratórios.",
+      "sugestao_pauta_urgente": "Análise dos reflexos da anistia venezuelana na estabilidade de fronteiras do Norte brasileiro e na rota migratória continental."
+    },
+    {
+      "tema": "Lançamento da ferramenta 'Skydive' de controle autônomo por voz pela OpenAI",
       "regiao_ou_paises": [
         "Estados Unidos",
-        "Brasil"
+        "Global"
       ],
-      "por_que_era_importante": "O endurecimento oficial da comunicação do ICE eleva o rigor nas alfândegas, afetando a postura de agentes de fronteira perante portadores de visto e turistas brasileiros em trânsito de fim de ano.",
-      "sugestao_pauta_urgente": "Orientar viajantes e exploradores sobre regras de entrada, documentação e as tensões alfandegárias vigentes nos portos de entrada norte-americanos."
+      "por_que_era_importante": "Salto de produtividade para nômades digitais, profissionais remotos e automação pessoal, marcando um novo patamar de concorrência tecnológica.",
+      "sugestao_pauta_urgente": "Exploração prática de como o controle por voz operacionaliza rotinas de trabalho remoto e viagens internacionais sem uso do teclado."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Obrigatória com Câmbio e Mobilidade",
-      "instrucao_prompt": "Ao reportar cúpulas diplomáticas ou grandes deliberações estatais, explicite em ao menos um parágrafo as consequências práticas para o explorador global: oscilação das moedas de referência, seguros, rotas aéreas ou regras de permanência.",
+      "titulo_regra": "Filtro de Descarte de Microjurisprudência Doméstica",
+      "instrucao_prompt": "Descarte liminares e despachos processuais rotineiros de tribunais superiores em Brasília, a menos que afetem a governança nacional, o processo eleitoral ou direitos de trânsito internacional. Priorize acontecimentos humanitários, diplomáticos e de infraestrutura de viagens.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Diplomacia em Movimento: Eixo Trump-Eisenkot",
-      "instrucao_prompt": "Priorizar os desdobramentos diplomáticos de Gadi Eisenkot fora de Israel, cruzando as sinalizações da Flórida e de Bruxelas para além dos protestos internos em Tel Aviv.",
+      "alvo_agente": "todos",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Priorização de Figuras de Relevância Geopolítica e Cultural Global",
+      "instrucao_prompt": "Ao ocorrer o falecimento ou evento histórico envolvendo líderes indígenas, defensores climáticos globais ou chefes de Estado, trate o fato como pauta de topo imediato com foco na projeção internacional do Brasil.",
       "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Jargões Burocráticos Forenses",
-      "instrucao_prompt": "Eliminar o tom meramente processual em pautas jurídicas ou legislativas; substitua citações burocráticas secas por análises de impacto econômico real, produtividade e reflexo no custo de vida transfronteiriço.",
+      "titulo_regra": "Ponte Financeira com Câmbio e Custo de Vida Global",
+      "instrucao_prompt": "Ao redigir crônicas ou análises sobre votações fiscais e orçamento nacional, converta os impactos para poder de compra do viajante, cotação de Dólar/Euro e impacto no consumidor de serviços internacionais.",
       "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Escalada no Oriente Médio: Reivindicação de ataques dos Houthis à Arábia Saudita e os riscos para a energia global",
-      "categoria": "Geopolítica & Energia",
-      "nota_isencao": 94,
-      "texto_exemplo": "A recente investida contra os terminais energéticos sauditas e o oleoduto Leste-Oeste transcende a disputa bélica local ao atingir a espinha dorsal logística que abastece a Europa e a Ásia. Em vez de adentrar polarizações retóricas, a matéria expõe com clareza o repasse imediato aos contratos futuros do Brent, o encarecimento de apólices navais no Mar Vermelho e a inevitável pressão sobre as tarifas de transporte internacional.",
-      "justificativa_excelencia": "Demonstra domínio analítico estrito, ancoragem em dados logísticos verificáveis e total fidelidade à identidade do RoM ao conectar a crise à economia do viajante e explorador global."
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Polícia Federal integra solicitação de passaporte brasileiro à plataforma Gov.br",
+      "categoria": "Passaportes e Fronteiras",
+      "nota_isencao": 95,
+      "texto_exemplo": "A emissão e o acompanhamento de passaportes para cidadãos brasileiros passam a ser realizados de forma integrada ao portal unificado Gov.br. A medida adotada pela Polícia Federal busca eliminar redundâncias de cadastro, diminuir o índice de inconsistências em dados civis e encurtar o tempo de espera no atendimento presencial. Para quem planeja viagens internacionais em 2027, o novo fluxo dispensa o preenchimento manual de formulários dispersos e centraliza taxas e agendamentos sob autenticação de nível prata ou ouro.",
+      "justificativa_excelencia": "Modelo de clareza, serviço prático voltado ao cidadão viajante, ausência total de viés partidário e absoluta precisão conceitual."
     }
   ],
   "ajustes_fontes": [
     {
       "fonte_nome": "Poder360",
       "peso_anterior": 4,
-      "novo_peso": 4,
-      "motivo": "Manutenção do peso com recomendação de auditoria em apurações de colegiados legislativos externos."
+      "novo_peso": 3,
+      "motivo": "Uso excessivo de termos especulativos em pautas internacionais envolvendo tensões EUA-Cuba sem ancoragem documental primária."
     },
     {
-      "fonte_nome": "Agência Brasil (EBC)",
+      "fonte_nome": "BBC News Brasil",
       "peso_anterior": 5,
       "novo_peso": 5,
-      "motivo": "Excelente confiabilidade primária em atos sanitários e dados aduaneiros oficiais."
+      "motivo": "Padrão exemplar de cobertura em obituários de relevância global e preservação de memória histórica internacional."
     }
   ],
   "pautas_ouro_dia": [
-    "Cúpula Trump-Eisenkot na Flórida: o rearranjo geopolítico entre Washington, Tel Aviv e Bruxelas",
-    "Abertura do mercado chinês para 7 frigoríficos brasileiros: o reflexo no fluxo cambial e no Real",
-    "Alerta nos aeroportos americanos: o rigor migratório do ICE e os cuidados para turistas brasileiros no Natal",
-    "Julgamento da jornada 5x2 no STF: o desenho do voto de Dino e as consequências operacionais para a cadeia de turismo e serviços"
+    "O adeus a Raoni Metuktire: Como o líder Kayapó desenhou a diplomacia ambiental brasileira aos olhos do mundo",
+    "Degelo em Caracas: A anistia de 1.200 detidos e as novas tratativas de segurança entre Venezuela e Washington",
+    "Do papel à nuvem: O que muda para o viajante com a emissão do passaporte integrada ao Gov.br",
+    "OpenAI Skydive e o trabalho remoto: A computação por voz como salto para quem viaja trabalhando"
   ]
 }

@@ -1,45 +1,45 @@
 {
-  "batch_data": "2026-12-13",
-  "gerado_em": "2026-12-13T22:06:00.643192+00:00",
+  "batch_data": "2026-12-15",
+  "gerado_em": "2026-12-15T02:28:25.373394+00:00",
   "modelo_juiza": "gemini-3.8-flash",
-  "veredito_geral": "excelente",
+  "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Obrigatória com Câmbio e Mobilidade",
-      "instrucao_prompt": "Ao reportar cúpulas diplomáticas ou grandes deliberações estatais, explicite em ao menos um parágrafo as consequências práticas para o explorador global: oscilação das moedas de referência, seguros, rotas aéreas ou regras de permanência.",
+      "titulo_regra": "Filtro de Descarte de Microjurisprudência Doméstica",
+      "instrucao_prompt": "Descarte liminares e despachos processuais rotineiros de tribunais superiores em Brasília, a menos que afetem a governança nacional, o processo eleitoral ou direitos de trânsito internacional. Priorize acontecimentos humanitários, diplomáticos e de infraestrutura de viagens.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Diplomacia em Movimento: Eixo Trump-Eisenkot",
-      "instrucao_prompt": "Priorizar os desdobramentos diplomáticos de Gadi Eisenkot fora de Israel, cruzando as sinalizações da Flórida e de Bruxelas para além dos protestos internos em Tel Aviv.",
+      "alvo_agente": "todos",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Priorização de Figuras de Relevância Geopolítica e Cultural Global",
+      "instrucao_prompt": "Ao ocorrer o falecimento ou evento histórico envolvendo líderes indígenas, defensores climáticos globais ou chefes de Estado, trate o fato como pauta de topo imediato com foco na projeção internacional do Brasil.",
       "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Jargões Burocráticos Forenses",
-      "instrucao_prompt": "Eliminar o tom meramente processual em pautas jurídicas ou legislativas; substitua citações burocráticas secas por análises de impacto econômico real, produtividade e reflexo no custo de vida transfronteiriço.",
+      "titulo_regra": "Ponte Financeira com Câmbio e Custo de Vida Global",
+      "instrucao_prompt": "Ao redigir crônicas ou análises sobre votações fiscais e orçamento nacional, converta os impactos para poder de compra do viajante, cotação de Dólar/Euro e impacto no consumidor de serviços internacionais.",
       "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Cúpula Trump-Eisenkot na Flórida: o rearranjo geopolítico entre Washington, Tel Aviv e Bruxelas",
-    "Abertura do mercado chinês para 7 frigoríficos brasileiros: o reflexo no fluxo cambial e no Real",
-    "Alerta nos aeroportos americanos: o rigor migratório do ICE e os cuidados para turistas brasileiros no Natal",
-    "Julgamento da jornada 5x2 no STF: o desenho do voto de Dino e as consequências operacionais para a cadeia de turismo e serviços"
+    "O adeus a Raoni Metuktire: Como o líder Kayapó desenhou a diplomacia ambiental brasileira aos olhos do mundo",
+    "Degelo em Caracas: A anistia de 1.200 detidos e as novas tratativas de segurança entre Venezuela e Washington",
+    "Do papel à nuvem: O que muda para o viajante com a emissão do passaporte integrada ao Gov.br",
+    "OpenAI Skydive e o trabalho remoto: A computação por voz como salto para quem viaja trabalhando"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Escalada no Oriente Médio: Reivindicação de ataques dos Houthis à Arábia Saudita e os riscos para a energia global",
-      "categoria": "Geopolítica & Energia",
-      "nota_isencao": 94,
-      "texto_exemplo": "A recente investida contra os terminais energéticos sauditas e o oleoduto Leste-Oeste transcende a disputa bélica local ao atingir a espinha dorsal logística que abastece a Europa e a Ásia. Em vez de adentrar polarizações retóricas, a matéria expõe com clareza o repasse imediato aos contratos futuros do Brent, o encarecimento de apólices navais no Mar Vermelho e a inevitável pressão sobre as tarifas de transporte internacional.",
-      "justificativa_excelencia": "Demonstra domínio analítico estrito, ancoragem em dados logísticos verificáveis e total fidelidade à identidade do RoM ao conectar a crise à economia do viajante e explorador global."
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Polícia Federal integra solicitação de passaporte brasileiro à plataforma Gov.br",
+      "categoria": "Passaportes e Fronteiras",
+      "nota_isencao": 95,
+      "texto_exemplo": "A emissão e o acompanhamento de passaportes para cidadãos brasileiros passam a ser realizados de forma integrada ao portal unificado Gov.br. A medida adotada pela Polícia Federal busca eliminar redundâncias de cadastro, diminuir o índice de inconsistências em dados civis e encurtar o tempo de espera no atendimento presencial. Para quem planeja viagens internacionais em 2027, o novo fluxo dispensa o preenchimento manual de formulários dispersos e centraliza taxas e agendamentos sob autenticação de nível prata ou ouro.",
+      "justificativa_excelencia": "Modelo de clareza, serviço prático voltado ao cidadão viajante, ausência total de viés partidário e absoluta precisão conceitual."
     }
   ]
 }
