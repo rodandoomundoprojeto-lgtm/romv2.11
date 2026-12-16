@@ -1,45 +1,60 @@
 {
-  "batch_data": "2026-12-15",
-  "gerado_em": "2026-12-15T02:28:25.373394+00:00",
+  "batch_data": "2026-12-16",
+  "gerado_em": "2026-12-16T02:32:17.519415+00:00",
   "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro de Descarte de Microjurisprudência Doméstica",
-      "instrucao_prompt": "Descarte liminares e despachos processuais rotineiros de tribunais superiores em Brasília, a menos que afetem a governança nacional, o processo eleitoral ou direitos de trânsito internacional. Priorize acontecimentos humanitários, diplomáticos e de infraestrutura de viagens.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Priorização de Figuras de Relevância Geopolítica e Cultural Global",
-      "instrucao_prompt": "Ao ocorrer o falecimento ou evento histórico envolvendo líderes indígenas, defensores climáticos globais ou chefes de Estado, trate o fato como pauta de topo imediato com foco na projeção internacional do Brasil.",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Neutralização de anedotismo comportamental em cúpulas",
+      "instrucao_prompt": "Ao cobrir cúpulas multilaterais (G20, BRICS, COP), proíbe-se transformar gestos banais ou linguagem corporal (como permanecer sentado ou apertos de mão) em manchete principal. O foco do lead deve ser a substância das negociações, tensões tarifárias, vistos e acordos bilaterais.",
       "prioridade": 5
     },
     {
+      "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Contraponto tático em acordos de conflito bélico",
+      "instrucao_prompt": "Nunca trate trocas humanitárias ou diplomáticas entre partes em guerra (ex: Rússia e Ucrânia) como sinais inequívocos de trégua sem verificar a persistência de ofensivas terrestres e aéreas simultâneas nas fontes em tempo real.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Filtro de relevância global na cobertura legislativa",
+      "instrucao_prompt": "Projetos de lei de direito penal doméstico (como dosimetria de penas por estelionato) somente devem virar pauta se houver repercussão direta na segurança de estrangeiros, turismo ou compliance internacional. Priorize matérias de comércio exterior, pagamentos e reciprocidade cambial.",
+      "prioridade": 4
+    },
+    {
       "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Ponte Financeira com Câmbio e Custo de Vida Global",
-      "instrucao_prompt": "Ao redigir crônicas ou análises sobre votações fiscais e orçamento nacional, converta os impactos para poder de compra do viajante, cotação de Dólar/Euro e impacto no consumidor de serviços internacionais.",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Manutenção da Lente do Viajante e do Explorador",
+      "instrucao_prompt": "Em pautas sobre redesenho de moedas, marcos regulatórios ou grandes perdas culturais, mantenha a ancoragem no valor histórico e na experiência prática de quem circula pelo mundo, evitando transformar a matéria em mero resumo financeiro frio.",
       "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "O adeus a Raoni Metuktire: Como o líder Kayapó desenhou a diplomacia ambiental brasileira aos olhos do mundo",
-    "Degelo em Caracas: A anistia de 1.200 detidos e as novas tratativas de segurança entre Venezuela e Washington",
-    "Do papel à nuvem: O que muda para o viajante com a emissão do passaporte integrada ao Gov.br",
-    "OpenAI Skydive e o trabalho remoto: A computação por voz como salto para quem viaja trabalhando"
+    "Ataque aéreo a Kiev pós-troca de prisioneiros: o choque entre a diplomacia humanitária e a realidade bélica de inverno",
+    "Marco de Reciprocidade Econômica no Senado: o escudo legal brasileiro contra eventuais tarifas externas e o impacto no comércio exterior",
+    "Indulto papal e libertação de 700 detentos em Cuba: a diplomacia do Vaticano e os reflexos na conjuntura caribenha",
+    "Segregação patrimonial para criptoativos aprovada no Congresso: o que muda para o investidor e para o nômade digital no Brasil"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Polícia Federal integra solicitação de passaporte brasileiro à plataforma Gov.br",
-      "categoria": "Passaportes e Fronteiras",
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "O Legado de Raoni e a Projeção Climática do Brasil Além do Símbolo",
+      "categoria": "Geopolítica Ambiental",
       "nota_isencao": 95,
-      "texto_exemplo": "A emissão e o acompanhamento de passaportes para cidadãos brasileiros passam a ser realizados de forma integrada ao portal unificado Gov.br. A medida adotada pela Polícia Federal busca eliminar redundâncias de cadastro, diminuir o índice de inconsistências em dados civis e encurtar o tempo de espera no atendimento presencial. Para quem planeja viagens internacionais em 2027, o novo fluxo dispensa o preenchimento manual de formulários dispersos e centraliza taxas e agendamentos sob autenticação de nível prata ou ouro.",
-      "justificativa_excelencia": "Modelo de clareza, serviço prático voltado ao cidadão viajante, ausência total de viés partidário e absoluta precisão conceitual."
+      "texto_exemplo": "Em 15 de dezembro de 2026, a confirmação do falecimento do Cacique Raoni Metuktire, aos 94 anos, em decorrência de complicações de um quadro oncológico sob cuidados paliativos, repercutiu nas principais capitais do mundo. Líder maior do povo Kayapó e uma das figuras mais emblemáticas da defesa da floresta tropical, Raoni construiu, ao longo de mais de seis décadas, uma ponte inédita entre a resistência tradicional dos povos originários e os círculos decisórios da governança global.",
+      "justificativa_excelencia": "Modelo perfeito de sobriedade editorial: tratou a perda de uma figura histórica com dignidade factual, sem apelo melodramático e ressaltando sua relevância na diplomacia climática mundial."
+    },
+    {
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Banco Central Europeu anuncia novo design para as cédulas de euro com elementos da natureza",
+      "categoria": "Economia Global / Viagens",
+      "nota_isencao": 94,
+      "texto_exemplo": "O Banco Central Europeu revelou um novo visual para as notas de euro focado em pássaros e rios, substituindo pontes e edifícios abstratos. As novas cédulas, dotadas de tecnologia antifalsificação avançada, devem entrar em circulação gradual na década de 2030, redefinindo o elemento físico de troca utilizado por milhões de viajantes e residentes no bloco comunitário.",
+      "justificativa_excelencia": "Demonstra síntese elegante, exatidão nos prazos futuros sem gerar alarmismo cambial e tradução direta do impacto no bolso do explorador internacional."
     }
   ]
 }
