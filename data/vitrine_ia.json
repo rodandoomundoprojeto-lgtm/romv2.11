@@ -2,116 +2,221 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-18T09:42:04Z",
-  "batch_id": "20261218-0940",
+  "updatedAt": "2026-12-18T15:39:52Z",
+  "batch_id": "20261218-1539",
   "temas_ativos": [
     {
-      "slug": "banco-central-do-japao-eleva-juros-para-1-5-por-cento",
-      "titulo_tema": "Banco Central do Japão eleva juros para 1,5%, maior patamar desde 1995",
+      "slug": "raizen-conclui-recuperacao-extrajudicial-e-reestrutura-negocios",
+      "titulo_tema": "Raízen conclui processo de recuperação extrajudicial e reorganiza operações",
+      "titulo_curto": "Raízen conclui processo de recuperação extrajudicial e reorganiza operações",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T09:42:04Z",
-      "palavras_chave_busca": [
-        "japão",
-        "taxa de juros",
-        "bank of japan",
-        "boj",
-        "economia global",
-        "mercados financeiros",
-        "inflação"
-      ],
-      "gatilho_vitrine": "Destaque o impacto global da guinada monetária japonesa e suas repercussões nos fluxos de capital internacional e câmbio.",
-      "sintese_nerd": "O Banco Central do Japão elevou a taxa básica de juros para 1,5%, o nível mais alto em mais de três décadas, impulsionado por pressões inflacionárias e custos de energia. Essa mudança histórica afeta o carry trade global e reverbera nos mercados emergentes e na estabilidade financeira mundial.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
-    },
-    {
-      "slug": "fim-do-subsidio-ao-diesel-impacto-petrobras-mercado",
-      "titulo_tema": "Fim do subsídio ao diesel coloca em risco alívio fiscal e mexe com ações de petroleiras",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T09:42:04Z",
+      "relevancia_score": 88,
+      "urgencia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T15:39:52Z",
       "palavras_chave_busca": [
-        "diesel",
-        "subsídio",
-        "petrobras",
-        "governo federal",
-        "inflação",
-        "mercado de energia",
-        "prio"
+        "raízen",
+        "recuperação extrajudicial",
+        "mercado financeiro",
+        "energia"
       ],
-      "gatilho_vitrine": "Mostre como o encerramento do subsídio ao diesel impacta as contas públicas do governo e mexe com as margens das grandes distribuidoras.",
-      "sintese_nerd": "O término do subsídio de R$ 2,12 por litro ao diesel previsto para o final do mês pode gerar uma economia de bilhões mensais aos cofres públicos, mas pressiona a inflação de transportes e divide opiniões entre analistas de mercado. A medida mexe diretamente com o caixa da Petrobras e de concorrentes no setor de combustíveis.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
+      "palavras_chave": [
+        "raízen",
+        "recuperação extrajudicial",
+        "mercado financeiro",
+        "energia"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 e do InfoMoney, a Raízen concluiu sua recuperação extrajudicial com a formalização de aumento de capital e reestruturação de dívidas. A empresa passa agora a focar na segregação societária entre os negócios de energia e distribuição de combustíveis.",
+      "resumo_pulso": "Segundo apuração do G1 e do InfoMoney, a Raízen concluiu sua recuperação extrajudicial com a formalização de aumento de capital e reestruturação de dívidas. A empresa passa agora a focar na segregação societária entre os negócios de energia e distribuição de combustíveis.",
+      "sintese_nerd": "Modifica a dinâmica de negociação de ativos no mercado acionário e impacta o setor de biocombustíveis e energia.",
+      "impacto_pratico": "Modifica a dinâmica de negociação de ativos no mercado acionário e impacta o setor de biocombustíveis e energia.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml"
+      ],
+      "data_publicacao": "2026-12-18T15:28:45Z",
+      "updated_at": "2026-12-18T15:39:52Z"
     },
     {
-      "slug": "ucrania-desbloqueia-clusters-adesao-uniao-europeia",
-      "titulo_tema": "Ucrânia supera barreiras e desbloqueia clusters de adesão à União Europeia",
+      "slug": "sp-registra-terceiro-maior-volume-chuvas-dezembro",
+      "titulo_tema": "São Paulo registra terceiro maior volume de chuva em 24h para dezembro desde os anos 1960",
+      "titulo_curto": "São Paulo registra terceiro maior volume de chuva em 24h para dezembro desde os anos 1960",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-19T03:39:52Z",
+      "palavras_chave_busca": [
+        "chuvas são paulo",
+        "temporal",
+        "clima",
+        "alagamentos"
+      ],
+      "palavras_chave": [
+        "chuvas são paulo",
+        "temporal",
+        "clima",
+        "alagamentos"
+      ],
+      "gatilho_vitrine": "Conforme apuração do InfoMoney e órgãos de monitoramento, o estado de São Paulo acumulou o terceiro maior volume de chuvas em 24 horas para o mês de dezembro desde a década de 1960. O temporal gerou dezenas de pontos de alagamento e forte impacto na mobilidade urbana.",
+      "resumo_pulso": "Conforme apuração do InfoMoney e órgãos de monitoramento, o estado de São Paulo acumulou o terceiro maior volume de chuvas em 24 horas para o mês de dezembro desde a década de 1960. O temporal gerou dezenas de pontos de alagamento e forte impacto na mobilidade urbana.",
+      "sintese_nerd": "Afeta diretamente o trânsito, o deslocamento de moradores e a operação de serviços essenciais na capital paulista.",
+      "impacto_pratico": "Afeta diretamente o trânsito, o deslocamento de moradores e a operação de serviços essenciais na capital paulista.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/brasil/sp-registra-3o-maior-volume-de-chuva-em-24h-em-um-dezembro-desde-a-decada-de-1960/"
+      ],
+      "data_publicacao": "2026-12-18T15:16:18Z",
+      "updated_at": "2026-12-18T15:39:52Z"
+    },
+    {
+      "slug": "arrecadacao-federal-bate-recorde-r-253-bilhoes-novembro",
+      "titulo_tema": "Receita Federal: Arrecadação federal atinge recorde de R$ 253,9 bilhões em novembro",
+      "titulo_curto": "Receita Federal: Arrecadação federal atinge recorde de R$ 253,9 bilhões em novembro",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 95,
+      "urgencia_score": 92,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T15:39:52Z",
+      "palavras_chave_busca": [
+        "arrecadação federal",
+        "receita federal",
+        "contas públicas",
+        "economia brasil"
+      ],
+      "palavras_chave": [
+        "arrecadação federal",
+        "receita federal",
+        "contas públicas",
+        "economia brasil"
+      ],
+      "gatilho_vitrine": "Segundo dados oficiais divulgados pela Receita Federal e pela Agência Brasil, a arrecadação federal somou R$ 253,9 bilhões em novembro, registrando alta real de 6,84% em relação ao mesmo período do ano anterior. No acumulado de janeiro a novembro, o montante alcançou R$ 2,899 trilhões.",
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Receita Federal e pela Agência Brasil, a arrecadação federal somou R$ 253,9 bilhões em novembro, registrando alta real de 6,84% em relação ao mesmo período do ano anterior. No acumulado de janeiro a novembro, o montante alcançou R$ 2,899 trilhões.",
+      "sintese_nerd": "O desempenho reforça as estatísticas de caixa do governo federal e impacta as projeções para o encerramento do exercício fiscal.",
+      "impacto_pratico": "O desempenho reforça as estatísticas de caixa do governo federal e impacta as projeções para o encerramento do exercício fiscal.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+      ],
+      "data_publicacao": "2026-12-18T14:52:00Z",
+      "updated_at": "2026-12-18T15:39:52Z"
+    },
+    {
+      "slug": "eua-proibem-carros-chineses-impacto-global",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-20T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "EUA aprovam proibição de importação de veículos chineses",
+      "sintese_nerd": "A aprovação bipartidária nos EUA para banir veículos chineses marca uma escalada severa na guerra comercial tecnológica, forçando uma reconfiguração das rotas de exportação globais. Para o Brasil, o movimento sinaliza um risco de inundação de excedentes chineses no mercado interno e pressão por medidas similares de defesa comercial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Analisar o impacto da nova política protecionista dos EUA na cadeia global de suprimentos e na indústria automotiva brasileira.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T09:42:04Z",
       "palavras_chave_busca": [
-        "ucrânia",
-        "união europeia",
-        "expansão ue",
-        "geopolítica",
-        "reformas estruturais",
-        "diplomacia"
-      ],
-      "gatilho_vitrine": "Evidencie a guinada diplomática na integração europeia da Ucrânia e os desafios institucionais restantes.",
-      "sintese_nerd": "A União Europeia removeu os últimos entraves políticos para a integração ucraniana ao destravar os seis clusters de adesão, mudando o foco para exigentes reformas de Estado e de impulsionamento do Estado de Direito. O movimento consolida uma nova arquitetura geopolítica no Leste Europeu em meio aos conflitos regionais.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
+        "automoveis chineses",
+        "guerra comercial",
+        "donald trump",
+        "industria automobilistica",
+        "protecionismo",
+        "cadeia de suprimentos"
+      ]
     },
     {
-      "slug": "poderdata-revela-desaprovacao-dos-tres-poderes-da-republica",
-      "titulo_tema": "PoderData aponta alta desaprovação popular para STF, Senado e Câmara",
+      "slug": "regulacao-inteligencia-artificial-camara",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "Câmara dos Deputados debate regulação da Inteligência Artificial",
+      "sintese_nerd": "O Congresso brasileiro avança na discussão de um marco legal para a IA, buscando equilibrar a necessidade de inovação tecnológica com a proteção de dados e direitos fundamentais. A decisão impactará diretamente o ecossistema de startups e a governança digital no país.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Acompanhar a votação na Câmara sobre o marco regulatório da IA e seus impactos na inovação e direitos civis.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "inteligencia artificial",
+        "regulacao ia",
+        "camara dos deputados",
+        "projeto de lei",
+        "tecnologia",
+        "etica digital"
+      ]
+    },
+    {
+      "slug": "bancada-crista-camara-impacto-politico",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-21T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "Câmara aprova criação oficial da bancada cristã",
+      "sintese_nerd": "A formalização da bancada cristã altera a dinâmica de poder no Legislativo, conferindo peso institucional a um grupo com pautas conservadoras transversais. Isso deve impactar diretamente a agenda de costumes e a negociação de apoio ao governo em votações cruciais.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Monitorar a influência da nova bancada nas votações estruturais e na articulação política do Congresso.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Eleicoes"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T09:42:04Z",
       "palavras_chave_busca": [
-        "poderdata",
-        "stf",
-        "senado",
-        "câmara dos deputados",
-        "aprovação popular",
-        "crise institucional",
-        "congresso nacional"
-      ],
-      "gatilho_vitrine": "Analise os índices de avaliação das principais instituições brasileiras e o grau de polarização na percepção pública.",
-      "sintese_nerd": "Pesquisa do PoderData revela que os principais órgãos dos Poderes Executivo, Legislativo e Judiciário enfrentam taxas expressivas de desaprovação na opinião pública brasileira. O cenário reflete a insatisfação generalizada do eleitorado com o ritmo da política institucional e a polarização político-partidária.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
+        "bancada crista",
+        "camara dos deputados",
+        "politica brasileira",
+        "religiao e politica",
+        "liderancas partidarias"
+      ]
     },
     {
       "slug": "japao-aumenta-gastos-militares-recorde-410-bilhoes",
@@ -586,257 +691,121 @@
         "pib",
         "economia"
       ]
-    },
-    {
-      "slug": "reino-unido-andy-burnham-propoe-substituir-camara-dos-lordes-por-senado-eleito",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-18T08:41:33Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/18/o-que-e-a-camara-dos-lordes-do-reino-unido-primeiro-ministro-quer-senadores-eleitos-no-lugar.ghtml"
-      ],
-      "titulo_tema": "Reino Unido: Primeiro-ministro Andy Burnham detalha plano para substituir Câmara dos Lordes por Senado eleito",
-      "resumo_pulso": "Após anúncio inicial, o governo britânico detalhou o plano de dez anos para a transição da Câmara dos Lordes para um Senado eleito. A medida visa modernizar a estrutura parlamentar do Reino Unido, conforme reportado pelo G1 Mundo.",
-      "sintese_nerd": "Mudança estrutural profunda na governança britânica, com potenciais reflexos na estabilidade política e legislativa do país a longo prazo.",
-      "titulo_curto": "Reino Unido: Primeiro-ministro Andy Burnham detalha plano para substituir Câmara dos Lordes por Senado eleito",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "reino unido",
-        "parlamento",
-        "andy burnham",
-        "reforma política"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-17T14:01:48Z",
-      "gatilho_vitrine": "Após anúncio inicial, o governo britânico detalhou o plano de dez anos para a transição da Câmara dos Lordes para um Senado eleito. A medida visa modernizar a estrutura parlamentar do Reino Unido, conforme reportado pelo G1 Mundo.",
-      "impacto_pratico": "Mudança estrutural profunda na governança britânica, com potenciais reflexos na estabilidade política e legislativa do país a longo prazo.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "GB"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "reino unido",
-        "parlamento",
-        "andy burnham",
-        "reforma política"
-      ]
-    },
-    {
-      "slug": "banco-central-galipolo-desafio-fiscal-brb",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-17T14:06:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-        "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-pu-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml"
-      ],
-      "titulo_tema": "Galípolo diz que reequilíbrio fiscal é difícil e aponta foco em proteger clientes do BRB",
-      "resumo_pulso": "Segundo informações do G1 Economia, o presidente do Banco Central, Gabriel Galípolo, avaliou que o reequilíbrio das contas públicas enfrenta forte indexação e rigidez orçamentária, embora pacotes fiscais recentes tenham melhorado a percepção do mercado. Sobre o Banco Regional de Brasília (BRB), Galípolo afirmou que a prioridade é preservar correntistas e credores, minimizando riscos sistêmicos.",
-      "sintese_nerd": "Sinaliza a postura da autoridade monetária frente ao cenário fiscal brasileiro e à solidez de instituições financeiras regionais.",
-      "titulo_curto": "Galípolo diz que reequilíbrio fiscal é difícil e aponta foco em proteger clientes do BRB",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "banco central",
-        "gabriel galípolo",
-        "brb",
-        "contas públicas",
-        "economia"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-17T13:55:51Z",
-      "gatilho_vitrine": "Segundo informações do G1 Economia, o presidente do Banco Central, Gabriel Galípolo, avaliou que o reequilíbrio das contas públicas enfrenta forte indexação e rigidez orçamentária, embora pacotes fiscais recentes tenham melhorado a percepção do mercado. Sobre o Banco Regional de Brasília (BRB), Galípolo afirmou que a prioridade é preservar correntistas e credores, minimizando riscos sistêmicos.",
-      "impacto_pratico": "Sinaliza a postura da autoridade monetária frente ao cenário fiscal brasileiro e à solidez de instituições financeiras regionais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "banco central",
-        "gabriel galípolo",
-        "brb",
-        "contas públicas",
-        "economia"
-      ]
-    },
-    {
-      "slug": "governo-lula-torna-permanente-forca-nacional-sus",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-17T14:06:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml"
-      ],
-      "titulo_tema": "Governo federal sanciona lei que torna a Força Nacional do SUS permanente",
-      "resumo_pulso": "Conforme apuração do G1 Política, o presidente Luiz Inácio Lula da Silva sancionou projeto que institucionaliza a Força Nacional do Sistema Único de Saúde (FN-SUS) como estrutura permanente de atendimento a emergências sanitárias e desastres, superando o antigo modelo regulado por decretos temporários.",
-      "sintese_nerd": "Garante maior agilidade e previsibilidade jurídica e orçamentária para o emprego de equipes médicas em catástrofes e crises de saúde pública no país.",
-      "titulo_curto": "Governo federal sanciona lei que torna a Força Nacional do SUS permanente",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "sus",
-        "força nacional do sus",
-        "saúde pública",
-        "governo federal"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-12-17T13:35:42Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Política, o presidente Luiz Inácio Lula da Silva sancionou projeto que institucionaliza a Força Nacional do Sistema Único de Saúde (FN-SUS) como estrutura permanente de atendimento a emergências sanitárias e desastres, superando o antigo modelo regulado por decretos temporários.",
-      "impacto_pratico": "Garante maior agilidade e previsibilidade jurídica e orçamentária para o emprego de equipes médicas em catástrofes e crises de saúde pública no país.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 87,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "sus",
-        "força nacional do sus",
-        "saúde pública",
-        "governo federal"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "banco-central-do-japao-eleva-juros-para-1-5-por-cento",
-      "titulo_tema": "Banco Central do Japão eleva juros para 1,5%, maior patamar desde 1995",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T09:42:04Z",
-      "palavras_chave_busca": [
-        "japão",
-        "taxa de juros",
-        "bank of japan",
-        "boj",
-        "economia global",
-        "mercados financeiros",
-        "inflação"
-      ],
-      "gatilho_vitrine": "Destaque o impacto global da guinada monetária japonesa e suas repercussões nos fluxos de capital internacional e câmbio.",
-      "sintese_nerd": "O Banco Central do Japão elevou a taxa básica de juros para 1,5%, o nível mais alto em mais de três décadas, impulsionado por pressões inflacionárias e custos de energia. Essa mudança histórica afeta o carry trade global e reverbera nos mercados emergentes e na estabilidade financeira mundial.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
-    },
-    {
-      "slug": "fim-do-subsidio-ao-diesel-impacto-petrobras-mercado",
-      "titulo_tema": "Fim do subsídio ao diesel coloca em risco alívio fiscal e mexe com ações de petroleiras",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T09:42:04Z",
-      "palavras_chave_busca": [
-        "diesel",
-        "subsídio",
-        "petrobras",
-        "governo federal",
-        "inflação",
-        "mercado de energia",
-        "prio"
-      ],
-      "gatilho_vitrine": "Mostre como o encerramento do subsídio ao diesel impacta as contas públicas do governo e mexe com as margens das grandes distribuidoras.",
-      "sintese_nerd": "O término do subsídio de R$ 2,12 por litro ao diesel previsto para o final do mês pode gerar uma economia de bilhões mensais aos cofres públicos, mas pressiona a inflação de transportes e divide opiniões entre analistas de mercado. A medida mexe diretamente com o caixa da Petrobras e de concorrentes no setor de combustíveis.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
-    },
-    {
-      "slug": "ucrania-desbloqueia-clusters-adesao-uniao-europeia",
-      "titulo_tema": "Ucrânia supera barreiras e desbloqueia clusters de adesão à União Europeia",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T09:42:04Z",
-      "palavras_chave_busca": [
-        "ucrânia",
-        "união europeia",
-        "expansão ue",
-        "geopolítica",
-        "reformas estruturais",
-        "diplomacia"
-      ],
-      "gatilho_vitrine": "Evidencie a guinada diplomática na integração europeia da Ucrânia e os desafios institucionais restantes.",
-      "sintese_nerd": "A União Europeia removeu os últimos entraves políticos para a integração ucraniana ao destravar os seis clusters de adesão, mudando o foco para exigentes reformas de Estado e de impulsionamento do Estado de Direito. O movimento consolida uma nova arquitetura geopolítica no Leste Europeu em meio aos conflitos regionais.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
-    },
-    {
-      "slug": "poderdata-revela-desaprovacao-dos-tres-poderes-da-republica",
-      "titulo_tema": "PoderData aponta alta desaprovação popular para STF, Senado e Câmara",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T09:42:04Z",
-      "palavras_chave_busca": [
-        "poderdata",
-        "stf",
-        "senado",
-        "câmara dos deputados",
-        "aprovação popular",
-        "crise institucional",
-        "congresso nacional"
-      ],
-      "gatilho_vitrine": "Analise os índices de avaliação das principais instituições brasileiras e o grau de polarização na percepção pública.",
-      "sintese_nerd": "Pesquisa do PoderData revela que os principais órgãos dos Poderes Executivo, Legislativo e Judiciário enfrentam taxas expressivas de desaprovação na opinião pública brasileira. O cenário reflete a insatisfação generalizada do eleitorado com o ritmo da política institucional e a polarização político-partidária.",
-      "data_publicacao": "2026-12-18T09:42:04Z",
-      "updated_at": "2026-12-18T09:42:04Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "raizen-conclui-recuperacao-extrajudicial-e-reestrutura-negocios",
+      "titulo_curto": "Raízen conclui processo de recuperação extrajudicial e reorganiza operações",
+      "resumo_pulso": "Segundo apuração do G1 e do InfoMoney, a Raízen concluiu sua recuperação extrajudicial com a formalização de aumento de capital e reestruturação de dívidas. A empresa passa agora a focar na segregação societária entre os negócios de energia e distribuição de combustíveis.",
+      "impacto_pratico": "Modifica a dinâmica de negociação de ativos no mercado acionário e impacta o setor de biocombustíveis e energia.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Economia",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml"
+      ],
+      "palavras_chave": [
+        "Raízen",
+        "recuperação extrajudicial",
+        "mercado financeiro",
+        "energia"
+      ],
+      "data_publicacao": "2026-12-18T15:28:45Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Investimentos em energia solar, eólica e biocombustíveis aceleram transição energética no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/radar",
+          "motivo_conexao": "Relaciona reestruturações corporativas com o panorama de investimentos em energia no país."
+        }
+      ],
+      "expires_at": "2026-12-19T15:39:52Z",
+      "updated_at": "2026-12-18T15:39:52Z"
+    },
+    {
+      "slug": "sp-registra-terceiro-maior-volume-chuvas-dezembro",
+      "titulo_curto": "São Paulo registra terceiro maior volume de chuva em 24h para dezembro desde os anos 1960",
+      "resumo_pulso": "Conforme apuração do InfoMoney e órgãos de monitoramento, o estado de São Paulo acumulou o terceiro maior volume de chuvas em 24 horas para o mês de dezembro desde a década de 1960. O temporal gerou dezenas de pontos de alagamento e forte impacto na mobilidade urbana.",
+      "impacto_pratico": "Afeta diretamente o trânsito, o deslocamento de moradores e a operação de serviços essenciais na capital paulista.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/brasil/sp-registra-3o-maior-volume-de-chuva-em-24h-em-um-dezembro-desde-a-decada-de-1960/"
+      ],
+      "palavras_chave": [
+        "chuvas são paulo",
+        "temporal",
+        "clima",
+        "alagamentos"
+      ],
+      "data_publicacao": "2026-12-18T15:16:18Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Clima, Amazônia e Transição Energética",
+          "url_existente": "https://www.rodandoomundo.com.br/clima",
+          "motivo_conexao": "Contextualiza eventos climáticos extremos e o monitoramento meteorológico no Brasil."
+        }
+      ],
+      "expires_at": "2026-12-19T03:39:52Z",
+      "updated_at": "2026-12-18T15:39:52Z"
+    },
+    {
+      "slug": "arrecadacao-federal-bate-recorde-r-253-bilhoes-novembro",
+      "titulo_curto": "Receita Federal: Arrecadação federal atinge recorde de R$ 253,9 bilhões em novembro",
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Receita Federal e pela Agência Brasil, a arrecadação federal somou R$ 253,9 bilhões em novembro, registrando alta real de 6,84% em relação ao mesmo período do ano anterior. No acumulado de janeiro a novembro, o montante alcançou R$ 2,899 trilhões.",
+      "impacto_pratico": "O desempenho reforça as estatísticas de caixa do governo federal e impacta as projeções para o encerramento do exercício fiscal.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 92,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+      ],
+      "palavras_chave": [
+        "arrecadação federal",
+        "Receita Federal",
+        "contas públicas",
+        "economia brasil"
+      ],
+      "data_publicacao": "2026-12-18T14:52:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Complementa a análise sobre o desempenho das contas públicas e os indicadores fiscais do país."
+        }
+      ],
+      "expires_at": "2026-12-19T15:39:52Z",
+      "updated_at": "2026-12-18T15:39:52Z"
+    },
     {
       "slug": "japao-aumenta-gastos-militares-recorde-410-bilhoes",
       "categoria": "Geopolitica_Relacoes",
@@ -1235,82 +1204,6 @@
       ]
     },
     {
-      "slug": "reino-unido-andy-burnham-propoe-substituir-camara-dos-lordes-por-senado-eleito",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-18T08:41:33Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/18/o-que-e-a-camara-dos-lordes-do-reino-unido-primeiro-ministro-quer-senadores-eleitos-no-lugar.ghtml"
-      ],
-      "resumo_pulso": "Após anúncio inicial, o governo britânico detalhou o plano de dez anos para a transição da Câmara dos Lordes para um Senado eleito. A medida visa modernizar a estrutura parlamentar do Reino Unido, conforme reportado pelo G1 Mundo.",
-      "titulo_curto": "Reino Unido: Primeiro-ministro Andy Burnham detalha plano para substituir Câmara dos Lordes por Senado eleito",
-      "palavras_chave": [
-        "Reino Unido",
-        "Parlamento",
-        "Andy Burnham",
-        "Reforma Política"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-17T14:01:48Z",
-      "impacto_pratico": "Mudança estrutural profunda na governança britânica, com potenciais reflexos na estabilidade política e legislativa do país a longo prazo.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 6,
-      "paises_envolvidos": [
-        "GB"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza a reforma política britânica dentro do cenário global de mudanças nos sistemas democráticos.",
-          "titulo_existente": "Eleições e Democracia no Mundo"
-        }
-      ]
-    },
-    {
-      "slug": "banco-central-galipolo-desafio-fiscal-brb",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-17T14:06:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-        "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-pu-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml"
-      ],
-      "resumo_pulso": "Segundo informações do G1 Economia, o presidente do Banco Central, Gabriel Galípolo, avaliou que o reequilíbrio das contas públicas enfrenta forte indexação e rigidez orçamentária, embora pacotes fiscais recentes tenham melhorado a percepção do mercado. Sobre o Banco Regional de Brasília (BRB), Galípolo afirmou que a prioridade é preservar correntistas e credores, minimizando riscos sistêmicos.",
-      "titulo_curto": "Galípolo diz que reequilíbrio fiscal é difícil e aponta foco em proteger clientes do BRB",
-      "palavras_chave": [
-        "Banco Central",
-        "Gabriel Galípolo",
-        "BRB",
-        "Contas Públicas",
-        "Economia"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-17T13:55:51Z",
-      "impacto_pratico": "Sinaliza a postura da autoridade monetária frente ao cenário fiscal brasileiro e à solidez de instituições financeiras regionais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 10,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os desdobramentos sobre política monetária, estabilidade bancária e contas públicas no país.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
       "slug": "uniao-europeia-multa-tiktok-2-bilhoes-dolares-design-viciante",
       "categoria": "Ciencia_Clima",
       "ttl_horas": 24,
@@ -1350,43 +1243,6 @@
       ]
     },
     {
-      "slug": "governo-lula-torna-permanente-forca-nacional-sus",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T14:06:54Z",
-      "updated_at": "2026-12-17T14:06:54Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Política, o presidente Luiz Inácio Lula da Silva sancionou projeto que institucionaliza a Força Nacional do Sistema Único de Saúde (FN-SUS) como estrutura permanente de atendimento a emergências sanitárias e desastres, superando o antigo modelo regulado por decretos temporários.",
-      "titulo_curto": "Governo federal sanciona lei que torna a Força Nacional do SUS permanente",
-      "palavras_chave": [
-        "SUS",
-        "Força Nacional do SUS",
-        "Saúde Pública",
-        "Governo Federal"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-12-17T13:35:42Z",
-      "impacto_pratico": "Garante maior agilidade e previsibilidade jurídica e orçamentária para o emprego de equipes médicas em catástrofes e crises de saúde pública no país.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 87,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Relaciona-se com políticas públicas de fortalecimento da assistência e da infraestrutura de saúde no Brasil.",
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
-        }
-      ]
-    },
-    {
       "slug": "senado-aprova-mp-desenrola-3-prorrogacao-gas-do-povo",
       "categoria": "Economia_Comercio",
       "ttl_horas": 24,
@@ -1421,6 +1277,85 @@
           "motivo_conexao": "Ajuda a compreender como programas sociais e medidas de endividamento afetam o orçamento federal.",
           "titulo_existente": "O que é o Orçamento?"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "eua-proibem-carros-chineses-impacto-global",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-20T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "EUA aprovam proibição de importação de veículos chineses",
+      "sintese_nerd": "A aprovação bipartidária nos EUA para banir veículos chineses marca uma escalada severa na guerra comercial tecnológica, forçando uma reconfiguração das rotas de exportação globais. Para o Brasil, o movimento sinaliza um risco de inundação de excedentes chineses no mercado interno e pressão por medidas similares de defesa comercial.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Analisar o impacto da nova política protecionista dos EUA na cadeia global de suprimentos e na indústria automotiva brasileira.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "automoveis chineses",
+        "guerra comercial",
+        "donald trump",
+        "industria automobilistica",
+        "protecionismo",
+        "cadeia de suprimentos"
+      ]
+    },
+    {
+      "slug": "regulacao-inteligencia-artificial-camara",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "Câmara dos Deputados debate regulação da Inteligência Artificial",
+      "sintese_nerd": "O Congresso brasileiro avança na discussão de um marco legal para a IA, buscando equilibrar a necessidade de inovação tecnológica com a proteção de dados e direitos fundamentais. A decisão impactará diretamente o ecossistema de startups e a governança digital no país.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Acompanhar a votação na Câmara sobre o marco regulatório da IA e seus impactos na inovação e direitos civis.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Cultura"
+      ],
+      "palavras_chave_busca": [
+        "inteligencia artificial",
+        "regulacao ia",
+        "camara dos deputados",
+        "projeto de lei",
+        "tecnologia",
+        "etica digital"
+      ]
+    },
+    {
+      "slug": "bancada-crista-camara-impacto-politico",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-21T10:05:36Z",
+      "updated_at": "2026-12-18T10:05:36Z",
+      "titulo_tema": "Câmara aprova criação oficial da bancada cristã",
+      "sintese_nerd": "A formalização da bancada cristã altera a dinâmica de poder no Legislativo, conferindo peso institucional a um grupo com pautas conservadoras transversais. Isso deve impactar diretamente a agenda de costumes e a negociação de apoio ao governo em votações cruciais.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T10:05:36Z",
+      "gatilho_vitrine": "Monitorar a influência da nova bancada nas votações estruturais e na articulação política do Congresso.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "bancada crista",
+        "camara dos deputados",
+        "politica brasileira",
+        "religiao e politica",
+        "liderancas partidarias"
       ]
     }
   ]
