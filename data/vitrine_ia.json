@@ -2,86 +2,233 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-18T00:38:54Z",
-  "batch_id": "20261218-0038",
+  "updatedAt": "2026-12-18T02:05:08Z",
+  "batch_id": "20261218-0204",
   "temas_ativos": [
     {
-      "slug": "crise-hormuz-petroleo-navios-atacados",
-      "titulo_tema": "Escalada no Estreito de Hormuz atinge recorde de navios petroleiros atacados",
+      "slug": "congresso-nacional-aprova-orcamento-2027-com-despesas-7-trilhoes",
+      "titulo_tema": "Congresso Nacional aprova Orçamento de 2027 com despesas estimadas em R$ 7,5 trilhões",
+      "titulo_curto": "Congresso Nacional aprova Orçamento de 2027 com despesas estimadas em R$ 7,5 trilhões",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 97,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T02:05:08Z",
+      "palavras_chave_busca": [
+        "orçamento 2027",
+        "congresso nacional",
+        "salário mínimo",
+        "emendas parlamentares",
+        "economia"
+      ],
+      "palavras_chave": [
+        "orçamento 2027",
+        "congresso nacional",
+        "salário mínimo",
+        "emendas parlamentares",
+        "economia"
+      ],
+      "gatilho_vitrine": "Segundo apuração da Agência Gov e do G1, o Congresso Nacional aprovou em sessão conjunta o Projeto de Lei Orçamentária Anual de 2027, prevendo despesas totais de R$ 7,5 trilhões e fixando o salário mínimo em R$ 1.743. O texto consolidado também estabelece recorde de R$ 68,7 bilhões em recursos sob influência de emendas parlamentares.",
+      "resumo_pulso": "Segundo apuração da Agência Gov e do G1, o Congresso Nacional aprovou em sessão conjunta o Projeto de Lei Orçamentária Anual de 2027, prevendo despesas totais de R$ 7,5 trilhões e fixando o salário mínimo em R$ 1.743. O texto consolidado também estabelece recorde de R$ 68,7 bilhões em recursos sob influência de emendas parlamentares.",
+      "sintese_nerd": "Define o planejamento financeiro do governo federal, o valor do salário mínimo para o próximo ano e o volume de recursos direcionados por parlamentares.",
+      "impacto_pratico": "Define o planejamento financeiro do governo federal, o valor do salário mínimo para o próximo ano e o volume de recursos direcionados por parlamentares.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Gov (Planalto)",
+        "G1 Política",
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+        "https://g1.globo.com/politica/noticia/2026-12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+      ],
+      "data_publicacao": "2026-12-18T01:41:00Z",
+      "updated_at": "2026-12-18T02:05:08Z"
+    },
+    {
+      "slug": "crise-petroleo-hormuz-impacto-global",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Escalada no Estreito de Hormuz: Ataque recorde a petroleiros",
+      "sintese_nerd": "O ataque recorde a oito petroleiros no Estreito de Hormuz ameaça o fluxo global de energia, elevando o risco de choque de oferta. Para o Brasil, o cenário pressiona o preço dos combustíveis e a inflação, exigindo atenção redobrada da Petrobras e do Banco Central.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Monitorar impacto imediato nos preços do barril e volatilidade cambial no Brasil.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
       "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "estreito de hormuz",
+        "preço do petróleo",
+        "crise no oriente médio",
+        "segurança energética",
+        "geopolítica do petróleo",
+        "brent"
+      ]
+    },
+    {
+      "slug": "conflito-stf-tse-diplomacao-dallagnol",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-20T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Guerra de liminares: STF e TSE em conflito sobre diplomação de Deltan Dallagnol",
+      "sintese_nerd": "A decisão do ministro Luiz Fux de suspender a ordem do TSE cria um impasse institucional inédito sobre a diplomação de parlamentares. O caso expõe a fragilidade das regras eleitorais e o atrito crescente entre as instâncias do Judiciário brasileiro.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Destacar a insegurança jurídica institucional e o choque de competências entre cortes superiores.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "deltan dallagnol",
+        "luiz fux",
+        "tse",
+        "stf",
+        "diplomação",
+        "justiça eleitoral"
+      ]
+    },
+    {
+      "slug": "congresso-derruba-vetos-lula-impacto-fiscal",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-21T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Congresso derruba 18 vetos presidenciais e altera cenário fiscal",
+      "sintese_nerd": "A derrubada de vetos que incluem reajustes salariais e flexibilizações trabalhistas sinaliza uma perda de controle do Executivo sobre a pauta econômica. O movimento pressiona o orçamento de 2027 e desafia a meta de equilíbrio fiscal do governo.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Analisar o impacto orçamentário das decisões do Legislativo frente ao esforço fiscal do governo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "vetos presidenciais",
+        "congresso nacional",
+        "orçamento 2027",
+        "política fiscal",
+        "servidores públicos",
+        "clt"
+      ]
+    },
+    {
+      "slug": "fux-manda-restabelecer-validade-diplomacao-deltan-dallagnol",
+      "titulo_tema": "STF: Luiz Fux determina restabelecimento da diplomação de Deltan Dallagnol como senador",
+      "titulo_curto": "STF: Luiz Fux determina restabelecimento da diplomação de Deltan Dallagnol como senador",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T00:38:54Z",
+      "relevancia_score": 93,
+      "urgencia_score": 91,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T02:05:08Z",
       "palavras_chave_busca": [
-        "estreito de hormuz",
-        "petroleiros",
-        "crise no oriente médio",
-        "preço do petróleo",
-        "guerra irã",
-        "impacto econômico global"
-      ],
-      "gatilho_vitrine": "Acompanhe o impacto da crise energética global na inflação e nos preços dos combustíveis no Brasil.",
-      "sintese_nerd": "O ataque recorde a oito petroleiros em 24 horas no Estreito de Hormuz pressiona a cadeia logística global de energia e ameaça disparar os preços internacionais do petróleo. Para o Brasil, o choque nos custos de refino e frete pode repercutir diretamente na inflação interna e nas decisões de política monetária.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
-    },
-    {
-      "slug": "stf-reforma-tributaria-cbs-ibs",
-      "titulo_tema": "STF forma maioria para manter cronograma de aplicação da CBS e IBS",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T00:38:54Z",
-      "palavras_chave_busca": [
-        "reforma tributária",
+        "deltan dallagnol",
         "stf",
-        "cbs",
-        "ibs",
-        "dias toffoli",
-        "cronograma tributário"
+        "luiz fux",
+        "diplomação",
+        "senado federal"
       ],
-      "gatilho_vitrine": "Entenda as mudanças no sistema tributário brasileiro com a entrada em vigor da nova contribuição em janeiro.",
-      "sintese_nerd": "A decisão do Supremo Tribunal Federal de manter o cronograma da reforma tributária garante a vigência da CBS já a partir de 1º de janeiro. Essa transição altera a dinâmica fiscal das empresas brasileiras e exige adaptações rápidas na contabilidade e no planejamento financeiro nacional.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
+      "palavras_chave": [
+        "deltan dallagnol",
+        "stf",
+        "luiz fux",
+        "diplomação",
+        "senado federal"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil e do JOTA, o ministro do STF Luiz Fux determinou que o TRE do Paraná restabeleça a validade da diplomação de Deltan Dallagnol. Na decisão, Fux apontou que a suspensão anterior decretada pelo ministro Flávio Dino feria o princípio de juízo natural.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do JOTA, o ministro do STF Luiz Fux determinou que o TRE do Paraná restabeleça a validade da diplomação de Deltan Dallagnol. Na decisão, Fux apontou que a suspensão anterior decretada pelo ministro Flávio Dino feria o princípio de juízo natural.",
+      "sintese_nerd": "Modifica o status político do ex-procurador e repercute nas instâncias superiores do Judiciário e da Justiça Eleitoral.",
+      "impacto_pratico": "Modifica o status político do ex-procurador e repercute nas instâncias superiores do Judiciário e da Justiça Eleitoral.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "JOTA Info",
+        "BBC News Brasil"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+        "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador"
+      ],
+      "data_publicacao": "2026-12-18T00:56:07Z",
+      "updated_at": "2026-12-18T02:05:08Z"
     },
     {
-      "slug": "congresso-derruba-vetos-reajuste-servidores",
-      "titulo_tema": "Congresso derruba vetos e confirma reajustes a servidores e impacto no Orçamento",
+      "slug": "ministerio-saude-registra-queda-mortalidade-bebes-virus-sincicial",
+      "titulo_tema": "Ministério da Saúde aponta redução de 38% em mortes de bebês por vírus sincicial em 2026",
+      "titulo_curto": "Ministério da Saúde aponta redução de 38% em mortes de bebês por vírus sincicial em 2026",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Cultura",
+      "categoria": "Sociedade_Cultura",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T00:38:54Z",
+      "rota_editoria": "/cultura",
+      "relevancia_score": 86,
+      "urgencia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T02:05:08Z",
       "palavras_chave_busca": [
-        "congresso nacional",
-        "vetos presidenciais",
-        "reajuste servidores",
-        "orçamento de 2027",
-        "esforço fiscal"
+        "ministério da saúde",
+        "vírus sincicial respiratório",
+        "sus",
+        "saúde infantil",
+        "vsr"
       ],
-      "gatilho_vitrine": "Veja como a derrubada de vetos pelo Congresso mexe com as contas públicas e o Orçamento do próximo ano.",
-      "sintese_nerd": "A derrubada de 17 vetos presidenciais pelo Congresso garante novos reajustes a servidores do Judiciário e de outras esferas, desafiando a meta de esforço fiscal do governo. O descompasso entre despesas obrigatórias e receitas pressiona a discussão sobre a sustentabilidade do Orçamento federal.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
+      "palavras_chave": [
+        "ministério da saúde",
+        "vírus sincicial respiratório",
+        "sus",
+        "saúde infantil",
+        "vsr"
+      ],
+      "gatilho_vitrine": "Segundo dados oficiais divulgados pela Agência Brasil, o país registrou uma queda de 38,6% nas mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) no SUS em 2026, na comparação com o ano anterior. Os casos graves da infecção também recuaram mais de 44% no período.",
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o país registrou uma queda de 38,6% nas mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) no SUS em 2026, na comparação com o ano anterior. Os casos graves da infecção também recuaram mais de 44% no período.",
+      "sintese_nerd": "Indica melhora nos indicadores de saúde infantil e eficácia das medidas preventivas adotadas na rede pública.",
+      "impacto_pratico": "Indica melhora nos indicadores de saúde infantil e eficácia das medidas preventivas adotadas na rede pública.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026"
+      ],
+      "data_publicacao": "2026-12-18T00:15:00Z",
+      "updated_at": "2026-12-18T02:05:08Z"
     },
     {
       "slug": "congresso-nacional-derruba-vetos-reajustes-servidores",
@@ -647,134 +794,129 @@
         "conta de luz",
         "economia"
       ]
-    },
-    {
-      "slug": "camex-zera-tarifas-preservativos-femininos-simuladores-medicos",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T00:47:59Z",
-      "updated_at": "2026-12-17T00:47:59Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas"
-      ],
-      "titulo_tema": "Governo zera Imposto de Importação para preservativos femininos e simuladores médicos",
-      "resumo_pulso": "Conforme dados da Agência Brasil, a Câmara de Comércio Exterior (Gecex-Camex) aprovou a zeragem da alíquota de importação para preservativos femininos e simuladores médicos de alta fidelidade até o fim do próximo ano. A medida reduz os custos de aquisição desses itens essenciais para a saúde pública.",
-      "sintese_nerd": "A redução a zero das tarifas de importação barateia insumos médicos e de saúde, facilitando o acesso a tecnologias de simulação e produtos preventivos no mercado brasileiro.",
-      "titulo_curto": "Governo zera Imposto de Importação para preservativos femininos e simuladores médicos",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "importação",
-        "camex",
-        "saúde",
-        "impostos"
-      ],
-      "urgencia_score": 75,
-      "data_publicacao": "2026-12-16T23:45:00Z",
-      "gatilho_vitrine": "Conforme dados da Agência Brasil, a Câmara de Comércio Exterior (Gecex-Camex) aprovou a zeragem da alíquota de importação para preservativos femininos e simuladores médicos de alta fidelidade até o fim do próximo ano. A medida reduz os custos de aquisição desses itens essenciais para a saúde pública.",
-      "impacto_pratico": "A redução a zero das tarifas de importação barateia insumos médicos e de saúde, facilitando o acesso a tecnologias de simulação e produtos preventivos no mercado brasileiro.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 82,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "importação",
-        "camex",
-        "saúde",
-        "impostos"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "crise-hormuz-petroleo-navios-atacados",
-      "titulo_tema": "Escalada no Estreito de Hormuz atinge recorde de navios petroleiros atacados",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T00:38:54Z",
-      "palavras_chave_busca": [
-        "estreito de hormuz",
-        "petroleiros",
-        "crise no oriente médio",
-        "preço do petróleo",
-        "guerra irã",
-        "impacto econômico global"
-      ],
-      "gatilho_vitrine": "Acompanhe o impacto da crise energética global na inflação e nos preços dos combustíveis no Brasil.",
-      "sintese_nerd": "O ataque recorde a oito petroleiros em 24 horas no Estreito de Hormuz pressiona a cadeia logística global de energia e ameaça disparar os preços internacionais do petróleo. Para o Brasil, o choque nos custos de refino e frete pode repercutir diretamente na inflação interna e nas decisões de política monetária.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
-    },
-    {
-      "slug": "stf-reforma-tributaria-cbs-ibs",
-      "titulo_tema": "STF forma maioria para manter cronograma de aplicação da CBS e IBS",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-21T00:38:54Z",
-      "palavras_chave_busca": [
-        "reforma tributária",
-        "stf",
-        "cbs",
-        "ibs",
-        "dias toffoli",
-        "cronograma tributário"
-      ],
-      "gatilho_vitrine": "Entenda as mudanças no sistema tributário brasileiro com a entrada em vigor da nova contribuição em janeiro.",
-      "sintese_nerd": "A decisão do Supremo Tribunal Federal de manter o cronograma da reforma tributária garante a vigência da CBS já a partir de 1º de janeiro. Essa transição altera a dinâmica fiscal das empresas brasileiras e exige adaptações rápidas na contabilidade e no planejamento financeiro nacional.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
-    },
-    {
-      "slug": "congresso-derruba-vetos-reajuste-servidores",
-      "titulo_tema": "Congresso derruba vetos e confirma reajustes a servidores e impacto no Orçamento",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-20T00:38:54Z",
-      "palavras_chave_busca": [
-        "congresso nacional",
-        "vetos presidenciais",
-        "reajuste servidores",
-        "orçamento de 2027",
-        "esforço fiscal"
-      ],
-      "gatilho_vitrine": "Veja como a derrubada de vetos pelo Congresso mexe com as contas públicas e o Orçamento do próximo ano.",
-      "sintese_nerd": "A derrubada de 17 vetos presidenciais pelo Congresso garante novos reajustes a servidores do Judiciário e de outras esferas, desafiando a meta de esforço fiscal do governo. O descompasso entre despesas obrigatórias e receitas pressiona a discussão sobre a sustentabilidade do Orçamento federal.",
-      "data_publicacao": "2026-12-18T00:38:54Z",
-      "updated_at": "2026-12-18T00:38:54Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "congresso-nacional-aprova-orcamento-2027-com-despesas-7-trilhoes",
+      "titulo_curto": "Congresso Nacional aprova Orçamento de 2027 com despesas estimadas em R$ 7,5 trilhões",
+      "resumo_pulso": "Segundo apuração da Agência Gov e do G1, o Congresso Nacional aprovou em sessão conjunta o Projeto de Lei Orçamentária Anual de 2027, prevendo despesas totais de R$ 7,5 trilhões e fixando o salário mínimo em R$ 1.743. O texto consolidado também estabelece recorde de R$ 68,7 bilhões em recursos sob influência de emendas parlamentares.",
+      "impacto_pratico": "Define o planejamento financeiro do governo federal, o valor do salário mínimo para o próximo ano e o volume de recursos direcionados por parlamentares.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 97,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Gov (Planalto)",
+        "G1 Política",
+        "Agência Senado"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+        "https://g1.globo.com/politica/noticia/2026-12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+      ],
+      "palavras_chave": [
+        "Orçamento 2027",
+        "Congresso Nacional",
+        "Salário Mínimo",
+        "Emendas Parlamentares",
+        "Economia"
+      ],
+      "data_publicacao": "2026-12-18T01:41:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é o Orçamento?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
+          "motivo_conexao": "Explica como o planejamento das contas públicas e os recursos federais são distribuídos entre as prioridades do Estado."
+        }
+      ],
+      "expires_at": "2026-12-19T02:05:08Z",
+      "updated_at": "2026-12-18T02:05:08Z"
+    },
+    {
+      "slug": "fux-manda-restabelecer-validade-diplomacao-deltan-dallagnol",
+      "titulo_curto": "STF: Luiz Fux determina restabelecimento da diplomação de Deltan Dallagnol como senador",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do JOTA, o ministro do STF Luiz Fux determinou que o TRE do Paraná restabeleça a validade da diplomação de Deltan Dallagnol. Na decisão, Fux apontou que a suspensão anterior decretada pelo ministro Flávio Dino feria o princípio de juízo natural.",
+      "impacto_pratico": "Modifica o status político do ex-procurador e repercute nas instâncias superiores do Judiciário e da Justiça Eleitoral.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 91,
+      "relevancia_score": 93,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "JOTA Info",
+        "BBC News Brasil"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+        "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador"
+      ],
+      "palavras_chave": [
+        "Deltan Dallagnol",
+        "STF",
+        "Luiz Fux",
+        "Diplomação",
+        "Senado Federal"
+      ],
+      "data_publicacao": "2026-12-18T00:56:07Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextua as decisões do Supremo Tribunal Federal e suas implicações institucionais no cenário político brasileiro."
+        }
+      ],
+      "expires_at": "2026-12-19T02:05:08Z",
+      "updated_at": "2026-12-18T02:05:08Z"
+    },
+    {
+      "slug": "ministerio-saude-registra-queda-mortalidade-bebes-virus-sincicial",
+      "titulo_curto": "Ministério da Saúde aponta redução de 38% em mortes de bebês por vírus sincicial em 2026",
+      "resumo_pulso": "Segundo dados oficiais divulgados pela Agência Brasil, o país registrou uma queda de 38,6% nas mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) no SUS em 2026, na comparação com o ano anterior. Os casos graves da infecção também recuaram mais de 44% no período.",
+      "impacto_pratico": "Indica melhora nos indicadores de saúde infantil e eficácia das medidas preventivas adotadas na rede pública.",
+      "categoria": "Sociedade_Cultura",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 82,
+      "relevancia_score": 86,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026"
+      ],
+      "palavras_chave": [
+        "Ministério da Saúde",
+        "Vírus Sincicial Respiratório",
+        "SUS",
+        "Saúde Infantil",
+        "VSR"
+      ],
+      "data_publicacao": "2026-12-18T00:15:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica",
+          "url_existente": "https://www.rodandoomundo.com.br/saude",
+          "motivo_conexao": "Acompanha as políticas públicas e os impactos de programas de atendimento no Sistema Único de Saúde."
+        }
+      ],
+      "expires_at": "2026-12-19T02:05:08Z",
+      "updated_at": "2026-12-18T02:05:08Z"
+    },
     {
       "slug": "congresso-nacional-derruba-vetos-reajustes-servidores",
       "categoria": "Economia_Comercio",
@@ -1325,37 +1467,86 @@
           "titulo_existente": "O que é o Orçamento?"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "crise-petroleo-hormuz-impacto-global",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-19T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Escalada no Estreito de Hormuz: Ataque recorde a petroleiros",
+      "sintese_nerd": "O ataque recorde a oito petroleiros no Estreito de Hormuz ameaça o fluxo global de energia, elevando o risco de choque de oferta. Para o Brasil, o cenário pressiona o preço dos combustíveis e a inflação, exigindo atenção redobrada da Petrobras e do Banco Central.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Monitorar impacto imediato nos preços do barril e volatilidade cambial no Brasil.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 98,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "estreito de hormuz",
+        "preço do petróleo",
+        "crise no oriente médio",
+        "segurança energética",
+        "geopolítica do petróleo",
+        "brent"
+      ]
     },
     {
-      "slug": "camex-zera-tarifas-preservativos-femininos-simuladores-medicos",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-18T00:47:59Z",
-      "updated_at": "2026-12-17T00:47:59Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas"
+      "slug": "conflito-stf-tse-diplomacao-dallagnol",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-20T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Guerra de liminares: STF e TSE em conflito sobre diplomação de Deltan Dallagnol",
+      "sintese_nerd": "A decisão do ministro Luiz Fux de suspender a ordem do TSE cria um impasse institucional inédito sobre a diplomação de parlamentares. O caso expõe a fragilidade das regras eleitorais e o atrito crescente entre as instâncias do Judiciário brasileiro.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Destacar a insegurança jurídica institucional e o choque de competências entre cortes superiores.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
       ],
-      "resumo_pulso": "Conforme dados da Agência Brasil, a Câmara de Comércio Exterior (Gecex-Camex) aprovou a zeragem da alíquota de importação para preservativos femininos e simuladores médicos de alta fidelidade até o fim do próximo ano. A medida reduz os custos de aquisição desses itens essenciais para a saúde pública.",
-      "titulo_curto": "Governo zera Imposto de Importação para preservativos femininos e simuladores médicos",
-      "palavras_chave": [
-        "importação",
-        "Camex",
-        "saúde",
-        "impostos"
+      "palavras_chave_busca": [
+        "deltan dallagnol",
+        "luiz fux",
+        "tse",
+        "stf",
+        "diplomação",
+        "justiça eleitoral"
+      ]
+    },
+    {
+      "slug": "congresso-derruba-vetos-lula-impacto-fiscal",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-21T01:02:58Z",
+      "updated_at": "2026-12-18T01:02:58Z",
+      "titulo_tema": "Congresso derruba 18 vetos presidenciais e altera cenário fiscal",
+      "sintese_nerd": "A derrubada de vetos que incluem reajustes salariais e flexibilizações trabalhistas sinaliza uma perda de controle do Executivo sobre a pauta econômica. O movimento pressiona o orçamento de 2027 e desafia a meta de equilíbrio fiscal do governo.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-18T01:02:58Z",
+      "gatilho_vitrine": "Analisar o impacto orçamentário das decisões do Legislativo frente ao esforço fiscal do governo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "urgencia_score": 75,
-      "data_publicacao": "2026-12-16T23:45:00Z",
-      "impacto_pratico": "A redução a zero das tarifas de importação barateia insumos médicos e de saúde, facilitando o acesso a tecnologias de simulação e produtos preventivos no mercado brasileiro.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 82,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": []
+      "palavras_chave_busca": [
+        "vetos presidenciais",
+        "congresso nacional",
+        "orçamento 2027",
+        "política fiscal",
+        "servidores públicos",
+        "clt"
+      ]
     }
   ]
 }
