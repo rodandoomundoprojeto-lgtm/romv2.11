@@ -1,60 +1,60 @@
 {
-  "batch_data": "2026-12-18",
-  "gerado_em": "2026-12-18T13:12:59.516188+00:00",
+  "batch_data": "2026-12-19",
+  "gerado_em": "2026-12-19T12:41:02.060100+00:00",
   "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "todos",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Vedação à Monotematização Orçamentária",
-      "instrucao_prompt": "Fica terminantemente vedada a aprovação de mais de uma coluna no mesmo ciclo sobre desdobramentos de votações fiscais/orçamentárias do Congresso Nacional. Priorize diversidade geográfica e eixos temáticos internacionais (geopolítica, tecnologia, fronteiras e cadeias globais).",
+      "titulo_regra": "Filtro Severo de Pautas Domésticas",
+      "instrucao_prompt": "Rejeitar sumariamente despachos de bastidores partidários (filiações, congressos de legendas) e portarias burocráticas locais que não apresentem impacto econômico macro, regulatório ou de mobilidade transfronteiriça para o leitor.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Clichês Jornalísticos Gastos",
-      "instrucao_prompt": "Elimine em absoluto chavões analíticos como 'O Xadrez de...', 'Cenário nebuloso', 'No bolso do cidadão', 'A conta oculta' e fórmulas análogas. Adote terminologia analítica direta, rigorosa e precisa nos títulos e aberturas.",
+      "titulo_regra": "Conexão Obrigatória de Logística e Aeroportos",
+      "instrucao_prompt": "Ao cobrir dados de infraestrutura, saúde pública ou sazonalidade festiva, incluir obrigatoriamente um parágrafo que vincule a informação à malha de transportes, fronteiras ou planejamento do viajante.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Encadeamento Causa-Reação em Defesa Internacional",
-      "instrucao_prompt": "Ao reportar rearmamento ou novos orçamentos de defesa (como o do Japão), busque imediatamente nos feeds a reação das capitais limítrofes (Pequim, Seul, Pyongyang) para evitar relatar atos unilaterais desprovidos do atrito geopolítico circundante.",
-      "prioridade": 4
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Veto a Fórmulas Retóricas de Orçamento",
+      "instrucao_prompt": "Eliminar expressões gastas como 'nó histórico da governabilidade', 'cenário nebuloso' e 'resta saber se'. Iniciar os ensaios diretamente na frieza dos mecanismos institucionais e números auditados.",
+      "prioridade": 3
     },
     {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Prática com Viagens e Câmbio Global",
-      "instrucao_prompt": "Toda apuração econômica ou regulatória internacional (tarifas alfandegárias, restrições automotivas ou multas a Big Techs) deve incorporar o vetor de impacto concreto: flutuação cambial (Dólar/Euro), restrições de mobilidade ou funcionamento de serviços ao consumidor internacional.",
-      "prioridade": 3
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Vigilância Ativa de Missões de Paz e Espaço Aéreo",
+      "instrucao_prompt": "Monitorar incidentes envolvendo forças de manutenção da paz (UNIFIL/UNDOF) e restrições a voos comerciais civis no Oriente Médio e Leste Europeu com prioridade máxima sobre soft news.",
+      "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Escalada no Mar Negro: O ataque à Ponte da Crimeia, a reação de Moscou e a blindagem das rotas mercantes e aéreas na Eurásia.",
-    "O Japão sob a Doutrina de 'Conflito Prolongado': Como a resposta militar de Tóquio reconfigura o equilíbrio com Pequim e Pyongyang.",
-    "A Fronteira Médica Espanhola: O que o transplante pediátrico de pulmão de 8 cm ensina ao mundo sobre inovação e doação de órgãos.",
-    "Guerra Tarifária Automotiva: O veto de duas décadas dos EUA a veículos chineses e a bifurcação das cadeias de valor ocidentais e asiáticas."
+    "Operação de Fim de Ano nos Hubs Aeroportuários Brasileiros: Logística dos 8,5 milhões de passageiros e gargalos na imigração",
+    "Guerra Tecnológica EUA-Ásia: A inclusão da Megaspeed na lista de restrições comerciais e o efeito nos preços de hardware global",
+    "A Crise de Sucessão na ONU: O impasse das superpotências e o papel de Catherine Pollard na transição interina",
+    "O Triângulo Coreia-Japão-EUA: Pressão tarifária de Trump e o novo orçamento de defesa japonês"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "União Europeia aplica multa recorde de US$ 2 bilhões ao TikTok por design viciante",
-      "categoria": "Tecnologia & Regulação Global",
-      "nota_isencao": 94,
-      "texto_exemplo": "A Comissão Europeia oficializou sanção de US$ 2 bilhões contra o TikTok, concluindo que mecanismos algorítmicos voltados à retenção compulsiva infringem o Digital Services Act (DSA). A deliberação estipula prazos peremptórios para desativação de loops comportamentais em território comunitário, criando precedente vinculante para aplicativos de entretenimento no mercado único europeu.",
-      "justificativa_excelencia": "Demonstra concisão cirúrgica, neutralidade estrita, ausência de dramatizações vazias e imediata contextualização regulatória com reflexos para usuários e plataformas transnacionais."
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Limites Institucionais e Convergências Econômicas na Nova Arquitetura Global",
+      "categoria": "Geopolítica e Câmbio",
+      "nota_isencao": 95,
+      "texto_exemplo": "A movimentação política em Washington para o novo ciclo governamental tem mobilizado chancelarias, mercados financeiros e gabinetes estratégicos em todo o globo. No centro das atenções estão diretrizes voltadas a tarifas comerciais, imigração e sanções econômicas que buscam redesenhar o comércio exterior americano. No entanto, análises aprofundadas revelam que o ímpeto político do Executivo esbarra nos contrapesos institucionais do Congresso e nos acordos de livre comércio pré-existentes, exigindo dos investidores e viajantes internacionais uma gestão cambial pragmática em vez de reações alavancadas pelo pânico de manchetes.",
+      "justificativa_excelencia": "Modelo paradigmático da linha editorial do RoM: une precisão conceitual das restrições constitucionais em Washington à orientação financeira e cambial concreta para o cidadão global."
     },
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "O Xadrez da OMC: O Contencioso do Brasil Contra Tarifas dos EUA e os Limites do Multilateralismo",
-      "categoria": "Geopolítica & Comércio Exterior",
-      "nota_isencao": 93,
-      "texto_exemplo": "A recente decisão da Organização Mundial do Comércio (OMC) de constituir formalmente um painel arbitral para examinar as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros recoloca o multilateralismo no centro das atenções diplomáticas e econômicas. O avanço processual, consolidado após um segundo pedido apresentado pelo governo brasileiro — que superou o bloqueio inicial exercido por Washington —, expõe as tensões entre políticas industriais protecionistas e os compromissos vinculantes do comércio internacional.",
-      "justificativa_excelencia": "Profundidade analítica exemplar sobre direito internacional público e comércio exterior; apesar do vício no termo 'xadrez' no título, a articulação estrutural e a solidez conceitual são impecáveis para o padrão RoM."
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Tóquio aprova nova estratégia de segurança nacional e ampliação de gastos militares",
+      "categoria": "Defesa e Ásia",
+      "nota_isencao": 96,
+      "texto_exemplo": "O governo do Japão aprovou uma nova estratégia de segurança e defesa voltada a preparar o país para cenários de conflitos prolongados no Leste Asiático, ampliando os investimentos em dissuasão e cooperação logística trilateral com Washington e Seul. A reformulação altera balanços históricos de navegação marítima no estreito de Taiwan e impõe reconfigurações operacionais preventivas às companhias aéreas comerciais que sobrevoam o entorno limítrofe.",
+      "justificativa_excelencia": "Equilíbrio absoluto nas fontes, concisão factual e imediata transposição do impacto geopolítico para a logística e segurança dos corredores aéreos do Pacífico."
     }
   ]
 }
