@@ -2,176 +2,182 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-20T01:44:09Z",
-  "batch_id": "20261220-0144",
+  "updatedAt": "2026-12-20T05:07:05Z",
+  "batch_id": "20261220-0507",
   "temas_ativos": [
     {
-      "slug": "crise-politica-israel-netanyahu-eisenkot",
+      "slug": "ataque-drone-russia-aguas-romenia-tensao-otan",
+      "titulo_tema": "Ataques de drones russos em águas da Romênia elevam tensão com a OTAN",
       "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T00:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Crise Política em Israel: Protestos contra o governo de Gadi Eisenkot",
-      "sintese_nerd": "O acirramento das tensões políticas internas em Israel, impulsionado por divergências sobre a estratégia em relação ao Irã e os rumos do pós-guerra, enfraquece a estabilidade do gabinete de Gadi Eisenkot frente à oposição de Benjamin Netanyahu. O cenário gera repercussões diretas na segurança regional e nas futuras negociações diplomáticas com potências ocidentais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Destacar a instabilidade política em Israel e os impactos diplomáticos na região.",
       "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
       "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T05:07:05Z",
       "palavras_chave_busca": [
-        "israel",
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "tel aviv",
-        "oriente médio",
-        "geopolitica"
-      ]
-    },
-    {
-      "slug": "conflito-ucrania-russia-infraestrutura-energetica",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-21T12:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Escalada na Ucrânia: Ataques russos à infraestrutura energética e marítima",
-      "sintese_nerd": "A intensificação dos bombardeios russos contra instalações da Naftogaz e embarcações comerciais próximas à Romênia demonstra a contínua vulnerabilidade das rotas energéticas e de suprimento na Europa Oriental. Essa pressão bélica prolongada afeta os mercados globais de commodities e a segurança alimentar e energética internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Monitorar o impacto dos ataques russos na infraestrutura de energia e rotas comerciais do Mar Negro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ucrania",
-        "russia",
-        "naftogaz",
+        "rússia",
+        "romênia",
+        "otan",
         "mar negro",
-        "crise energetica",
-        "guerra"
-      ]
+        "drones",
+        "segurança europeia",
+        "crise geopolítica"
+      ],
+      "gatilho_vitrine": "Destacar no Radar Geopolítico e relacionar com os impactos nas rotas comerciais globais e de energia.",
+      "sintese_nerd": "O ataque de drones russos a embarcações comerciais na costa romena provocou duras reconvenções do Conselho Europeu e estados bálticos, ampliando o risco de escalada militar no flanco oriental da OTAN. O evento pressiona os mercados de commodities e transporte marítimo global devido ao risco de confinamento na região do Mar Negro.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
     },
     {
-      "slug": "socorro-financeiro-brb-mp-governo-lula",
+      "slug": "impacto-escala-5-por-2-agronegocio-custos-empregos",
+      "titulo_tema": "Nova escala 5x2 no agronegócio pode gerar 300 mil vagas e elevar custos",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T00:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Governo Federal edita MP para socorro financeiro ao BRB",
-      "sintese_nerd": "A publicação da Medida Provisória pelo governo federal viabiliza um empréstimo bilionário da Caixa Econômica Federal ao Banco de Brasília, cumprindo acordo homologado no Supremo Tribunal Federal. A medida exige contrapartidas estritas do Distrito Federal, equilibrando o risco fiscal e a estabilidade da instituição financeira regional.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Acompanhar a emissão da Medida Provisória e os desdobramentos fiscais do acordo homologado pelo STF.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 84,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Politica"
+        "Politica",
+        "Cultura"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T05:07:05Z",
       "palavras_chave_busca": [
-        "brb",
-        "caixa economica",
-        "medida provisoria",
-        "stf",
-        "distrito federal",
+        "agronegócio",
+        "escala 5x2",
+        "empregos",
+        "fgv agro",
+        "custos de produção",
+        "trabalho rural",
         "economia brasileira"
-      ]
+      ],
+      "gatilho_vitrine": "Exibir na editoria de Economia conectando as mudanças nas leis trabalhistas com a competitividade do campo brasileiro.",
+      "sintese_nerd": "A implementação da nova escala de trabalho 5x2 no setor agrícola exige a abertura de mais de 300 mil postos formais para manter a produtividade, mas projeta uma alta de mais de 6% na folha de pagamento patronal. A dinâmica une o desafio regulamentar brasileiro à necessidade de eficiência de custos em um dos motores do PIB nacional.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
+    },
+    {
+      "slug": "reforma-tributaria-prazo-simples-nacional-ibs-cbs",
+      "titulo_tema": "Prazo limite para cancelamento de opções do Simples Nacional e efeitos da Reforma Tributária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-21T17:07:05Z",
+      "palavras_chave_busca": [
+        "simples nacional",
+        "reforma tributária",
+        "ibs",
+        "cbs",
+        "microempresas",
+        "governo federal",
+        "tributos"
+      ],
+      "gatilho_vitrine": "Posicionar como utilidade pública e destaque econômico para orientar micro e pequenos empresários sobre os prazos fiscais.",
+      "sintese_nerd": "O término do prazo para que pequenas empresas ajustem suas opções frente aos novos tributos (IBS e CBS) evidencia a corrida regulamentar provocada pela reforma tributária no Brasil. Enquanto o adiamento parcial alivia a transição, a complexidade normativa exige atenção imediata do empresariado para evitar distorções fiscais.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
     },
     {
       "slug": "lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf",
-      "titulo_tema": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
-      "titulo_curto": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 94,
-      "urgencia_score": 93,
       "ttl_horas": 24,
       "expires_at": "2026-12-20T22:52:09Z",
-      "palavras_chave_busca": [
-        "brb",
-        "medida provisória",
-        "stf",
-        "governo federal"
-      ],
-      "palavras_chave": [
-        "brb",
-        "medida provisória",
-        "stf",
-        "governo federal"
-      ],
-      "gatilho_vitrine": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
-      "resumo_pulso": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
-      "sintese_nerd": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
-      "impacto_pratico": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "updated_at": "2026-12-20T01:44:09Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml"
       ],
+      "titulo_tema": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
+      "resumo_pulso": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
+      "sintese_nerd": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
+      "titulo_curto": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
+      "rota_editoria": "/economia",
+      "palavras_chave": [
+        "brb",
+        "medida provisória",
+        "stf",
+        "governo federal"
+      ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-19T22:30:00Z",
-      "updated_at": "2026-12-20T01:44:09Z"
-    },
-    {
-      "slug": "aviao-monomotor-cai-no-mar-em-copacabana-e-piloto-se-salva",
-      "titulo_tema": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
-      "titulo_curto": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
-      "status": "novo",
+      "gatilho_vitrine": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
+      "impacto_pratico": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
       "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Mobilidade_Fronteiras",
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "relevancia_score": 94,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 87,
-      "urgencia_score": 86,
+      "palavras_chave_busca": [
+        "brb",
+        "medida provisória",
+        "stf",
+        "governo federal"
+      ]
+    },
+    {
+      "slug": "aviao-monomotor-cai-no-mar-em-copacabana-e-piloto-se-salva",
+      "status": "novo",
+      "categoria": "Mobilidade_Fronteiras",
       "ttl_horas": 12,
       "expires_at": "2026-12-20T10:52:09Z",
-      "palavras_chave_busca": [
-        "queda de avião",
-        "copacabana",
-        "rio de janeiro",
-        "corpo de bombeiros"
+      "updated_at": "2026-12-20T01:44:09Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio"
       ],
+      "titulo_tema": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
+      "resumo_pulso": "Segundo informações da Agência Brasil, um avião monomotor que realizava exibições publicitárias caiu no mar nas proximidades da Praia do Diabo e do Forte de Copacabana, na zona sul carioca. O Corpo de Bombeiros atuou prontamente no resgate, e o piloto foi salvo sem ferimentos graves.",
+      "sintese_nerd": "Sem impactos diretos na malha aérea comercial de grandes aeroportos, mas serve de alerta para a segurança de operações de aeronaves leves na orla.",
+      "titulo_curto": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "queda de avião",
         "copacabana",
         "rio de janeiro",
         "corpo de bombeiros"
       ],
+      "urgencia_score": 86,
+      "data_publicacao": "2026-12-19T21:06:00Z",
       "gatilho_vitrine": "Segundo informações da Agência Brasil, um avião monomotor que realizava exibições publicitárias caiu no mar nas proximidades da Praia do Diabo e do Forte de Copacabana, na zona sul carioca. O Corpo de Bombeiros atuou prontamente no resgate, e o piloto foi salvo sem ferimentos graves.",
-      "resumo_pulso": "Segundo informações da Agência Brasil, um avião monomotor que realizava exibições publicitárias caiu no mar nas proximidades da Praia do Diabo e do Forte de Copacabana, na zona sul carioca. O Corpo de Bombeiros atuou prontamente no resgate, e o piloto foi salvo sem ferimentos graves.",
-      "sintese_nerd": "Sem impactos diretos na malha aérea comercial de grandes aeroportos, mas serve de alerta para a segurança de operações de aeronaves leves na orla.",
       "impacto_pratico": "Sem impactos diretos na malha aérea comercial de grandes aeroportos, mas serve de alerta para a segurança de operações de aeronaves leves na orla.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio"
+      "relevancia_score": 87,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-19T21:06:00Z",
-      "updated_at": "2026-12-20T01:44:09Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "queda de avião",
+        "copacabana",
+        "rio de janeiro",
+        "corpo de bombeiros"
+      ]
     },
     {
       "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
@@ -227,50 +233,50 @@
     },
     {
       "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
-      "titulo_tema": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
-      "titulo_curto": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
       "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 96,
-      "urgencia_score": 94,
       "ttl_horas": 24,
       "expires_at": "2026-12-21T19:19:40Z",
-      "palavras_chave_busca": [
-        "reforma tributária",
-        "ministério da fazenda",
-        "setor produtivo",
-        "stf"
+      "updated_at": "2026-12-20T01:44:09Z",
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+        "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento"
       ],
+      "titulo_tema": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
+      "resumo_pulso": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
+      "sintese_nerd": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
+      "titulo_curto": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
+      "rota_editoria": "/economia",
       "palavras_chave": [
         "reforma tributária",
         "ministério da fazenda",
         "setor produtivo",
         "stf"
       ],
+      "urgencia_score": 94,
+      "data_publicacao": "2026-12-19T19:19:40Z",
       "gatilho_vitrine": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
-      "resumo_pulso": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
-      "sintese_nerd": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
       "impacto_pratico": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "Agência Brasil (EBC)",
         "JOTA Info"
       ],
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-        "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento"
+      "relevancia_score": 96,
+      "paises_envolvidos": [
+        "BR"
       ],
-      "data_publicacao": "2026-12-19T19:19:40Z",
-      "updated_at": "2026-12-20T01:44:09Z"
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "reforma tributária",
+        "ministério da fazenda",
+        "setor produtivo",
+        "stf"
+      ]
     },
     {
       "slug": "stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao",
@@ -369,101 +375,6 @@
       ]
     },
     {
-      "slug": "gastos-de-turistas-estrangeiros-no-brasil-atingem-recorde-historico",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-20T03:34:25Z",
-      "updated_at": "2026-12-19T15:34:25Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml"
-      ],
-      "titulo_tema": "Turistas estrangeiros injetam US$ 10,1 bi no Brasil até novembro e batem recorde",
-      "resumo_pulso": "Segundo dados do Banco Central divulgados pela Agência Brasil e G1 Economia, os gastos de turistas estrangeiros no Brasil alcançaram US$ 10,1 bilhões entre janeiro e novembro de 2026, representando alta de 7,88% sobre o mesmo período do ano anterior. O fluxo recorde fortalece a arrecadação do setor de serviços, a malha de transportes aéreos e o planejamento de infraestrutura turística nacional com antecedência.",
-      "sintese_nerd": "Impulsiona o setor de viagens e serviços no país, exigindo maior capacidade operacional dos aeroportos internacionais e da rede hoteleira diante da alta demanda.",
-      "titulo_curto": "Turistas estrangeiros injetam US$ 10,1 bi no Brasil até novembro e batem recorde",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "turismo",
-        "banco central",
-        "economia",
-        "gastos de estrangeiros",
-        "brasil"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-19T14:55:32Z",
-      "gatilho_vitrine": "Segundo dados do Banco Central divulgados pela Agência Brasil e G1 Economia, os gastos de turistas estrangeiros no Brasil alcançaram US$ 10,1 bilhões entre janeiro e novembro de 2026, representando alta de 7,88% sobre o mesmo período do ano anterior. O fluxo recorde fortalece a arrecadação do setor de serviços, a malha de transportes aéreos e o planejamento de infraestrutura turística nacional com antecedência.",
-      "impacto_pratico": "Impulsiona o setor de viagens e serviços no país, exigindo maior capacidade operacional dos aeroportos internacionais e da rede hoteleira diante da alta demanda.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "turismo",
-        "banco central",
-        "economia",
-        "gastos de estrangeiros",
-        "brasil"
-      ]
-    },
-    {
-      "slug": "inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-20T03:34:25Z",
-      "updated_at": "2026-12-19T15:34:25Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados"
-      ],
-      "titulo_tema": "Inmet emite alerta laranja para tempestades severas em quatro estados do país",
-      "resumo_pulso": "Conforme comunicado oficial da Agência Brasil, o Instituto Nacional de Meteorologia (Inmet) colocou Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul em alerta laranja para tempestades até o final do dia. O aviso exige atenção redobrada de motoristas e viajantes nas rodovias da região Sul e Sudeste devido ao risco de rajadas de vento e alagamentos.",
-      "sintese_nerd": "Afeta diretamente a mobilidade rodoviária e aérea em trechos de São Paulo, Paraná, Santa Catarina e Mato Grosso do Sul, exigindo cautela de viajantes e transportadoras.",
-      "titulo_curto": "Inmet emite alerta laranja para tempestades severas em quatro estados do país",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "inmet",
-        "tempestades",
-        "alerta laranja",
-        "clima",
-        "transportes"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-19T14:15:00Z",
-      "gatilho_vitrine": "Conforme comunicado oficial da Agência Brasil, o Instituto Nacional de Meteorologia (Inmet) colocou Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul em alerta laranja para tempestades até o final do dia. O aviso exige atenção redobrada de motoristas e viajantes nas rodovias da região Sul e Sudeste devido ao risco de rajadas de vento e alagamentos.",
-      "impacto_pratico": "Afeta diretamente a mobilidade rodoviária e aérea em trechos de São Paulo, Paraná, Santa Catarina e Mato Grosso do Sul, exigindo cautela de viajantes e transportadoras.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "inmet",
-        "tempestades",
-        "alerta laranja",
-        "clima",
-        "transportes"
-      ]
-    },
-    {
       "slug": "trump-ameaca-retirar-tropas-dos-eua-da-coreia-do-sul",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -509,55 +420,6 @@
         "tropas americanas",
         "déficit comercial",
         "segurança regional"
-      ]
-    },
-    {
-      "slug": "onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T04:22:47Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-        "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml"
-      ],
-      "titulo_tema": "Conselho de Segurança da ONU discute nomeação de liderança interina",
-      "resumo_pulso": "Conforme relataram Al Jazeera e G1, os países integrantes do Conselho de Segurança da ONU não conseguiram consenso para eleger o novo secretário-geral da organização. Diante do fim do mandato atual em dezembro, diplomatas indicam que Catherine Pollard deverá ser apontada como dirigente interina em reunião.",
-      "sintese_nerd": "A ausência de um titular definitivo traz incertezas para a condução de agendas diplomáticas e missões multilaterais da ONU.",
-      "titulo_curto": "Conselho de Segurança da ONU discute nomeação de liderança interina",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "onu",
-        "conselho de segurança",
-        "secretário-geral",
-        "diplomacia"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-19T03:28:14Z",
-      "gatilho_vitrine": "Conforme relataram Al Jazeera e G1, os países integrantes do Conselho de Segurança da ONU não conseguiram consenso para eleger o novo secretário-geral da organização. Diante do fim do mandato atual em dezembro, diplomatas indicam que Catherine Pollard deverá ser apontada como dirigente interina em reunião.",
-      "impacto_pratico": "A ausência de um titular definitivo traz incertezas para a condução de agendas diplomáticas e missões multilaterais da ONU.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "G1 Mundo",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "US",
-        "QA"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "onu",
-        "conselho de segurança",
-        "secretário-geral",
-        "diplomacia"
       ]
     },
     {
@@ -654,168 +516,162 @@
         "congresso nacional",
         "direitos das mulheres"
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "slug": "ataque-drone-russia-aguas-romenia-tensao-otan",
+      "titulo_tema": "Ataques de drones russos em águas da Romênia elevam tensão com a OTAN",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T10:16:50Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
-      ],
-      "titulo_tema": "Lula critica orçamento de R$ 68 bilhões para emendas e aponta excesso de recursos",
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva voltou a criticar o orçamento para 2027 aprovado pelo Congresso Nacional, que destina R$ 68,7 bilhões para emendas parlamentares. O mandatário apontou o volume como excessivo, acentuando divergências entre o Executivo e o Legislativo sobre a execução das despesas.",
-      "sintese_nerd": "A disputa em torno das verbas orçamentárias pode gerar atritos na tramitação de projetos prioritários e na execução de investimentos públicos federais.",
-      "titulo_curto": "Lula critica orçamento de R$ 68 bilhões para emendas e aponta excesso de recursos",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "lula",
-        "orçamento 2027",
-        "emendas parlamentares",
-        "congresso nacional",
-        "executivo"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-19T01:59:00Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva voltou a criticar o orçamento para 2027 aprovado pelo Congresso Nacional, que destina R$ 68,7 bilhões para emendas parlamentares. O mandatário apontou o volume como excessivo, acentuando divergências entre o Executivo e o Legislativo sobre a execução das despesas.",
-      "impacto_pratico": "A disputa em torno das verbas orçamentárias pode gerar atritos na tramitação de projetos prioritários e na execução de investimentos públicos federais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 95,
-      "paises_envolvidos": [
-        "BR"
-      ],
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T05:07:05Z",
       "palavras_chave_busca": [
-        "lula",
-        "orçamento 2027",
-        "emendas parlamentares",
-        "congresso nacional",
-        "executivo"
-      ]
+        "rússia",
+        "romênia",
+        "otan",
+        "mar negro",
+        "drones",
+        "segurança europeia",
+        "crise geopolítica"
+      ],
+      "gatilho_vitrine": "Destacar no Radar Geopolítico e relacionar com os impactos nas rotas comerciais globais e de energia.",
+      "sintese_nerd": "O ataque de drones russos a embarcações comerciais na costa romena provocou duras reconvenções do Conselho Europeu e estados bálticos, ampliando o risco de escalada militar no flanco oriental da OTAN. O evento pressiona os mercados de commodities e transporte marítimo global devido ao risco de confinamento na região do Mar Negro.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
     },
     {
-      "slug": "ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "slug": "impacto-escala-5-por-2-agronegocio-custos-empregos",
+      "titulo_tema": "Nova escala 5x2 no agronegócio pode gerar 300 mil vagas e elevar custos",
       "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T04:22:47Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox"
-      ],
-      "titulo_tema": "Ministério da Saúde repassa 3 mil frascos de vacina contra mpox para São Paulo",
-      "resumo_pulso": "Segundo dados oficiais da Agência Brasil, o Ministério da Saúde entregou três mil frascos do imunizante contra a mpox ao estado de São Paulo, principal foco de registros da doença no país. A aplicação intradérmica permite ampliar o rendimento de cada frasco, conforme diretrizes da pasta.",
-      "sintese_nerd": "A imunização direcionada reforça o bloqueio epidemiológico em centros urbanos com maior concentração de casos.",
-      "titulo_curto": "Ministério da Saúde repassa 3 mil frascos de vacina contra mpox para São Paulo",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "mpox",
-        "ministério da saúde",
-        "são paulo",
-        "vacinação"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-18T23:42:00Z",
-      "gatilho_vitrine": "Segundo dados oficiais da Agência Brasil, o Ministério da Saúde entregou três mil frascos do imunizante contra a mpox ao estado de São Paulo, principal foco de registros da doença no país. A aplicação intradérmica permite ampliar o rendimento de cada frasco, conforme diretrizes da pasta.",
-      "impacto_pratico": "A imunização direcionada reforça o bloqueio epidemiológico em centros urbanos com maior concentração de casos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
       "categorias_cruzadas": [
-        "Economia",
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T05:07:05Z",
+      "palavras_chave_busca": [
+        "agronegócio",
+        "escala 5x2",
+        "empregos",
+        "fgv agro",
+        "custos de produção",
+        "trabalho rural",
+        "economia brasileira"
+      ],
+      "gatilho_vitrine": "Exibir na editoria de Economia conectando as mudanças nas leis trabalhistas com a competitividade do campo brasileiro.",
+      "sintese_nerd": "A implementação da nova escala de trabalho 5x2 no setor agrícola exige a abertura de mais de 300 mil postos formais para manter a produtividade, mas projeta uma alta de mais de 6% na folha de pagamento patronal. A dinâmica une o desafio regulamentar brasileiro à necessidade de eficiência de custos em um dos motores do PIB nacional.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
+    },
+    {
+      "slug": "reforma-tributaria-prazo-simples-nacional-ibs-cbs",
+      "titulo_tema": "Prazo limite para cancelamento de opções do Simples Nacional e efeitos da Reforma Tributária",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 85,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-21T17:07:05Z",
       "palavras_chave_busca": [
-        "mpox",
-        "ministério da saúde",
-        "são paulo",
-        "vacinação"
-      ]
+        "simples nacional",
+        "reforma tributária",
+        "ibs",
+        "cbs",
+        "microempresas",
+        "governo federal",
+        "tributos"
+      ],
+      "gatilho_vitrine": "Posicionar como utilidade pública e destaque econômico para orientar micro e pequenos empresários sobre os prazos fiscais.",
+      "sintese_nerd": "O término do prazo para que pequenas empresas ajustem suas opções frente aos novos tributos (IBS e CBS) evidencia a corrida regulamentar provocada pela reforma tributária no Brasil. Enquanto o adiamento parcial alivia a transição, a complexidade normativa exige atenção imediata do empresariado para evitar distorções fiscais.",
+      "data_publicacao": "2026-12-20T05:07:05Z",
+      "updated_at": "2026-12-20T05:07:05Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf",
-      "titulo_curto": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
-      "resumo_pulso": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
-      "impacto_pratico": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 93,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
+      "expires_at": "2026-12-20T22:52:09Z",
+      "updated_at": "2026-12-20T01:44:09Z",
       "fontes_urls": [
         "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml"
       ],
+      "resumo_pulso": "Conforme apuração do G1, o presidente Luiz Inácio Lula da Silva assinou uma Medida Provisória em edição extra do Diário Oficial da União para conferir segurança jurídica ao acordo de reestruturação do Banco de Brasília (BRB). A medida ocorre na sequência da homologação da proposta pelo STF.",
+      "titulo_curto": "Lula assina MP com garantias jurídicas para acordo de socorro ao BRB",
       "palavras_chave": [
         "BRB",
         "Medida Provisória",
         "STF",
         "governo federal"
       ],
+      "urgencia_score": 93,
       "data_publicacao": "2026-12-19T22:30:00Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Economia no Brasil",
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Permite acompanhar os impactos de medidas bancárias e fiscais na economia nacional."
-        }
+      "impacto_pratico": "Estabiliza o cenário financeiro da instituição e protege correntistas e o mercado de crédito regional.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Economia"
       ],
-      "expires_at": "2026-12-20T22:52:09Z",
-      "updated_at": "2026-12-20T01:44:09Z"
-    },
-    {
-      "slug": "aviao-monomotor-cai-no-mar-em-copacabana-e-piloto-se-salva",
-      "titulo_curto": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
-      "resumo_pulso": "Segundo informações da Agência Brasil, um avião monomotor que realizava exibições publicitárias caiu no mar nas proximidades da Praia do Diabo e do Forte de Copacabana, na zona sul carioca. O Corpo de Bombeiros atuou prontamente no resgate, e o piloto foi salvo sem ferimentos graves.",
-      "impacto_pratico": "Sem impactos diretos na malha aérea comercial de grandes aeroportos, mas serve de alerta para a segurança de operações de aeronaves leves na orla.",
-      "categoria": "Mobilidade_Fronteiras",
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 86,
-      "relevancia_score": 87,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Permite acompanhar os impactos de medidas bancárias e fiscais na economia nacional.",
+          "titulo_existente": "Economia no Brasil"
+        }
+      ]
+    },
+    {
+      "slug": "aviao-monomotor-cai-no-mar-em-copacabana-e-piloto-se-salva",
+      "categoria": "Mobilidade_Fronteiras",
       "ttl_horas": 12,
-      "horas_em_destaque": 8,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-20T10:52:09Z",
+      "updated_at": "2026-12-20T01:44:09Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio"
       ],
+      "resumo_pulso": "Segundo informações da Agência Brasil, um avião monomotor que realizava exibições publicitárias caiu no mar nas proximidades da Praia do Diabo e do Forte de Copacabana, na zona sul carioca. O Corpo de Bombeiros atuou prontamente no resgate, e o piloto foi salvo sem ferimentos graves.",
+      "titulo_curto": "Avião monomotor de publicidade cai no mar no Rio de Janeiro e piloto é resgatado",
       "palavras_chave": [
         "queda de avião",
         "Copacabana",
         "Rio de Janeiro",
         "corpo de bombeiros"
       ],
+      "urgencia_score": 86,
       "data_publicacao": "2026-12-19T21:06:00Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-20T10:52:09Z",
-      "updated_at": "2026-12-20T01:44:09Z"
+      "impacto_pratico": "Sem impactos diretos na malha aérea comercial de grandes aeroportos, mas serve de alerta para a segurança de operações de aeronaves leves na orla.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 87,
+      "horas_em_destaque": 8,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
@@ -862,42 +718,42 @@
     },
     {
       "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
-      "titulo_curto": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
-      "resumo_pulso": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
-      "impacto_pratico": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
       "categoria": "Economia_Comercio",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 94,
-      "relevancia_score": 96,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "JOTA Info"
-      ],
+      "expires_at": "2026-12-21T19:19:40Z",
+      "updated_at": "2026-12-20T01:44:09Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
         "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento"
       ],
+      "resumo_pulso": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
+      "titulo_curto": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
       "palavras_chave": [
         "reforma tributária",
         "ministério da fazenda",
         "setor produtivo",
         "stf"
       ],
+      "urgencia_score": 94,
       "data_publicacao": "2026-12-19T19:19:40Z",
+      "impacto_pratico": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)",
+        "JOTA Info"
+      ],
+      "relevancia_score": 96,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília",
           "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza o avanço e os debates em torno do novo sistema tributário nacional."
+          "motivo_conexao": "Contextualiza o avanço e os debates em torno do novo sistema tributário nacional.",
+          "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília"
         }
-      ],
-      "expires_at": "2026-12-21T19:19:40Z",
-      "updated_at": "2026-12-20T01:44:09Z"
+      ]
     },
     {
       "slug": "stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao",
@@ -978,83 +834,6 @@
       ]
     },
     {
-      "slug": "gastos-de-turistas-estrangeiros-no-brasil-atingem-recorde-historico",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-20T03:34:25Z",
-      "updated_at": "2026-12-19T15:34:25Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml"
-      ],
-      "resumo_pulso": "Segundo dados do Banco Central divulgados pela Agência Brasil e G1 Economia, os gastos de turistas estrangeiros no Brasil alcançaram US$ 10,1 bilhões entre janeiro e novembro de 2026, representando alta de 7,88% sobre o mesmo período do ano anterior. O fluxo recorde fortalece a arrecadação do setor de serviços, a malha de transportes aéreos e o planejamento de infraestrutura turística nacional com antecedência.",
-      "titulo_curto": "Turistas estrangeiros injetam US$ 10,1 bi no Brasil até novembro e batem recorde",
-      "palavras_chave": [
-        "Turismo",
-        "Banco Central",
-        "Economia",
-        "Gastos de Estrangeiros",
-        "Brasil"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-19T14:55:32Z",
-      "impacto_pratico": "Impulsiona o setor de viagens e serviços no país, exigindo maior capacidade operacional dos aeroportos internacionais e da rede hoteleira diante da alta demanda.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Economia"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Contextualiza o desempenho macroeconômico e o impacto de divisas estrangeiras nas contas nacionais.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-20T03:34:25Z",
-      "updated_at": "2026-12-19T15:34:25Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados"
-      ],
-      "resumo_pulso": "Conforme comunicado oficial da Agência Brasil, o Instituto Nacional de Meteorologia (Inmet) colocou Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul em alerta laranja para tempestades até o final do dia. O aviso exige atenção redobrada de motoristas e viajantes nas rodovias da região Sul e Sudeste devido ao risco de rajadas de vento e alagamentos.",
-      "titulo_curto": "Inmet emite alerta laranja para tempestades severas em quatro estados do país",
-      "palavras_chave": [
-        "Inmet",
-        "Tempestades",
-        "Alerta Laranja",
-        "Clima",
-        "Transportes"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-19T14:15:00Z",
-      "impacto_pratico": "Afeta diretamente a mobilidade rodoviária e aérea em trechos de São Paulo, Paraná, Santa Catarina e Mato Grosso do Sul, exigindo cautela de viajantes e transportadoras.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 8,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Relaciona eventos climáticos extremos e monitoramento meteorológico no território brasileiro.",
-          "titulo_existente": "Clima, Amazônia e Transição Energética"
-        }
-      ]
-    },
-    {
       "slug": "trump-ameaca-retirar-tropas-dos-eua-da-coreia-do-sul",
       "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
@@ -1090,47 +869,6 @@
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
           "motivo_conexao": "Analisa como as diretrizes comerciais e de defesa da Casa Branca afetam alianças estratégicas globais.",
           "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
-        }
-      ]
-    },
-    {
-      "slug": "onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T04:22:47Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-        "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml"
-      ],
-      "resumo_pulso": "Conforme relataram Al Jazeera e G1, os países integrantes do Conselho de Segurança da ONU não conseguiram consenso para eleger o novo secretário-geral da organização. Diante do fim do mandato atual em dezembro, diplomatas indicam que Catherine Pollard deverá ser apontada como dirigente interina em reunião.",
-      "titulo_curto": "Conselho de Segurança da ONU discute nomeação de liderança interina",
-      "palavras_chave": [
-        "ONU",
-        "Conselho de Segurança",
-        "Secretário-geral",
-        "Diplomacia"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-19T03:28:14Z",
-      "impacto_pratico": "A ausência de um titular definitivo traz incertezas para a condução de agendas diplomáticas e missões multilaterais da ONU.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English",
-        "G1 Mundo",
-        "The Kyiv Independent"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 18,
-      "paises_envolvidos": [
-        "US",
-        "QA"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Aborda o funcionamento de organismos multilaterais e instâncias diplomáticas globais.",
-          "titulo_existente": "O que é uma sanção internacional?"
         }
       ]
     },
@@ -1209,166 +947,6 @@
           "motivo_conexao": "Discute a articulação de pautas legislativas e o posicionamento de bancadas no Congresso brasileiro.",
           "titulo_existente": "Política no Brasil"
         }
-      ]
-    },
-    {
-      "slug": "lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T10:16:50Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Brasil, o presidente Luiz Inácio Lula da Silva voltou a criticar o orçamento para 2027 aprovado pelo Congresso Nacional, que destina R$ 68,7 bilhões para emendas parlamentares. O mandatário apontou o volume como excessivo, acentuando divergências entre o Executivo e o Legislativo sobre a execução das despesas.",
-      "titulo_curto": "Lula critica orçamento de R$ 68 bilhões para emendas e aponta excesso de recursos",
-      "palavras_chave": [
-        "Lula",
-        "Orçamento 2027",
-        "Emendas parlamentares",
-        "Congresso Nacional",
-        "Executivo"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-19T01:59:00Z",
-      "impacto_pratico": "A disputa em torno das verbas orçamentárias pode gerar atritos na tramitação de projetos prioritários e na execução de investimentos públicos federais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Explica a distribuição dos recursos públicos entre despesas correntes, investimentos e emendas parlamentares.",
-          "titulo_existente": "O que é o Orçamento?"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-o-orcamento",
-          "motivo_conexao": "Contextualiza as negociações em torno do projeto orçamentário e a relação entre os Poderes.",
-          "titulo_existente": "Congresso e Planalto negociam prioridades da pauta econômica e votação do Orçamento"
-        }
-      ]
-    },
-    {
-      "slug": "ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T04:22:47Z",
-      "updated_at": "2026-12-19T04:22:47Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox"
-      ],
-      "resumo_pulso": "Segundo dados oficiais da Agência Brasil, o Ministério da Saúde entregou três mil frascos do imunizante contra a mpox ao estado de São Paulo, principal foco de registros da doença no país. A aplicação intradérmica permite ampliar o rendimento de cada frasco, conforme diretrizes da pasta.",
-      "titulo_curto": "Ministério da Saúde repassa 3 mil frascos de vacina contra mpox para São Paulo",
-      "palavras_chave": [
-        "Mpox",
-        "Ministério da Saúde",
-        "São Paulo",
-        "Vacinação"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-18T23:42:00Z",
-      "impacto_pratico": "A imunização direcionada reforça o bloqueio epidemiológico em centros urbanos com maior concentração de casos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Relaciona-se com políticas públicas de atendimento e distribuição de insumos de saúde.",
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, saúde pública e transição ecológica"
-        }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "crise-politica-israel-netanyahu-eisenkot",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T00:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Crise Política em Israel: Protestos contra o governo de Gadi Eisenkot",
-      "sintese_nerd": "O acirramento das tensões políticas internas em Israel, impulsionado por divergências sobre a estratégia em relação ao Irã e os rumos do pós-guerra, enfraquece a estabilidade do gabinete de Gadi Eisenkot frente à oposição de Benjamin Netanyahu. O cenário gera repercussões diretas na segurança regional e nas futuras negociações diplomáticas com potências ocidentais.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Destacar a instabilidade política em Israel e os impactos diplomáticos na região.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "israel",
-        "gadi eisenkot",
-        "benjamin netanyahu",
-        "tel aviv",
-        "oriente médio",
-        "geopolitica"
-      ]
-    },
-    {
-      "slug": "conflito-ucrania-russia-infraestrutura-energetica",
-      "status": "novo",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-21T12:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Escalada na Ucrânia: Ataques russos à infraestrutura energética e marítima",
-      "sintese_nerd": "A intensificação dos bombardeios russos contra instalações da Naftogaz e embarcações comerciais próximas à Romênia demonstra a contínua vulnerabilidade das rotas energéticas e de suprimento na Europa Oriental. Essa pressão bélica prolongada afeta os mercados globais de commodities e a segurança alimentar e energética internacional.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Monitorar o impacto dos ataques russos na infraestrutura de energia e rotas comerciais do Mar Negro.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "palavras_chave_busca": [
-        "ucrania",
-        "russia",
-        "naftogaz",
-        "mar negro",
-        "crise energetica",
-        "guerra"
-      ]
-    },
-    {
-      "slug": "socorro-financeiro-brb-mp-governo-lula",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T00:01:10Z",
-      "updated_at": "2026-12-20T00:01:10Z",
-      "titulo_tema": "Governo Federal edita MP para socorro financeiro ao BRB",
-      "sintese_nerd": "A publicação da Medida Provisória pelo governo federal viabiliza um empréstimo bilionário da Caixa Econômica Federal ao Banco de Brasília, cumprindo acordo homologado no Supremo Tribunal Federal. A medida exige contrapartidas estritas do Distrito Federal, equilibrando o risco fiscal e a estabilidade da instituição financeira regional.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-20T00:01:10Z",
-      "gatilho_vitrine": "Acompanhar a emissão da Medida Provisória e os desdobramentos fiscais do acordo homologado pelo STF.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 84,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "palavras_chave_busca": [
-        "brb",
-        "caixa economica",
-        "medida provisoria",
-        "stf",
-        "distrito federal",
-        "economia brasileira"
       ]
     }
   ]
