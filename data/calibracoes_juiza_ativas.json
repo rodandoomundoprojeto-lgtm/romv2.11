@@ -1,60 +1,37 @@
 {
-  "batch_data": "2026-12-19",
-  "gerado_em": "2026-12-19T12:41:02.060100+00:00",
-  "modelo_juiza": "gemini-3.8-flash",
+  "batch_data": "2026-12-20",
+  "gerado_em": "2026-12-20T12:45:46.047233+00:00",
+  "modelo_juiza": "gemini-3.5-flash-lite",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro Severo de Pautas Domésticas",
-      "instrucao_prompt": "Rejeitar sumariamente despachos de bastidores partidários (filiações, congressos de legendas) e portarias burocráticas locais que não apresentem impacto econômico macro, regulatório ou de mobilidade transfronteiriça para o leitor.",
-      "prioridade": 5
-    },
-    {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Conexão Obrigatória de Logística e Aeroportos",
-      "instrucao_prompt": "Ao cobrir dados de infraestrutura, saúde pública ou sazonalidade festiva, incluir obrigatoriamente um parágrafo que vincule a informação à malha de transportes, fronteiras ou planejamento do viajante.",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Verificação Rigorosa de Alertas Internacionais de Segurança",
+      "instrucao_prompt": "Sempre que houver execuções coletivas ou atentados em países de trânsito aeroportuário estratégico (como a Jordânia), priorizar a verificação do impacto direto para rotas de voos e segurança de turistas.",
       "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Veto a Fórmulas Retóricas de Orçamento",
-      "instrucao_prompt": "Eliminar expressões gastas como 'nó histórico da governabilidade', 'cenário nebuloso' e 'resta saber se'. Iniciar os ensaios diretamente na frieza dos mecanismos institucionais e números auditados.",
+      "titulo_regra": "Eliminação de Clichês e Adjetivos Vazios",
+      "instrucao_prompt": "Evitar o uso de expressões genéricas como 'cenário nebuloso', 'resta saber' e 'inferno na Terra' em títulos e introduções, focando na clareza analítica e objetiva.",
       "prioridade": 3
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Vigilância Ativa de Missões de Paz e Espaço Aéreo",
-      "instrucao_prompt": "Monitorar incidentes envolvendo forças de manutenção da paz (UNIFIL/UNDOF) e restrições a voos comerciais civis no Oriente Médio e Leste Europeu com prioridade máxima sobre soft news.",
-      "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Operação de Fim de Ano nos Hubs Aeroportuários Brasileiros: Logística dos 8,5 milhões de passageiros e gargalos na imigração",
-    "Guerra Tecnológica EUA-Ásia: A inclusão da Megaspeed na lista de restrições comerciais e o efeito nos preços de hardware global",
-    "A Crise de Sucessão na ONU: O impasse das superpotências e o papel de Catherine Pollard na transição interina",
-    "O Triângulo Coreia-Japão-EUA: Pressão tarifária de Trump e o novo orçamento de defesa japonês"
+    "O impacto do fim da isenção de IR em LCI e LCA para o planejamento financeiro e de viagens em 2027",
+    "A escalada de segurança no Mar Negro e as implicações para o tráfego marítimo comercial na Europa Oriental",
+    "A crise energética no Irã e os reflexos nos custos globais de combustíveis e aviação"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Limites Institucionais e Convergências Econômicas na Nova Arquitetura Global",
-      "categoria": "Geopolítica e Câmbio",
+      "titulo": "Financiamento multilateral do Japão à Ucrânia e o cerco tático no Mar Negro sob o olhar de Bucareste",
+      "categoria": "Geopolítica Global",
       "nota_isencao": 95,
-      "texto_exemplo": "A movimentação política em Washington para o novo ciclo governamental tem mobilizado chancelarias, mercados financeiros e gabinetes estratégicos em todo o globo. No centro das atenções estão diretrizes voltadas a tarifas comerciais, imigração e sanções econômicas que buscam redesenhar o comércio exterior americano. No entanto, análises aprofundadas revelam que o ímpeto político do Executivo esbarra nos contrapesos institucionais do Congresso e nos acordos de livre comércio pré-existentes, exigindo dos investidores e viajantes internacionais uma gestão cambial pragmática em vez de reações alavancadas pelo pânico de manchetes.",
-      "justificativa_excelencia": "Modelo paradigmático da linha editorial do RoM: une precisão conceitual das restrições constitucionais em Washington à orientação financeira e cambial concreta para o cidadão global."
-    },
-    {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Tóquio aprova nova estratégia de segurança nacional e ampliação de gastos militares",
-      "categoria": "Defesa e Ásia",
-      "nota_isencao": 96,
-      "texto_exemplo": "O governo do Japão aprovou uma nova estratégia de segurança e defesa voltada a preparar o país para cenários de conflitos prolongados no Leste Asiático, ampliando os investimentos em dissuasão e cooperação logística trilateral com Washington e Seul. A reformulação altera balanços históricos de navegação marítima no estreito de Taiwan e impõe reconfigurações operacionais preventivas às companhias aéreas comerciais que sobrevoam o entorno limítrofe.",
-      "justificativa_excelencia": "Equilíbrio absoluto nas fontes, concisão factual e imediata transposição do impacto geopolítico para a logística e segurança dos corredores aéreos do Pacífico."
+      "texto_exemplo": "O redesenho da arquitetura de suporte financeiro e de segurança ao Leste Europeu ganhou novos contornos com o anúncio de um pacote de ajuda de US$ 3,5 bilhões estruturado pelo governo do Japão em cooperação com o Banco Mundial. Paralelamente, o governo da Romênia intensificou sua retórica de condenação aos ataques russos direcionados a navios mercantes no Mar Negro...",
+      "justificativa_excelencia": "Demonstra alta capacidade de conectar fluxos financeiros globais com implicações logísticas e de segurança internacional, mantendo tom analítico exemplar."
     }
   ]
 }
