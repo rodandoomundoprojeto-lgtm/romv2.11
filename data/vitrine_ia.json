@@ -2,90 +2,285 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-20T12:24:05Z",
-  "batch_id": "20261220-1223",
+  "updatedAt": "2026-12-20T14:09:56Z",
+  "batch_id": "20261220-1409",
   "temas_ativos": [
     {
-      "slug": "impacto-regulao-redata-investimentos-data-centers-brasil",
-      "titulo_tema": "Atraso no Redata faz Brasil perder US$ 5 bilhões em data centers",
+      "slug": "congresso-dos-eua-nao-aprova-lei-anual-de-defesa-inedito",
+      "titulo_tema": "Congresso dos EUA falha em aprovar lei de Defesa pela primeira vez em 65 anos",
+      "titulo_curto": "Congresso dos EUA falha em aprovar lei de Defesa pela primeira vez em 65 anos",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T12:24:05Z",
-      "palavras_chave_busca": [
-        "redata",
-        "data centers",
-        "brasscom",
-        "investimentos estrangeiros",
-        "infraestrutura digital",
-        "economia digital",
-        "mercado de tecnologia"
-      ],
-      "gatilho_vitrine": "Destacar riscos fiscais e regulatórios na atração de investimentos globais em tecnologia para o Brasil",
-      "sintese_nerd": "A lentidão regulatória do marco de data centers (Redata) no Brasil afeta a competitividade frente a mercados globais, fazendo o país perder bilhões em aportes estratégicos de infraestrutura de tecnologia. Isso compromete a modernização produtiva nacional e a capacidade de atrair capital estrangeiro em meio à disputa global por inteligência artificial e computação em nuvem.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
-    },
-    {
-      "slug": "big-techs-pagamento-noticias-ia-congresso-nacional",
-      "titulo_tema": "Congresso discute regulação para big techs pagarem por conteúdo jornalístico com IA",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
-        "Cultura"
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T12:24:05Z",
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 91,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-21T14:09:56Z",
       "palavras_chave_busca": [
-        "big techs",
-        "inteligência artificial",
-        "congresso nacional",
-        "direitos autorais",
-        "jornalismo",
-        "regulação de mídias",
-        "google ia"
+        "eua",
+        "congresso",
+        "defesa",
+        "donald trump",
+        "irã"
       ],
-      "gatilho_vitrine": "Analisar os impactos regulatórios e econômicos das novas ferramentas de IA na distribuição de notícias",
-      "sintese_nerd": "O avanço de recursos de inteligência artificial generativa em buscadores reduz o tráfego orgânico para veículos de imprensa, pressionando governos e o Congresso Nacional a criarem marcos regulatórios de compensação financeira. A medida busca equilibrar a relação econômica entre plataformas globais de tecnologia e a indústria produtora de conteúdo jornalístico profissional.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
+      "palavras_chave": [
+        "eua",
+        "congresso",
+        "defesa",
+        "donald trump",
+        "irã"
+      ],
+      "gatilho_vitrine": "Segundo o InfoMoney, o Congresso dos Estados Unidos não conseguiu aprovar a lei anual de Defesa pela primeira vez em mais de seis décadas. Legisladores democratas lideraram a oposição para tentar conter eventuais ações militares ofensivas do governo de Donald Trump contra o Irã.",
+      "resumo_pulso": "Segundo o InfoMoney, o Congresso dos Estados Unidos não conseguiu aprovar a lei anual de Defesa pela primeira vez em mais de seis décadas. Legisladores democratas lideraram a oposição para tentar conter eventuais ações militares ofensivas do governo de Donald Trump contra o Irã.",
+      "sintese_nerd": "Instabilidade institucional em Washington e possíveis repercussões nas estratégias de defesa e política externa dos EUA.",
+      "impacto_pratico": "Instabilidade institucional em Washington e possíveis repercussões nas estratégias de defesa e política externa dos EUA.",
+      "paises_envolvidos": [
+        "US",
+        "IR"
+      ],
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/"
+      ],
+      "data_publicacao": "2026-12-20T14:01:00Z",
+      "updated_at": "2026-12-20T14:09:56Z"
     },
     {
-      "slug": "reforma-tributaria-mapa-galpoes-logisticos-2027",
-      "titulo_tema": "Reforma tributária redesenha mercado de galpões logísticos e o Nordeste",
+      "slug": "ucrania-ataca-ponte-da-crimeia-com-drones-e-misseis",
+      "titulo_tema": "Ucrânia realiza novo ataque com mísseis e drones contra a ponte da Crimeia",
+      "titulo_curto": "Ucrânia realiza novo ataque com mísseis e drones contra a ponte da Crimeia",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 94,
+      "urgencia_score": 95,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-21T14:09:56Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "crimeia",
+        "ponte de kerch",
+        "rússia",
+        "mobilidade"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "crimeia",
+        "ponte de kerch",
+        "rússia",
+        "mobilidade"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo e canais especializados, autoridades russas confirmaram que a Ucrânia desferiu novos ataques com drones e mísseis contra a Ponte de Kerch, que liga a Rússia à península da Crimeia. A infraestrutura estratégica sofreu novos impactos, elevando as preocupações com a segurança de rotas de trânsito na região de conflito.",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e canais especializados, autoridades russas confirmaram que a Ucrânia desferiu novos ataques com drones e mísseis contra a Ponte de Kerch, que liga a Rússia à península da Crimeia. A infraestrutura estratégica sofreu novos impactos, elevando as preocupações com a segurança de rotas de trânsito na região de conflito.",
+      "sintese_nerd": "Interrupções temporárias e riscos severos para o tráfego civil, rotas logísticas e de transporte na zona de conflito.",
+      "impacto_pratico": "Interrupções temporárias e riscos severos para o tráfego civil, rotas logísticas e de transporte na zona de conflito.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Rogério Anitablian"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
+      ],
+      "data_publicacao": "2026-12-20T13:50:40Z",
+      "updated_at": "2026-12-20T14:09:56Z"
+    },
+    {
+      "slug": "eua-reforcam-imigracao-e-anunciam-mais-prisoes-do-ice-para-2027",
+      "titulo_tema": "Chefia de segurança fronteiriça dos EUA promete intensificar prisões do ICE",
+      "titulo_curto": "Chefia de segurança fronteiriça dos EUA promete intensificar prisões do ICE",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-21T14:09:56Z",
+      "palavras_chave_busca": [
+        "eua",
+        "imigração",
+        "ice",
+        "fronteiras",
+        "tom homan"
+      ],
+      "palavras_chave": [
+        "eua",
+        "imigração",
+        "ice",
+        "fronteiras",
+        "tom homan"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Al Jazeera, o chefe de segurança fronteiriça dos Estados Unidos, Tom Homan, anunciou que o governo vai intensificar drasticamente as operações e prisões lideradas pela agência de imigração ICE no próximo ano. A medida faz parte da agenda rigorosa de controle de fronteiras da administração.",
+      "resumo_pulso": "Conforme apuração da Al Jazeera, o chefe de segurança fronteiriça dos Estados Unidos, Tom Homan, anunciou que o governo vai intensificar drasticamente as operações e prisões lideradas pela agência de imigração ICE no próximo ano. A medida faz parte da agenda rigorosa de controle de fronteiras da administração.",
+      "sintese_nerd": "Aperto nas regras migratórias dos EUA, com potenciais impactos diretos em viajantes, solicitantes de visto e fluxos de imigração.",
+      "impacto_pratico": "Aperto nas regras migratórias dos EUA, com potenciais impactos diretos em viajantes, solicitantes de visto e fluxos de imigração.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
+      ],
+      "data_publicacao": "2026-12-20T13:35:36Z",
+      "updated_at": "2026-12-20T14:09:56Z"
+    },
+    {
+      "slug": "tensao-cuba-eua-ameacas-trump-indulto-presos",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Escalada militar e diplomática entre Cuba e EUA com mediação do Vaticano",
+      "sintese_nerd": "Em resposta ao endurecimento das pressões e ameaças de intervenção por Washington, Havana promete resistência militar enquanto concede indulto a centenas de presos apoiados pelo Vaticano. A movimentação expõe o estrangulamento econômico cubano e reabre disputas geopolíticas históricas nas Américas.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Selecionar análises sobre retórica de conflito no Caribe e a resposta da diplomacia internacional.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "donald trump",
+        "havana",
+        "papa francisco",
+        "sanções econômicas",
+        "conflito caribe"
+      ]
+    },
+    {
+      "slug": "meta-fiscal-brasil-rating-credito-sp-selo-bom-pagador",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Trajetória fiscal brasileira e a corrida pelo grau de investimento",
+      "sintese_nerd": "A rigorosa execução do pacote fiscal e o cumprimento da meta orçamentária tornam-se o fiel da balança para que o Brasil recupere a classificação de bom pagador junto às agências globais. O resultado afeta diretamente os juros futuros, a atração de investimentos estrangeiros e a precificação do dólar no mercado interno.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Destacar análises econômicas sobre meta fiscal, câmbio e a avaliação das agências globais de risco.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 85,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T12:24:05Z",
       "palavras_chave_busca": [
-        "reforma tributária",
-        "galpões logísticos",
-        "nordeste",
-        "logística",
-        "mercado imobiliário corporativo",
-        "aluguéis 2027"
+        "grau de investimento",
+        "ajuste fiscal",
+        "rating brasil",
+        "s&p",
+        "juros selic",
+        "dívida pública"
+      ]
+    },
+    {
+      "slug": "sabotagem-russa-europa-sancoes-cripto-quirguistao",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-22T00:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Acusações de sabotagem russa na Europa e cerco europeu a sanções via cripto",
+      "sintese_nerd": "Relatórios de inteligência ocidentais acusam a Rússia de operações covertas de sabotagem na Europa Ocidental e nos Bálcãs, enquanto a União Europeia intensifica a pressão sobre países asiáticos para bloquear triangulações financeiras com ativos digitais. A medida visa fechar as últimas brechas na infraestrutura financeira global utilizadas por Moscou.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Agrupar reportagens sobre guerras híbridas, sanções internacionais e cerco ao financiamento digital russo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
       ],
-      "gatilho_vitrine": "Mapear as transformações na cadeia logística brasileira a partir das mudanças fiscais da reforma tributária",
-      "sintese_nerd": "A implementação da reforma tributária altera drasticamente a lógica de localização de centros de distribuição e estoques no país, elevando o protagonismo econômico da região Nordeste. Com a mudança nas regras de cobrança de impostos, o setor imobiliário corporativo projeta nova escassez de espaço e pressão de alta nos aluguéis logísticos para os próximos anos.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
+      "palavras_chave_busca": [
+        "rússia",
+        "espionagem sérvia",
+        "sanções união europeia",
+        "criptomoedas quirguistão",
+        "guerra híbrida",
+        "inteligência eua"
+      ]
+    },
+    {
+      "slug": "recorde-producao-petroleo-buzios-amazonia-franca",
+      "status": "em_alta",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Recorde no pré-sal de Búzios e cooperação militar franco-brasileira na Amazônia",
+      "sintese_nerd": "A produção do Campo de Búzios atingiu recordes diários ao ultrapassar 1,3 milhão de barris, consolidando o Brasil na liderança de extração de petróleo em águas profundas no momento em que as Forças Armadas realizam treinos navais com a França no Norte. A expansão de commodities atua simultaneamente como trunfo econômico e vetor de projeção militar soberana na bacia amazônica.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Promover conteúdos sobre autossuficiência energética, commodities brasileiras e a defesa da Amazônia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "campo de búzios",
+        "petrobras pré-sal",
+        "produção de petróleo",
+        "exercício militar frança brasil",
+        "defesa amazônia",
+        "soberania nacional"
+      ]
+    },
+    {
+      "slug": "reorganizacao-partidaria-esquerda-saida-boulos-psol",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Rearranjo de lideranças no Congresso e recomposição partidária no Brasil",
+      "sintese_nerd": "A migração de quadros parlamentares influentes deflagra uma reorganização no ecossistema partidário da esquerda e exige recalibragem das bancadas no Congresso. A mudança afeta diretamente a articulação de projetos do Executivo no Legislativo e molda o posicionamento das lideranças para as próximas eleições.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Priorizar textos analíticos sobre a movimentação interna no Congresso e suas implicações para o calendário eleitoral.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 79,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "psol",
+        "guilherme boulos",
+        "erika hilton",
+        "sâmia bomfim",
+        "reorganização partidária",
+        "congresso nacional"
+      ]
     },
     {
       "slug": "fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil",
@@ -138,49 +333,52 @@
     },
     {
       "slug": "cuba-promete-inferno-na-terra-apos-novas-ameacas-de-trump",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-21T07:44:32Z",
-      "updated_at": "2026-12-20T07:44:32Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml"
-      ],
       "titulo_tema": "Cuba reage a ameaças de Trump e promete resistência extrema",
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha.",
-      "sintese_nerd": "A alta tensão geopolítica afeta rotas diplomáticas e o planejamento de viagens ou cooperação regional nas Américas.",
       "titulo_curto": "Cuba reage a ameaças de Trump e promete resistência extrema",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "cuba",
-        "estados unidos",
-        "donald trump",
-        "geopolítica"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-20T04:06:21Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha.",
-      "impacto_pratico": "A alta tensão geopolítica afeta rotas diplomáticas e o planejamento de viagens ou cooperação regional nas Américas.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "CU",
-        "US"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 94,
+      "urgencia_score": 93,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-21T07:44:32Z",
       "palavras_chave_busca": [
         "cuba",
         "estados unidos",
-        "donald trump",
-        "geopolítica"
-      ]
+        "miguel díaz-canel",
+        "geopolítica",
+        "invasão"
+      ],
+      "palavras_chave": [
+        "cuba",
+        "estados unidos",
+        "miguel díaz-canel",
+        "geopolítica",
+        "invasão"
+      ],
+      "gatilho_vitrine": "Conforme apuração do Poder360 e G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha, embora o governo cubano mantenha abertura para o diálogo.",
+      "resumo_pulso": "Conforme apuração do Poder360 e G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha, embora o governo cubano mantenha abertura para o diálogo.",
+      "sintese_nerd": "Aumento da tensão geopolítica no Caribe, com potenciais reflexos em rotas de navegação, turismo regional e nas relações diplomáticas com os Estados Unidos.",
+      "impacto_pratico": "Aumento da tensão geopolítica no Caribe, com potenciais reflexos em rotas de navegação, turismo regional e nas relações diplomáticas com os Estados Unidos.",
+      "paises_envolvidos": [
+        "CU",
+        "US"
+      ],
+      "veiculos_origem": [
+        "Poder360",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos/"
+      ],
+      "data_publicacao": "2026-12-20T04:06:21Z",
+      "updated_at": "2026-12-20T14:09:56Z"
     },
     {
       "slug": "romenia-acusa-russia-por-ataques-a-navios-no-mar-negro",
@@ -278,55 +476,53 @@
     },
     {
       "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T19:36:40Z",
-      "updated_at": "2026-12-19T19:36:40Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-        "https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml"
-      ],
       "titulo_tema": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
-      "resumo_pulso": "Conforme apuração do The New York Times e G1 Mundo, serviços de inteligência dos Estados Unidos apontam que agentes da agência militar russa GRU estariam por trás das explosões em uma fábrica de explosivos na Sérvia que causaram 14 mortes e mais de 1.700 feridos. O incidente eleva a tensão geopolítica devido ao envolvimento indireto com rotas de abastecimento e comércio de armamentos na Europa.",
-      "sintese_nerd": "Aumenta o risco de instabilidade diplomática e segurança em cadeias de suprimento e transportes industriais no leste europeu.",
       "titulo_curto": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "rússia",
-        "eua",
-        "sérvia",
-        "explosão",
-        "espionagem"
-      ],
-      "urgencia_score": 93,
-      "data_publicacao": "2026-12-19T19:27:45Z",
-      "gatilho_vitrine": "Conforme apuração do The New York Times e G1 Mundo, serviços de inteligência dos Estados Unidos apontam que agentes da agência militar russa GRU estariam por trás das explosões em uma fábrica de explosivos na Sérvia que causaram 14 mortes e mais de 1.700 feridos. O incidente eleva a tensão geopolítica devido ao envolvimento indireto com rotas de abastecimento e comércio de armamentos na Europa.",
-      "impacto_pratico": "Aumenta o risco de instabilidade diplomática e segurança em cadeias de suprimento e transportes industriais no leste europeu.",
+      "status": "novo",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "The New York Times - World",
-        "G1 Mundo",
-        "Parabólica"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "US",
-        "RU",
-        "RS"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 93,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-20T19:36:40Z",
       "palavras_chave_busca": [
         "rússia",
-        "eua",
         "sérvia",
-        "explosão",
-        "espionagem"
-      ]
+        "eua",
+        "guerra híbrida",
+        "munição"
+      ],
+      "palavras_chave": [
+        "rússia",
+        "sérvia",
+        "eua",
+        "guerra híbrida",
+        "munição"
+      ],
+      "gatilho_vitrine": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
+      "resumo_pulso": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
+      "sintese_nerd": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
+      "impacto_pratico": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
+      "paises_envolvidos": [
+        "RU",
+        "RS",
+        "US"
+      ],
+      "veiculos_origem": [
+        "Prof Ricardo Marcílio",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.youtube.com/watch?v=JCccpi3IIzI"
+      ],
+      "data_publicacao": "2026-12-19T19:27:45Z",
+      "updated_at": "2026-12-20T14:09:56Z"
     },
     {
       "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
@@ -423,91 +619,118 @@
       ]
     }
   ],
-  "temas_curadoria": [
-    {
-      "slug": "impacto-regulao-redata-investimentos-data-centers-brasil",
-      "titulo_tema": "Atraso no Redata faz Brasil perder US$ 5 bilhões em data centers",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T12:24:05Z",
-      "palavras_chave_busca": [
-        "redata",
-        "data centers",
-        "brasscom",
-        "investimentos estrangeiros",
-        "infraestrutura digital",
-        "economia digital",
-        "mercado de tecnologia"
-      ],
-      "gatilho_vitrine": "Destacar riscos fiscais e regulatórios na atração de investimentos globais em tecnologia para o Brasil",
-      "sintese_nerd": "A lentidão regulatória do marco de data centers (Redata) no Brasil afeta a competitividade frente a mercados globais, fazendo o país perder bilhões em aportes estratégicos de infraestrutura de tecnologia. Isso compromete a modernização produtiva nacional e a capacidade de atrair capital estrangeiro em meio à disputa global por inteligência artificial e computação em nuvem.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
-    },
-    {
-      "slug": "big-techs-pagamento-noticias-ia-congresso-nacional",
-      "titulo_tema": "Congresso discute regulação para big techs pagarem por conteúdo jornalístico com IA",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T12:24:05Z",
-      "palavras_chave_busca": [
-        "big techs",
-        "inteligência artificial",
-        "congresso nacional",
-        "direitos autorais",
-        "jornalismo",
-        "regulação de mídias",
-        "google ia"
-      ],
-      "gatilho_vitrine": "Analisar os impactos regulatórios e econômicos das novas ferramentas de IA na distribuição de notícias",
-      "sintese_nerd": "O avanço de recursos de inteligência artificial generativa em buscadores reduz o tráfego orgânico para veículos de imprensa, pressionando governos e o Congresso Nacional a criarem marcos regulatórios de compensação financeira. A medida busca equilibrar a relação econômica entre plataformas globais de tecnologia e a indústria produtora de conteúdo jornalístico profissional.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
-    },
-    {
-      "slug": "reforma-tributaria-mapa-galpoes-logisticos-2027",
-      "titulo_tema": "Reforma tributária redesenha mercado de galpões logísticos e o Nordeste",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 85,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-23T12:24:05Z",
-      "palavras_chave_busca": [
-        "reforma tributária",
-        "galpões logísticos",
-        "nordeste",
-        "logística",
-        "mercado imobiliário corporativo",
-        "aluguéis 2027"
-      ],
-      "gatilho_vitrine": "Mapear as transformações na cadeia logística brasileira a partir das mudanças fiscais da reforma tributária",
-      "sintese_nerd": "A implementação da reforma tributária altera drasticamente a lógica de localização de centros de distribuição e estoques no país, elevando o protagonismo econômico da região Nordeste. Com a mudança nas regras de cobrança de impostos, o setor imobiliário corporativo projeta nova escassez de espaço e pressão de alta nos aluguéis logísticos para os próximos anos.",
-      "data_publicacao": "2026-12-20T12:24:05Z",
-      "updated_at": "2026-12-20T12:24:05Z"
-    }
-  ],
   "noticias_quentes": [
+    {
+      "slug": "congresso-dos-eua-nao-aprova-lei-anual-de-defesa-inedito",
+      "titulo_curto": "Congresso dos EUA falha em aprovar lei de Defesa pela primeira vez em 65 anos",
+      "resumo_pulso": "Segundo o InfoMoney, o Congresso dos Estados Unidos não conseguiu aprovar a lei anual de Defesa pela primeira vez em mais de seis décadas. Legisladores democratas lideraram a oposição para tentar conter eventuais ações militares ofensivas do governo de Donald Trump contra o Irã.",
+      "impacto_pratico": "Instabilidade institucional em Washington e possíveis repercussões nas estratégias de defesa e política externa dos EUA.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "US",
+        "IR"
+      ],
+      "urgencia_score": 91,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.infomoney.com.br/mundo/congresso-dos-eua-nao-aprova-lei-anual-de-defesa-pela-primeira-vez-em-65-anos/"
+      ],
+      "palavras_chave": [
+        "EUA",
+        "Congresso",
+        "Defesa",
+        "Donald Trump",
+        "Irã"
+      ],
+      "data_publicacao": "2026-12-20T14:01:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política nos Estados Unidos",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Aprofunda o panorama político institucional e legislativo em Washington."
+        }
+      ],
+      "expires_at": "2026-12-21T14:09:56Z",
+      "updated_at": "2026-12-20T14:09:56Z"
+    },
+    {
+      "slug": "ucrania-ataca-ponte-da-crimeia-com-drones-e-misseis",
+      "titulo_curto": "Ucrânia realiza novo ataque com mísseis e drones contra a ponte da Crimeia",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e canais especializados, autoridades russas confirmaram que a Ucrânia desferiu novos ataques com drones e mísseis contra a Ponte de Kerch, que liga a Rússia à península da Crimeia. A infraestrutura estratégica sofreu novos impactos, elevando as preocupações com a segurança de rotas de trânsito na região de conflito.",
+      "impacto_pratico": "Interrupções temporárias e riscos severos para o tráfego civil, rotas logísticas e de transporte na zona de conflito.",
+      "categoria": "Mobilidade_Fronteiras",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Rogério Anitablian"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Crimeia",
+        "Ponte de Kerch",
+        "Rússia",
+        "Mobilidade"
+      ],
+      "data_publicacao": "2026-12-20T13:50:40Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-21T14:09:56Z",
+      "updated_at": "2026-12-20T14:09:56Z"
+    },
+    {
+      "slug": "eua-reforcam-imigracao-e-anunciam-mais-prisoes-do-ice-para-2027",
+      "titulo_curto": "Chefia de segurança fronteiriça dos EUA promete intensificar prisões do ICE",
+      "resumo_pulso": "Conforme apuração da Al Jazeera, o chefe de segurança fronteiriça dos Estados Unidos, Tom Homan, anunciou que o governo vai intensificar drasticamente as operações e prisões lideradas pela agência de imigração ICE no próximo ano. A medida faz parte da agenda rigorosa de controle de fronteiras da administração.",
+      "impacto_pratico": "Aperto nas regras migratórias dos EUA, com potenciais impactos diretos em viajantes, solicitantes de visto e fluxos de imigração.",
+      "categoria": "Mobilidade_Fronteiras",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
+      ],
+      "palavras_chave": [
+        "EUA",
+        "Imigração",
+        "ICE",
+        "Fronteiras",
+        "Tom Homan"
+      ],
+      "data_publicacao": "2026-12-20T13:35:36Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Casa Branca anuncia novos nomes para o gabinete e detalha prioridades em imigração e comércio",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Contextualiza as prioridades da administração norte-americana para imigração."
+        }
+      ],
+      "expires_at": "2026-12-21T14:09:56Z",
+      "updated_at": "2026-12-20T14:09:56Z"
+    },
     {
       "slug": "fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil",
       "categoria": "Economia_Comercio",
@@ -550,41 +773,43 @@
     },
     {
       "slug": "cuba-promete-inferno-na-terra-apos-novas-ameacas-de-trump",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-21T07:44:32Z",
-      "updated_at": "2026-12-20T07:44:32Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha.",
       "titulo_curto": "Cuba reage a ameaças de Trump e promete resistência extrema",
-      "palavras_chave": [
-        "Cuba",
-        "Estados Unidos",
-        "Donald Trump",
-        "geopolítica"
-      ],
-      "urgencia_score": 92,
-      "data_publicacao": "2026-12-20T04:06:21Z",
-      "impacto_pratico": "A alta tensão geopolítica afeta rotas diplomáticas e o planejamento de viagens ou cooperação regional nas Américas.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 18,
+      "resumo_pulso": "Conforme apuração do Poder360 e G1 Mundo, o presidente cubano Miguel Díaz-Canel declarou que o país está totalmente preparado para transformar qualquer tentativa de invasão pelos Estados Unidos em um \"inferno na Terra\". As declarações escalam a tensão diplomática após novas sugestões de Washington sobre uma possível mudança de regime na ilha, embora o governo cubano mantenha abertura para o diálogo.",
+      "impacto_pratico": "Aumento da tensão geopolítica no Caribe, com potenciais reflexos em rotas de navegação, turismo regional e nas relações diplomáticas com os Estados Unidos.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "CU",
         "US"
       ],
+      "urgencia_score": 93,
+      "relevancia_score": 94,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Poder360",
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos/"
+      ],
+      "palavras_chave": [
+        "Cuba",
+        "Estados Unidos",
+        "Miguel Díaz-Canel",
+        "Geopolítica",
+        "Invasão"
+      ],
+      "data_publicacao": "2026-12-20T04:06:21Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o contexto de pressões e restrições geopolíticas entre governos.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Explica o contexto de pressões e restrições geopolíticas entre governos."
         }
-      ]
+      ],
+      "expires_at": "2026-12-21T07:44:32Z",
+      "updated_at": "2026-12-20T14:09:56Z"
     },
     {
       "slug": "romenia-acusa-russia-por-ataques-a-navios-no-mar-negro",
@@ -665,46 +890,44 @@
     },
     {
       "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T19:36:40Z",
-      "updated_at": "2026-12-19T19:36:40Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-        "https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do The New York Times e G1 Mundo, serviços de inteligência dos Estados Unidos apontam que agentes da agência militar russa GRU estariam por trás das explosões em uma fábrica de explosivos na Sérvia que causaram 14 mortes e mais de 1.700 feridos. O incidente eleva a tensão geopolítica devido ao envolvimento indireto com rotas de abastecimento e comércio de armamentos na Europa.",
       "titulo_curto": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
+      "resumo_pulso": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
+      "impacto_pratico": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "RU",
+        "RS",
+        "US"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 93,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Prof Ricardo Marcílio",
+        "InfoMoney Mercados"
+      ],
+      "fontes_urls": [
+        "https://www.youtube.com/watch?v=JCccpi3IIzI"
+      ],
       "palavras_chave": [
         "Rússia",
-        "EUA",
         "Sérvia",
-        "Explosão",
-        "Espionagem"
+        "EUA",
+        "Guerra Híbrida",
+        "Munição"
       ],
-      "urgencia_score": 93,
       "data_publicacao": "2026-12-19T19:27:45Z",
-      "impacto_pratico": "Aumenta o risco de instabilidade diplomática e segurança em cadeias de suprimento e transportes industriais no leste europeu.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times - World",
-        "G1 Mundo",
-        "Parabólica"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "US",
-        "RU",
-        "RS"
-      ],
       "links_internos_relacionados": [
         {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Ajuda a compreender o uso de pressões e restrições no tabuleiro geopolítico global.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Relaciona o impacto de tensões internacionais com alianças globais."
         }
-      ]
+      ],
+      "expires_at": "2026-12-20T19:36:40Z",
+      "updated_at": "2026-12-20T14:09:56Z"
     },
     {
       "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
@@ -781,6 +1004,141 @@
           "motivo_conexao": "Complementa a leitura sobre as recentes decisões da Suprema Corte e o impacto institucional no país.",
           "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "tensao-cuba-eua-ameacas-trump-indulto-presos",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Escalada militar e diplomática entre Cuba e EUA com mediação do Vaticano",
+      "sintese_nerd": "Em resposta ao endurecimento das pressões e ameaças de intervenção por Washington, Havana promete resistência militar enquanto concede indulto a centenas de presos apoiados pelo Vaticano. A movimentação expõe o estrangulamento econômico cubano e reabre disputas geopolíticas históricas nas Américas.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Selecionar análises sobre retórica de conflito no Caribe e a resposta da diplomacia internacional.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "donald trump",
+        "havana",
+        "papa francisco",
+        "sanções econômicas",
+        "conflito caribe"
+      ]
+    },
+    {
+      "slug": "meta-fiscal-brasil-rating-credito-sp-selo-bom-pagador",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Trajetória fiscal brasileira e a corrida pelo grau de investimento",
+      "sintese_nerd": "A rigorosa execução do pacote fiscal e o cumprimento da meta orçamentária tornam-se o fiel da balança para que o Brasil recupere a classificação de bom pagador junto às agências globais. O resultado afeta diretamente os juros futuros, a atração de investimentos estrangeiros e a precificação do dólar no mercado interno.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Destacar análises econômicas sobre meta fiscal, câmbio e a avaliação das agências globais de risco.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "grau de investimento",
+        "ajuste fiscal",
+        "rating brasil",
+        "s&p",
+        "juros selic",
+        "dívida pública"
+      ]
+    },
+    {
+      "slug": "sabotagem-russa-europa-sancoes-cripto-quirguistao",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-22T00:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Acusações de sabotagem russa na Europa e cerco europeu a sanções via cripto",
+      "sintese_nerd": "Relatórios de inteligência ocidentais acusam a Rússia de operações covertas de sabotagem na Europa Ocidental e nos Bálcãs, enquanto a União Europeia intensifica a pressão sobre países asiáticos para bloquear triangulações financeiras com ativos digitais. A medida visa fechar as últimas brechas na infraestrutura financeira global utilizadas por Moscou.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Agrupar reportagens sobre guerras híbridas, sanções internacionais e cerco ao financiamento digital russo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "rússia",
+        "espionagem sérvia",
+        "sanções união europeia",
+        "criptomoedas quirguistão",
+        "guerra híbrida",
+        "inteligência eua"
+      ]
+    },
+    {
+      "slug": "recorde-producao-petroleo-buzios-amazonia-franca",
+      "status": "em_alta",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Recorde no pré-sal de Búzios e cooperação militar franco-brasileira na Amazônia",
+      "sintese_nerd": "A produção do Campo de Búzios atingiu recordes diários ao ultrapassar 1,3 milhão de barris, consolidando o Brasil na liderança de extração de petróleo em águas profundas no momento em que as Forças Armadas realizam treinos navais com a França no Norte. A expansão de commodities atua simultaneamente como trunfo econômico e vetor de projeção militar soberana na bacia amazônica.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Promover conteúdos sobre autossuficiência energética, commodities brasileiras e a defesa da Amazônia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "campo de búzios",
+        "petrobras pré-sal",
+        "produção de petróleo",
+        "exercício militar frança brasil",
+        "defesa amazônia",
+        "soberania nacional"
+      ]
+    },
+    {
+      "slug": "reorganizacao-partidaria-esquerda-saida-boulos-psol",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T12:53:32Z",
+      "updated_at": "2026-12-20T12:53:32Z",
+      "titulo_tema": "Rearranjo de lideranças no Congresso e recomposição partidária no Brasil",
+      "sintese_nerd": "A migração de quadros parlamentares influentes deflagra uma reorganização no ecossistema partidário da esquerda e exige recalibragem das bancadas no Congresso. A mudança afeta diretamente a articulação de projetos do Executivo no Legislativo e molda o posicionamento das lideranças para as próximas eleições.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-20T12:53:32Z",
+      "gatilho_vitrine": "Priorizar textos analíticos sobre a movimentação interna no Congresso e suas implicações para o calendário eleitoral.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 79,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "psol",
+        "guilherme boulos",
+        "erika hilton",
+        "sâmia bomfim",
+        "reorganização partidária",
+        "congresso nacional"
       ]
     }
   ]
