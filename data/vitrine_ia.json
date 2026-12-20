@@ -2,161 +2,231 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-20T19:23:15Z",
-  "batch_id": "20261220-1922",
+  "updatedAt": "2026-12-20T22:11:22Z",
+  "batch_id": "20261220-2211",
   "temas_ativos": [
     {
-      "slug": "adiamento-reforma-tributaria-stf-impacto-empresas",
-      "titulo_tema": "Adiamento dos testes da Reforma Tributária via STF e o impacto nas empresas",
+      "slug": "spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel",
+      "titulo_tema": "SpaceX adia lançamento da Starship após vazamento de combustível no Texas",
+      "titulo_curto": "SpaceX adia lançamento da Starship após vazamento de combustível no Texas",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "urgencia_score": 85,
+      "ttl_horas": 18,
+      "expires_at": "2026-12-21T16:11:22Z",
+      "palavras_chave_busca": [
+        "spacex",
+        "starship",
+        "texas",
+        "foguete",
+        "tecnologia"
+      ],
+      "palavras_chave": [
+        "spacex",
+        "starship",
+        "texas",
+        "foguete",
+        "tecnologia"
+      ],
+      "gatilho_vitrine": "Conforme cobertura do G1 Mundo, a SpaceX foi obrigada a cancelar o lançamento do foguete Starship na base do Texas após a detecção de um vazamento de combustível durante a contagem regressiva. A empresa espacial reprogramou uma nova tentativa de teste para a próxima segunda-feira.",
+      "resumo_pulso": "Conforme cobertura do G1 Mundo, a SpaceX foi obrigada a cancelar o lançamento do foguete Starship na base do Texas após a detecção de um vazamento de combustível durante a contagem regressiva. A empresa espacial reprogramou uma nova tentativa de teste para a próxima segunda-feira.",
+      "sintese_nerd": "Atrasos em testes do programa espacial podem impactar o cronograma futuro de missões comerciais e governamentais de grande porte.",
+      "impacto_pratico": "Atrasos em testes do programa espacial podem impactar o cronograma futuro de missões comerciais e governamentais de grande porte.",
+      "paises_envolvidos": [
+        "US"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel.ghtml"
+      ],
+      "data_publicacao": "2026-12-20T21:24:12Z",
+      "updated_at": "2026-12-20T22:11:22Z"
+    },
+    {
+      "slug": "ataque-ponte-crimeia-escalada-guerra-ucrania",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T19:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Ataque à Ponte da Crimeia e Nova Escalada no Conflito Russo-Ucraniano",
+      "sintese_nerd": "Forças ucranianas atingiram a seção ferroviária da Ponte da Crimeia, paralisando o tráfego e gerando blecautes na península ocupada. O episódio aprofunda a guerra de atrito logístico e afeta o planejamento militar de Moscou para o próximo ciclo de confrontos.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Exibir cobertura especial sobre a nova ofensiva ucraniana e os impactos energéticos e logísticos na Crimeia ocupada.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ponte da crimeia",
+        "guerra na ucrania",
+        "russia",
+        "corte de energia",
+        "logistica militar",
+        "geopolitica global"
+      ]
+    },
+    {
+      "slug": "lula-critica-submissao-externa-propoe-bloco-regional",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-22T07:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Lula Critica Submissão a Líderes Estrangeiros e Defesa de Bloco Regional",
+      "sintese_nerd": "Em transmissão recente, o presidente Lula questionou alinhamentos automáticos com potências externas e defendeu maior coesão regional na América Latina. A fala coincide com a transição no comando do Itamaraty, sinalizando continuidade na busca por autonomia estratégica brasileira.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Destacar as diretrizes de política externa e a transição no Itamaraty com foco na autonomia regional brasileira.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "lula",
+        "escudo das americas",
+        "politica externa",
+        "itamaraty",
+        "bloco regional",
+        "soberania"
+      ]
+    },
+    {
+      "slug": "adiamento-reforma-tributaria-impacto-empresas",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T19:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Adiamento da Reforma Tributária e Reflexos para o Setor Produtivo",
+      "sintese_nerd": "O governo concordou em levar ao STF a proposta de estender os testes da reforma tributária até março, mantendo tributos como PIS, Cofins e IPI no início do ano. A medida busca dar fôlego jurídico às empresas enquanto o calendário de transição é ajustado.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Reunir análises sobre a extensão dos testes da reforma tributária e a manutenção temporária de impostos federais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T19:23:15Z",
       "palavras_chave_busca": [
         "reforma tributaria",
-        "stf",
-        "pis cofins",
-        "transicao tributaria",
-        "impostos brasil",
-        "seguranca juridica"
-      ],
-      "gatilho_vitrine": "Explicar as mudanças no cronograma fiscal e a segurança jurídica para o setor produtivo.",
-      "sintese_nerd": "O acordo para estender a fase de testes do novo sistema tributário até março adia a transição do PIS e Cofins no STF. A medida busca evitar insegurança jurídica instantânea para as empresas brasileiras no início de 2027.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
+        "supremo tribunal federal",
+        "pis",
+        "cofins",
+        "ipi",
+        "empresas brasileiras"
+      ]
     },
     {
-      "slug": "ataque-ponte-crimeia-kerch-logistica-guerra-ucrania",
-      "titulo_tema": "Ataque ucraniano à linha férrea da Ponte da Crimeia e o impacto na logística de guerra",
+      "slug": "senado-dos-eua-aprova-restricoes-exportacao-chips-nvidia",
+      "titulo_tema": "Senado dos EUA aprova novas barreiras à exportação de chips de alta tecnologia",
+      "titulo_curto": "Senado dos EUA aprova novas barreiras à exportação de chips de alta tecnologia",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
+      "rota_editoria": "/economia",
       "relevancia_score": 90,
+      "urgencia_score": 89,
       "ttl_horas": 24,
-      "expires_at": "2026-12-21T19:23:15Z",
+      "expires_at": "2026-12-21T22:11:22Z",
       "palavras_chave_busca": [
-        "ponte de kerch",
-        "guerra ucrania",
-        "crimeia",
-        "ataque ferrovias",
-        "suprimento russo",
-        "geopolitica europa"
+        "eua",
+        "chips",
+        "nvidia",
+        "exportação",
+        "economia global"
       ],
-      "gatilho_vitrine": "Destacar a interrupção da principal rota logística militar da Rússia na Crimeia ocupada.",
-      "sintese_nerd": "As forças ucranianas paralisaram a ferrovia da ponte de Kerch, gargalo logístico crítico para o abastecimento militar russo na Crimeia. A ação renova tensões e pressiona os preços internacionais de energia e fertilizantes.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
-    },
-    {
-      "slug": "lula-critica-escudo-americas-mudanca-itamaraty",
-      "titulo_tema": "Reorientação diplomática brasileira: Críticas ao Escudo das Américas e transição no Itamaraty",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
+      "palavras_chave": [
+        "eua",
+        "chips",
+        "nvidia",
+        "exportação",
+        "economia global"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T19:23:15Z",
-      "palavras_chave_busca": [
-        "lula",
-        "itamaraty",
-        "audo faleiro",
-        "mauro vieira",
-        "escudo das americas",
-        "diplomacia brasileira",
-        "politica externa"
+      "gatilho_vitrine": "Segundo informações do G1 Mundo, o Senado dos Estados Unidos aprovou projetos de lei endurecendo o controle sobre a exportação de semicondutores na sequência de escândalos envolvendo a Nvidia. A medida tende a elevar a fricção comercial com a China.",
+      "resumo_pulso": "Segundo informações do G1 Mundo, o Senado dos Estados Unidos aprovou projetos de lei endurecendo o controle sobre a exportação de semicondutores na sequência de escândalos envolvendo a Nvidia. A medida tende a elevar a fricção comercial com a China.",
+      "sintese_nerd": "Restrições tecnológicas podem afetar as cadeias globais de suprimento de eletrônicos e pressionar o mercado financeiro internacional.",
+      "impacto_pratico": "Restrições tecnológicas podem afetar as cadeias globais de suprimento de eletrônicos e pressionar o mercado financeiro internacional.",
+      "paises_envolvidos": [
+        "US",
+        "CN"
       ],
-      "gatilho_vitrine": "Analisar a mudança de comando no Itamaraty e a postura soberana frente a coalizões militares dos EUA.",
-      "sintese_nerd": "Ao rejeitar o alinhamento com a coalizão liderada pelos EUA e propor um bloco regional autônomo, a diplomacia brasileira sinaliza nova fase com a posse de Audo Faleiro no Itamaraty. A estratégia visa consolidar o Brasil como liderança não alinhada no Sul Global.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
-    },
-    {
-      "slug": "trump-relatorio-fraude-eleitoral-interferencia-estrangeira",
-      "titulo_tema": "Trump anuncia relatório confidencial sobre fraude eleitoral e interferência externa",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
+      "veiculos_origem": [
+        "G1 Mundo"
       ],
-      "rota_editoria": "/eleicoes",
-      "relevancia_score": 85,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-22T07:23:15Z",
-      "palavras_chave_busca": [
-        "donald trump",
-        "fraude eleitoral eua",
-        "interferencia estrangeira",
-        "relatorio sigiloso",
-        "eleicoes americanas"
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml"
       ],
-      "gatilho_vitrine": "Mapear a nova ofensiva política de Donald Trump sobre a integridade das eleições nos EUA.",
-      "sintese_nerd": "O anúncio da divulgação de documentos sobre suposta interferência estrangeira reacende o debate sobre a lisura das eleições americanas. A medida atiça a polarização doméstica e introduz incertezas institucionais no cenário político global.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
+      "data_publicacao": "2026-12-20T19:09:31Z",
+      "updated_at": "2026-12-20T22:11:22Z"
     },
     {
       "slug": "mauro-vieira-deixa-itamaraty-e-destaca-fim-de-isolamento-internacional",
+      "titulo_tema": "Entidades elogiam Audo Faleiro e cobram valorização da carreira diplomática",
+      "titulo_curto": "Entidades elogiam Audo Faleiro e cobram valorização da carreira diplomática",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-21T06:44:00Z",
-      "updated_at": "2026-12-20T18:44:00Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
-      ],
-      "titulo_tema": "Mauro Vieira deixa o Itamaraty e agradece Lula por projeção do Brasil",
-      "resumo_pulso": "Conforme apuração do G1 Política, o ministro das Relações Exteriores, Mauro Vieira, publicou mensagem de despedida desejando sorte ao seu sucessor, Audo Faleiro, e agradecendo ao presidente Lula. Vieira destacou que sua gestão marcou a saída do Brasil do isolamento no cenário internacional.",
-      "sintese_nerd": "Transição na diplomacia brasileira e continuidade das diretrizes de política externa.",
-      "titulo_curto": "Mauro Vieira deixa o Itamaraty e agradece Lula por projeção do Brasil",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "itamaraty",
-        "mauro vieira",
-        "governo lula",
-        "política externa",
-        "brasil"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-20T18:42:27Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Política, o ministro das Relações Exteriores, Mauro Vieira, publicou mensagem de despedida desejando sorte ao seu sucessor, Audo Faleiro, e agradecendo ao presidente Lula. Vieira destacou que sua gestão marcou a saída do Brasil do isolamento no cenário internacional.",
-      "impacto_pratico": "Transição na diplomacia brasileira e continuidade das diretrizes de política externa.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Política"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 90,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-21T06:44:00Z",
       "palavras_chave_busca": [
         "itamaraty",
-        "mauro vieira",
-        "governo lula",
-        "política externa",
-        "brasil"
-      ]
+        "audo faleiro",
+        "diplomacia",
+        "mre",
+        "governo federal"
+      ],
+      "palavras_chave": [
+        "itamaraty",
+        "audo faleiro",
+        "diplomacia",
+        "mre",
+        "governo federal"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Política e notas de agências oficiais, entidades representativas de servidores do Itamaraty elogiaram a indicação de Audo Faleiro como novo ministro das Relações Exteriores, aproveitando para cobrar a recomposição orçamentária da pasta e medidas de valorização dos diplomatas profissionais.",
+      "resumo_pulso": "Segundo apuração do G1 Política e notas de agências oficiais, entidades representativas de servidores do Itamaraty elogiaram a indicação de Audo Faleiro como novo ministro das Relações Exteriores, aproveitando para cobrar a recomposição orçamentária da pasta e medidas de valorização dos diplomatas profissionais.",
+      "sintese_nerd": "A transição na chancelaria brasileira sinaliza continuidade na política externa, com foco em negociações comerciais e fortalecimento do corpo diplomático.",
+      "impacto_pratico": "A transição na chancelaria brasileira sinaliza continuidade na política externa, com foco em negociações comerciais e fortalecimento do corpo diplomático.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política",
+        "Agência Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/politico/noticia/2026/12/20/entidades-elogiam-escolha-de-novo-chanceler-e-cobram-medidas-de-valorizacao-dos-diplomatas-profissionais.ghtml"
+      ],
+      "data_publicacao": "2026-12-20T18:42:27Z",
+      "updated_at": "2026-12-20T22:11:22Z"
     },
     {
       "slug": "lula-critica-submissao-a-lideres-estrangeiros-e-questiona-bloco-regional",
@@ -733,251 +803,118 @@
         "stf",
         "governo federal"
       ]
-    },
-    {
-      "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T19:36:40Z",
-      "updated_at": "2026-12-20T14:09:56Z",
-      "fontes_urls": [
-        "https://www.youtube.com/watch?v=JCccpi3IIzI"
-      ],
-      "titulo_tema": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
-      "resumo_pulso": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
-      "sintese_nerd": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
-      "titulo_curto": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "rússia",
-        "sérvia",
-        "eua",
-        "guerra híbrida",
-        "munição"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-19T19:27:45Z",
-      "gatilho_vitrine": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
-      "impacto_pratico": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Prof Ricardo Marcílio",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "RU",
-        "RS",
-        "US"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "rússia",
-        "sérvia",
-        "eua",
-        "guerra híbrida",
-        "munição"
-      ]
-    },
-    {
-      "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-21T19:19:40Z",
-      "updated_at": "2026-12-20T01:44:09Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-        "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento"
-      ],
-      "titulo_tema": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
-      "resumo_pulso": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
-      "sintese_nerd": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
-      "titulo_curto": "Setor produtivo elogia adiamento da reforma tributária em 60 dias pelo governo",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "reforma tributária",
-        "ministério da fazenda",
-        "setor produtivo",
-        "stf"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-19T19:19:40Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil e do JOTA Info, entidades representativas do setor produtivo elogiaram a decisão do Ministério da Fazenda de aceitar o adiamento de 60 dias no cronograma de implementação da reforma tributária. O acordo altera o cenário nas discussões jurídicas e traz maior previsibilidade para as empresas.",
-      "impacto_pratico": "Garante fôlego e maior segurança jurídica para o setor produtivo e cadeias de suprimentos ajustarem seus sistemas fiscais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "JOTA Info"
-      ],
-      "relevancia_score": 96,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "reforma tributária",
-        "ministério da fazenda",
-        "setor produtivo",
-        "stf"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "adiamento-reforma-tributaria-stf-impacto-empresas",
-      "titulo_tema": "Adiamento dos testes da Reforma Tributária via STF e o impacto nas empresas",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T19:23:15Z",
-      "palavras_chave_busca": [
-        "reforma tributaria",
-        "stf",
-        "pis cofins",
-        "transicao tributaria",
-        "impostos brasil",
-        "seguranca juridica"
-      ],
-      "gatilho_vitrine": "Explicar as mudanças no cronograma fiscal e a segurança jurídica para o setor produtivo.",
-      "sintese_nerd": "O acordo para estender a fase de testes do novo sistema tributário até março adia a transição do PIS e Cofins no STF. A medida busca evitar insegurança jurídica instantânea para as empresas brasileiras no início de 2027.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
-    },
-    {
-      "slug": "ataque-ponte-crimeia-kerch-logistica-guerra-ucrania",
-      "titulo_tema": "Ataque ucraniano à linha férrea da Ponte da Crimeia e o impacto na logística de guerra",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-21T19:23:15Z",
-      "palavras_chave_busca": [
-        "ponte de kerch",
-        "guerra ucrania",
-        "crimeia",
-        "ataque ferrovias",
-        "suprimento russo",
-        "geopolitica europa"
-      ],
-      "gatilho_vitrine": "Destacar a interrupção da principal rota logística militar da Rússia na Crimeia ocupada.",
-      "sintese_nerd": "As forças ucranianas paralisaram a ferrovia da ponte de Kerch, gargalo logístico crítico para o abastecimento militar russo na Crimeia. A ação renova tensões e pressiona os preços internacionais de energia e fertilizantes.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
-    },
-    {
-      "slug": "lula-critica-escudo-americas-mudanca-itamaraty",
-      "titulo_tema": "Reorientação diplomática brasileira: Críticas ao Escudo das Américas e transição no Itamaraty",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-22T19:23:15Z",
-      "palavras_chave_busca": [
-        "lula",
-        "itamaraty",
-        "audo faleiro",
-        "mauro vieira",
-        "escudo das americas",
-        "diplomacia brasileira",
-        "politica externa"
-      ],
-      "gatilho_vitrine": "Analisar a mudança de comando no Itamaraty e a postura soberana frente a coalizões militares dos EUA.",
-      "sintese_nerd": "Ao rejeitar o alinhamento com a coalizão liderada pelos EUA e propor um bloco regional autônomo, a diplomacia brasileira sinaliza nova fase com a posse de Audo Faleiro no Itamaraty. A estratégia visa consolidar o Brasil como liderança não alinhada no Sul Global.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
-    },
-    {
-      "slug": "trump-relatorio-fraude-eleitoral-interferencia-estrangeira",
-      "titulo_tema": "Trump anuncia relatório confidencial sobre fraude eleitoral e interferência externa",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Eleicoes",
-      "categorias_cruzadas": [
-        "Politica",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/eleicoes",
-      "relevancia_score": 85,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-22T07:23:15Z",
-      "palavras_chave_busca": [
-        "donald trump",
-        "fraude eleitoral eua",
-        "interferencia estrangeira",
-        "relatorio sigiloso",
-        "eleicoes americanas"
-      ],
-      "gatilho_vitrine": "Mapear a nova ofensiva política de Donald Trump sobre a integridade das eleições nos EUA.",
-      "sintese_nerd": "O anúncio da divulgação de documentos sobre suposta interferência estrangeira reacende o debate sobre a lisura das eleições americanas. A medida atiça a polarização doméstica e introduz incertezas institucionais no cenário político global.",
-      "data_publicacao": "2026-12-20T19:23:15Z",
-      "updated_at": "2026-12-20T19:23:15Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "mauro-vieira-deixa-itamaraty-e-destaca-fim-de-isolamento-internacional",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-21T06:44:00Z",
-      "updated_at": "2026-12-20T18:44:00Z",
-      "fontes_urls": [
-        "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
+      "slug": "spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel",
+      "titulo_curto": "SpaceX adia lançamento da Starship após vazamento de combustível no Texas",
+      "resumo_pulso": "Conforme cobertura do G1 Mundo, a SpaceX foi obrigada a cancelar o lançamento do foguete Starship na base do Texas após a detecção de um vazamento de combustível durante a contagem regressiva. A empresa espacial reprogramou uma nova tentativa de teste para a próxima segunda-feira.",
+      "impacto_pratico": "Atrasos em testes do programa espacial podem impactar o cronograma futuro de missões comerciais e governamentais de grande porte.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "US"
       ],
-      "resumo_pulso": "Conforme apuração do G1 Política, o ministro das Relações Exteriores, Mauro Vieira, publicou mensagem de despedida desejando sorte ao seu sucessor, Audo Faleiro, e agradecendo ao presidente Lula. Vieira destacou que sua gestão marcou a saída do Brasil do isolamento no cenário internacional.",
-      "titulo_curto": "Mauro Vieira deixa o Itamaraty e agradece Lula por projeção do Brasil",
-      "palavras_chave": [
-        "Itamaraty",
-        "Mauro Vieira",
-        "Governo Lula",
-        "Política Externa",
-        "Brasil"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-20T18:42:27Z",
-      "impacto_pratico": "Transição na diplomacia brasileira e continuidade das diretrizes de política externa.",
+      "urgencia_score": 85,
+      "relevancia_score": 86,
       "nivel_confianca": "alta",
+      "ttl_horas": 18,
+      "horas_em_destaque": 12,
       "veiculos_origem": [
-        "G1 Política"
+        "G1 Mundo"
       ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel.ghtml"
+      ],
+      "palavras_chave": [
+        "SpaceX",
+        "Starship",
+        "Texas",
+        "Foguete",
+        "Tecnologia"
+      ],
+      "data_publicacao": "2026-12-20T21:24:12Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-21T16:11:22Z",
+      "updated_at": "2026-12-20T22:11:22Z"
+    },
+    {
+      "slug": "senado-dos-eua-aprova-restricoes-exportacao-chips-nvidia",
+      "titulo_curto": "Senado dos EUA aprova novas barreiras à exportação de chips de alta tecnologia",
+      "resumo_pulso": "Segundo informações do G1 Mundo, o Senado dos Estados Unidos aprovou projetos de lei endurecendo o controle sobre a exportação de semicondutores na sequência de escândalos envolvendo a Nvidia. A medida tende a elevar a fricção comercial com a China.",
+      "impacto_pratico": "Restrições tecnológicas podem afetar as cadeias globais de suprimento de eletrônicos e pressionar o mercado financeiro internacional.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "urgencia_score": 89,
       "relevancia_score": 90,
-      "horas_em_destaque": 6,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml"
+      ],
+      "palavras_chave": [
+        "EUA",
+        "Chips",
+        "Nvidia",
+        "Exportação",
+        "Economia Global"
+      ],
+      "data_publicacao": "2026-12-20T19:09:31Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política nos Estados Unidos",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Detalha o funcionamento da agenda legislativa e comercial em Washington."
+        }
+      ],
+      "expires_at": "2026-12-21T22:11:22Z",
+      "updated_at": "2026-12-20T22:11:22Z"
+    },
+    {
+      "slug": "mauro-vieira-deixa-itamaraty-e-destaca-fim-de-isolamento-internacional",
+      "titulo_curto": "Entidades elogiam Audo Faleiro e cobram valorização da carreira diplomática",
+      "resumo_pulso": "Segundo apuração do G1 Política e notas de agências oficiais, entidades representativas de servidores do Itamaraty elogiaram a indicação de Audo Faleiro como novo ministro das Relações Exteriores, aproveitando para cobrar a recomposição orçamentária da pasta e medidas de valorização dos diplomatas profissionais.",
+      "impacto_pratico": "A transição na chancelaria brasileira sinaliza continuidade na política externa, com foco em negociações comerciais e fortalecimento do corpo diplomático.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 90,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política",
+        "Agência Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/politico/noticia/2026/12/20/entidades-elogiam-escolha-de-novo-chanceler-e-cobram-medidas-de-valorizacao-dos-diplomatas-profissionais.ghtml"
+      ],
+      "palavras_chave": [
+        "Itamaraty",
+        "Audo Faleiro",
+        "Diplomacia",
+        "MRE",
+        "Governo Federal"
+      ],
+      "data_publicacao": "2026-12-20T18:42:27Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as mudanças ministeriais e a condução da política governamental.",
-          "titulo_existente": "Política no Brasil"
+          "motivo_conexao": "Contextualiza as decisões do Planalto e a movimentação no primeiro escalão do governo."
         }
-      ]
+      ],
+      "expires_at": "2026-12-21T06:44:00Z",
+      "updated_at": "2026-12-20T22:11:22Z"
     },
     {
       "slug": "lula-critica-submissao-a-lideres-estrangeiros-e-questiona-bloco-regional",
@@ -1443,47 +1380,6 @@
       ]
     },
     {
-      "slug": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T19:36:40Z",
-      "updated_at": "2026-12-20T14:09:56Z",
-      "fontes_urls": [
-        "https://www.youtube.com/watch?v=JCccpi3IIzI"
-      ],
-      "resumo_pulso": "Segundo relatórios do YouTube do Prof Ricardo Marcílio e coberturas internacionais, serviços de inteligência dos Estados Unidos apontam que agentes da Rússia estariam por trás das explosões em uma fábrica de TNT na Sérvia. O objetivo seria comprometer a produção bélica e logística de armamentos na Europa, em mais um episódio de guerra híbrida.",
-      "titulo_curto": "EUA acusam espionagem russa por explosões em fábrica de munição na Sérvia",
-      "palavras_chave": [
-        "Rússia",
-        "Sérvia",
-        "EUA",
-        "Guerra Híbrida",
-        "Munição"
-      ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-19T19:27:45Z",
-      "impacto_pratico": "Elevação do alerta de segurança na Europa Oriental e risco de desabastecimento nas cadeias de suprimentos de defesa e transporte regional.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Prof Ricardo Marcílio",
-        "InfoMoney Mercados"
-      ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "RU",
-        "RS",
-        "US"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Relaciona o impacto de tensões internacionais com alianças globais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
-        }
-      ]
-    },
-    {
       "slug": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
       "categoria": "Economia_Comercio",
       "ttl_horas": 24,
@@ -1521,43 +1417,87 @@
           "titulo_existente": "Implementação da Reforma Tributária e medidas de revisão de gastos avançam em Brasília"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "ataque-ponte-crimeia-escalada-guerra-ucrania",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-22T19:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Ataque à Ponte da Crimeia e Nova Escalada no Conflito Russo-Ucraniano",
+      "sintese_nerd": "Forças ucranianas atingiram a seção ferroviária da Ponte da Crimeia, paralisando o tráfego e gerando blecautes na península ocupada. O episódio aprofunda a guerra de atrito logístico e afeta o planejamento militar de Moscou para o próximo ciclo de confrontos.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Exibir cobertura especial sobre a nova ofensiva ucraniana e os impactos energéticos e logísticos na Crimeia ocupada.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "ponte da crimeia",
+        "guerra na ucrania",
+        "russia",
+        "corte de energia",
+        "logistica militar",
+        "geopolitica global"
+      ]
     },
     {
-      "slug": "stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-20T19:36:40Z",
-      "updated_at": "2026-12-19T19:36:40Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao"
+      "slug": "lula-critica-submissao-externa-propoe-bloco-regional",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-22T07:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Lula Critica Submissão a Líderes Estrangeiros e Defesa de Bloco Regional",
+      "sintese_nerd": "Em transmissão recente, o presidente Lula questionou alinhamentos automáticos com potências externas e defendeu maior coesão regional na América Latina. A fala coincide com a transição no comando do Itamaraty, sinalizando continuidade na busca por autonomia estratégica brasileira.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Destacar as diretrizes de política externa e a transição no Itamaraty com foco na autonomia regional brasileira.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Economia"
       ],
-      "resumo_pulso": "Conforme apuração da Agência Brasil, a Primeira Turma do Supremo Tribunal Federal (STF) condenou Eduardo Tagliaferro, ex-assessor do TSE, a 11 anos e 4 meses de prisão por crimes que incluem violação de sigilo funcional, coação e tentativa de abolição do Estado Democrático de Direito. A decisão marca um desdobramento rigoroso nas investigações sobre vazamento de dados judiciais sigilosos.",
-      "titulo_curto": "STF condena ex-assessor Eduardo Tagliaferro a 11 anos e 4 meses de prisão",
-      "palavras_chave": [
-        "STF",
-        "Eduardo Tagliaferro",
-        "TSE",
-        "Condenação",
-        "Sigilo"
+      "palavras_chave_busca": [
+        "lula",
+        "escudo das americas",
+        "politica externa",
+        "itamaraty",
+        "bloco regional",
+        "soberania"
+      ]
+    },
+    {
+      "slug": "adiamento-reforma-tributaria-impacto-empresas",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-23T19:35:51Z",
+      "updated_at": "2026-12-20T19:35:51Z",
+      "titulo_tema": "Adiamento da Reforma Tributária e Reflexos para o Setor Produtivo",
+      "sintese_nerd": "O governo concordou em levar ao STF a proposta de estender os testes da reforma tributária até março, mantendo tributos como PIS, Cofins e IPI no início do ano. A medida busca dar fôlego jurídico às empresas enquanto o calendário de transição é ajustado.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-20T19:35:51Z",
+      "gatilho_vitrine": "Reunir análises sobre a extensão dos testes da reforma tributária e a manutenção temporária de impostos federais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica"
       ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-19T17:51:00Z",
-      "impacto_pratico": "Expõe o endurecimento da Corte na responsabilização por vazamentos internos, gerando repercussão jurídica e institucional nos Três Poderes.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Complementa a leitura sobre as recentes decisões da Suprema Corte e o impacto institucional no país.",
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
-        }
+      "palavras_chave_busca": [
+        "reforma tributaria",
+        "supremo tribunal federal",
+        "pis",
+        "cofins",
+        "ipi",
+        "empresas brasileiras"
       ]
     }
   ]
