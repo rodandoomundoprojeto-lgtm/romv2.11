@@ -1,221 +1,281 @@
 {
-  "batch_data": "2026-12-20",
-  "modelo_juiza": "gemini-3.5-flash-lite",
-  "total_avaliados": 15,
-  "media_isencao": 91.2,
-  "media_qualidade_nerd": 89.5,
+  "batch_data": "2026-12-21",
+  "modelo_juiza": "gemini-3.8-flash",
+  "total_avaliados": 17,
+  "media_isencao": 88.7,
+  "media_qualidade_nerd": 84.1,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 1,
+  "cliches_detectados": 3,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno conclui que o ciclo de 24 horas apresentou excelente rigor factual, sem ocorrência de alucinações, embora tenha sido notado o uso residual de clichês textuais em rascunhos de colunas editoriais. A cobertura geopolítica manteve forte conexão com os interesses do viajante e do mercado global, destacando-se as tensões no Leste Europeu e as dinâmicas fiscais domésticas. Recomenda-se maior atenção aos pontos cegos internacionais identificados nas últimas horas, especialmente no tocante a crises energéticas regionais e segurança no Oriente Médio.",
+  "resumo_acordao": "O Tribunal Noturno conclui a sessão de auditoria referente ao ciclo de 21 de dezembro de 2026 certificando a integridade factual básica da produção, sem constatação de alucinações deliberadas ou desvios factuais desastrosos. Observou-se, contudo, uma tendência à reprodução burocrática de despachos de agências estatais e um relaxamento no viés característico do portal Rodando o Mundo, notadamente em matérias sobre o Banco Central e a política doméstica, que negligenciaram a ponte com o impacto real para o viajante, o cidadão móvel e a conjuntura cambial internacional. Adicionalmente, verificou-se redundância de pautas sobre a transição no Itamaraty e dispersão em temas de menor relevância sistêmica (como comportamento de compras natalinas), em detrimento de eventos globais de primeira magnitude ocorridos na madrugada. Exorta-se a redação a aprofundar as análises geopolíticas e a manter vigilância estilística irredutível contra clichês narrativos.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil",
+      "identificador": "malaysia-pm-under-pressure-after-coalition-partner-quits",
       "nota_isencao": 92,
       "nota_factual": 95,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa abordagem sobre o impacto prático no comércio eletrônico e no bolso do consumidor."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "romenia-acusa-russia-por-ataques-a-navios-no-mar-negro",
-      "nota_isencao": 94,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente cobertura de um tema sensível da Otan com claros reflexos nas rotas marítimas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "cuba-promete-inferno-na-terra-apos-novas-ameacas-de-trump",
-      "nota_isencao": 88,
-      "nota_factual": 90,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Uso de aspas fortes no título exige cautela extra para evitar tom sensacionalista."
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Cobertura sóbria e correta da crise política no Sudeste Asiático, embora pudesse ter contextualizado a segurança jurídica e cambial para trânsito e permanência na Malásia."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf",
-      "nota_isencao": 95,
-      "nota_factual": 98,
+      "identificador": "tailandia-resgata-migrantes-e-investiga-rede-de-trafico",
+      "nota_isencao": 90,
+      "nota_factual": 92,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Rigor técnico irrepreensível na cobertura jurídica e institucional."
+      "parecer_resumido": "Abordagem humanitária rigorosa sobre os Rohingya em Krabi; conexão geográfica bem delineada para viajantes que frequentam o litoral do sul tailandês."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "aviao-monomotor-cai-no-mar-em-copacabana-e-piloto-se-salva",
-      "nota_isencao": 90,
-      "nota_factual": 92,
+      "identificador": "banco-central-estabelece-limites-para-movimentacao-noturna",
+      "nota_isencao": 94,
+      "nota_factual": 96,
       "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Fato local bem coberto, embora com menor aderência ao foco geopolítico global do portal."
+      "parecer_resumido": "Precisão normativa impecável, mas pecou pela ausência da conexão direta com o viajante brasileiro no exterior afetado por fusos horários em operações noturnas."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "governo-propoe-acordo-para-adiar-impostos-da-reforma-tributaria",
-      "nota_isencao": 96,
-      "nota_factual": 98,
-      "nota_estilo_nerd": 94,
+      "identificador": "mauro-vieira-se-despede-do-itamaraty-e-governo-prepara-transicao",
+      "nota_isencao": 86,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 82,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente utilidade pública para o empresariado e investidores nacionais."
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Tom ligeiramente laudatório e passivo diante do comunicado oficial; duplicou esforços com outro pulso emitido na mesma janela horária."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-na-servia",
-      "nota_isencao": 92,
-      "nota_factual": 94,
+      "identificador": "hezbollah-reune-multidao-em-beirute-contra-plano-de-desarmamento",
+      "nota_isencao": 88,
+      "nota_factual": 92,
       "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Conexão precisa entre espionagem internacional e impacto logístico na Europa."
+      "parecer_resumido": "Relato equilibrado de tensão urbana em Beirute, com cruzamento adequado entre agências ocidentais e fontes árabes."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "stf-condena-ex-assessor-de-moraes-a-11-anos-de-prisao",
-      "nota_isencao": 93,
-      "nota_factual": 96,
+      "identificador": "governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "nota_isencao": 90,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 72,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Registro institucional excessivamente árido e hiperlocal; faltou demonstrar a relevância sistêmica para a estabilidade de garantias financeiras federais."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel",
+      "nota_isencao": 92,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Nota técnica objetiva sobre a base de Boca Chica; cobriu com clareza o incidente sem especulações alarmistas."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "senado-dos-eua-aprova-restricoes-exportacao-chips-nvidia",
+      "nota_isencao": 90,
+      "nota_factual": 92,
       "nota_estilo_nerd": 89,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento sóbrio e isento de um tema jurídico altamente polarizador."
+      "parecer_resumido": "Bom pulso de abertura para o tema da disputa tecnológica sino-americana, servindo de base para a coluna editorial posterior."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "franca-mobiliza-policia-e-aprova-orcamento-em-meio-a-protestos",
+      "identificador": "maioria-dos-consumidores-deixa-compras-de-natal-para-ultima-semana",
+      "nota_isencao": 85,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 65,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Pauta corriqueira de varejo desprovida da lente investigativa ou geopolítica do portal; uso evitável de lugares-comuns sobre correria de fim de ano."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "lula-critica-submissao-a-lideres-estrangeiros-e-questiona-bloco-regional",
+      "nota_isencao": 82,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Falta maior escrutínio crítico e contraditório das declarações presidenciais acerca do Escudo das Américas; texto ficou muito próximo do discurso oficial."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "chile-suspende-operacoes-de-mina-da-anglo-american-apos-vazamento",
       "nota_isencao": 91,
-      "nota_factual": 93,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente correlação entre desastre ecológico no Rio Mapocho, abastecimento metropolitano e o mercado global de commodities metálicas."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "papa-leao-xiv-faz-apelo-por-paz-e-destaca-indultos-em-cuba",
+      "nota_isencao": 87,
+      "nota_factual": 89,
+      "nota_estilo_nerd": 83,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Registro competente da mensagem apostólica; necessária prudência na checagem dos nomes da hierarquia eclesial e no real impacto prático dos indultos em Havana."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "lucas-pinheiro-braathen-conquista-ouro-no-slalom-gigante-em-alta-badia",
+      "nota_isencao": 94,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 85,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Cobertura esportiva contextualizada nas Dolomitas italianas, destacando o feito singular para o desporto de inverno brasileiro sem ufanismos desmedidos."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "mauro-vieira-deixa-itamaraty-e-destaca-fim-de-isolamento-internacional",
+      "nota_isencao": 84,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 80,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Título e corpo em descompasso (menciona Mauro Vieira no slug e foca em Audo Faleiro e entidades sindicais); reiteração desnecessária de matéria antecedente."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "marco-legal-inteligencia-artificial-brasil-pl-2338",
+      "nota_isencao": 92,
+      "nota_factual": 95,
       "nota_estilo_nerd": 93,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Fundamental para alertar turistas sobre perturbações no transporte urbano europeu."
+      "parecer_resumido": "Texto de alta densidade analítica, ponderando com rara equidade os custos regulatórios e a salvaguarda de direitos fundamentais."
     },
     {
-      "origem_tipo": "noticia_quente",
-      "identificador": "gastos-de-turistas-estrangeiros-no-brasil-atingem-recorde-historico",
-      "nota_isencao": 95,
-      "nota_factual": 97,
-      "nota_estilo_nerd": 98,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Exemplo perfeito de pauta que une dados econômicos ao setor de turismo e viagens."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
-      "nota_isencao": 94,
-      "nota_factual": 95,
+      "origem_tipo": "coluna_editorial",
+      "identificador": "senado-eua-restricoes-exportacao-chips-china",
+      "nota_isencao": 93,
+      "nota_factual": 96,
       "nota_estilo_nerd": 96,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Serviço essencial com foco direto na segurança de motoristas e viajantes."
+      "parecer_resumido": "Padrão analítico primoroso sobre as cadeias globais de silício e a resposta assimétrica de Pequim; modelo de ensaio para o portal."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "atraso-redata-fuga-investimentos-data-centers-ia-brasil",
+      "identificador": "cenario-economico-e-geopolitico-dezembro-2026",
       "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 94,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 91,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa análise de infraestrutura tecnológica e competitividade internacional."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "transicao-e-novas-diretrizes-em-washington-mobilizam-governos-e-mercados-globais",
-      "nota_isencao": 89,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Análise geopolítica sólida, com necessidade de evitar construções vocabulares muito densas."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "acordo-adiamento-reforma-tributaria-marco",
-      "nota_isencao": 94,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem equilibrada sobre os desdobramentos da reforma tributária."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "japao-ajuda-ucrania-romenia-mar-negro",
-      "nota_isencao": 95,
-      "nota_factual": 97,
-      "nota_estilo_nerd": 95,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente conexão multilateral entre auxílio financeiro asiático e segurança no Leste Europeu."
+      "parecer_resumido": "Articulação competente entre a jurisprudência fiscal interna e a segurança de fronteiras no Leste Europeu e América do Sul."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Crise energética no Irã com a chegada do inverno rigoroso",
+      "tema": "Paralisia e Impasse Histórico na Eleição do Novo Secretário-Geral da ONU",
       "regiao_ou_paises": [
-        "Irã",
-        "Oriente Médio"
+        "Estados Unidos",
+        "Mundo Multilateral"
       ],
-      "por_que_era_importante": "Afeta a estabilidade regional e os mercados globais de energia, impactando indiretamente os custos logísticos e de passagens aéreas.",
-      "sugestao_pauta_urgente": "Analisar os reflexos da escassez de energia iraniana no cenário geopolítico e no mercado internacional de petróleo."
+      "por_que_era_importante": "Após 11 rodadas de votação vetadas sem consenso sobre o sucessor de António Guterres, a ONU caminha para a inédita nomeação de um chefe interino em 65 anos, revelando uma fratura irremediável na governança global e na mediação de conflitos que afetam fronteiras abertas.",
+      "sugestao_pauta_urgente": "Examinar o vácuo de poder em Nova York e o choque de vetos entre as grandes potências, destacando a fragilização dos programas de acolhimento de refugiados e vistos humanitários."
     },
     {
-      "tema": "Execuções coletivas na Jordânia por terrorismo",
+      "tema": "Escalada Militar na Fronteira Índia-Paquistão e Retaliações Diplomáticas",
       "regiao_ou_paises": [
-        "Jordânia"
+        "Índia",
+        "Paquistão"
       ],
-      "por_que_era_importante": "Importante indicador de segurança e estabilidade no Oriente Médio, rota relevante para voos internacionais e conexões turísticas na região.",
-      "sugestao_pauta_urgente": "Mapear o alerta de segurança na Jordânia e avaliar orientações para viajantes com destino ao Oriente Médio."
+      "por_que_era_importante": "O homicídio de um cidadão paquistanês por forças fronteiriças indianas deflagrou crise entre duas potências nucleares, paralisando serviços consulares, travessias terrestres e derramando animosidade sobre o esporte e a cultura digital regional.",
+      "sugestao_pauta_urgente": "Cobrir o aumento de prontidão bélica nas zonas limítrofes e as restrições imediatas impostas a viajantes e corredores comerciais do subcontinente indiano."
+    },
+    {
+      "tema": "Investigação da União Europeia sobre Explosão Fabril na Sérvia e Envolvimento de Inteligência Russa",
+      "regiao_ou_paises": [
+        "Sérvia",
+        "União Europeia",
+        "Rússia"
+      ],
+      "por_que_era_importante": "Relatórios de inteligência apontam sabotagem em fábrica de munições nos Bálcãs, forçando a UE a intervir em um país candidato ao bloco e acirrando a guerra híbrida europeia com reflexos imediatos nos transportes e na segurança de fronteiras dos Bálcãs.",
+      "sugestao_pauta_urgente": "Analisar as rotas de trânsito balcânicas sob suspeita de sabotagem e o impacto nas exigências de segurança e controle migratório na fronteira leste do espaço Schengen."
     }
   ],
   "calibracoes_geradas": [
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Verificação Rigorosa de Alertas Internacionais de Segurança",
-      "instrucao_prompt": "Sempre que houver execuções coletivas ou atentados em países de trânsito aeroportuário estratégico (como a Jordânia), priorizar a verificação do impacto direto para rotas de voos e segurança de turistas.",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Filtro Severo Anti-Pautas Banalizadas de Varejo",
+      "instrucao_prompt": "Rejeitar sumariamente despachos triviais sobre sazonalidade de compras natalinas ou varejo convencional, salvo se houver correlação direta e comprovada com taxas cambiais de importação, compras tax-free em fronteiras ou choque no comércio eletrônico transfronteiriço.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "todos",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Clichês e Adjetivos Vazios",
-      "instrucao_prompt": "Evitar o uso de expressões genéricas como 'cenário nebuloso', 'resta saber' e 'inferno na Terra' em títulos e introduções, focando na clareza analítica e objetiva.",
+      "titulo_regra": "Injeção Obrigatória da Lente do Viajante/Explorador",
+      "instrucao_prompt": "Toda matéria econômica ou regulatória nacional (como medidas de limitação de Pix/transferências noturnas do Bacen) deve obrigatoriamente esclarecer como isso atinge o cidadão no exterior, cartões internacionais, pagamentos remotos e segurança cambial em viagens.",
+      "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Contraditório em Discursos Diplomáticos e Multilaterais",
+      "instrucao_prompt": "Ao noticiar pronunciamentos oficiais da Presidência da República sobre blocos internacionais (como críticas ao Escudo das Américas), é mandatório contextualizar os tratados vigentes e apresentar o posicionamento das demais nações signatárias para evitar adesão passiva ao discurso governista.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Deduplicação e Coerência de Metadados em Transições Ministeriais",
+      "instrucao_prompt": "Não gerar múltiplos pulsos sobre a mesma transição de gabinete nas Relações Exteriores sem fato novo concreto. Garantir que o slug, o título e o corpo da matéria convirjam para o mesmo sujeito histórico (ex: não intitular sobre Mauro Vieira com texto focado no sucessor).",
       "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Financiamento multilateral do Japão à Ucrânia e o cerco tático no Mar Negro sob o olhar de Bucareste",
-      "categoria": "Geopolítica Global",
-      "nota_isencao": 95,
-      "texto_exemplo": "O redesenho da arquitetura de suporte financeiro e de segurança ao Leste Europeu ganhou novos contornos com o anúncio de um pacote de ajuda de US$ 3,5 bilhões estruturado pelo governo do Japão em cooperação com o Banco Mundial. Paralelamente, o governo da Romênia intensificou sua retórica de condenação aos ataques russos direcionados a navios mercantes no Mar Negro...",
-      "justificativa_excelencia": "Demonstra alta capacidade de conectar fluxos financeiros globais com implicações logísticas e de segurança internacional, mantendo tom analítico exemplar."
+      "titulo": "Novas Barreiras do Senado dos EUA à Exportação de Semicondutores e os Limites do Controle Tecnológico",
+      "categoria": "Geopolítica Tecnológica",
+      "nota_isencao": 93,
+      "texto_exemplo": "O Senado dos Estados Unidos aprovou recentemente novas restrições legislativas direcionadas à exportação de chips e semicondutores avançados, em um movimento concebido para impedir o acesso da China a tecnologias de ponta. Impulsionadas na esteira de controvérsias envolvendo gigantes corporativas como a Nvidia e o esforço de contenção estratégica do avanço tecnológico chinês, as regras endurecem a fiscalização sobre fornecedores secundários e reconfiguram as rotas comerciais na Ásia-Pacífico.",
+      "justificativa_excelencia": "Demonstra equilíbrio irretocável entre os argumentos de segurança nacional de Washington e as fricções econômicas no mercado asiático, com linguagem precisa, erudição geopolítica e absoluta ausência de jargões fáceis."
+    },
+    {
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Governança e Controle: Os Desafios do Marco Legal da Inteligência Artificial no Brasil",
+      "categoria": "Regulação e Sociedade Digital",
+      "nota_isencao": 92,
+      "texto_exemplo": "A discussão em torno do Projeto de Lei nº 2.338/2023, que institui o Marco Legal da Inteligência Artificial no Brasil, atinge um ponto de inflexão com a previsão de análise do substitutivo pela Câmara dos Deputados. Enquanto o ecossistema tecnológico e associações do setor privado concentram críticas nos potenciais custos regulatórios e no risco de engessamento da inovação, juristas e analistas ponderam a imperiosidade de salvaguardas éticas e proteção de dados.",
+      "justificativa_excelencia": "Exemplar de sobriedade jurídica e equilíbrio argumentativo que foge da histeria tecnocrática e do alarmismo regulatório, estabelecendo o padrão desejado para ensaios profundos."
     }
   ],
   "ajustes_fontes": [
     {
+      "fonte_nome": "Agência Brasil (EBC)",
+      "peso_anterior": 5,
+      "novo_peso": 4,
+      "motivo": "Excesso de reprodução de informes rotineiros de consumo e press releases de baixa envergadura internacional no último ciclo."
+    },
+    {
       "fonte_nome": "Al Jazeera English",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Demonstrou agilidade superior na cobertura de pontos cegos cruciais na Ásia e Oriente Médio durante a madrugada."
+      "motivo": "Excelente agilidade na cobertura da crise de coalizão malaia, nos conflitos em Beirute e nas investigações de segurança europeias."
     }
   ],
   "pautas_ouro_dia": [
-    "O impacto do fim da isenção de IR em LCI e LCA para o planejamento financeiro e de viagens em 2027",
-    "A escalada de segurança no Mar Negro e as implicações para o tráfego marítimo comercial na Europa Oriental",
-    "A crise energética no Irã e os reflexos nos custos globais de combustíveis e aviação"
+    "Vácuo de poder na ONU: 11 rodadas de veto e a iminência de um secretário-geral interino após a saída de Guterres.",
+    "Tensão nuclear na fronteira da Caxemira: o assassinato fronteiriço e o colapso dos contatos diplomáticos entre Índia e Paquistão.",
+    "A guerra invisível nos Bálcãs: peritos da União Europeia assumem apuração sobre explosão em fábrica militar na Sérvia e acusações contra Moscou.",
+    "Limitações noturnas do Pix e Sistema Bancário: o impacto prático do teto de R$ 7 mil para brasileiros no exterior vivendo em fusos com seis ou mais horas à frente."
   ]
 }
