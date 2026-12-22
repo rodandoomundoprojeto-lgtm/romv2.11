@@ -1,60 +1,37 @@
 {
-  "batch_data": "2026-12-21",
-  "gerado_em": "2026-12-21T15:59:43.227882+00:00",
-  "modelo_juiza": "gemini-3.8-flash",
+  "batch_data": "2026-12-22",
+  "gerado_em": "2026-12-22T14:36:24.463774+00:00",
+  "modelo_juiza": "gemini-3.5-flash-lite",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Proibição de aberturas clichês em colunas",
+      "instrucao_prompt": "Evite iniciar textos opinativos ou colunas com frases feitas como 'O cenário atual enfrenta momentos de tensão' ou 'Em um mundo globalizado'. Comece direto pelo dado concreto ou pelo conflito de interesse central.",
+      "prioridade": 4
+    },
+    {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro Severo Anti-Pautas Banalizadas de Varejo",
-      "instrucao_prompt": "Rejeitar sumariamente despachos triviais sobre sazonalidade de compras natalinas ou varejo convencional, salvo se houver correlação direta e comprovada com taxas cambiais de importação, compras tax-free em fronteiras ou choque no comércio eletrônico transfronteiriço.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Injeção Obrigatória da Lente do Viajante/Explorador",
-      "instrucao_prompt": "Toda matéria econômica ou regulatória nacional (como medidas de limitação de Pix/transferências noturnas do Bacen) deve obrigatoriamente esclarecer como isso atinge o cidadão no exterior, cartões internacionais, pagamentos remotos e segurança cambial em viagens.",
+      "titulo_regra": "Inclusão mandatória do vetor tecnológico internacional",
+      "instrucao_prompt": "Sempre que houver sanções comerciais ou restrições de insumos avançados envolvendo o Brasil e superpotências (como chips de IA e semicondutores), priorize o fato no topo da pauta por seu impacto sistêmico.",
       "prioridade": 5
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Contraditório em Discursos Diplomáticos e Multilaterais",
-      "instrucao_prompt": "Ao noticiar pronunciamentos oficiais da Presidência da República sobre blocos internacionais (como críticas ao Escudo das Américas), é mandatório contextualizar os tratados vigentes e apresentar o posicionamento das demais nações signatárias para evitar adesão passiva ao discurso governista.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Deduplicação e Coerência de Metadados em Transições Ministeriais",
-      "instrucao_prompt": "Não gerar múltiplos pulsos sobre a mesma transição de gabinete nas Relações Exteriores sem fato novo concreto. Garantir que o slug, o título e o corpo da matéria convirjam para o mesmo sujeito histórico (ex: não intitular sobre Mauro Vieira com texto focado no sucessor).",
-      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Vácuo de poder na ONU: 11 rodadas de veto e a iminência de um secretário-geral interino após a saída de Guterres.",
-    "Tensão nuclear na fronteira da Caxemira: o assassinato fronteiriço e o colapso dos contatos diplomáticos entre Índia e Paquistão.",
-    "A guerra invisível nos Bálcãs: peritos da União Europeia assumem apuração sobre explosão em fábrica militar na Sérvia e acusações contra Moscou.",
-    "Limitações noturnas do Pix e Sistema Bancário: o impacto prático do teto de R$ 7 mil para brasileiros no exterior vivendo em fusos com seis ou mais horas à frente."
+    "Os reflexos da inclusão do Brasil na lista de restrição de chips de IA dos EUA",
+    "O impacto do adiamento da Reforma Tributária nas tarifas de passagens aéreas e planejamento de viagens para o primeiro trimestre de 2027",
+    "A tensão diplomática e econômica gerada pelo embargo europeu à carne brasileira"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Novas Barreiras do Senado dos EUA à Exportação de Semicondutores e os Limites do Controle Tecnológico",
-      "categoria": "Geopolítica Tecnológica",
-      "nota_isencao": 93,
-      "texto_exemplo": "O Senado dos Estados Unidos aprovou recentemente novas restrições legislativas direcionadas à exportação de chips e semicondutores avançados, em um movimento concebido para impedir o acesso da China a tecnologias de ponta. Impulsionadas na esteira de controvérsias envolvendo gigantes corporativas como a Nvidia e o esforço de contenção estratégica do avanço tecnológico chinês, as regras endurecem a fiscalização sobre fornecedores secundários e reconfiguram as rotas comerciais na Ásia-Pacífico.",
-      "justificativa_excelencia": "Demonstra equilíbrio irretocável entre os argumentos de segurança nacional de Washington e as fricções econômicas no mercado asiático, com linguagem precisa, erudição geopolítica e absoluta ausência de jargões fáceis."
-    },
-    {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Governança e Controle: Os Desafios do Marco Legal da Inteligência Artificial no Brasil",
-      "categoria": "Regulação e Sociedade Digital",
-      "nota_isencao": 92,
-      "texto_exemplo": "A discussão em torno do Projeto de Lei nº 2.338/2023, que institui o Marco Legal da Inteligência Artificial no Brasil, atinge um ponto de inflexão com a previsão de análise do substitutivo pela Câmara dos Deputados. Enquanto o ecossistema tecnológico e associações do setor privado concentram críticas nos potenciais custos regulatórios e no risco de engessamento da inovação, juristas e analistas ponderam a imperiosidade de salvaguardas éticas e proteção de dados.",
-      "justificativa_excelencia": "Exemplar de sobriedade jurídica e equilíbrio argumentativo que foge da histeria tecnocrática e do alarmismo regulatório, estabelecendo o padrão desejado para ensaios profundos."
+      "titulo": "STF homologa adiamento da CBS: os impactos fiscais, o câmbio em R$ 6,656 e o reflexo nas viagens internacionais",
+      "categoria": "Economia e Viagens",
+      "nota_isencao": 95,
+      "texto_exemplo": "A homologação pelo ministro Dias Toffoli do acordo que prorroga a cobrança da CBS recolocou o eixo da Reforma Tributária no centro do debate econômico, blindando temporariamente o consumidor de saltos abruptos nos custos de serviços e passagens aéreas.",
+      "justificativa_excelencia": "Conecta de forma exemplar uma decisão estritamente jurídica do STF ao bolso do leitor explorador e viajante, mantendo alto padrão analítico sem tecnicismos excessivos."
     }
   ]
 }

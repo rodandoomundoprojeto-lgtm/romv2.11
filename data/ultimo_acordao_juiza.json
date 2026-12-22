@@ -1,281 +1,171 @@
 {
-  "batch_data": "2026-12-21",
-  "modelo_juiza": "gemini-3.8-flash",
-  "total_avaliados": 17,
-  "media_isencao": 88.7,
-  "media_qualidade_nerd": 84.1,
+  "batch_data": "2026-12-22",
+  "modelo_juiza": "gemini-3.5-flash-lite",
+  "total_avaliados": 10,
+  "media_isencao": 89.2,
+  "media_qualidade_nerd": 88.5,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 3,
+  "cliches_detectados": 1,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno conclui a sessão de auditoria referente ao ciclo de 21 de dezembro de 2026 certificando a integridade factual básica da produção, sem constatação de alucinações deliberadas ou desvios factuais desastrosos. Observou-se, contudo, uma tendência à reprodução burocrática de despachos de agências estatais e um relaxamento no viés característico do portal Rodando o Mundo, notadamente em matérias sobre o Banco Central e a política doméstica, que negligenciaram a ponte com o impacto real para o viajante, o cidadão móvel e a conjuntura cambial internacional. Adicionalmente, verificou-se redundância de pautas sobre a transição no Itamaraty e dispersão em temas de menor relevância sistêmica (como comportamento de compras natalinas), em detrimento de eventos globais de primeira magnitude ocorridos na madrugada. Exorta-se a redação a aprofundar as análises geopolíticas e a manter vigilância estilística irredutível contra clichês narrativos.",
+  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo encerra mais um ciclo de auditoria com avaliação geral positiva da produção jornalística das últimas 24 horas. As pautas macroeconômicas e institucionais — como o adiamento da Reforma Tributária, o inquérito envolvendo autoridades no STF e as tensões comerciais com a União Europeia — foram cobertas com alto rigor técnico. Contudo, detectou-se um leve escorregamento em clichês de abertura nas colunas editoriais e a perda de radar em pontos cegos fundamentais da madrugada, especialmente no noticiário internacional asiático e no cerco tecnológico sobre chips de inteligência artificial.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "malaysia-pm-under-pressure-after-coalition-partner-quits",
+      "identificador": "eua-anunciam-sancoes-caribe-america-central-influencia-chinesa",
+      "nota_isencao": 88,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 87,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Boa cobertura da geopolítica regional, cumprindo bem o papel de monitorar o quintal estratégico americano."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "onu-indica-catherine-pollard-secretaria-geral-interina",
       "nota_isencao": 92,
       "nota_factual": 95,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura sóbria e correta da crise política no Sudeste Asiático, embora pudesse ter contextualizado a segurança jurídica e cambial para trânsito e permanência na Malásia."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "tailandia-resgata-migrantes-e-investiga-rede-de-trafico",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem humanitária rigorosa sobre os Rohingya em Krabi; conexão geográfica bem delineada para viajantes que frequentam o litoral do sul tailandês."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "banco-central-estabelece-limites-para-movimentacao-noturna",
-      "nota_isencao": 94,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Precisão normativa impecável, mas pecou pela ausência da conexão direta com o viajante brasileiro no exterior afetado por fusos horários em operações noturnas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "mauro-vieira-se-despede-do-itamaraty-e-governo-prepara-transicao",
-      "nota_isencao": 86,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Tom ligeiramente laudatório e passivo diante do comunicado oficial; duplicou esforços com outro pulso emitido na mesma janela horária."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "hezbollah-reune-multidao-em-beirute-contra-plano-de-desarmamento",
-      "nota_isencao": 88,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato equilibrado de tensão urbana em Beirute, com cruzamento adequado entre agências ocidentais e fontes árabes."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
-      "nota_isencao": 90,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 72,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro institucional excessivamente árido e hiperlocal; faltou demonstrar a relevância sistêmica para a estabilidade de garantias financeiras federais."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel",
-      "nota_isencao": 92,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 86,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Nota técnica objetiva sobre a base de Boca Chica; cobriu com clareza o incidente sem especulações alarmistas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-dos-eua-aprova-restricoes-exportacao-chips-nvidia",
-      "nota_isencao": 90,
-      "nota_factual": 92,
       "nota_estilo_nerd": 89,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Bom pulso de abertura para o tema da disputa tecnológica sino-americana, servindo de base para a coluna editorial posterior."
+      "parecer_resumido": "Excelente precisão factual na transição da diplomacia global. Faltou apenas detalhar impacto em vistos ou missões no exterior."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "maioria-dos-consumidores-deixa-compras-de-natal-para-ultima-semana",
-      "nota_isencao": 85,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Pauta corriqueira de varejo desprovida da lente investigativa ou geopolítica do portal; uso evitável de lugares-comuns sobre correria de fim de ano."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lula-critica-submissao-a-lideres-estrangeiros-e-questiona-bloco-regional",
-      "nota_isencao": 82,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 86,
+      "identificador": "senado-pede-resposta-a-restricoes-da-ue-contra-carne-brasileira",
+      "nota_isencao": 90,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 94,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Falta maior escrutínio crítico e contraditório das declarações presidenciais acerca do Escudo das Américas; texto ficou muito próximo do discurso oficial."
+      "parecer_resumido": "Ótima conexão entre o embargo de alimentos e as barreiras comerciais que afetam o agronegócio e o tom de reciprocidade."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "chile-suspende-operacoes-de-mina-da-anglo-american-apos-vazamento",
+      "identificador": "mendonca-autoriza-inquerito-contra-hugo-motta-caso-master",
       "nota_isencao": 91,
       "nota_factual": 94,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente correlação entre desastre ecológico no Rio Mapocho, abastecimento metropolitano e o mercado global de commodities metálicas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "papa-leao-xiv-faz-apelo-por-paz-e-destaca-indultos-em-cuba",
-      "nota_isencao": 87,
-      "nota_factual": 89,
-      "nota_estilo_nerd": 83,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro competente da mensagem apostólica; necessária prudência na checagem dos nomes da hierarquia eclesial e no real impacto prático dos indultos em Havana."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lucas-pinheiro-braathen-conquista-ouro-no-slalom-gigante-em-alta-badia",
-      "nota_isencao": 94,
-      "nota_factual": 96,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura esportiva contextualizada nas Dolomitas italianas, destacando o feito singular para o desporto de inverno brasileiro sem ufanismos desmedidos."
+      "parecer_resumido": "Cobertura institucional sóbria e equilibrada, sem sensacionalismo na apuração do STF."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "mauro-vieira-deixa-itamaraty-e-destaca-fim-de-isolamento-internacional",
-      "nota_isencao": 84,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Título e corpo em descompasso (menciona Mauro Vieira no slug e foca em Audo Faleiro e entidades sindicais); reiteração desnecessária de matéria antecedente."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "marco-legal-inteligencia-artificial-brasil-pl-2338",
-      "nota_isencao": 92,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 93,
+      "identificador": "vanessa-dolce-de-faria-secretaria-geral-itamaraty",
+      "nota_isencao": 89,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 84,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto de alta densidade analítica, ponderando com rara equidade os custos regulatórios e a salvaguarda de direitos fundamentais."
+      "parecer_resumido": "Nota informativa correta sobre o Itamaraty, mas com pouco apelo prático para o leitor comum."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "senado-eua-restricoes-exportacao-chips-china",
+      "origem_tipo": "noticia_quente",
+      "identificador": "toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco",
       "nota_isencao": 93,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 96,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Padrão analítico primoroso sobre as cadeias globais de silício e a resposta assimétrica de Pequim; modelo de ensaio para o portal."
+      "parecer_resumido": "Destaque do dia pela relevância sistêmica nas contas corporativas e passagens aéreas."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "cenario-economico-e-geopolitico-dezembro-2026",
+      "origem_tipo": "noticia_quente",
+      "identificador": "bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
+      "nota_isencao": 88,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Tratamento adequado de tragédia climática com foco em dados oficiais da Defesa Civil."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
       "nota_isencao": 90,
-      "nota_factual": 93,
+      "nota_factual": 92,
       "nota_estilo_nerd": 91,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Articulação competente entre a jurisprudência fiscal interna e a segurança de fronteiras no Leste Europeu e América do Sul."
+      "parecer_resumido": "Boa antecipação dos impactos regulatórios da LGIA para o ecossistema digital."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "embargo-europeu-carne-brasileira-lei-reciprocidade",
+      "nota_isencao": 86,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Texto analítico de qualidade, mas pecou ao iniciar o rascunho com o clichê 'O cenário das exportações brasileiras enfrenta um momento de tensão aguda'."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "stf-homologa-adiamento-cbs-reforma-tributaria-impactos-cambio-viagens",
+      "nota_isencao": 92,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente execução de cruzamento macroeconômico, unindo decisões do STF com cotações de câmbio e impacto no viajante."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Paralisia e Impasse Histórico na Eleição do Novo Secretário-Geral da ONU",
+      "tema": "Restrições dos EUA à importação de chips de IA da Nvidia pelo Brasil",
       "regiao_ou_paises": [
-        "Estados Unidos",
-        "Mundo Multilateral"
+        "Brasil",
+        "Estados Unidos"
       ],
-      "por_que_era_importante": "Após 11 rodadas de votação vetadas sem consenso sobre o sucessor de António Guterres, a ONU caminha para a inédita nomeação de um chefe interino em 65 anos, revelando uma fratura irremediável na governança global e na mediação de conflitos que afetam fronteiras abertas.",
-      "sugestao_pauta_urgente": "Examinar o vácuo de poder em Nova York e o choque de vetos entre as grandes potências, destacando a fragilização dos programas de acolhimento de refugiados e vistos humanitários."
+      "por_que_era_importante": "O Brasil entrou em uma lista restrita de países fora da Ásia monitorados por Washington devido à rota de chips avançados de inteligência artificial, impactando diretamente o ecossistema tecnológico e de inovação nacional.",
+      "sugestao_pauta_urgente": "Produzir um 'Entenda' detalhando por que o Brasil entrou no radar de restrições americanas e quais os reflexos para o mercado de tecnologia local."
     },
     {
-      "tema": "Escalada Militar na Fronteira Índia-Paquistão e Retaliações Diplomáticas",
+      "tema": "Crise energética e paralisações no Irã",
       "regiao_ou_paises": [
-        "Índia",
-        "Paquistão"
+        "Irã"
       ],
-      "por_que_era_importante": "O homicídio de um cidadão paquistanês por forças fronteiriças indianas deflagrou crise entre duas potências nucleares, paralisando serviços consulares, travessias terrestres e derramando animosidade sobre o esporte e a cultura digital regional.",
-      "sugestao_pauta_urgente": "Cobrir o aumento de prontidão bélica nas zonas limítrofes e as restrições imediatas impostas a viajantes e corredores comerciais do subcontinente indiano."
-    },
-    {
-      "tema": "Investigação da União Europeia sobre Explosão Fabril na Sérvia e Envolvimento de Inteligência Russa",
-      "regiao_ou_paises": [
-        "Sérvia",
-        "União Europeia",
-        "Rússia"
-      ],
-      "por_que_era_importante": "Relatórios de inteligência apontam sabotagem em fábrica de munições nos Bálcãs, forçando a UE a intervir em um país candidato ao bloco e acirrando a guerra híbrida europeia com reflexos imediatos nos transportes e na segurança de fronteiras dos Bálcãs.",
-      "sugestao_pauta_urgente": "Analisar as rotas de trânsito balcânicas sob suspeita de sabotagem e o impacto nas exigências de segurança e controle migratório na fronteira leste do espaço Schengen."
+      "por_que_era_importante": "Afeta diretamente o mercado global de petróleo, as cadeias de suprimento e o índice de risco geopolítico para o Oriente Médio.",
+      "sugestao_pauta_urgente": "Mapear o impacto das paralisações energéticas iranianas na volatilidade do petróleo e reflexos nos combustíveis globais."
     }
   ],
   "calibracoes_geradas": [
     {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Proibição de aberturas clichês em colunas",
+      "instrucao_prompt": "Evite iniciar textos opinativos ou colunas com frases feitas como 'O cenário atual enfrenta momentos de tensão' ou 'Em um mundo globalizado'. Comece direto pelo dado concreto ou pelo conflito de interesse central.",
+      "prioridade": 4
+    },
+    {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro Severo Anti-Pautas Banalizadas de Varejo",
-      "instrucao_prompt": "Rejeitar sumariamente despachos triviais sobre sazonalidade de compras natalinas ou varejo convencional, salvo se houver correlação direta e comprovada com taxas cambiais de importação, compras tax-free em fronteiras ou choque no comércio eletrônico transfronteiriço.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "todos",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Injeção Obrigatória da Lente do Viajante/Explorador",
-      "instrucao_prompt": "Toda matéria econômica ou regulatória nacional (como medidas de limitação de Pix/transferências noturnas do Bacen) deve obrigatoriamente esclarecer como isso atinge o cidadão no exterior, cartões internacionais, pagamentos remotos e segurança cambial em viagens.",
+      "titulo_regra": "Inclusão mandatória do vetor tecnológico internacional",
+      "instrucao_prompt": "Sempre que houver sanções comerciais ou restrições de insumos avançados envolvendo o Brasil e superpotências (como chips de IA e semicondutores), priorize o fato no topo da pauta por seu impacto sistêmico.",
       "prioridade": 5
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Contraditório em Discursos Diplomáticos e Multilaterais",
-      "instrucao_prompt": "Ao noticiar pronunciamentos oficiais da Presidência da República sobre blocos internacionais (como críticas ao Escudo das Américas), é mandatório contextualizar os tratados vigentes e apresentar o posicionamento das demais nações signatárias para evitar adesão passiva ao discurso governista.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Deduplicação e Coerência de Metadados em Transições Ministeriais",
-      "instrucao_prompt": "Não gerar múltiplos pulsos sobre a mesma transição de gabinete nas Relações Exteriores sem fato novo concreto. Garantir que o slug, o título e o corpo da matéria convirjam para o mesmo sujeito histórico (ex: não intitular sobre Mauro Vieira com texto focado no sucessor).",
-      "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Novas Barreiras do Senado dos EUA à Exportação de Semicondutores e os Limites do Controle Tecnológico",
-      "categoria": "Geopolítica Tecnológica",
-      "nota_isencao": 93,
-      "texto_exemplo": "O Senado dos Estados Unidos aprovou recentemente novas restrições legislativas direcionadas à exportação de chips e semicondutores avançados, em um movimento concebido para impedir o acesso da China a tecnologias de ponta. Impulsionadas na esteira de controvérsias envolvendo gigantes corporativas como a Nvidia e o esforço de contenção estratégica do avanço tecnológico chinês, as regras endurecem a fiscalização sobre fornecedores secundários e reconfiguram as rotas comerciais na Ásia-Pacífico.",
-      "justificativa_excelencia": "Demonstra equilíbrio irretocável entre os argumentos de segurança nacional de Washington e as fricções econômicas no mercado asiático, com linguagem precisa, erudição geopolítica e absoluta ausência de jargões fáceis."
-    },
-    {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Governança e Controle: Os Desafios do Marco Legal da Inteligência Artificial no Brasil",
-      "categoria": "Regulação e Sociedade Digital",
-      "nota_isencao": 92,
-      "texto_exemplo": "A discussão em torno do Projeto de Lei nº 2.338/2023, que institui o Marco Legal da Inteligência Artificial no Brasil, atinge um ponto de inflexão com a previsão de análise do substitutivo pela Câmara dos Deputados. Enquanto o ecossistema tecnológico e associações do setor privado concentram críticas nos potenciais custos regulatórios e no risco de engessamento da inovação, juristas e analistas ponderam a imperiosidade de salvaguardas éticas e proteção de dados.",
-      "justificativa_excelencia": "Exemplar de sobriedade jurídica e equilíbrio argumentativo que foge da histeria tecnocrática e do alarmismo regulatório, estabelecendo o padrão desejado para ensaios profundos."
+      "titulo": "STF homologa adiamento da CBS: os impactos fiscais, o câmbio em R$ 6,656 e o reflexo nas viagens internacionais",
+      "categoria": "Economia e Viagens",
+      "nota_isencao": 95,
+      "texto_exemplo": "A homologação pelo ministro Dias Toffoli do acordo que prorroga a cobrança da CBS recolocou o eixo da Reforma Tributária no centro do debate econômico, blindando temporariamente o consumidor de saltos abruptos nos custos de serviços e passagens aéreas.",
+      "justificativa_excelencia": "Conecta de forma exemplar uma decisão estritamente jurídica do STF ao bolso do leitor explorador e viajante, mantendo alto padrão analítico sem tecnicismos excessivos."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "Agência Brasil (EBC)",
-      "peso_anterior": 5,
-      "novo_peso": 4,
-      "motivo": "Excesso de reprodução de informes rotineiros de consumo e press releases de baixa envergadura internacional no último ciclo."
-    },
-    {
-      "fonte_nome": "Al Jazeera English",
+      "fonte_nome": "G1 Tecnologia",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Excelente agilidade na cobertura da crise de coalizão malaia, nos conflitos em Beirute e nas investigações de segurança europeias."
+      "motivo": "Demonstrou capacidade de furo e profundidade ao destrinchar a inclusão do Brasil na mira americana por chips de IA."
     }
   ],
   "pautas_ouro_dia": [
-    "Vácuo de poder na ONU: 11 rodadas de veto e a iminência de um secretário-geral interino após a saída de Guterres.",
-    "Tensão nuclear na fronteira da Caxemira: o assassinato fronteiriço e o colapso dos contatos diplomáticos entre Índia e Paquistão.",
-    "A guerra invisível nos Bálcãs: peritos da União Europeia assumem apuração sobre explosão em fábrica militar na Sérvia e acusações contra Moscou.",
-    "Limitações noturnas do Pix e Sistema Bancário: o impacto prático do teto de R$ 7 mil para brasileiros no exterior vivendo em fusos com seis ou mais horas à frente."
+    "Os reflexos da inclusão do Brasil na lista de restrição de chips de IA dos EUA",
+    "O impacto do adiamento da Reforma Tributária nas tarifas de passagens aéreas e planejamento de viagens para o primeiro trimestre de 2027",
+    "A tensão diplomática e econômica gerada pelo embargo europeu à carne brasileira"
   ]
 }
