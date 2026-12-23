@@ -1,171 +1,238 @@
 {
-  "batch_data": "2026-12-22",
-  "modelo_juiza": "gemini-3.5-flash-lite",
-  "total_avaliados": 10,
-  "media_isencao": 89.2,
-  "media_qualidade_nerd": 88.5,
+  "batch_data": "2026-12-23",
+  "modelo_juiza": "gemini-3.5-flash",
+  "total_avaliados": 14,
+  "media_isencao": 89.6,
+  "media_qualidade_nerd": 85.6,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 1,
+  "cliches_detectados": 2,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo encerra mais um ciclo de auditoria com avaliação geral positiva da produção jornalística das últimas 24 horas. As pautas macroeconômicas e institucionais — como o adiamento da Reforma Tributária, o inquérito envolvendo autoridades no STF e as tensões comerciais com a União Europeia — foram cobertas com alto rigor técnico. Contudo, detectou-se um leve escorregamento em clichês de abertura nas colunas editoriais e a perda de radar em pontos cegos fundamentais da madrugada, especialmente no noticiário internacional asiático e no cerco tecnológico sobre chips de inteligência artificial.",
+  "resumo_acordao": "O Tribunal Editorial noturno concluiu a auditoria da produção de 23 de dezembro de 2026. Identificou-se um nível robusto de precisão factual e notável sobriedade nas coberturas geopolíticas, em especial sobre a disputa de semicondutores e a diplomacia bilateral Brasil-EUA. As colunas editoriais demonstraram maturidade analítica e profundo alinhamento com a lente do Rodando o Mundo.\n\nContudo, adverte-se a redação sobre certas matérias institucionais e domésticas que careceram do enquadramento prático indispensável ao leitor e explorador global (como impactos em viagens, câmbio e infraestrutura). Além disso, a linha de frente deixou passar acontecimentos vitais da madrugada, como o agravamento do El Niño no Peru e Paraguai e a ação militar dos EUA no Caribe, que demandam pauta imediata no novo ciclo.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "eua-anunciam-sancoes-caribe-america-central-influencia-chinesa",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 87,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa cobertura da geopolítica regional, cumprindo bem o papel de monitorar o quintal estratégico americano."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "onu-indica-catherine-pollard-secretaria-geral-interina",
+      "identificador": "brasil-eua-acordo-embaixadores-daniel-perez-viotti",
       "nota_isencao": 92,
       "nota_factual": 95,
-      "nota_estilo_nerd": 89,
+      "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente precisão factual na transição da diplomacia global. Faltou apenas detalhar impacto em vistos ou missões no exterior."
+      "parecer_resumido": "Excelente cobertura sobre o alívio diplomático bilateral, destacando com clareza a restauração de vistos."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "senado-pede-resposta-a-restricoes-da-ue-contra-carne-brasileira",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 94,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Ótima conexão entre o embargo de alimentos e as barreiras comerciais que afetam o agronegócio e o tom de reciprocidade."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "mendonca-autoriza-inquerito-contra-hugo-motta-caso-master",
-      "nota_isencao": 91,
-      "nota_factual": 94,
+      "identificador": "canada-alerta-dinheiro-especie-interrupcoes-digitais",
+      "nota_isencao": 88,
+      "nota_factual": 90,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura institucional sóbria e equilibrada, sem sensacionalismo na apuração do STF."
+      "parecer_resumido": "Relevante para segurança financeira em viagens; faltou explorar alternativas de reserva em moedas fortes."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "vanessa-dolce-de-faria-secretaria-geral-itamaraty",
-      "nota_isencao": 89,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 84,
+      "identificador": "bc-vazamento-chaves-pix-neon-pagamentos",
+      "nota_isencao": 90,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 78,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Nota informativa correta sobre o Itamaraty, mas com pouco apelo prático para o leitor comum."
+      "parecer_resumido": "Fato bem apurado, contudo faltou a ponte prática sobre transações internacionais de viajantes no país."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco",
-      "nota_isencao": 93,
+      "identificador": "stf-zanin-voto-limitar-decisoes-monocraticas",
+      "nota_isencao": 91,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 75,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Matéria jurídica precisa, porém excessivamente burocrática para a linha editorial internacional do RoM."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "anac-amplia-fiscais-aeroportos-fim-de-ano",
+      "nota_isencao": 89,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 92,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Ótimo foco no passageiro de fim de ano e na fiscalização de direitos dos viajantes em aeroportos."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "petroleo-alta-tensoes-oriente-medio-ira-eua",
+      "nota_isencao": 88,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Análise correta do prêmio de risco no petróleo com desdobramentos em passagens aéreas e fretes."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "eua-sancoes-chips-exportacao-congresso-aliados",
+      "nota_isencao": 95,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 94,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Padrão-ouro em geopolítica de tecnologia e análise de cadeias globais de suprimento."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "carro-voador-embraer-evtol-157-kmh-sp",
+      "nota_isencao": 85,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 82,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Uso de adjetivação entusiasmada sem detalhar o cronograma real de certificação de mobilidade aérea."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "moraes-autoriza-operacao-pf-flavio-bolsonaro-willer-tomaz",
+      "nota_isencao": 90,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 70,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Apuração precisa sobre desdobramentos judiciais, mas sem conexão relevante com o leitor global."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "senado-aprova-regulamentacao-brigadistas-florestais",
+      "nota_isencao": 88,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 75,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Texto informativo; poderia relacionar a preservação de parques e ecoturismo."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "recesso-parlamentar-comissao-representativa-inicio",
+      "nota_isencao": 87,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 68,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Informativo institucional secamente burocrático; baixo apelo para o perfil de leitor do portal."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "disputas-comerciais-globais-transicao-economica-2027",
+      "nota_isencao": 92,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente coluna sobre transição econômica e risco de emergentes para 2027."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "resolucao-impasse-diplomatico-brasil-estados-unidos-embaixadores",
+      "nota_isencao": 94,
       "nota_factual": 95,
       "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Destaque do dia pela relevância sistêmica nas contas corporativas e passagens aéreas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 86,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento adequado de tragédia climática com foco em dados oficiais da Defesa Civil."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 91,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa antecipação dos impactos regulatórios da LGIA para o ecossistema digital."
+      "parecer_resumido": "Análise densa e sóbria dos bastidores da diplomacia Brasília-Washington."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "embargo-europeu-carne-brasileira-lei-reciprocidade",
-      "nota_isencao": 86,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 89,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Texto analítico de qualidade, mas pecou ao iniciar o rascunho com o clichê 'O cenário das exportações brasileiras enfrenta um momento de tensão aguda'."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "stf-homologa-adiamento-cbs-reforma-tributaria-impactos-cambio-viagens",
-      "nota_isencao": 92,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 95,
+      "identificador": "pressao-geopolitica-eua-america-latina-cuba-china-2026",
+      "nota_isencao": 95,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 96,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente execução de cruzamento macroeconômico, unindo decisões do STF com cotações de câmbio e impacto no viajante."
+      "parecer_resumido": "Excepcional ensaio geopolítico sobre a presença dos EUA no Caribe e o cerco tecnológico."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Restrições dos EUA à importação de chips de IA da Nvidia pelo Brasil",
+      "tema": "El Niño Extremo na América do Sul: Desastres e Emergência no Peru e Paraguai",
       "regiao_ou_paises": [
-        "Brasil",
-        "Estados Unidos"
+        "Peru",
+        "Paraguai",
+        "América do Sul"
       ],
-      "por_que_era_importante": "O Brasil entrou em uma lista restrita de países fora da Ásia monitorados por Washington devido à rota de chips avançados de inteligência artificial, impactando diretamente o ecossistema tecnológico e de inovação nacional.",
-      "sugestao_pauta_urgente": "Produzir um 'Entenda' detalhando por que o Brasil entrou no radar de restrições americanas e quais os reflexos para o mercado de tecnologia local."
+      "por_que_era_importante": "Impacto severo na infraestrutura de transportes, rotas terrestres e segurança de turismo na região andina e Cone Sul.",
+      "sugestao_pauta_urgente": "El Niño na América do Sul: Chuvas extremas causam estragos no Peru e Paraguai e alteram alertas de viagem na região."
     },
     {
-      "tema": "Crise energética e paralisações no Irã",
+      "tema": "Operação Militar Letal das Forças Armadas dos EUA no Caribe",
       "regiao_ou_paises": [
-        "Irã"
+        "EUA",
+        "Caribe"
       ],
-      "por_que_era_importante": "Afeta diretamente o mercado global de petróleo, as cadeias de suprimento e o índice de risco geopolítico para o Oriente Médio.",
-      "sugestao_pauta_urgente": "Mapear o impacto das paralisações energéticas iranianas na volatilidade do petróleo e reflexos nos combustíveis globais."
+      "por_que_era_importante": "Escalada das ações operacionais americanas em rotas marítimas caribenhas sob acusações de execuções extrajudiciais.",
+      "sugestao_pauta_urgente": "Tensão no Caribe: Ataque militar dos EUA a embarcação acende alerta sobre segurança de rotas marítimas."
+    },
+    {
+      "tema": "Ataque de Mísseis Russos a Kiev às Vésperas da Trégua de Natal",
+      "regiao_ou_paises": [
+        "Rússia",
+        "Ucrânia",
+        "Europa"
+      ],
+      "por_que_era_importante": "Instabilidade no Leste Europeu que afeta segurança aérea regional e projeção geopolítica global no encerramento do ano.",
+      "sugestao_pauta_urgente": "Bombardeios em Kiev horas antes de cessar-fogo revelam fragilidade diplomática no Leste Europeu."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Proibição de aberturas clichês em colunas",
-      "instrucao_prompt": "Evite iniciar textos opinativos ou colunas com frases feitas como 'O cenário atual enfrenta momentos de tensão' ou 'Em um mundo globalizado'. Comece direto pelo dado concreto ou pelo conflito de interesse central.",
+      "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Conexão Prática em Notícias Globais e Climáticas",
+      "instrucao_prompt": "Ao sintetizar eventos climáticos ou econômicos globais, inclua obrigatoriamente o impacto real para o viajante, transportes, vistos ou custos de vida.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Inclusão mandatória do vetor tecnológico internacional",
-      "instrucao_prompt": "Sempre que houver sanções comerciais ou restrições de insumos avançados envolvendo o Brasil e superpotências (como chips de IA e semicondutores), priorize o fato no topo da pauta por seu impacto sistêmico.",
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Equilíbrio Crítico em Ações Militares Estrangeiras",
+      "instrucao_prompt": "Tratar operações militares no Caribe ponderando a versão oficial de segurança de estado com os alertas de organismos globais de direitos humanos.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Precisão sobre Tramitação de Sanções e Leis",
+      "instrucao_prompt": "Diferenciar votações legislativas no Congresso de declarações do Executivo (ex: posicionamentos do governo americano sobre chips de IA).",
+      "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "STF homologa adiamento da CBS: os impactos fiscais, o câmbio em R$ 6,656 e o reflexo nas viagens internacionais",
-      "categoria": "Economia e Viagens",
+      "titulo": "Semicondutores e Cerco Tecnológico: A Nova Ordem Estratégica dos EUA no Caribe",
+      "categoria": "Geopolítica",
       "nota_isencao": 95,
-      "texto_exemplo": "A homologação pelo ministro Dias Toffoli do acordo que prorroga a cobrança da CBS recolocou o eixo da Reforma Tributária no centro do debate econômico, blindando temporariamente o consumidor de saltos abruptos nos custos de serviços e passagens aéreas.",
-      "justificativa_excelencia": "Conecta de forma exemplar uma decisão estritamente jurídica do STF ao bolso do leitor explorador e viajante, mantendo alto padrão analítico sem tecnicismos excessivos."
+      "texto_exemplo": "A intensificação da presença militar do Comando Sul dos Estados Unidos na região do Caribe... obscurece o verdadeiro motor da disputa geopolítica.",
+      "justificativa_excelencia": "Demonstra equilíbrio irretocável ao ir além da retórica política e expor os vetores econômicos e tecnológicos subjacentes."
+    },
+    {
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "EUA e Semicondutores: Legislação restringe chips avançados para conter avanço da China",
+      "categoria": "Tecnologia & Geopolítica",
+      "nota_isencao": 95,
+      "texto_exemplo": "O Congresso americano aprovou legislação rigorosa para conter o acesso da China a semicondutores e chips de alta tecnologia, gerando forte repercussão geopolítica.",
+      "justificativa_excelencia": "Síntese factual precisa, contextualizada internacionalmente e sem adjetivação desnecessária."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "G1 Tecnologia",
-      "peso_anterior": 4,
+      "fonte_nome": "Agência Brasil (EBC)",
+      "peso_anterior": 5,
       "novo_peso": 5,
-      "motivo": "Demonstrou capacidade de furo e profundidade ao destrinchar a inclusão do Brasil na mira americana por chips de IA."
+      "motivo": "Mantida com peso máximo devido ao alto rigor institucional e agilidade em fatos nacionais primários."
     }
   ],
   "pautas_ouro_dia": [
-    "Os reflexos da inclusão do Brasil na lista de restrição de chips de IA dos EUA",
-    "O impacto do adiamento da Reforma Tributária nas tarifas de passagens aéreas e planejamento de viagens para o primeiro trimestre de 2027",
-    "A tensão diplomática e econômica gerada pelo embargo europeu à carne brasileira"
+    "El Niño no Peru e Paraguai: Alerta de emergência e impactos para o transporte e viajantes na América do Sul",
+    "Operação militar dos EUA no Caribe: Cerco marítimo e desdobramentos na geopolítica regional",
+    "Equipe econômica no Brasil (Trabuco/Lula): Projeções de rigor fiscal e reflexos no câmbio para 2027"
   ]
 }
