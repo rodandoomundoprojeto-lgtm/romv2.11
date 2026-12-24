@@ -2,114 +2,281 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-24T18:47:13Z",
-  "batch_id": "20261224-1847",
+  "updatedAt": "2026-12-24T21:07:06Z",
+  "batch_id": "20261224-2106",
   "temas_ativos": [
     {
-      "slug": "tregua-comercial-eua-china-impacto-mercados",
-      "titulo_tema": "Extensão da trégua comercial entre EUA e China impulsiona bolsas globais",
+      "slug": "plataforma-p79-petrobras-atinge-topo-producao",
+      "titulo_tema": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
+      "titulo_curto": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "urgencia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-25T21:07:06Z",
+      "palavras_chave_busca": [
+        "petrobras",
+        "petróleo",
+        "pré-sal",
+        "economia",
+        "bacia de santos"
+      ],
+      "palavras_chave": [
+        "petrobras",
+        "petróleo",
+        "pré-sal",
+        "economia",
+        "bacia de santos"
+      ],
+      "gatilho_vitrine": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
+      "resumo_pulso": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
+      "sintese_nerd": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
+      "impacto_pratico": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
+      ],
+      "data_publicacao": "2026-12-24T20:17:00Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
+    {
+      "slug": "santarem-registra-fumaca-e-baixa-qualidade-ar",
+      "titulo_tema": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
+      "titulo_curto": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 86,
+      "urgencia_score": 84,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-25T21:07:06Z",
+      "palavras_chave_busca": [
+        "santarém",
+        "pará",
+        "qualidade do ar",
+        "incêndios florestais",
+        "meio ambiente"
+      ],
+      "palavras_chave": [
+        "santarém",
+        "pará",
+        "qualidade do ar",
+        "incêndios florestais",
+        "meio ambiente"
+      ],
+      "gatilho_vitrine": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
+      "resumo_pulso": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
+      "sintese_nerd": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
+      "impacto_pratico": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
+      ],
+      "data_publicacao": "2026-12-24T20:00:00Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
+    {
+      "slug": "tensoes-eua-cuba-reacao-brasil-onu",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-26T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Brasil repudia ameaças dos EUA contra Cuba e critica paralisia da ONU",
+      "sintese_nerd": "A intensificação de exercícios militares dos EUA nas proximidades de águas cubanas gerou forte alerta diplomático do Brasil, que criticou publicamente a paralisia das instâncias multilaterais da ONU. O episódio tensiona as relações hemisféricas e recoloca o debate sobre soberania regional e estabilidade econômica na América Latina no centro da pauta externa brasileira.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Destacar a nota oficial do governo brasileiro sobre a escalada de treinamentos militares americanos no Caribe e o posicionamento diplomático frente à inércia do Conselho de Segurança da ONU.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "estados unidos",
+        "caribe",
+        "governo brasileiro",
+        "onu",
+        "geopolítica",
+        "intervenção militar"
+      ]
+    },
+    {
+      "slug": "guerra-dos-chips-eua-china-tregua",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-27T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Extensão da trégua comercial entre EUA e China e novos controles de chips",
+      "sintese_nerd": "A decisão da China de buscar diálogo com os EUA e estender a trégua comercial traz alívio temporário para os mercados globais e reduz a volatilidade nas bolsas, apesar da iminência de novas restrições americanas à exportação de chips e semicondutores. Essa disputa tecnológica dita os rumos do comércio internacional e afeta diretamente a cadeia produtiva global de eletrônicos e inteligência artificial.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Agrupar análises sobre a prorrogação da trégua comercial sino-americana até julho de 2027 e o impacto iminente de novas sanções de Washington sobre a cadeia global de suprimentos de tecnologia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-26T18:47:13Z",
-      "palavras_chave_busca": [
-        "eua",
-        "china",
-        "trégua comercial",
-        "wall street",
-        "mercados globais",
-        "exportações",
-        "adrs"
-      ],
-      "gatilho_vitrine": "Analise os desdobramentos da extensão da trégua comercial entre Washington e Pequim e os reflexos nos mercados emergentes e ativos brasileiros.",
-      "sintese_nerd": "A decisão de estender a trégua comercial entre EUA e China reduziu a volatilidade global em Wall Street e sustentou os ativos brasileiros no exterior. Essa distensão momentânea mitiga choques imediatos nas cadeias de suprimentos globais, beneficiando commodities e economias exportadoras.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
-    },
-    {
-      "slug": "controles-exportacao-chips-eua-holanda-japao",
-      "titulo_tema": "Novos controles de exportação de chips dos EUA afetam aliados globais",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-27T18:47:13Z",
       "palavras_chave_busca": [
         "semicondutores",
-        "chips",
+        "china",
         "eua",
-        "holanda",
-        "japão",
-        "cadeia global de valor",
+        "guerra comercial",
+        "wall street",
+        "exportação de chips",
+        "trégua econômica"
+      ]
+    },
+    {
+      "slug": "suspensao-venda-oculos-meta-holanda",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-26T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Justiça da Holanda suspende venda de óculos inteligentes da Meta",
+      "sintese_nerd": "A proibição judicial na Holanda da venda dos óculos inteligentes da Meta por violação de privacidade e gravações sem consentimento estabelece um precedente regulatório rigoroso na Europa. O caso serve de termômetro para governos de todo o mundo sobre os limites legais e éticos do uso de dispositivos de captura contínua no cotidiano.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Exibir o caso da decisão judicial europeia contra os óculos da Meta por captação de imagens sem consentimento, relacionando-o aos debates globais sobre regulação de inteligência artificial e privacidade.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 84,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "meta",
+        "óculos inteligentes",
+        "privacidade",
+        "regulação europeia",
+        "tecnologia",
+        "holanda"
+      ]
+    },
+    {
+      "slug": "trump-assinara-lei-restringe-acesso-china-chips-ia",
+      "titulo_tema": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
+      "titulo_curto": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-25T21:07:06Z",
+      "palavras_chave_busca": [
+        "estados unidos",
+        "china",
+        "donald trump",
+        "inteligência artificial",
+        "chips",
         "tecnologia"
       ],
-      "gatilho_vitrine": "Destaque a corrida tecnológica global e as sanções de semicondutores envolvendo potências ocidentais e asiáticas.",
-      "sintese_nerd": "A sanção iminente dos EUA sobre controles rígidos de exportação de chips atinge diretamente fornecedores na Holanda e no Japão, redesenhando a arquitetura da cadeia tecnológica global. A medida acirra a disputa geopolítica pelo domínio de semicondutores avançados, com impactos diretos na indústria eletrônica mundial.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
+      "palavras_chave": [
+        "estados unidos",
+        "china",
+        "donald trump",
+        "inteligência artificial",
+        "chips",
+        "tecnologia"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
+      "resumo_pulso": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
+      "sintese_nerd": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
+      "impacto_pratico": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
+      ],
+      "data_publicacao": "2026-12-24T18:51:47Z",
+      "updated_at": "2026-12-24T21:07:06Z"
     },
     {
-      "slug": "cacas-finlandia-abatem-objeto-aereo-russia",
-      "titulo_tema": "Cças da Finlândia abatem objeto aéreo vindo da Rússia em meio a crescentes tensões na OTAN",
+      "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
+      "titulo_tema": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
+      "titulo_curto": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Politica"
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-26T06:47:13Z",
+      "rota_editoria": "/economia",
+      "relevancia_score": 83,
+      "urgencia_score": 78,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-25T21:07:06Z",
       "palavras_chave_busca": [
-        "finlândia",
-        "rússia",
-        "otan",
-        "segurança europeia",
-        "espaço aéreo",
-        "conflito leste europeu"
+        "ministério da agricultura",
+        "bioherbicida",
+        "agronegócio",
+        "sustentabilidade",
+        "inovação"
       ],
-      "gatilho_vitrine": "Monitore incidentes de fronteira na Europa Oriental e o nível de alerta das forças de defesa integradas da OTAN.",
-      "sintese_nerd": "A interceptação e o abate de um objeto aéreo não identificado proveniente da Rússia pela aviação finlandesa elevam o patamar de prontidão militar no flanco norte da OTAN. O episódio testa as capacidades de resposta rápida e a diplomacia de segurança na fronteira europeia.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
-    },
-    {
-      "slug": "tensao-eua-cuba-movimentacoes-militares",
-      "titulo_tema": "Crescimento das tensões diplomáticas e especulações sobre cenário em Cuba",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica"
+      "palavras_chave": [
+        "ministério da agricultura",
+        "bioherbicida",
+        "agronegócio",
+        "sustentabilidade",
+        "inovação"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-26T18:47:13Z",
-      "palavras_chave_busca": [
-        "cuba",
-        "eua",
-        "caribe",
-        "diplomacia",
-        "intervenção militar",
-        "geopolítica regional"
+      "gatilho_vitrine": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
+      "resumo_pulso": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
+      "sintese_nerd": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
+      "impacto_pratico": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
+      "paises_envolvidos": [
+        "BR"
       ],
-      "gatilho_vitrine": "Acompanhe as movimentações diplomáticas e militares no Caribe e a repercussão na estabilidade da América Latina.",
-      "sintese_nerd": "Exercícios militares americanos nas proximidades das águas cubanas reavivaram tensões históricas em meio a crises econômicas locais na ilha. O cenário gera apreensão geopolítica na América Latina sobre a reconfiguração de influências na região caribenha.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml"
+      ],
+      "data_publicacao": "2026-12-24T17:20:02Z",
+      "updated_at": "2026-12-24T21:07:06Z"
     },
     {
       "slug": "franca-reforca-seguranca-natal-ano-novo",
@@ -253,100 +420,56 @@
     },
     {
       "slug": "ucrania-denuncia-violacoes-cessar-fogo-natal",
+      "titulo_tema": "Geopolítica: Ucrânia denuncia mais de 100 violações russas enquanto Kremlin nega fusão de tréguas",
+      "titulo_curto": "Geopolítica: Ucrânia denuncia mais de 100 violações russas enquanto Kremlin nega fusão de tréguas",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 93,
+      "urgencia_score": 92,
       "ttl_horas": 12,
       "expires_at": "2026-12-25T03:53:55Z",
-      "updated_at": "2026-12-24T15:53:55Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/ucrania-denuncia-violacoes-russia-cessar-fogo.ghtml"
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "cessar-fogo",
+        "natal",
+        "vladimir putin",
+        "guerra"
       ],
-      "titulo_tema": "Geopolítica: Ucrânia denuncia mais de 100 violações russas no primeiro dia de trégua de Natal",
-      "resumo_pulso": "Conforme apuração do G1 Mundo e de fontes internacionais, o governo ucraniano relatou mais de 100 violações por parte da Rússia ao cessar-fogo temporário que entrou em vigor nesta quinta-feira (24). O presidente Volodymyr Zelensky alertou que civis foram atingidos por ataques com drones, gerando forte ceticismo diplomático sobre o cumprimento da trégua.",
-      "sintese_nerd": "A escalada de confrontos apesar da trégua afeta negativamente as expectativas de estabilização imediata no leste europeu.",
-      "titulo_curto": "Geopolítica: Ucrânia denuncia mais de 100 violações russas no primeiro dia de trégua de Natal",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "ucrânia",
         "rússia",
         "cessar-fogo",
-        "guerra",
-        "geopolítica"
+        "natal",
+        "vladimir putin",
+        "guerra"
       ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-24T13:41:28Z",
-      "gatilho_vitrine": "Conforme apuração do G1 Mundo e de fontes internacionais, o governo ucraniano relatou mais de 100 violações por parte da Rússia ao cessar-fogo temporário que entrou em vigor nesta quinta-feira (24). O presidente Volodymyr Zelensky alertou que civis foram atingidos por ataques com drones, gerando forte ceticismo diplomático sobre o cumprimento da trégua.",
-      "impacto_pratico": "A escalada de confrontos apesar da trégua afeta negativamente as expectativas de estabilização imediata no leste europeu.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The Kyiv Independent",
-        "Ukrinform"
-      ],
-      "relevancia_score": 91,
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo e da imprensa internacional, a Ucrânia relatou dezenas de violações ao cessar-fogo de Natal intermediado pelos EUA, com incidentes envolvendo drones. Segundo fontes do Kremlin, Vladimir Putin afirmou que a trégua de Natal está sendo observada, mas negou ter recebido propostas para unificar tréguas curtas em um acordo de longo prazo.",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e da imprensa internacional, a Ucrânia relatou dezenas de violações ao cessar-fogo de Natal intermediado pelos EUA, com incidentes envolvendo drones. Segundo fontes do Kremlin, Vladimir Putin afirmou que a trégua de Natal está sendo observada, mas negou ter recebido propostas para unificar tréguas curtas em um acordo de longo prazo.",
+      "sintese_nerd": "A instabilidade na trégua mantém o alerta máximo na segurança e na logística do leste europeu, sem mudanças imediatas no cenário humanitário.",
+      "impacto_pratico": "A instabilidade na trégua mantém o alerta máximo na segurança e na logística do leste europeu, sem mudanças imediatas no cenário humanitário.",
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ucrânia",
-        "rússia",
-        "cessar-fogo",
-        "guerra",
-        "geopolítica"
-      ]
-    },
-    {
-      "slug": "atentado-a-bomba-deixa-mortos-no-paquistao",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-24T20:28:24Z",
-      "updated_at": "2026-12-24T08:28:24Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml"
-      ],
-      "titulo_tema": "Geopolítica: Atentado suicida em funeral deixa ao menos 13 mortos no noroeste do Paquistão",
-      "resumo_pulso": "Conforme cobertura do G1 Mundo com autoridades locais, um atentado a bomba no distrito de Khyber, no Paquistão, resultou em pelo menos 13 mortes durante um cortejo fúnebre. O governo provincial alertou que o balanço de vítimas pode subir devido à gravidade dos ferimentos de vários civis.",
-      "sintese_nerd": "Para turistas e viajantes internacionais, o evento reforça alertas de segurança ao transitar por regiões de fronteira e áreas sob instabilidade política no sul da Ásia.",
-      "titulo_curto": "Geopolítica: Atentado suicida em funeral deixa ao menos 13 mortos no noroeste do Paquistão",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "paquistão",
-        "atentado",
-        "segurança",
-        "oriente médio",
-        "geopolítica"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-24T08:02:38Z",
-      "gatilho_vitrine": "Conforme cobertura do G1 Mundo com autoridades locais, um atentado a bomba no distrito de Khyber, no Paquistão, resultou em pelo menos 13 mortes durante um cortejo fúnebre. O governo provincial alertou que o balanço de vítimas pode subir devido à gravidade dos ferimentos de vários civis.",
-      "impacto_pratico": "Para turistas e viajantes internacionais, o evento reforça alertas de segurança ao transitar por regiões de fronteira e áreas sob instabilidade política no sul da Ásia.",
-      "origem_pipeline": "pulso",
       "veiculos_origem": [
-        "G1 Mundo"
+        "G1 Mundo",
+        "Ukrinform",
+        "The New York Times - World"
       ],
-      "relevancia_score": 82,
-      "paises_envolvidos": [
-        "PK"
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+        "https://www.ukrinform.net/rubric-polytics/4198711-putin-denies-that-three-shortterm-ceasefires-were-merged-into-one-long-term-truce.html"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "paquistão",
-        "atentado",
-        "segurança",
-        "oriente médio",
-        "geopolítica"
-      ]
+      "data_publicacao": "2026-12-24T13:41:28Z",
+      "updated_at": "2026-12-24T21:07:06Z"
     },
     {
       "slug": "governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo",
@@ -777,162 +900,163 @@
         "fraude",
         "investigação"
       ]
-    },
-    {
-      "slug": "abono-salarial-2026-prazo-final-saque",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-25T15:38:54Z",
-      "updated_at": "2026-12-23T15:38:54Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
-      ],
-      "titulo_tema": "Economia: MTE alerta para prazo final de saque do abono salarial de 2026",
-      "resumo_pulso": "O Ministério do Trabalho e Emprego informou que cerca de 240 mil trabalhadores ainda não sacaram o abono salarial de 2026. O prazo limite para a retirada dos valores, que somam R$ 263,3 milhões, encerra-se no dia 30 de dezembro.",
-      "sintese_nerd": "Trabalhadores devem verificar o direito ao benefício e realizar o saque em agências da Caixa ou Banco do Brasil antes do vencimento do prazo.",
-      "titulo_curto": "Economia: MTE alerta para prazo final de saque do abono salarial de 2026",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "abono salarial",
-        "mte",
-        "economia",
-        "trabalhador"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-12-23T14:40:00Z",
-      "gatilho_vitrine": "O Ministério do Trabalho e Emprego informou que cerca de 240 mil trabalhadores ainda não sacaram o abono salarial de 2026. O prazo limite para a retirada dos valores, que somam R$ 263,3 milhões, encerra-se no dia 30 de dezembro.",
-      "impacto_pratico": "Trabalhadores devem verificar o direito ao benefício e realizar o saque em agências da Caixa ou Banco do Brasil antes do vencimento do prazo.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "abono salarial",
-        "mte",
-        "economia",
-        "trabalhador"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "tregua-comercial-eua-china-impacto-mercados",
-      "titulo_tema": "Extensão da trégua comercial entre EUA e China impulsiona bolsas globais",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-26T18:47:13Z",
-      "palavras_chave_busca": [
-        "eua",
-        "china",
-        "trégua comercial",
-        "wall street",
-        "mercados globais",
-        "exportações",
-        "adrs"
-      ],
-      "gatilho_vitrine": "Analise os desdobramentos da extensão da trégua comercial entre Washington e Pequim e os reflexos nos mercados emergentes e ativos brasileiros.",
-      "sintese_nerd": "A decisão de estender a trégua comercial entre EUA e China reduziu a volatilidade global em Wall Street e sustentou os ativos brasileiros no exterior. Essa distensão momentânea mitiga choques imediatos nas cadeias de suprimentos globais, beneficiando commodities e economias exportadoras.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
-    },
-    {
-      "slug": "controles-exportacao-chips-eua-holanda-japao",
-      "titulo_tema": "Novos controles de exportação de chips dos EUA afetam aliados globais",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-27T18:47:13Z",
-      "palavras_chave_busca": [
-        "semicondutores",
-        "chips",
-        "eua",
-        "holanda",
-        "japão",
-        "cadeia global de valor",
-        "tecnologia"
-      ],
-      "gatilho_vitrine": "Destaque a corrida tecnológica global e as sanções de semicondutores envolvendo potências ocidentais e asiáticas.",
-      "sintese_nerd": "A sanção iminente dos EUA sobre controles rígidos de exportação de chips atinge diretamente fornecedores na Holanda e no Japão, redesenhando a arquitetura da cadeia tecnológica global. A medida acirra a disputa geopolítica pelo domínio de semicondutores avançados, com impactos diretos na indústria eletrônica mundial.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
-    },
-    {
-      "slug": "cacas-finlandia-abatem-objeto-aereo-russia",
-      "titulo_tema": "Cças da Finlândia abatem objeto aéreo vindo da Rússia em meio a crescentes tensões na OTAN",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-26T06:47:13Z",
-      "palavras_chave_busca": [
-        "finlândia",
-        "rússia",
-        "otan",
-        "segurança europeia",
-        "espaço aéreo",
-        "conflito leste europeu"
-      ],
-      "gatilho_vitrine": "Monitore incidentes de fronteira na Europa Oriental e o nível de alerta das forças de defesa integradas da OTAN.",
-      "sintese_nerd": "A interceptação e o abate de um objeto aéreo não identificado proveniente da Rússia pela aviação finlandesa elevam o patamar de prontidão militar no flanco norte da OTAN. O episódio testa as capacidades de resposta rápida e a diplomacia de segurança na fronteira europeia.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
-    },
-    {
-      "slug": "tensao-eua-cuba-movimentacoes-militares",
-      "titulo_tema": "Crescimento das tensões diplomáticas e especulações sobre cenário em Cuba",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-26T18:47:13Z",
-      "palavras_chave_busca": [
-        "cuba",
-        "eua",
-        "caribe",
-        "diplomacia",
-        "intervenção militar",
-        "geopolítica regional"
-      ],
-      "gatilho_vitrine": "Acompanhe as movimentações diplomáticas e militares no Caribe e a repercussão na estabilidade da América Latina.",
-      "sintese_nerd": "Exercícios militares americanos nas proximidades das águas cubanas reavivaram tensões históricas em meio a crises econômicas locais na ilha. O cenário gera apreensão geopolítica na América Latina sobre a reconfiguração de influências na região caribenha.",
-      "data_publicacao": "2026-12-24T18:47:13Z",
-      "updated_at": "2026-12-24T18:47:13Z"
     }
   ],
   "noticias_quentes": [
+    {
+      "slug": "plataforma-p79-petrobras-atinge-topo-producao",
+      "titulo_curto": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
+      "resumo_pulso": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
+      "impacto_pratico": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
+      ],
+      "palavras_chave": [
+        "Petrobras",
+        "Petróleo",
+        "Pré-sal",
+        "Economia",
+        "Bacia de Santos"
+      ],
+      "data_publicacao": "2026-12-24T20:17:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Acompanha os principais indicadores e setores produtivos da economia brasileira."
+        }
+      ],
+      "expires_at": "2026-12-25T21:07:06Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
+    {
+      "slug": "santarem-registra-fumaca-e-baixa-qualidade-ar",
+      "titulo_curto": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
+      "resumo_pulso": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
+      "impacto_pratico": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 84,
+      "relevancia_score": 86,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
+      ],
+      "palavras_chave": [
+        "Santarém",
+        "Pará",
+        "Qualidade do ar",
+        "Incêndios florestais",
+        "Meio Ambiente"
+      ],
+      "data_publicacao": "2026-12-24T20:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Clima, Amazônia e Transição Energética",
+          "url_existente": "https://www.rodandoomundo.com.br/clima",
+          "motivo_conexao": "Aborda os impactos climáticos, preservação de biomas e eventos extremos na Amazônia."
+        }
+      ],
+      "expires_at": "2026-12-25T21:07:06Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
+    {
+      "slug": "trump-assinara-lei-restringe-acesso-china-chips-ia",
+      "titulo_curto": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
+      "resumo_pulso": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
+      "impacto_pratico": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "US",
+        "CN"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
+      ],
+      "palavras_chave": [
+        "Estados Unidos",
+        "China",
+        "Donald Trump",
+        "Inteligência Artificial",
+        "Chips",
+        "Tecnologia"
+      ],
+      "data_publicacao": "2026-12-24T18:51:47Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Analisa o impacto das diretrizes comerciais e tarifárias de Washington sobre a economia e parceiros globais."
+        }
+      ],
+      "expires_at": "2026-12-25T21:07:06Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
+    {
+      "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
+      "titulo_curto": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
+      "resumo_pulso": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
+      "impacto_pratico": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 78,
+      "relevancia_score": 83,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml"
+      ],
+      "palavras_chave": [
+        "Ministério da Agricultura",
+        "Bioherbicida",
+        "Agronegócio",
+        "Sustentabilidade",
+        "Inovação"
+      ],
+      "data_publicacao": "2026-12-24T17:20:02Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Detalha avanços e novidades regulatórias e tecnológicas no setor produtivo nacional."
+        }
+      ],
+      "expires_at": "2026-12-25T21:07:06Z",
+      "updated_at": "2026-12-24T21:07:06Z"
+    },
     {
       "slug": "franca-reforca-seguranca-natal-ano-novo",
       "categoria": "Mobilidade_Fronteiras",
@@ -1037,76 +1161,46 @@
     },
     {
       "slug": "ucrania-denuncia-violacoes-cessar-fogo-natal",
+      "titulo_curto": "Geopolítica: Ucrânia denuncia mais de 100 violações russas enquanto Kremlin nega fusão de tréguas",
+      "resumo_pulso": "Conforme apuração do G1 Mundo e da imprensa internacional, a Ucrânia relatou dezenas de violações ao cessar-fogo de Natal intermediado pelos EUA, com incidentes envolvendo drones. Segundo fontes do Kremlin, Vladimir Putin afirmou que a trégua de Natal está sendo observada, mas negou ter recebido propostas para unificar tréguas curtas em um acordo de longo prazo.",
+      "impacto_pratico": "A instabilidade na trégua mantém o alerta máximo na segurança e na logística do leste europeu, sem mudanças imediatas no cenário humanitário.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-25T03:53:55Z",
-      "updated_at": "2026-12-24T15:53:55Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/ucrania-denuncia-violacoes-russia-cessar-fogo.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração do G1 Mundo e de fontes internacionais, o governo ucraniano relatou mais de 100 violações por parte da Rússia ao cessar-fogo temporário que entrou em vigor nesta quinta-feira (24). O presidente Volodymyr Zelensky alertou que civis foram atingidos por ataques com drones, gerando forte ceticismo diplomático sobre o cumprimento da trégua.",
-      "titulo_curto": "Geopolítica: Ucrânia denuncia mais de 100 violações russas no primeiro dia de trégua de Natal",
-      "palavras_chave": [
-        "Ucrânia",
-        "Rússia",
-        "cessar-fogo",
-        "guerra",
-        "Geopolítica"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-24T13:41:28Z",
-      "impacto_pratico": "A escalada de confrontos apesar da trégua afeta negativamente as expectativas de estabilização imediata no leste europeu.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The Kyiv Independent",
-        "Ukrinform"
-      ],
-      "relevancia_score": 91,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "UA",
         "RU"
       ],
+      "urgencia_score": 92,
+      "relevancia_score": 93,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Ukrinform",
+        "The New York Times - World"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+        "https://www.ukrinform.net/rubric-polytics/4198711-putin-denies-that-three-shortterm-ceasefires-were-merged-into-one-long-term-truce.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Cessar-fogo",
+        "Natal",
+        "Vladimir Putin",
+        "Guerra"
+      ],
+      "data_publicacao": "2026-12-24T13:41:28Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Ajuda a compreender o escopo das pressões diplomáticas e sanções aplicadas no conflito.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Contextualiza o uso de medidas de pressão e acordos diplomáticos e militares em conflitos geopolíticos."
         }
-      ]
-    },
-    {
-      "slug": "atentado-a-bomba-deixa-mortos-no-paquistao",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-24T20:28:24Z",
-      "updated_at": "2026-12-24T08:28:24Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml"
       ],
-      "resumo_pulso": "Conforme cobertura do G1 Mundo com autoridades locais, um atentado a bomba no distrito de Khyber, no Paquistão, resultou em pelo menos 13 mortes durante um cortejo fúnebre. O governo provincial alertou que o balanço de vítimas pode subir devido à gravidade dos ferimentos de vários civis.",
-      "titulo_curto": "Geopolítica: Atentado suicida em funeral deixa ao menos 13 mortos no noroeste do Paquistão",
-      "palavras_chave": [
-        "Paquistão",
-        "atentado",
-        "segurança",
-        "oriente médio",
-        "geopolítica"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-24T08:02:38Z",
-      "impacto_pratico": "Para turistas e viajantes internacionais, o evento reforça alertas de segurança ao transitar por regiões de fronteira e áreas sob instabilidade política no sul da Ásia.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 82,
-      "horas_em_destaque": 6,
-      "paises_envolvidos": [
-        "PK"
-      ],
-      "links_internos_relacionados": []
+      "expires_at": "2026-12-25T03:53:55Z",
+      "updated_at": "2026-12-24T21:07:06Z"
     },
     {
       "slug": "governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo",
@@ -1531,6 +1625,90 @@
           "motivo_conexao": "Complementa informações sobre renda e economia doméstica no Brasil.",
           "titulo_existente": "Economia no Brasil"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "tensoes-eua-cuba-reacao-brasil-onu",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-26T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Brasil repudia ameaças dos EUA contra Cuba e critica paralisia da ONU",
+      "sintese_nerd": "A intensificação de exercícios militares dos EUA nas proximidades de águas cubanas gerou forte alerta diplomático do Brasil, que criticou publicamente a paralisia das instâncias multilaterais da ONU. O episódio tensiona as relações hemisféricas e recoloca o debate sobre soberania regional e estabilidade econômica na América Latina no centro da pauta externa brasileira.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Destacar a nota oficial do governo brasileiro sobre a escalada de treinamentos militares americanos no Caribe e o posicionamento diplomático frente à inércia do Conselho de Segurança da ONU.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "estados unidos",
+        "caribe",
+        "governo brasileiro",
+        "onu",
+        "geopolítica",
+        "intervenção militar"
+      ]
+    },
+    {
+      "slug": "guerra-dos-chips-eua-china-tregua",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-27T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Extensão da trégua comercial entre EUA e China e novos controles de chips",
+      "sintese_nerd": "A decisão da China de buscar diálogo com os EUA e estender a trégua comercial traz alívio temporário para os mercados globais e reduz a volatilidade nas bolsas, apesar da iminência de novas restrições americanas à exportação de chips e semicondutores. Essa disputa tecnológica dita os rumos do comércio internacional e afeta diretamente a cadeia produtiva global de eletrônicos e inteligência artificial.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Agrupar análises sobre a prorrogação da trégua comercial sino-americana até julho de 2027 e o impacto iminente de novas sanções de Washington sobre a cadeia global de suprimentos de tecnologia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "semicondutores",
+        "china",
+        "eua",
+        "guerra comercial",
+        "wall street",
+        "exportação de chips",
+        "trégua econômica"
+      ]
+    },
+    {
+      "slug": "suspensao-venda-oculos-meta-holanda",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-26T19:15:27Z",
+      "updated_at": "2026-12-24T19:15:27Z",
+      "titulo_tema": "Justiça da Holanda suspende venda de óculos inteligentes da Meta",
+      "sintese_nerd": "A proibição judicial na Holanda da venda dos óculos inteligentes da Meta por violação de privacidade e gravações sem consentimento estabelece um precedente regulatório rigoroso na Europa. O caso serve de termômetro para governos de todo o mundo sobre os limites legais e éticos do uso de dispositivos de captura contínua no cotidiano.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-24T19:15:27Z",
+      "gatilho_vitrine": "Exibir o caso da decisão judicial europeia contra os óculos da Meta por captação de imagens sem consentimento, relacionando-o aos debates globais sobre regulação de inteligência artificial e privacidade.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 84,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "meta",
+        "óculos inteligentes",
+        "privacidade",
+        "regulação europeia",
+        "tecnologia",
+        "holanda"
       ]
     }
   ]
