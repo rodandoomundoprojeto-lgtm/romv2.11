@@ -1,52 +1,52 @@
 {
-  "batch_data": "2026-12-23",
-  "gerado_em": "2026-12-23T14:13:19.588078+00:00",
+  "batch_data": "2026-12-24",
+  "gerado_em": "2026-12-24T14:15:28.001917+00:00",
   "modelo_juiza": "gemini-3.5-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Prática em Notícias Globais e Climáticas",
-      "instrucao_prompt": "Ao sintetizar eventos climáticos ou econômicos globais, inclua obrigatoriamente o impacto real para o viajante, transportes, vistos ou custos de vida.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "colunista_nerd",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Equilíbrio Crítico em Ações Militares Estrangeiras",
-      "instrucao_prompt": "Tratar operações militares no Caribe ponderando a versão oficial de segurança de estado com os alertas de organismos globais de direitos humanos.",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Monitoramento de Violações de Trégua na Ucrânia",
+      "instrucao_prompt": "Priorizar apurações de fontes internacionais primárias sobre o cumprimento ou ruptura do cessar-fogo no leste europeu, evitando tomar alegações unilaterais como fato consumado sem atribuição explícita.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Precisão sobre Tramitação de Sanções e Leis",
-      "instrucao_prompt": "Diferenciar votações legislativas no Congresso de declarações do Executivo (ex: posicionamentos do governo americano sobre chips de IA).",
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Eliminação de Metáforas Gastas",
+      "instrucao_prompt": "Banir expressamente o uso de clichês jornalísticos como 'xadrez político', 'cenário nebuloso' e 'resta saber'. Priorizar análises pragmáticas com foco em indicadores econômicos e regulatórios.",
       "prioridade": 3
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Conexão Obrigatória com Impacto ao Viajante",
+      "instrucao_prompt": "Ao pesquisar matérias de política externa ou acordos diplomáticos, extrair obrigatoriamente dados sobre tramitação de vistos, câmbio, regras consulares e transporte internacional.",
+      "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "El Niño no Peru e Paraguai: Alerta de emergência e impactos para o transporte e viajantes na América do Sul",
-    "Operação militar dos EUA no Caribe: Cerco marítimo e desdobramentos na geopolítica regional",
-    "Equipe econômica no Brasil (Trabuco/Lula): Projeções de rigor fiscal e reflexos no câmbio para 2027"
+    "Fratura na Trégua de Natal: Os impactos do recrudescimento das tensões na Ucrânia para o espaço aéreo europeu",
+    "A Resposta Chinesa ao Embargo de Chips dos EUA: Como a disputa tecnológica afeta o consumo de dispositivos por viajantes",
+    "Ajuste Fiscal e Câmbio de Fim de Ano: O impacto da prorrogação de impostos sobre combustíveis nas passagens aéreas de 2027"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Semicondutores e Cerco Tecnológico: A Nova Ordem Estratégica dos EUA no Caribe",
-      "categoria": "Geopolítica",
+      "titulo": "Fôlego Curto: O Que Significa a Prorrogação da Trégua Comercial Entre Estados Unidos e China",
+      "categoria": "Economia Global",
       "nota_isencao": 95,
-      "texto_exemplo": "A intensificação da presença militar do Comando Sul dos Estados Unidos na região do Caribe... obscurece o verdadeiro motor da disputa geopolítica.",
-      "justificativa_excelencia": "Demonstra equilíbrio irretocável ao ir além da retórica política e expor os vetores econômicos e tecnológicos subjacentes."
+      "texto_exemplo": "Em 23 de dezembro de 2026, autoridades econômicas dos Estados Unidos anunciaram a extensão oficial da trégua comercial acordada em Busan entre Washington e Pequim... A prorrogação do controle de disputa tarifária foi fixada por mais seis meses...",
+      "justificativa_excelencia": "Demonstra perfeita sinergia entre análise geopolítica profunda, precisão cronológica e utilidade para a compreensão dos fluxos de mercado internacionais."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "EUA e Semicondutores: Legislação restringe chips avançados para conter avanço da China",
-      "categoria": "Tecnologia & Geopolítica",
+      "titulo": "Saúde: Ministério anuncia chegada de remédio de alto custo contra câncer ao SUS em 2027",
+      "categoria": "Saúde",
       "nota_isencao": 95,
-      "texto_exemplo": "O Congresso americano aprovou legislação rigorosa para conter o acesso da China a semicondutores e chips de alta tecnologia, gerando forte repercussão geopolítica.",
-      "justificativa_excelencia": "Síntese factual precisa, contextualizada internacionalmente e sem adjetivação desnecessária."
+      "texto_exemplo": "Segundo divulgado pela Agência Brasil e pelo Ministério da Saúde, o imunoterápico de alto custo pembrolizumabe poderá ser integrado ao SUS no primeiro semestre de 2027. O tratamento beneficiará cerca de 10 mil pacientes...",
+      "justificativa_excelencia": "Texto altamente isento, baseado em dados oficiais concretos, sem sensacionalismo e com utilidade direta para a sociedade."
     }
   ]
 }
