@@ -2,154 +2,207 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-25T08:44:10Z",
-  "batch_id": "20261225-0842",
+  "updatedAt": "2026-12-25T10:39:35Z",
+  "batch_id": "20261225-1039",
   "temas_ativos": [
     {
-      "slug": "japao-aumenta-custos-presenca-militar-eua",
-      "titulo_tema": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
-      "titulo_curto": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
-      "status": "novo",
-      "origem_pipeline": "pulso",
+      "slug": "russia-viola-cessar-fogo-natal-ucrania-ataques",
+      "titulo_tema": "Violação do Cessar-Fogo de Natal na Ucrânia por Forças Russas",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
       "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Resumo_Ultimas",
+        "Politica"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "urgencia_score": 87,
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "guerra na ucrânia",
+        "cessar-fogo de natal",
+        "rússia ucrânia",
+        "crimeia militar",
+        "ataques russos kyiv",
+        "conflito geopolítico"
+      ],
+      "gatilho_vitrine": "Destacar na Home como epicentro geopolítico e monitorar risco de escalada na Europa Leste.",
+      "sintese_nerd": "Apesar da trégua declarada para as festividades, relatórios das forças ucranianas apontam mais de uma centena de ataques e transporte logístico de armas na Crimeia ocupada. A continuidade das hostilidades reafirma a fragilidade dos acordos diplomáticos temporários e mantém a pressão sobre o abastecimento energético europeu e a ajuda militar ocidental.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "reconfiguracao-congresso-eua-midterms-impacto-global",
+      "titulo_tema": "Nova Composição do Congresso dos EUA Após as Midterms",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-28T10:39:35Z",
+      "palavras_chave_busca": [
+        "congresso dos eua",
+        "midterms americanos",
+        "maioria democrata",
+        "política externa eua",
+        "washington 2027",
+        "eleições americanas"
+      ],
+      "gatilho_vitrine": "Acionar hub de Política Internacional para analisar governabilidade e política externa dos EUA.",
+      "sintese_nerd": "A consolidação da nova maioria no Senado e na Câmara norte-americana altera sensivelmente a margem de manobra da Casa Branca em temas fiscais e de auxílio estrangeiro. Esse redesenho legislativo influencia diretamente sanções globais, acordos bilaterais e a liquidez nos mercados emergentes como o Brasil.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "bolsa-brasileira-dependencia-capital-estrangeiro-juros-2027",
+      "titulo_tema": "Dependência da B3 do Capital Estrangeiro e Risco de Volatilidade",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 84,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "ibovespa 2027",
+        "capital estrangeiro b3",
+        "juros altos brasil",
+        "fuga de capital local",
+        "mercado financeiro",
+        "selic e câmbio"
+      ],
+      "gatilho_vitrine": "Vincular a artigos de câmbio, política monetária do Banco Central e decisões de investimento.",
+      "sintese_nerd": "Com a manutenção de taxas de juros elevadas no cenário doméstico, investidores locais migram para a renda fixa e para ativos externos, aumentando a exposição da B3 ao humor do capital internacional. Essa maior vulnerabilidade externa pode amplificar oscilações no câmbio e afetar o custo de crédito para empresas brasileiras.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "regulacao-mercado-bets-brasil-impactos-fiscais-sociais",
+      "titulo_tema": "Regulação e Freio de Arrumação no Mercado de Apostas no Brasil",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 80,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "regulação das bets",
+        "apostas virtuais brasil",
+        "impacto socioeconômico bets",
+        "ministério da fazenda apostas",
+        "bets endividamento",
+        "legislação de jogos"
+      ],
+      "gatilho_vitrine": "Posicionar no feed de Economia e Sociedade para debater regulação fiscal e saúde financeira das famílias.",
+      "sintese_nerd": "A imposição de regras mais rígidas e restrições operacionais às plataformas de apostas online busca conter o endividamento familiar e mitigar perdas arrecadatórias do Estado. A medida reflete o desafio das instituições em equilibrar a liberdade econômica com a tutela da renda e da saúde pública.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "japao-aumenta-custos-presenca-militar-eua",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-26T08:44:10Z",
-      "palavras_chave_busca": [
-        "japão",
-        "estados unidos",
-        "tropas",
-        "defesa"
+      "updated_at": "2026-12-25T08:44:10Z",
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
       ],
+      "titulo_tema": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
+      "resumo_pulso": "Conforme reportagem do The New York Times, o Japão concordou em elevar em 50% o repasse financeiro para custear a presença de tropas militares dos Estados Unidos em seu território nos próximos cinco anos. O acordo foi fechado apesar da pesada dívida pública japonesa e da intensa pressão da administração de Washington.",
+      "sintese_nerd": "Redesenho de acordos de defesa e impacto nos orçamentos de defesa do governo japonês.",
+      "titulo_curto": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "japão",
         "estados unidos",
         "tropas",
         "defesa"
       ],
+      "urgencia_score": 87,
+      "data_publicacao": "2026-12-25T06:48:42Z",
       "gatilho_vitrine": "Conforme reportagem do The New York Times, o Japão concordou em elevar em 50% o repasse financeiro para custear a presença de tropas militares dos Estados Unidos em seu território nos próximos cinco anos. O acordo foi fechado apesar da pesada dívida pública japonesa e da intensa pressão da administração de Washington.",
-      "resumo_pulso": "Conforme reportagem do The New York Times, o Japão concordou em elevar em 50% o repasse financeiro para custear a presença de tropas militares dos Estados Unidos em seu território nos próximos cinco anos. O acordo foi fechado apesar da pesada dívida pública japonesa e da intensa pressão da administração de Washington.",
-      "sintese_nerd": "Redesenho de acordos de defesa e impacto nos orçamentos de defesa do governo japonês.",
       "impacto_pratico": "Redesenho de acordos de defesa e impacto nos orçamentos de defesa do governo japonês.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "The New York Times - World"
+      ],
+      "relevancia_score": 90,
       "paises_envolvidos": [
         "JP",
         "US"
       ],
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
-      ],
-      "data_publicacao": "2026-12-25T06:48:42Z",
-      "updated_at": "2026-12-25T08:44:10Z"
-    },
-    {
-      "slug": "coreia-do-sul-ataque-hacker-ia-viajantes",
-      "titulo_tema": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
-      "titulo_curto": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "urgencia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-26T08:44:10Z",
-      "palavras_chave_busca": [
-        "coreia do sul",
-        "cibersegurança",
-        "inteligência artificial",
-        "hacker"
-      ],
-      "palavras_chave": [
-        "coreia do sul",
-        "cibersegurança",
-        "inteligência artificial",
-        "hacker"
-      ],
-      "gatilho_vitrine": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
-      "resumo_pulso": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
-      "sintese_nerd": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
-      "impacto_pratico": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
-      "paises_envolvidos": [
-        "KR"
-      ],
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "fontes_urls": [
-        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml"
-      ],
-      "data_publicacao": "2026-12-25T06:30:41Z",
-      "updated_at": "2026-12-25T08:44:10Z"
-    },
-    {
-      "slug": "pronunciamento-lula-natal-balanco-metas-2027",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T01:50:08Z",
-      "updated_at": "2026-12-25T01:50:08Z",
-      "titulo_tema": "Balanço de Natal e Projeções Econômico-Sociais para 2027 no Pronunciamento de Lula",
-      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva utilizou o pronunciamento de Natal para celebrar conquistas trabalhistas como o fim da escala 6x1 e projetar medidas ambiciosas para 2027, como tarifa zero e expansão de programas sociais. No entanto, analistas apontam o desafio fiscal pendente diante da promessa de aumento de gastos sem detalhamento claro sobre a contenção da dívida pública.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-25T01:50:08Z",
-      "gatilho_vitrine": "Destacar as promessas de gastos sociais e novas diretrizes de transporte para 2027 cruzando com os impactos fiscais na dívida pública.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "pronunciamento de natal",
-        "escala 6x1",
-        "tarifa zero",
-        "economia 2027",
-        "gastos sociais",
-        "governo federal"
-      ]
-    },
-    {
-      "slug": "tensao-geopolitica-estreito-hormuz-bloqueio-eua-israel-iran",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-28T01:50:08Z",
-      "updated_at": "2026-12-25T01:50:08Z",
-      "titulo_tema": "Escalada Militar e Bloqueio Naval no Estreito de Hormuz Envolve EUA, Israel e Irã",
-      "sintese_nerd": "O acirramento das tensões no Oriente Médio, marcado por acusações cruzadas sobre ataques a petroleiros e articulações entre EUA e Israel para um bloqueio naval no Estreito de Hormuz, ameaça diretamente as rotas globais de energia. Essa crise geopolítica acende alertas severos sobre o custo dos combustíveis e o impacto inflacionário nas economias emergentes, incluindo o Brasil.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-25T01:50:08Z",
-      "gatilho_vitrine": "Priorizar o monitoramento das tensões no Oriente Médio e os riscos iminentes de volatilidade nos preços globais de petróleo e fretes marítimos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "estreito de hormuz",
-        "irã",
+        "japão",
         "estados unidos",
-        "israel",
-        "bloqueio naval",
-        "petróleo",
-        "conflito oriente médio"
+        "tropas",
+        "defesa"
+      ]
+    },
+    {
+      "slug": "coreia-do-sul-ataque-hacker-ia-viajantes",
+      "status": "novo",
+      "categoria": "Sociedade_Cultura",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-26T08:44:10Z",
+      "updated_at": "2026-12-25T08:44:10Z",
+      "fontes_urls": [
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml"
+      ],
+      "titulo_tema": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
+      "resumo_pulso": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
+      "sintese_nerd": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
+      "titulo_curto": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
+      "rota_editoria": "/cultura",
+      "palavras_chave": [
+        "coreia do sul",
+        "cibersegurança",
+        "inteligência artificial",
+        "hacker"
+      ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-25T06:30:41Z",
+      "gatilho_vitrine": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
+      "impacto_pratico": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "paises_envolvidos": [
+        "KR"
+      ],
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "coreia do sul",
+        "cibersegurança",
+        "inteligência artificial",
+        "hacker"
       ]
     },
     {
@@ -488,28 +541,19 @@
     },
     {
       "slug": "eua-cuba-tensoes-militares-caribe",
-      "titulo_tema": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
-      "titulo_curto": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "urgencia_score": 91,
       "ttl_horas": 24,
       "expires_at": "2026-12-26T01:35:51Z",
-      "palavras_chave_busca": [
-        "cuba",
-        "estados unidos",
-        "china",
-        "caribe",
-        "sanções"
+      "updated_at": "2026-12-25T08:44:10Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml"
       ],
+      "titulo_tema": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
+      "resumo_pulso": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
+      "sintese_nerd": "Aumento da tensão geopolítica global e possíveis reflexos no comércio e na segurança do Caribe.",
+      "titulo_curto": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "cuba",
         "estados unidos",
@@ -517,24 +561,33 @@
         "caribe",
         "sanções"
       ],
+      "urgencia_score": 91,
+      "data_publicacao": "2026-12-24T18:21:11Z",
       "gatilho_vitrine": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
-      "resumo_pulso": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
-      "sintese_nerd": "Aumento da tensão geopolítica global e possíveis reflexos no comércio e na segurança do Caribe.",
       "impacto_pratico": "Aumento da tensão geopolítica global e possíveis reflexos no comércio e na segurança do Caribe.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 94,
       "paises_envolvidos": [
         "CN",
         "US",
         "CU"
       ],
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Al Jazeera English"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml"
-      ],
-      "data_publicacao": "2026-12-24T18:21:11Z",
-      "updated_at": "2026-12-25T08:44:10Z"
+      "palavras_chave_busca": [
+        "cuba",
+        "estados unidos",
+        "china",
+        "caribe",
+        "sanções"
+      ]
     },
     {
       "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
@@ -724,75 +777,186 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "russia-viola-cessar-fogo-natal-ucrania-ataques",
+      "titulo_tema": "Violação do Cessar-Fogo de Natal na Ucrânia por Forças Russas",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "guerra na ucrânia",
+        "cessar-fogo de natal",
+        "rússia ucrânia",
+        "crimeia militar",
+        "ataques russos kyiv",
+        "conflito geopolítico"
+      ],
+      "gatilho_vitrine": "Destacar na Home como epicentro geopolítico e monitorar risco de escalada na Europa Leste.",
+      "sintese_nerd": "Apesar da trégua declarada para as festividades, relatórios das forças ucranianas apontam mais de uma centena de ataques e transporte logístico de armas na Crimeia ocupada. A continuidade das hostilidades reafirma a fragilidade dos acordos diplomáticos temporários e mantém a pressão sobre o abastecimento energético europeu e a ajuda militar ocidental.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "reconfiguracao-congresso-eua-midterms-impacto-global",
+      "titulo_tema": "Nova Composição do Congresso dos EUA Após as Midterms",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Eleicoes",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica",
+        "Economia"
+      ],
+      "rota_editoria": "/eleicoes",
+      "relevancia_score": 86,
+      "ttl_horas": 72,
+      "expires_at": "2026-12-28T10:39:35Z",
+      "palavras_chave_busca": [
+        "congresso dos eua",
+        "midterms americanos",
+        "maioria democrata",
+        "política externa eua",
+        "washington 2027",
+        "eleições americanas"
+      ],
+      "gatilho_vitrine": "Acionar hub de Política Internacional para analisar governabilidade e política externa dos EUA.",
+      "sintese_nerd": "A consolidação da nova maioria no Senado e na Câmara norte-americana altera sensivelmente a margem de manobra da Casa Branca em temas fiscais e de auxílio estrangeiro. Esse redesenho legislativo influencia diretamente sanções globais, acordos bilaterais e a liquidez nos mercados emergentes como o Brasil.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "bolsa-brasileira-dependencia-capital-estrangeiro-juros-2027",
+      "titulo_tema": "Dependência da B3 do Capital Estrangeiro e Risco de Volatilidade",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 84,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "ibovespa 2027",
+        "capital estrangeiro b3",
+        "juros altos brasil",
+        "fuga de capital local",
+        "mercado financeiro",
+        "selic e câmbio"
+      ],
+      "gatilho_vitrine": "Vincular a artigos de câmbio, política monetária do Banco Central e decisões de investimento.",
+      "sintese_nerd": "Com a manutenção de taxas de juros elevadas no cenário doméstico, investidores locais migram para a renda fixa e para ativos externos, aumentando a exposição da B3 ao humor do capital internacional. Essa maior vulnerabilidade externa pode amplificar oscilações no câmbio e afetar o custo de crédito para empresas brasileiras.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    },
+    {
+      "slug": "regulacao-mercado-bets-brasil-impactos-fiscais-sociais",
+      "titulo_tema": "Regulação e Freio de Arrumação no Mercado de Apostas no Brasil",
+      "status": "em_alta",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Cultura"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 80,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T10:39:35Z",
+      "palavras_chave_busca": [
+        "regulação das bets",
+        "apostas virtuais brasil",
+        "impacto socioeconômico bets",
+        "ministério da fazenda apostas",
+        "bets endividamento",
+        "legislação de jogos"
+      ],
+      "gatilho_vitrine": "Posicionar no feed de Economia e Sociedade para debater regulação fiscal e saúde financeira das famílias.",
+      "sintese_nerd": "A imposição de regras mais rígidas e restrições operacionais às plataformas de apostas online busca conter o endividamento familiar e mitigar perdas arrecadatórias do Estado. A medida reflete o desafio das instituições em equilibrar a liberdade econômica com a tutela da renda e da saúde pública.",
+      "data_publicacao": "2026-12-25T10:39:35Z",
+      "updated_at": "2026-12-25T10:39:35Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "japao-aumenta-custos-presenca-militar-eua",
-      "titulo_curto": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
-      "resumo_pulso": "Conforme reportagem do The New York Times, o Japão concordou em elevar em 50% o repasse financeiro para custear a presença de tropas militares dos Estados Unidos em seu território nos próximos cinco anos. O acordo foi fechado apesar da pesada dívida pública japonesa e da intensa pressão da administração de Washington.",
-      "impacto_pratico": "Redesenho de acordos de defesa e impacto nos orçamentos de defesa do governo japonês.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "JP",
-        "US"
-      ],
-      "urgencia_score": 87,
-      "relevancia_score": 90,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "The New York Times - World"
-      ],
+      "expires_at": "2026-12-26T08:44:10Z",
+      "updated_at": "2026-12-25T08:44:10Z",
       "fontes_urls": [
         "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
       ],
+      "resumo_pulso": "Conforme reportagem do The New York Times, o Japão concordou em elevar em 50% o repasse financeiro para custear a presença de tropas militares dos Estados Unidos em seu território nos próximos cinco anos. O acordo foi fechado apesar da pesada dívida pública japonesa e da intensa pressão da administração de Washington.",
+      "titulo_curto": "Geopolítica: Sob forte pressão dos EUA, Japão aceita pagar 50% a mais por tropas americanas",
       "palavras_chave": [
         "Japão",
         "Estados Unidos",
         "Tropas",
         "Defesa"
       ],
+      "urgencia_score": 87,
       "data_publicacao": "2026-12-25T06:48:42Z",
+      "impacto_pratico": "Redesenho de acordos de defesa e impacto nos orçamentos de defesa do governo japonês.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "The New York Times - World"
+      ],
+      "relevancia_score": 90,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "JP",
+        "US"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Contextualiza a agenda de defesa e exigências internacionais do governo americano."
+          "motivo_conexao": "Contextualiza a agenda de defesa e exigências internacionais do governo americano.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-26T08:44:10Z",
-      "updated_at": "2026-12-25T08:44:10Z"
+      ]
     },
     {
       "slug": "coreia-do-sul-ataque-hacker-ia-viajantes",
-      "titulo_curto": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
-      "resumo_pulso": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
-      "impacto_pratico": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
       "categoria": "Sociedade_Cultura",
-      "paises_envolvidos": [
-        "KR"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 10,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-26T08:44:10Z",
+      "updated_at": "2026-12-25T08:44:10Z",
       "fontes_urls": [
         "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml"
       ],
+      "resumo_pulso": "Segundo informações da G1 Mundo, a agência alfandegária da Coreia do Sul confirmou que um ataque cibernético orquestrado por inteligência artificial comprometeu o sistema de declaração online de viajantes, vazando dados de aproximadamente 860 mil pessoas. O incidente intensifica os alertas sobre segurança digital no país.",
+      "titulo_curto": "Tecnologia e Segurança: Coreia do Sul relata ataque hacker por IA que expôs dados de 860 mil viajantes",
       "palavras_chave": [
         "Coreia do Sul",
         "Cibersegurança",
         "Inteligência Artificial",
         "Hacker"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-25T06:30:41Z",
-      "links_internos_relacionados": [],
-      "expires_at": "2026-12-26T08:44:10Z",
-      "updated_at": "2026-12-25T08:44:10Z"
+      "impacto_pratico": "Risco de fraudes com dados pessoais e necessidade de reforço em sistemas alfandegários.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 88,
+      "horas_em_destaque": 10,
+      "paises_envolvidos": [
+        "KR"
+      ],
+      "links_internos_relacionados": []
     },
     {
       "slug": "libia-reabre-aeroporto-tripoli-apos-12-anos",
@@ -1054,27 +1218,15 @@
     },
     {
       "slug": "eua-cuba-tensoes-militares-caribe",
-      "titulo_curto": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
-      "resumo_pulso": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
-      "impacto_pratico": "Aumento da tensão geopolítica global e possíveis reflexos no comércio e na segurança do Caribe.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "CN",
-        "US",
-        "CU"
-      ],
-      "urgencia_score": 91,
-      "relevancia_score": 94,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "G1 Mundo",
-        "Al Jazeera English"
-      ],
+      "expires_at": "2026-12-26T01:35:51Z",
+      "updated_at": "2026-12-25T08:44:10Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
+      "titulo_curto": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
       "palavras_chave": [
         "Cuba",
         "Estados Unidos",
@@ -1082,16 +1234,28 @@
         "Caribe",
         "Sanções"
       ],
+      "urgencia_score": 91,
       "data_publicacao": "2026-12-24T18:21:11Z",
+      "impacto_pratico": "Aumento da tensão geopolítica global e possíveis reflexos no comércio e na segurança do Caribe.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Al Jazeera English"
+      ],
+      "relevancia_score": 94,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "CN",
+        "US",
+        "CU"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o papel das restrições e pressões econômico-diplomáticas aplicadas no cenário global."
+          "motivo_conexao": "Explica o papel das restrições e pressões econômico-diplomáticas aplicadas no cenário global.",
+          "titulo_existente": "O que é uma sanção internacional?"
         }
-      ],
-      "expires_at": "2026-12-26T01:35:51Z",
-      "updated_at": "2026-12-25T08:44:10Z"
+      ]
     },
     {
       "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
@@ -1308,64 +1472,6 @@
           "motivo_conexao": "Relaciona-se com as normas de mercado interno, regulação econômica e direitos do consumidor.",
           "titulo_existente": "Economia no Brasil"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "pronunciamento-lula-natal-balanco-metas-2027",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T01:50:08Z",
-      "updated_at": "2026-12-25T01:50:08Z",
-      "titulo_tema": "Balanço de Natal e Projeções Econômico-Sociais para 2027 no Pronunciamento de Lula",
-      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva utilizou o pronunciamento de Natal para celebrar conquistas trabalhistas como o fim da escala 6x1 e projetar medidas ambiciosas para 2027, como tarifa zero e expansão de programas sociais. No entanto, analistas apontam o desafio fiscal pendente diante da promessa de aumento de gastos sem detalhamento claro sobre a contenção da dívida pública.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-25T01:50:08Z",
-      "gatilho_vitrine": "Destacar as promessas de gastos sociais e novas diretrizes de transporte para 2027 cruzando com os impactos fiscais na dívida pública.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 92,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "lula",
-        "pronunciamento de natal",
-        "escala 6x1",
-        "tarifa zero",
-        "economia 2027",
-        "gastos sociais",
-        "governo federal"
-      ]
-    },
-    {
-      "slug": "tensao-geopolitica-estreito-hormuz-bloqueio-eua-israel-iran",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-28T01:50:08Z",
-      "updated_at": "2026-12-25T01:50:08Z",
-      "titulo_tema": "Escalada Militar e Bloqueio Naval no Estreito de Hormuz Envolve EUA, Israel e Irã",
-      "sintese_nerd": "O acirramento das tensões no Oriente Médio, marcado por acusações cruzadas sobre ataques a petroleiros e articulações entre EUA e Israel para um bloqueio naval no Estreito de Hormuz, ameaça diretamente as rotas globais de energia. Essa crise geopolítica acende alertas severos sobre o custo dos combustíveis e o impacto inflacionário nas economias emergentes, incluindo o Brasil.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-25T01:50:08Z",
-      "gatilho_vitrine": "Priorizar o monitoramento das tensões no Oriente Médio e os riscos iminentes de volatilidade nos preços globais de petróleo e fretes marítimos.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "estreito de hormuz",
-        "irã",
-        "estados unidos",
-        "israel",
-        "bloqueio naval",
-        "petróleo",
-        "conflito oriente médio"
       ]
     }
   ]
