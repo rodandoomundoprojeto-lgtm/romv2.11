@@ -1,267 +1,260 @@
 {
-  "batch_data": "2026-12-24",
-  "modelo_juiza": "gemini-3.5-flash",
+  "batch_data": "2026-12-25",
+  "modelo_juiza": "gemini-3.5-flash-lite",
   "total_avaliados": 18,
-  "media_isencao": 89.7,
-  "media_qualidade_nerd": 81.2,
+  "media_isencao": 89.2,
+  "media_qualidade_nerd": 87.5,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 2,
+  "cliches_detectados": 1,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "A produção editorial do ciclo de 24 horas demonstrou elevado rigor factual e estrita fidelidade às fontes institucionais e agências internacionais, sem detecção de alucinações. O equilíbrio de linguagem manteve-se consistente, consolidando uma média de isenção de 89,7%. No entanto, observa-se uma tendência de acomodação em pautas puramente burocráticas nacionais sem a devida contextualização de impacto prático para o leitor global e viajante do Rodando o Mundo.\n\nA auditoria noturna aponta dois pontos cegos críticos nas últimas horas: a fragilidade do cessar-fogo de Natal entre Rússia e Ucrânia com denúncias de violações, e a resposta diplomática firme da China contra o projeto de lei de restrição de chips dos EUA. Tais temas demandam cobertura prioritária e calibração imediata nas rotinas de apuração da manhã. O veredito final é Aprovado com Ressalvas, exigindo maior ousadia na ponte geopolítica e cambial.",
+  "resumo_acordao": "O Tribunal Noturno realizou a auditoria de 18 peças produzidas pelas IAs operárias nas últimas 24 horas, abrangendo o fechamento do ciclo de Natal de 2026. Constatou-se um elevado rigor factual e excelente cobertura de temas geopolíticos e macroeconômicos centrais, com destaque para as resoluções orçamentárias brasileiras e as tensões internacionais no Caribe e Ásia. Contudo, foram identificadas pequenas derrapagens no alinhamento com a lente estritamente voltada ao explorador em colunas editoriais, exigindo ajustes cirúrgicos nos prompts operacionais para o ciclo seguinte.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "atentado-a-bomba-deixa-mortos-no-paquistao",
-      "nota_isencao": 90,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 70,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato factual preciso sobre o atentado em Khyber, mas faltou aprofundar o impacto na segurança de rotas de viagem da região."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "futuro-ministro-quer-reformular-comunicacao-do-itamaraty",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura burocrática correta. Necessita conectar as mudanças no Itamaraty aos serviços consulares e atendimento a brasileiros no exterior."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa contextualização sobre inflação e logística de combustíveis. Manteve sobriedade técnica."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "brasil-condena-exercicios-militares-eua-cuba",
-      "nota_isencao": 85,
+      "identificador": "japao-aumenta-custos-presenca-militar-eua",
+      "nota_isencao": 92,
       "nota_factual": 95,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente leitura das dinâmicas geopolíticas regionais na América Latina e estabilidade de fronteiras."
+      "parecer_resumido": "Boa cobertura do impacto geopolítico na defesa japonesa, mantendo distanciamento crítico."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "aneel-bandeira-verde-janeiro-2027",
-      "nota_isencao": 95,
-      "nota_factual": 98,
+      "identificador": "coreia-do-sul-ataque-hacker-ia-viajantes",
+      "nota_isencao": 90,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 94,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente ponte direta com a segurança digital de viajantes internacionais."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "eua-cuba-tensoes-militares-caribe",
+      "nota_isencao": 94,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Tratamento exemplar de múltiplos veículos de imprensa sem viés ideológico."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "libia-reabre-aeroporto-tripoli-apos-12-anos",
+      "nota_isencao": 85,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 92,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Boa utilidade para o turismo e rotas aéreas globais, embora pudesse detalhar mais a reabertura."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "lula-faz-pronunciamento-de-natal-e-detalha-metas-2027",
+      "nota_isencao": 91,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 86,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Fiel aos fatos oficiais, mantendo a isenção na cobertura de pronunciamento executivo."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "voos-cancelados-causam-impacto-guarulhos",
+      "nota_isencao": 89,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Alinhamento perfeito com o foco do RoM em transtornos de mobilidade de passageiros."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "sao-paulo-registra-maior-temperatura-do-ano-36-9c",
+      "nota_isencao": 88,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 89,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Dados meteorológicos precisos com boa contextualização climática."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "brasil-registra-primeiro-bioherbicida-agricultura",
+      "nota_isencao": 86,
+      "nota_factual": 90,
       "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Síntese cristalina e objetiva sobre custos de energia para o consumidor final."
+      "parecer_resumido": "Tema econômico relevante, mas com menor impacto direto imediato para leitores viajantes."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "congresso-suspende-resolucao-conanda-aborto-estrupo",
-      "nota_isencao": 80,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 70,
+      "identificador": "plataforma-p79-petrobras-atinge-topo-producao",
+      "nota_isencao": 88,
+      "nota_factual": 93,
+      "nota_estilo_nerd": 82,
       "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Tema sensível abordado com correção factual, porém apresentou leve carga adjetivada no encerramento."
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Ótima síntese de dados oficiais da EBC sem exageros corporativos."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "eua-china-prorrogam-tregua-comercial-julho-2027",
+      "identificador": "santarem-registra-fumaca-e-baixa-qualidade-ar",
+      "nota_isencao": 89,
+      "nota_factual": 91,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Alerta importante sobre condições ambientais que afetam o turismo regional."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "trump-assinara-lei-restringe-acesso-china-chips-ia",
       "nota_isencao": 92,
       "nota_factual": 95,
       "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Análise geopolítico-econômica de grande valor estratégico para investidores e viajantes internacionais."
+      "parecer_resumido": "Excelente leitura do impacto geopolítico e tecnológico global."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "paulo-guedes-indiciamento-fraude-criptoativos",
-      "nota_isencao": 85,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 75,
+      "identificador": "coreia-do-norte-coloca-japao-alvos-hokkaido",
+      "nota_isencao": 87,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 89,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Notícia tratada com equidistância jurídica ao citar manifestação expressa da defesa."
+      "parecer_resumido": "Abordagem correta de segurança regional na Ásia."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "onu-catherine-pollard-chefe-interina",
-      "nota_isencao": 90,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 70,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Nota institucional direta e isenta sobre a governança das Nações Unidas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "camilo-santana-casa-civil-lula-novos-ministros",
-      "nota_isencao": 88,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Mapeamento preciso do rearranjo de ministérios sem extrapolações especulativas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "conmetro-novas-bombas-combustivel-fraudes",
-      "nota_isencao": 92,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Bom foco em utilidade pública e impacto direto na mobilidade e nos custos de transporte."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "pembrolizumabe-sus-cancer-2027",
-      "nota_isencao": 95,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Matéria exemplar sobre avanço em saúde pública com dados exatos de atendimento."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "senado-projeto-igualdade-salarial-esporte",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 65,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relatório claro de tramitação legislativa, mas sem a ponte analítica cultural necessária."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "abono-salarial-2026-prazo-final-saque",
-      "nota_isencao": 95,
-      "nota_factual": 98,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Prestação de serviço essencial e objetiva sobre prazos financeiros."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "paraguai-declara-catastrofe-climatica-el-nino",
+      "identificador": "franca-reforca-seguranca-natal-ano-novo",
       "nota_isencao": 90,
       "nota_factual": 92,
+      "nota_estilo_nerd": 94,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Essencial para turistas planejando itinerários europeus de fim de ano."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "ucrania-denuncia-violacoes-cessar-fogo-natal",
+      "nota_isencao": 93,
+      "nota_factual": 95,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relevante alerta de emergência climática transfronteiriça com impacto em trânsito regional."
+      "parecer_resumido": "Tratamento equilibrado de um conflito complexo com múltiplas fontes."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "balanco-institucional-brasil-congresso-stf-executivo-2027",
-      "nota_isencao": 88,
-      "nota_factual": 92,
+      "origem_tipo": "noticia_quente",
+      "identificador": "decreto-fixa-salario-minimo-em-r-1743-para-2027",
+      "nota_isencao": 95,
+      "nota_factual": 98,
       "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Visão sistêmica madura da política institucional brasileira e regulação do trabalho."
+      "parecer_resumido": "Fatos precisos baseados em Diário Oficial, de altíssima relevância nacional."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "extensao-tregua-comercial-eua-china-2027",
-      "nota_isencao": 95,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 96,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Coluna irretocável. Examina a trégua tarifária sob a lente global e de mercados de viagem."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "reformulacoes-ministeriais-articulacoes-politicas-lula-4",
+      "identificador": "politica-externa-eua-restricoes-chips-vistos-transporte-internacional",
       "nota_isencao": 85,
       "nota_factual": 90,
-      "nota_estilo_nerd": 88,
+      "nota_estilo_nerd": 85,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Texto denso e bem estruturado, embora o corte final tenha sido um pouco abrupto."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "pronunciamento-natal-lula-eua-cuba-2026",
+      "nota_isencao": 88,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 87,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Bom panorama macro, mantendo isenção na análise política combinada."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "tregua-comercial-eua-china-impactos-globais-2027",
+      "nota_isencao": 86,
+      "nota_factual": 89,
+      "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Boa contextualização climática e econômica, mas utilizou metaforizações desgastadas de xadrez político."
+      "parecer_resumido": "Uso leve de clichê corporativo na abertura; exigir maior concisão no estilo nerd."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Violação do Cessar-fogo de Natal na Ucrânia",
+      "tema": "Alertas de viagens e tempestades severas de inverno nos EUA durante o Natal",
       "regiao_ou_paises": [
-        "Ucrânia",
-        "Rússia"
-      ],
-      "por_que_era_importante": "Denúncias de mais de 100 ataques de drones durante a trégua de Natal afetam diretamente a segurança no leste europeu, rotas aéreas e estabilidade de suprimentos energéticos.",
-      "sugestao_pauta_urgente": "Analisar as alegações de violação da trégua de Natal na Ucrânia e as implicações geopolíticas para o turismo e segurança no inverno europeu."
-    },
-    {
-      "tema": "Reação da China a Lei dos EUA sobre Exportação de Chips",
-      "regiao_ou_paises": [
-        "China",
         "Estados Unidos"
       ],
-      "por_que_era_importante": "Declaração contundente de Pequim prometendo resposta firme ao bloqueio tecnológico aprovado pelo Congresso americano afeta cadeias globais de suprimento de eletrônicos e semicondutores.",
-      "sugestao_pauta_urgente": "Examinar a nova escalada na guerra dos chips entre EUA e China e o impacto nos preços de tecnologia para nômades e viajantes digitais."
+      "por_que_era_importante": "Afeta diretamente milhares de turistas brasileiros em trânsito ou conexões nos aeroportos americanos na semana festiva.",
+      "sugestao_pauta_urgente": "Publicar guia prático de direitos dos passageiros afetados por tempestades de inverno nos EUA."
+    },
+    {
+      "tema": "Tradições de Natal e banhos gelados na Europa sob forte onda de frio",
+      "regiao_ou_paises": [
+        "Reino Unido",
+        "Espanha",
+        "Alemanha"
+      ],
+      "por_que_era_importante": "Item cultural e de comportamento global relevante para leitores interessados no turismo de inverno europeu.",
+      "sugestao_pauta_urgente": "Criar uma galeria comentada sobre as peculiaridades das celebrações natalinas e o turismo sazonal na Europa."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Monitoramento de Violações de Trégua na Ucrânia",
-      "instrucao_prompt": "Priorizar apurações de fontes internacionais primárias sobre o cumprimento ou ruptura do cessar-fogo no leste europeu, evitando tomar alegações unilaterais como fato consumado sem atribuição explícita.",
-      "prioridade": 5
-    },
-    {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Metáforas Gastas",
-      "instrucao_prompt": "Banir expressamente o uso de clichês jornalísticos como 'xadrez político', 'cenário nebuloso' e 'resta saber'. Priorizar análises pragmáticas com foco em indicadores econômicos e regulatórios.",
-      "prioridade": 3
+      "titulo_regra": "Corte de Abruptidade em Editoriais",
+      "instrucao_prompt": "Evite cortes abruptos no encerramento de colunas editoriais; assegure que cada texto traga uma conclusão clara conectando o fato econômico/político ao cotidiano do viajante ou leitor.",
+      "prioridade": 4
     },
     {
-      "alvo_agente": "pesquisador_factual",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Obrigatória com Impacto ao Viajante",
-      "instrucao_prompt": "Ao pesquisar matérias de política externa ou acordos diplomáticos, extrair obrigatoriamente dados sobre tramitação de vistos, câmbio, regras consulares e transporte internacional.",
-      "prioridade": 4
+      "titulo_regra": "Priorização de Impactos de Clima em Aeroportos Internacionais",
+      "instrucao_prompt": "Sempre que houver alertas meteorológicos severos ou cancelamentos em hubs de grande tráfego (EUA e Europa), priorize a cobertura imediata com foco nos reflexos para voos internacionais e conexões de brasileiros.",
+      "prioridade": 5
     }
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Fôlego Curto: O Que Significa a Prorrogação da Trégua Comercial Entre Estados Unidos e China",
-      "categoria": "Economia Global",
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Economia: Governo federal publica decreto fixando o salário mínimo em R$ 1.743 a partir de janeiro",
+      "categoria": "Economia",
       "nota_isencao": 95,
-      "texto_exemplo": "Em 23 de dezembro de 2026, autoridades econômicas dos Estados Unidos anunciaram a extensão oficial da trégua comercial acordada em Busan entre Washington e Pequim... A prorrogação do controle de disputa tarifária foi fixada por mais seis meses...",
-      "justificativa_excelencia": "Demonstra perfeita sinergia entre análise geopolítica profunda, precisão cronológica e utilidade para a compreensão dos fluxos de mercado internacionais."
+      "texto_exemplo": "Segundo comunicado da Agência Brasil, o governo federal publicou em edição extra do Diário Oficial o decreto que eleva o salário mínimo para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de 7,5% em comparação aos R$ 1.621 vigentes.",
+      "justificativa_excelencia": "Demonstra rigor absoluto na apuração de fontes primárias oficiais e clareza informativa direta, sem adjetivações desnecessárias."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Saúde: Ministério anuncia chegada de remédio de alto custo contra câncer ao SUS em 2027",
-      "categoria": "Saúde",
-      "nota_isencao": 95,
-      "texto_exemplo": "Segundo divulgado pela Agência Brasil e pelo Ministério da Saúde, o imunoterápico de alto custo pembrolizumabe poderá ser integrado ao SUS no primeiro semestre de 2027. O tratamento beneficiará cerca de 10 mil pacientes...",
-      "justificativa_excelencia": "Texto altamente isento, baseado em dados oficiais concretos, sem sensacionalismo e com utilidade direta para a sociedade."
+      "titulo": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
+      "categoria": "Geopolítica",
+      "nota_isencao": 94,
+      "texto_exemplo": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
+      "justificativa_excelencia": "Perfeito equilíbrio no cruzamento de fontes internacionais e nacionais sobre um tema sensível da geopolítica do Caribe."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "G1 Mundo",
+      "fonte_nome": "Al Jazeera English",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Entrega rápida e precisa de furos geopolíticos da madrugada, incluindo a cobertura de conflitos no leste europeu e Ásia."
+      "motivo": "Demonstrou excelente agilidade e profundidade na cobertura de conflitos internacionais e impactos climáticos globais durante feriados."
     }
   ],
   "pautas_ouro_dia": [
-    "Fratura na Trégua de Natal: Os impactos do recrudescimento das tensões na Ucrânia para o espaço aéreo europeu",
-    "A Resposta Chinesa ao Embargo de Chips dos EUA: Como a disputa tecnológica afeta o consumo de dispositivos por viajantes",
-    "Ajuste Fiscal e Câmbio de Fim de Ano: O impacto da prorrogação de impostos sobre combustíveis nas passagens aéreas de 2027"
+    "Direitos dos passageiros afetados por tempestades de inverno e cancelamentos de voos nos EUA e Europa.",
+    "Guia de orientações e prazos do Código de Defesa do Consumidor para trocas de presentes pós-Natal nas lojas físicas e virtuais.",
+    "Impacto das novas diretrizes comerciais e restrições tecnológicas de chips na economia global para o início de 2027."
   ]
 }

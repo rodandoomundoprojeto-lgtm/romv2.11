@@ -1,52 +1,45 @@
 {
-  "batch_data": "2026-12-24",
-  "gerado_em": "2026-12-24T14:15:28.001917+00:00",
-  "modelo_juiza": "gemini-3.5-flash",
+  "batch_data": "2026-12-25",
+  "gerado_em": "2026-12-25T14:11:32.153517+00:00",
+  "modelo_juiza": "gemini-3.5-flash-lite",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Monitoramento de Violações de Trégua na Ucrânia",
-      "instrucao_prompt": "Priorizar apurações de fontes internacionais primárias sobre o cumprimento ou ruptura do cessar-fogo no leste europeu, evitando tomar alegações unilaterais como fato consumado sem atribuição explícita.",
-      "prioridade": 5
-    },
-    {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Metáforas Gastas",
-      "instrucao_prompt": "Banir expressamente o uso de clichês jornalísticos como 'xadrez político', 'cenário nebuloso' e 'resta saber'. Priorizar análises pragmáticas com foco em indicadores econômicos e regulatórios.",
-      "prioridade": 3
+      "titulo_regra": "Corte de Abruptidade em Editoriais",
+      "instrucao_prompt": "Evite cortes abruptos no encerramento de colunas editoriais; assegure que cada texto traga uma conclusão clara conectando o fato econômico/político ao cotidiano do viajante ou leitor.",
+      "prioridade": 4
     },
     {
-      "alvo_agente": "pesquisador_factual",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Conexão Obrigatória com Impacto ao Viajante",
-      "instrucao_prompt": "Ao pesquisar matérias de política externa ou acordos diplomáticos, extrair obrigatoriamente dados sobre tramitação de vistos, câmbio, regras consulares e transporte internacional.",
-      "prioridade": 4
+      "titulo_regra": "Priorização de Impactos de Clima em Aeroportos Internacionais",
+      "instrucao_prompt": "Sempre que houver alertas meteorológicos severos ou cancelamentos em hubs de grande tráfego (EUA e Europa), priorize a cobertura imediata com foco nos reflexos para voos internacionais e conexões de brasileiros.",
+      "prioridade": 5
     }
   ],
   "pautas_ouro_dia": [
-    "Fratura na Trégua de Natal: Os impactos do recrudescimento das tensões na Ucrânia para o espaço aéreo europeu",
-    "A Resposta Chinesa ao Embargo de Chips dos EUA: Como a disputa tecnológica afeta o consumo de dispositivos por viajantes",
-    "Ajuste Fiscal e Câmbio de Fim de Ano: O impacto da prorrogação de impostos sobre combustíveis nas passagens aéreas de 2027"
+    "Direitos dos passageiros afetados por tempestades de inverno e cancelamentos de voos nos EUA e Europa.",
+    "Guia de orientações e prazos do Código de Defesa do Consumidor para trocas de presentes pós-Natal nas lojas físicas e virtuais.",
+    "Impacto das novas diretrizes comerciais e restrições tecnológicas de chips na economia global para o início de 2027."
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Fôlego Curto: O Que Significa a Prorrogação da Trégua Comercial Entre Estados Unidos e China",
-      "categoria": "Economia Global",
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Economia: Governo federal publica decreto fixando o salário mínimo em R$ 1.743 a partir de janeiro",
+      "categoria": "Economia",
       "nota_isencao": 95,
-      "texto_exemplo": "Em 23 de dezembro de 2026, autoridades econômicas dos Estados Unidos anunciaram a extensão oficial da trégua comercial acordada em Busan entre Washington e Pequim... A prorrogação do controle de disputa tarifária foi fixada por mais seis meses...",
-      "justificativa_excelencia": "Demonstra perfeita sinergia entre análise geopolítica profunda, precisão cronológica e utilidade para a compreensão dos fluxos de mercado internacionais."
+      "texto_exemplo": "Segundo comunicado da Agência Brasil, o governo federal publicou em edição extra do Diário Oficial o decreto que eleva o salário mínimo para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de 7,5% em comparação aos R$ 1.621 vigentes.",
+      "justificativa_excelencia": "Demonstra rigor absoluto na apuração de fontes primárias oficiais e clareza informativa direta, sem adjetivações desnecessárias."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Saúde: Ministério anuncia chegada de remédio de alto custo contra câncer ao SUS em 2027",
-      "categoria": "Saúde",
-      "nota_isencao": 95,
-      "texto_exemplo": "Segundo divulgado pela Agência Brasil e pelo Ministério da Saúde, o imunoterápico de alto custo pembrolizumabe poderá ser integrado ao SUS no primeiro semestre de 2027. O tratamento beneficiará cerca de 10 mil pacientes...",
-      "justificativa_excelencia": "Texto altamente isento, baseado em dados oficiais concretos, sem sensacionalismo e com utilidade direta para a sociedade."
+      "titulo": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
+      "categoria": "Geopolítica",
+      "nota_isencao": 94,
+      "texto_exemplo": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
+      "justificativa_excelencia": "Perfeito equilíbrio no cruzamento de fontes internacionais e nacionais sobre um tema sensível da geopolítica do Caribe."
     }
   ]
 }
