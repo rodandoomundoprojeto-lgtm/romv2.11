@@ -2,171 +2,279 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-25T18:45:26Z",
-  "batch_id": "20261225-1845",
+  "updatedAt": "2026-12-25T21:28:14Z",
+  "batch_id": "20261225-2127",
   "temas_ativos": [
     {
-      "slug": "novo-tarifaco-aco-eua-trump-impacto-global",
-      "titulo_tema": "Novo tarifaço de Donald Trump na cadeia do aço atinge Peru e China",
+      "slug": "perdao-dividas-mei-2027",
+      "titulo_tema": "Economia: Governo federal anuncia perdão automático de dívidas previdenciárias de MEIs para 2027",
+      "titulo_curto": "Economia: Governo federal anuncia perdão automático de dívidas previdenciárias de MEIs para 2027",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-28T18:45:26Z",
-      "palavras_chave_busca": [
-        "donald trump",
-        "tarifaço",
-        "aço",
-        "carvão antracito",
-        "comércio global",
-        "eua",
-        "china",
-        "peru"
-      ],
-      "gatilho_vitrine": "Exibir na home em Destaque Global com foco nas repercussões comerciais para o mercado internacional e os impactos nas cadeias de suprimento.",
-      "sintese_nerd": "A imposição de novas barreiras tarifárias sobre o carvão antracito e insumos da cadeia do aço pela administração Trump altera o panorama do comércio exterior com parceiros latino-americanos e asiáticos. A medida eleva as tensões protecionistas globais e obriga nações exportadoras a reconfigurarem rotas logísticas e estratégias comerciais.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
-    },
-    {
-      "slug": "tensao-iran-eua-marinha-australiana-alerta-ia",
-      "titulo_tema": "Escalada de tensões diplomáticas e militares envolvendo o Irã",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T18:45:26Z",
-      "palavras_chave_busca": [
-        "irã",
-        "marinha da austrália",
-        "irgc",
-        "geopolítica do oriente médio",
-        "segurança global",
-        "estados unidos",
-        "sanções"
-      ],
-      "gatilho_vitrine": "Destacar no Radar Geopolítico da Home para contextualizar as recentes retaliações diplomáticas e ameaças cruzadas no Oriente Médio.",
-      "sintese_nerd": "A designação recíproca de forças navais e militares como entidades terroristas entre Irã e aliados ocidentais acirra a volatilidade no Oriente Médio. O cenário eleva os riscos geopolíticos globais, com potenciais repercussões sobre o setor de energia e rotas comerciais estratégicas.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
-    },
-    {
-      "slug": "onda-de-calor-extremo-brasil-impactos-sociais",
-      "titulo_tema": "Onda de calor extremo afeta capitais brasileiras no fim de ano",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-26T18:45:26Z",
+      "rota_editoria": "/economia",
+      "relevancia_score": 92,
+      "urgencia_score": 88,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-27T09:28:14Z",
       "palavras_chave_busca": [
-        "onda de calor",
-        "temperatura",
-        "climatempo",
-        "são paulo",
-        "rio de janeiro",
-        "belo horizonte",
-        "mudanças climáticas"
+        "mei",
+        "economia",
+        "perdão de dívidas",
+        "pgfn",
+        "brasil"
       ],
-      "gatilho_vitrine": "Posicionar na editoria de Sociedade e Sociedade/Clima para contextualizar o fenômeno meteorológico e seus impactos cotidianos.",
-      "sintese_nerd": "Temperaturas superiores a 40°C em várias capitais brasileiras pressionam o consumo de energia elétrica e evidenciam vulnerabilidades urbanas em meio a eventos climáticos extremos. O quadro afeta a rotina da população e exige atenção de governos locais para planos de contingência e saúde pública.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
+      "palavras_chave": [
+        "mei",
+        "economia",
+        "perdão de dívidas",
+        "pgfn",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Segundo dados da Agência Brasil, a Procuradoria-Geral da Fazenda Nacional (PGFN) informou que o cancelamento de débitos previdenciários para microempreendedores individuais será gratuito e automático a partir de 1º de janeiro de 2027, beneficiando cerca de 4 milhões de contribuintes.",
+      "resumo_pulso": "Segundo dados da Agência Brasil, a Procuradoria-Geral da Fazenda Nacional (PGFN) informou que o cancelamento de débitos previdenciários para microempreendedores individuais será gratuito e automático a partir de 1º de janeiro de 2027, beneficiando cerca de 4 milhões de contribuintes.",
+      "sintese_nerd": "Alívio fiscal direto para milhões de pequenos empreendedores em todo o país.",
+      "impacto_pratico": "Alívio fiscal direto para milhões de pequenos empreendedores em todo o país.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+      ],
+      "data_publicacao": "2026-12-25T20:05:00Z",
+      "updated_at": "2026-12-25T21:28:14Z"
     },
     {
-      "slug": "rei-charles-alerta-riscos-ia-discurso-natal",
-      "titulo_tema": "Rei Charles III alerta sobre os riscos da Inteligência Artificial em discurso de Natal",
+      "slug": "china-estimulos-economia-2027-tensoes-eua-chips",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T19:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "China prepara novos estímulos para 2027 e eleva tensão comercial com os EUA",
+      "sintese_nerd": "Pequim planeja ampliar gastos e recuperar o consumo interno para 2027 enquanto endurece retaliações contra restrições tecnológicas impostas pelos EUA. A disputa afeta diretamente o mercado global de semicondutores e balança os fluxos de commodities acompanhados pelo Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Destaque na editoria de Geopolitica e Economia conectando os planos de Pequim e o impacto nas cadeias globais de suprimento.",
       "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "china",
+        "eua",
+        "estímulos econômicos",
+        "guerra comercial",
+        "chips de ia",
+        "pib global",
+        "comércio exterior"
+      ]
+    },
+    {
+      "slug": "trump-tarifa-100-carvao-antracito-importacao-eua",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-27T07:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "Novo tarifaço de Trump na cadeia do aço mira Peru e China",
+      "sintese_nerd": "A nova diretiva tarifária da administração Trump sobre o carvão antracitoso altera as dinâmicas da cadeia produtiva siderúrgica global a partir de janeiro de 2027. A medida pressiona parceiros comerciais tradicionais e redesenha rotas de exportação na América Latina e na Ásia.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Posicionar no topo da vitrine de Economia para explicar o protecionismo norte-americano e as repercussões comerciais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "tarifaço",
+        "donald trump",
+        "aço",
+        "carvão antracitoso",
+        "comércio internacional",
+        "peru",
+        "china"
+      ]
+    },
+    {
+      "slug": "iran-designates-australian-navy-terrorist-organization",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-26T19:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "Escalada diplomática: Irã designa Marinha da Austrália como organização terrorista",
+      "sintese_nerd": "A retaliação iraniana contra forças navais australianas reflete o aprofundamento do isolamento diplomático e o choque de sanções ocidentais. O atrito constante em rotas estratégicas de navegação repercute nos custos de frete e no mercado internacional de energia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Incluir no Radar Geopolítico para mapear o acirramento das tensões multilaterais e sanções recíprocas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "irã",
+        "austrália",
+        "marinha",
+        "sanções",
+        "geopolítica do oriente médio",
+        "diplomacia"
+      ]
+    },
+    {
+      "slug": "peru-avalanche-chuvas-eleva-mortes",
+      "titulo_tema": "Mobilidade e Clima: Sobe para 73 o número de mortos em avalanche de lama associada ao El Niño no Peru",
+      "titulo_curto": "Mobilidade e Clima: Sobe para 73 o número de mortos em avalanche de lama associada ao El Niño no Peru",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Ciencia_Clima",
       "categorias_cruzadas": [
         "Economia",
-        "Politica"
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 80,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T18:45:26Z",
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-26T21:28:14Z",
       "palavras_chave_busca": [
-        "rei charles iii",
-        "inteligência artificial",
-        "discurso de natal",
-        "tecnologia e humanidade",
-        "reino unido",
-        "ética digital"
+        "peru",
+        "avalanche",
+        "el niño",
+        "chuvas",
+        "puno"
       ],
-      "gatilho_vitrine": "Exibir na editoria de Cultura e Sociedade para debater a percepção das lideranças globais sobre a expansão tecnológica.",
-      "sintese_nerd": "O monarca britânico utilizou sua tradicional mensagem festiva para ponderar que o avanço acelerado da inteligência artificial não deve se sobrepor aos valores humanos fundamentais. A manifestação reflete o crescente debate global sobre a regulação ética e o impacto social das novas tecnologias.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
+      "palavras_chave": [
+        "peru",
+        "avalanche",
+        "el niño",
+        "chuvas",
+        "puno"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Mundo, autoridades municipais confirmaram que o balanço trágico da avalanche de lama a sudeste de Lima subiu para 73 mortes. O desastre, intensificado por fortes chuvas ligadas ao fenômeno El Niño, destruiu veículos e bloqueou rodovias na região de Puno.",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, autoridades municipais confirmaram que o balanço trágico da avalanche de lama a sudeste de Lima subiu para 73 mortes. O desastre, intensificado por fortes chuvas ligadas ao fenômeno El Niño, destruiu veículos e bloqueou rodovias na região de Puno.",
+      "sintese_nerd": "Condições severas afetam o tráfego rodoviário na região andina e exigem cautela de viajantes.",
+      "impacto_pratico": "Condições severas afetam o tráfego rodoviário na região andina e exigem cautela de viajantes.",
+      "paises_envolvidos": [
+        "PE"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml"
+      ],
+      "data_publicacao": "2026-12-25T18:50:56Z",
+      "updated_at": "2026-12-25T21:28:14Z"
+    },
+    {
+      "slug": "datafolha-congresso-nacional-avaliacao-negativa",
+      "titulo_tema": "Política: Pesquisa Datafolha aponta que 32% dos brasileiros avaliam trabalho do Congresso como ruim ou péssimo",
+      "titulo_curto": "Política: Pesquisa Datafolha aponta que 32% dos brasileiros avaliam trabalho do Congresso como ruim ou péssimo",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 85,
+      "urgencia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-26T21:28:14Z",
+      "palavras_chave_busca": [
+        "congresso nacional",
+        "datafolha",
+        "política",
+        "avaliação",
+        "brasil"
+      ],
+      "palavras_chave": [
+        "congresso nacional",
+        "datafolha",
+        "política",
+        "avaliação",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Conforme levantamento divulgado pelo G1 Política e pelo Poder360 com base em dados do Datafolha, 32% da população consideram a atuação do Congresso Nacional ruim ou péssimo, registrando piora em relação ao final de 2022. Os que avaliam como ótimo ou bom somam 20%.",
+      "resumo_pulso": "Conforme levantamento divulgado pelo G1 Política e pelo Poder360 com base em dados do Datafolha, 32% da população consideram a atuação do Congresso Nacional ruim ou péssimo, registrando piora em relação ao final de 2022. Os que avaliam como ótimo ou bom somam 20%.",
+      "sintese_nerd": "Reflete o termômetro da opinião pública sobre o poder legislativo brasileiro.",
+      "impacto_pratico": "Reflete o termômetro da opinião pública sobre o poder legislativo brasileiro.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml"
+      ],
+      "data_publicacao": "2026-12-25T16:51:47Z",
+      "updated_at": "2026-12-25T21:28:14Z"
     },
     {
       "slug": "finlandia-derruba-missil-russo-espaco-aereo",
+      "titulo_tema": "Geopolítica: Finlândia confirma que objeto abatido era provável míssil de cruzeiro russo",
+      "titulo_curto": "Geopolítica: Finlândia confirma que objeto abatido era provável míssil de cruzeiro russo",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 96,
+      "urgencia_score": 95,
       "ttl_horas": 24,
       "expires_at": "2026-12-26T16:19:54Z",
-      "updated_at": "2026-12-25T16:19:54Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+      "palavras_chave_busca": [
+        "finlândia",
+        "rússia",
+        "míssil",
+        "espaço aéreo",
+        "alexander stubb"
       ],
-      "titulo_tema": "Geopolítica: Finlândia diz ter abatido míssil de cruzeiro russo que violou seu espaço aéreo",
-      "resumo_pulso": "Segundo apuração da Al Jazeera e do The New York Times, autoridades da Finlândia confirmaram nesta sexta-feira (25) que o país interceptou e abateu um míssil de cruzeiro russo que invadiu seu espaço aéreo. O presidente finlandês, Alexander Stubb, declarou que o incidente não aparenta ter sido um ataque deliberado, mas convocou o embaixador da Rússia para esclarecimentos em meio às tensões decorrentes da guerra na Ucrânia.",
-      "sintese_nerd": "Aumenta a preocupação com a segurança e a defesa aérea na Europa Nórdica, gerando alertas para rotas de aviação regional e reflexos diplomáticos.",
-      "titulo_curto": "Geopolítica: Finlândia diz ter abatido míssil de cruzeiro russo que violou seu espaço aéreo",
-      "rota_editoria": "/radar",
       "palavras_chave": [
         "finlândia",
         "rússia",
         "míssil",
         "espaço aéreo",
-        "europa"
+        "alexander stubb"
       ],
-      "urgencia_score": 94,
-      "data_publicacao": "2026-12-25T16:17:26Z",
-      "gatilho_vitrine": "Segundo apuração da Al Jazeera e do The New York Times, autoridades da Finlândia confirmaram nesta sexta-feira (25) que o país interceptou e abateu um míssil de cruzeiro russo que invadiu seu espaço aéreo. O presidente finlandês, Alexander Stubb, declarou que o incidente não aparenta ter sido um ataque deliberado, mas convocou o embaixador da Rússia para esclarecimentos em meio às tensões decorrentes da guerra na Ucrânia.",
-      "impacto_pratico": "Aumenta a preocupação com a segurança e a defesa aérea na Europa Nórdica, gerando alertas para rotas de aviação regional e reflexos diplomáticos.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "The New York Times - World",
-        "Al Jazeera English",
-        "Ukrinform"
-      ],
-      "relevancia_score": 95,
+      "gatilho_vitrine": "Segundo atualizações do The New York Times e da Al Jazeera, o presidente finlandês Alexander Stubb reforçou que a investigação aponta que o objeto interceptado e abatido era um míssil de cruzeiro russo, reiterando que o incidente não aparenta ter sido um ataque deliberado. O caso segue em acompanhamento diplomático.",
+      "resumo_pulso": "Segundo atualizações do The New York Times e da Al Jazeera, o presidente finlandês Alexander Stubb reforçou que a investigação aponta que o objeto interceptado e abatido era um míssil de cruzeiro russo, reiterando que o incidente não aparenta ter sido um ataque deliberado. O caso segue em acompanhamento diplomático.",
+      "sintese_nerd": "Mantém o alerta máximo para segurança e rotas aéreas na região do Báltico.",
+      "impacto_pratico": "Mantém o alerta máximo para segurança e rotas aéreas na região do Báltico.",
       "paises_envolvidos": [
         "FI",
-        "RU",
-        "UA"
+        "RU"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "veiculos_origem": [
+        "The New York Times - World",
+        "Al Jazeera English"
       ],
-      "palavras_chave_busca": [
-        "finlândia",
-        "rússia",
-        "míssil",
-        "espaço aéreo",
-        "europa"
-      ]
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+      ],
+      "data_publicacao": "2026-12-25T16:17:26Z",
+      "updated_at": "2026-12-25T21:28:14Z"
     },
     {
       "slug": "nigeria-tumulto-morte-distribuicao-comida-falsa",
@@ -546,150 +654,6 @@
       ]
     },
     {
-      "slug": "plataforma-p79-petrobras-atinge-topo-producao",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
-      ],
-      "titulo_tema": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
-      "resumo_pulso": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
-      "sintese_nerd": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
-      "titulo_curto": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "petrobras",
-        "petróleo",
-        "pré-sal",
-        "economia",
-        "bacia de santos"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-24T20:17:00Z",
-      "gatilho_vitrine": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
-      "impacto_pratico": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "petrobras",
-        "petróleo",
-        "pré-sal",
-        "economia",
-        "bacia de santos"
-      ]
-    },
-    {
-      "slug": "santarem-registra-fumaca-e-baixa-qualidade-ar",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
-      ],
-      "titulo_tema": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
-      "resumo_pulso": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
-      "sintese_nerd": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
-      "titulo_curto": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "santarém",
-        "pará",
-        "qualidade do ar",
-        "incêndios florestais",
-        "meio ambiente"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-24T20:00:00Z",
-      "gatilho_vitrine": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
-      "impacto_pratico": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "santarém",
-        "pará",
-        "qualidade do ar",
-        "incêndios florestais",
-        "meio ambiente"
-      ]
-    },
-    {
-      "slug": "trump-assinara-lei-restringe-acesso-china-chips-ia",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
-      ],
-      "titulo_tema": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
-      "sintese_nerd": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
-      "titulo_curto": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "estados unidos",
-        "china",
-        "donald trump",
-        "inteligência artificial",
-        "chips",
-        "tecnologia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-24T18:51:47Z",
-      "gatilho_vitrine": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
-      "impacto_pratico": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "estados unidos",
-        "china",
-        "donald trump",
-        "inteligência artificial",
-        "chips",
-        "tecnologia"
-      ]
-    },
-    {
       "slug": "eua-cuba-tensoes-militares-caribe",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -738,211 +702,163 @@
         "caribe",
         "sanções"
       ]
-    },
-    {
-      "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml"
-      ],
-      "titulo_tema": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
-      "resumo_pulso": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
-      "sintese_nerd": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
-      "titulo_curto": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "ministério da agricultura",
-        "bioherbicida",
-        "agronegócio",
-        "sustentabilidade",
-        "inovação"
-      ],
-      "urgencia_score": 78,
-      "data_publicacao": "2026-12-24T17:20:02Z",
-      "gatilho_vitrine": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
-      "impacto_pratico": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 83,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ministério da agricultura",
-        "bioherbicida",
-        "agronegócio",
-        "sustentabilidade",
-        "inovação"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "novo-tarifaco-aco-eua-trump-impacto-global",
-      "titulo_tema": "Novo tarifaço de Donald Trump na cadeia do aço atinge Peru e China",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 92,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-28T18:45:26Z",
-      "palavras_chave_busca": [
-        "donald trump",
-        "tarifaço",
-        "aço",
-        "carvão antracito",
-        "comércio global",
-        "eua",
-        "china",
-        "peru"
-      ],
-      "gatilho_vitrine": "Exibir na home em Destaque Global com foco nas repercussões comerciais para o mercado internacional e os impactos nas cadeias de suprimento.",
-      "sintese_nerd": "A imposição de novas barreiras tarifárias sobre o carvão antracito e insumos da cadeia do aço pela administração Trump altera o panorama do comércio exterior com parceiros latino-americanos e asiáticos. A medida eleva as tensões protecionistas globais e obriga nações exportadoras a reconfigurarem rotas logísticas e estratégias comerciais.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
-    },
-    {
-      "slug": "tensao-iran-eua-marinha-australiana-alerta-ia",
-      "titulo_tema": "Escalada de tensões diplomáticas e militares envolvendo o Irã",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T18:45:26Z",
-      "palavras_chave_busca": [
-        "irã",
-        "marinha da austrália",
-        "irgc",
-        "geopolítica do oriente médio",
-        "segurança global",
-        "estados unidos",
-        "sanções"
-      ],
-      "gatilho_vitrine": "Destacar no Radar Geopolítico da Home para contextualizar as recentes retaliações diplomáticas e ameaças cruzadas no Oriente Médio.",
-      "sintese_nerd": "A designação recíproca de forças navais e militares como entidades terroristas entre Irã e aliados ocidentais acirra a volatilidade no Oriente Médio. O cenário eleva os riscos geopolíticos globais, com potenciais repercussões sobre o setor de energia e rotas comerciais estratégicas.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
-    },
-    {
-      "slug": "onda-de-calor-extremo-brasil-impactos-sociais",
-      "titulo_tema": "Onda de calor extremo afeta capitais brasileiras no fim de ano",
-      "status": "em_alta",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 85,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-26T18:45:26Z",
-      "palavras_chave_busca": [
-        "onda de calor",
-        "temperatura",
-        "climatempo",
-        "são paulo",
-        "rio de janeiro",
-        "belo horizonte",
-        "mudanças climáticas"
-      ],
-      "gatilho_vitrine": "Posicionar na editoria de Sociedade e Sociedade/Clima para contextualizar o fenômeno meteorológico e seus impactos cotidianos.",
-      "sintese_nerd": "Temperaturas superiores a 40°C em várias capitais brasileiras pressionam o consumo de energia elétrica e evidenciam vulnerabilidades urbanas em meio a eventos climáticos extremos. O quadro afeta a rotina da população e exige atenção de governos locais para planos de contingência e saúde pública.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
-    },
-    {
-      "slug": "rei-charles-alerta-riscos-ia-discurso-natal",
-      "titulo_tema": "Rei Charles III alerta sobre os riscos da Inteligência Artificial em discurso de Natal",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 80,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-27T18:45:26Z",
-      "palavras_chave_busca": [
-        "rei charles iii",
-        "inteligência artificial",
-        "discurso de natal",
-        "tecnologia e humanidade",
-        "reino unido",
-        "ética digital"
-      ],
-      "gatilho_vitrine": "Exibir na editoria de Cultura e Sociedade para debater a percepção das lideranças globais sobre a expansão tecnológica.",
-      "sintese_nerd": "O monarca britânico utilizou sua tradicional mensagem festiva para ponderar que o avanço acelerado da inteligência artificial não deve se sobrepor aos valores humanos fundamentais. A manifestação reflete o crescente debate global sobre a regulação ética e o impacto social das novas tecnologias.",
-      "data_publicacao": "2026-12-25T18:45:26Z",
-      "updated_at": "2026-12-25T18:45:26Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "finlandia-derruba-missil-russo-espaco-aereo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-26T16:19:54Z",
-      "updated_at": "2026-12-25T16:19:54Z",
-      "fontes_urls": [
-        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+      "slug": "perdao-dividas-mei-2027",
+      "titulo_curto": "Economia: Governo federal anuncia perdão automático de dívidas previdenciárias de MEIs para 2027",
+      "resumo_pulso": "Segundo dados da Agência Brasil, a Procuradoria-Geral da Fazenda Nacional (PGFN) informou que o cancelamento de débitos previdenciários para microempreendedores individuais será gratuito e automático a partir de 1º de janeiro de 2027, beneficiando cerca de 4 milhões de contribuintes.",
+      "impacto_pratico": "Alívio fiscal direto para milhões de pequenos empreendedores em todo o país.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
       ],
-      "resumo_pulso": "Segundo apuração da Al Jazeera e do The New York Times, autoridades da Finlândia confirmaram nesta sexta-feira (25) que o país interceptou e abateu um míssil de cruzeiro russo que invadiu seu espaço aéreo. O presidente finlandês, Alexander Stubb, declarou que o incidente não aparenta ter sido um ataque deliberado, mas convocou o embaixador da Rússia para esclarecimentos em meio às tensões decorrentes da guerra na Ucrânia.",
-      "titulo_curto": "Geopolítica: Finlândia diz ter abatido míssil de cruzeiro russo que violou seu espaço aéreo",
+      "urgencia_score": 88,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 36,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "fontes_urls": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+      ],
+      "palavras_chave": [
+        "MEI",
+        "Economia",
+        "Perdão de Dívidas",
+        "PGFN",
+        "Brasil"
+      ],
+      "data_publicacao": "2026-12-25T20:05:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Detalha medidas fiscais e o cenário econômico para o mercado interno brasileiro."
+        }
+      ],
+      "expires_at": "2026-12-27T09:28:14Z",
+      "updated_at": "2026-12-25T21:28:14Z"
+    },
+    {
+      "slug": "peru-avalanche-chuvas-eleva-mortes",
+      "titulo_curto": "Mobilidade e Clima: Sobe para 73 o número de mortos em avalanche de lama associada ao El Niño no Peru",
+      "resumo_pulso": "Conforme apuração do G1 Mundo, autoridades municipais confirmaram que o balanço trágico da avalanche de lama a sudeste de Lima subiu para 73 mortes. O desastre, intensificado por fortes chuvas ligadas ao fenômeno El Niño, destruiu veículos e bloqueou rodovias na região de Puno.",
+      "impacto_pratico": "Condições severas afetam o tráfego rodoviário na região andina e exigem cautela de viajantes.",
+      "categoria": "Ciencia_Clima",
+      "paises_envolvidos": [
+        "PE"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml"
+      ],
+      "palavras_chave": [
+        "Peru",
+        "Avalanche",
+        "El Niño",
+        "Chuvas",
+        "Puno"
+      ],
+      "data_publicacao": "2026-12-25T18:50:56Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Clima, Amazônia e Transição Energética",
+          "url_existente": "https://www.rodandoomundo.com.br/clima",
+          "motivo_conexao": "Relaciona eventos climáticos extremos e o impacto de fenômenos como o El Niño na América do Sul."
+        }
+      ],
+      "expires_at": "2026-12-26T21:28:14Z",
+      "updated_at": "2026-12-25T21:28:14Z"
+    },
+    {
+      "slug": "datafolha-congresso-nacional-avaliacao-negativa",
+      "titulo_curto": "Política: Pesquisa Datafolha aponta que 32% dos brasileiros avaliam trabalho do Congresso como ruim ou péssimo",
+      "resumo_pulso": "Conforme levantamento divulgado pelo G1 Política e pelo Poder360 com base em dados do Datafolha, 32% da população consideram a atuação do Congresso Nacional ruim ou péssimo, registrando piora em relação ao final de 2022. Os que avaliam como ótimo ou bom somam 20%.",
+      "impacto_pratico": "Reflete o termômetro da opinião pública sobre o poder legislativo brasileiro.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 82,
+      "relevancia_score": 85,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política",
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml"
+      ],
+      "palavras_chave": [
+        "Congresso Nacional",
+        "Datafolha",
+        "Política",
+        "Avaliação",
+        "Brasil"
+      ],
+      "data_publicacao": "2026-12-25T16:51:47Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha a articulação entre os Poderes e a percepção pública da classe política."
+        }
+      ],
+      "expires_at": "2026-12-26T21:28:14Z",
+      "updated_at": "2026-12-25T21:28:14Z"
+    },
+    {
+      "slug": "finlandia-derruba-missil-russo-espaco-aereo",
+      "titulo_curto": "Geopolítica: Finlândia confirma que objeto abatido era provável míssil de cruzeiro russo",
+      "resumo_pulso": "Segundo atualizações do The New York Times e da Al Jazeera, o presidente finlandês Alexander Stubb reforçou que a investigação aponta que o objeto interceptado e abatido era um míssil de cruzeiro russo, reiterando que o incidente não aparenta ter sido um ataque deliberado. O caso segue em acompanhamento diplomático.",
+      "impacto_pratico": "Mantém o alerta máximo para segurança e rotas aéreas na região do Báltico.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "FI",
+        "RU"
+      ],
+      "urgencia_score": 95,
+      "relevancia_score": 96,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "The New York Times - World",
+        "Al Jazeera English"
+      ],
+      "fontes_urls": [
+        "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+      ],
       "palavras_chave": [
         "Finlândia",
         "Rússia",
         "Míssil",
         "Espaço Aéreo",
-        "Europa"
+        "Alexander Stubb"
       ],
-      "urgencia_score": 94,
       "data_publicacao": "2026-12-25T16:17:26Z",
-      "impacto_pratico": "Aumenta a preocupação com a segurança e a defesa aérea na Europa Nórdica, gerando alertas para rotas de aviação regional e reflexos diplomáticos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "The New York Times - World",
-        "Al Jazeera English",
-        "Ukrinform"
-      ],
-      "relevancia_score": 95,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "FI",
-        "RU",
-        "UA"
-      ],
       "links_internos_relacionados": [
         {
-          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza a movimentação de alianças e tensões geopolíticas na Europa frente ao conflito na Ucrânia.",
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Contextualiza as tensões diplomáticas e possíveis respostas multilaterais a violações territoriais."
         }
-      ]
+      ],
+      "expires_at": "2026-12-26T16:19:54Z",
+      "updated_at": "2026-12-25T21:28:14Z"
     },
     {
       "slug": "nigeria-tumulto-morte-distribuicao-comida-falsa",
@@ -1228,122 +1144,6 @@
       ]
     },
     {
-      "slug": "plataforma-p79-petrobras-atinge-topo-producao",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
-      ],
-      "resumo_pulso": "Conforme dados oficiais divulgados pela Agência Brasil, a plataforma P-79 alcançou sua capacidade nominal de produção de 180 mil barris de petróleo por dia no campo de Búzios, na Bacia de Santos. O marco foi atingido dois meses antes do previsto, impulsionado pela entrada em operação do quarto poço produtor.",
-      "titulo_curto": "Economia: Plataforma P-79 da Petrobras atinge marca de 180 mil barris diários no pré-sal",
-      "palavras_chave": [
-        "Petrobras",
-        "Petróleo",
-        "Pré-sal",
-        "Economia",
-        "Bacia de Santos"
-      ],
-      "urgencia_score": 85,
-      "data_publicacao": "2026-12-24T20:17:00Z",
-      "impacto_pratico": "Reforça a produção energética nacional e a arrecadação de royalties federais e estaduais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os principais indicadores e setores produtivos da economia brasileira.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "santarem-registra-fumaca-e-baixa-qualidade-ar",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
-      ],
-      "resumo_pulso": "Segundo levantamento da Agência Brasil e dados do painel FioAres Ar da Ufopa, a cidade de Santarém, no Pará, registrou níveis roxos de poluição atmosférica nesta véspera de Natal. O cenário é decorrente dos focos de incêndios florestais persistentes na região oeste do estado.",
-      "titulo_curto": "Clima e Meio Ambiente: Santarém volta a registrar alta concentração de fumaça e qualidade do ar muito prejudicial",
-      "palavras_chave": [
-        "Santarém",
-        "Pará",
-        "Qualidade do ar",
-        "Incêndios florestais",
-        "Meio Ambiente"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-24T20:00:00Z",
-      "impacto_pratico": "Aumenta os riscos de problemas respiratórios para a população local e afeta a visibilidade na região.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
-      "relevancia_score": 86,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/clima",
-          "motivo_conexao": "Aborda os impactos climáticos, preservação de biomas e eventos extremos na Amazônia.",
-          "titulo_existente": "Clima, Amazônia e Transição Energética"
-        }
-      ]
-    },
-    {
-      "slug": "trump-assinara-lei-restringe-acesso-china-chips-ia",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração do G1 Mundo, o presidente dos Estados Unidos, Donald Trump, declarou em entrevista à NBC News que sancionará o projeto de lei aprovado pelo Congresso americano que restringe severamente o acesso da China a chips de inteligência artificial dos EUA, apesar do risco iminente de retaliação comercial por Pequim.",
-      "titulo_curto": "Economia Global: Trump confirma que assinará lei para endurecer restrições de chips de IA à China",
-      "palavras_chave": [
-        "Estados Unidos",
-        "China",
-        "Donald Trump",
-        "Inteligência Artificial",
-        "Chips",
-        "Tecnologia"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-24T18:51:47Z",
-      "impacto_pratico": "A medida afeta o mercado global de tecnologia, cadeias de suprimento de semicondutores e ações de grandes empresas do setor.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 18,
-      "paises_envolvidos": [
-        "US",
-        "CN"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Analisa o impacto das diretrizes comerciais e tarifárias de Washington sobre a economia e parceiros globais.",
-          "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
-        }
-      ]
-    },
-    {
       "slug": "eua-cuba-tensoes-militares-caribe",
       "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
@@ -1385,44 +1185,6 @@
       ]
     },
     {
-      "slug": "brasil-registra-primeiro-bioherbicida-agricultura",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-25T21:07:06Z",
-      "updated_at": "2026-12-24T21:07:06Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml"
-      ],
-      "resumo_pulso": "Conforme reportagem do G1 Economia, o Ministério da Agricultura e Pecuária (Mapa) oficializou o registro do primeiro herbicida biológico do Brasil. Desenvolvido a partir de extratos de dendê e laranja, o produto visa o controle sustentável de plantas daninhas nas lavouras.",
-      "titulo_curto": "Economia: Ministério da Agricultura registra primeiro bioherbicida do país à base de dendê e laranja",
-      "palavras_chave": [
-        "Ministério da Agricultura",
-        "Bioherbicida",
-        "Agronegócio",
-        "Sustentabilidade",
-        "Inovação"
-      ],
-      "urgencia_score": 78,
-      "data_publicacao": "2026-12-24T17:20:02Z",
-      "impacto_pratico": "Oferece uma alternativa sustentável para o agronegócio brasileiro no combate a pragas, reduzindo o uso de defensivos químicos tradicionais.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 83,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Detalha avanços e novidades regulatórias e tecnológicas no setor produtivo nacional.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
       "slug": "eua-china-prorrogam-tregua-comercial-julho-2027",
       "categoria": "Economia_Comercio",
       "ttl_horas": 24,
@@ -1460,43 +1222,87 @@
           "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
       ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "china-estimulos-economia-2027-tensoes-eua-chips",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-27T19:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "China prepara novos estímulos para 2027 e eleva tensão comercial com os EUA",
+      "sintese_nerd": "Pequim planeja ampliar gastos e recuperar o consumo interno para 2027 enquanto endurece retaliações contra restrições tecnológicas impostas pelos EUA. A disputa afeta diretamente o mercado global de semicondutores e balança os fluxos de commodities acompanhados pelo Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Destaque na editoria de Geopolitica e Economia conectando os planos de Pequim e o impacto nas cadeias globais de suprimento.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "china",
+        "eua",
+        "estímulos econômicos",
+        "guerra comercial",
+        "chips de ia",
+        "pib global",
+        "comércio exterior"
+      ]
     },
     {
-      "slug": "conmetro-novas-bombas-combustivel-fraudes",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-25T21:08:52Z",
-      "updated_at": "2026-12-23T21:08:52Z",
-      "fontes_urls": [
-        "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml"
+      "slug": "trump-tarifa-100-carvao-antracito-importacao-eua",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-27T07:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "Novo tarifaço de Trump na cadeia do aço mira Peru e China",
+      "sintese_nerd": "A nova diretiva tarifária da administração Trump sobre o carvão antracitoso altera as dinâmicas da cadeia produtiva siderúrgica global a partir de janeiro de 2027. A medida pressiona parceiros comerciais tradicionais e redesenha rotas de exportação na América Latina e na Ásia.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Posicionar no topo da vitrine de Economia para explicar o protecionismo norte-americano e as repercussões comerciais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar"
       ],
-      "resumo_pulso": "Conforme reportagem do G1 Economia, o Conmetro aprovou novas regras que obrigam postos de combustível em todo o país a atualizarem ou substituírem seus equipamentos até o final de 2031. O objetivo é assegurar maior precisão nos volumes entregues aos motoristas e dificultar fraudes.",
-      "titulo_curto": "Mobilidade: Novas normas do Conmetro exigem modernização de bombas de combustível até 2031",
-      "palavras_chave": [
-        "Conmetro",
-        "combustível",
-        "postos",
-        "fraude",
-        "consumidor"
+      "palavras_chave_busca": [
+        "tarifaço",
+        "donald trump",
+        "aço",
+        "carvão antracitoso",
+        "comércio internacional",
+        "peru",
+        "china"
+      ]
+    },
+    {
+      "slug": "iran-designates-australian-navy-terrorist-organization",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-26T19:01:04Z",
+      "updated_at": "2026-12-25T19:01:04Z",
+      "titulo_tema": "Escalada diplomática: Irã designa Marinha da Austrália como organização terrorista",
+      "sintese_nerd": "A retaliação iraniana contra forças navais australianas reflete o aprofundamento do isolamento diplomático e o choque de sanções ocidentais. O atrito constante em rotas estratégicas de navegação repercute nos custos de frete e no mercado internacional de energia.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-25T19:01:04Z",
+      "gatilho_vitrine": "Incluir no Radar Geopolítico para mapear o acirramento das tensões multilaterais e sanções recíprocas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 86,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
       ],
-      "urgencia_score": 75,
-      "data_publicacao": "2026-12-23T20:00:04Z",
-      "impacto_pratico": "Motoristas e transportadores contarão com maior segurança na exatidão do abastecimento veicular a longo prazo, impactando os custos operacionais dos postos.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia"
-      ],
-      "relevancia_score": 80,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Relaciona-se com as normas de mercado interno, regulação econômica e direitos do consumidor.",
-          "titulo_existente": "Economia no Brasil"
-        }
+      "palavras_chave_busca": [
+        "irã",
+        "austrália",
+        "marinha",
+        "sanções",
+        "geopolítica do oriente médio",
+        "diplomacia"
       ]
     }
   ]
