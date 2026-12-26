@@ -1,247 +1,212 @@
 {
-  "batch_data": "2026-12-25",
-  "modelo_juiza": "gemini-3.5-flash-lite",
-  "total_avaliados": 18,
-  "media_isencao": 89.2,
-  "media_qualidade_nerd": 87.5,
+  "batch_data": "2026-12-26",
+  "modelo_juiza": "gemini-3.8-flash",
+  "total_avaliados": 12,
+  "media_isencao": 88.5,
+  "media_qualidade_nerd": 84.3,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 1,
+  "cliches_detectados": 2,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno realizou a auditoria de 18 peças produzidas pelas IAs operárias nas últimas 24 horas, abrangendo o fechamento do ciclo de Natal de 2026. Constatou-se um elevado rigor factual e excelente cobertura de temas geopolíticos e macroeconômicos centrais, com destaque para as resoluções orçamentárias brasileiras e as tensões internacionais no Caribe e Ásia. Contudo, foram identificadas pequenas derrapagens no alinhamento com a lente estritamente voltada ao explorador em colunas editoriais, exigindo ajustes cirúrgicos nos prompts operacionais para o ciclo seguinte.",
+  "resumo_acordao": "Vistos, relatados e discutidos os autos da produção editorial do portal Rodando o Mundo referente ao ciclo de 25 a 26 de dezembro de 2026. A redação automatizada operou com solidez factual impecável, sem registros de alucinações de dados ou desvios inventivos, cumprindo rigorosamente os parâmetros de integridade informativa estabelecidos. Destaca-se a excelência analítica da cobertura sobre a incursão russa no espaço aéreo finlandês e os desdobramentos diplomáticos no Chifre da África. Todavia, impõe-se ressalva quanto à excessiva comodidade em pautas institucionais domésticas de baixo impacto para o perfil explorador, além da negligência crítica em relação a episódios de magnitude humanitária e geopolítica deflagrados na madrugada, notadamente a crise de segurança iminente na Zona Verde de Bagdá e a escalada da emergência sanitária na República Democrática do Congo.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "japao-aumenta-custos-presenca-militar-eua",
+      "identificador": "sudan-ethiopia-rsf-escalation-warning",
       "nota_isencao": 92,
       "nota_factual": 95,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa cobertura do impacto geopolítico na defesa japonesa, mantendo distanciamento crítico."
+      "parecer_resumido": "Cobertura precisa e sóbria sobre o risco de conflito interestatal no leste africano, preservando o equilíbrio diplomático."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "coreia-do-sul-ataque-hacker-ia-viajantes",
-      "nota_isencao": 90,
+      "identificador": "santa-catarina-incendio-asilo-mortes",
+      "nota_isencao": 88,
       "nota_factual": 92,
-      "nota_estilo_nerd": 94,
+      "nota_estilo_nerd": 65,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente ponte direta com a segurança digital de viajantes internacionais."
+      "parecer_resumido": "Fiel aos fatos da tragédia em Porto Belo, porém sem qualquer conexão com os eixos analíticos ou temáticos do portal."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "eua-cuba-tensoes-militares-caribe",
+      "identificador": "regras-troca-produtos-compras-natal-cdc",
+      "nota_isencao": 90,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 72,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Prestação de serviço útil de direito do consumidor, embora trate de pauta sazonal comum e de escopo puramente paroquial."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "perdao-dividas-mei-2027",
       "nota_isencao": 94,
       "nota_factual": 96,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento exemplar de múltiplos veículos de imprensa sem viés ideológico."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "libia-reabre-aeroporto-tripoli-apos-12-anos",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa utilidade para o turismo e rotas aéreas globais, embora pudesse detalhar mais a reabertura."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lula-faz-pronunciamento-de-natal-e-detalha-metas-2027",
-      "nota_isencao": 91,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 86,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Fiel aos fatos oficiais, mantendo a isenção na cobertura de pronunciamento executivo."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "voos-cancelados-causam-impacto-guarulhos",
-      "nota_isencao": 89,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 95,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Alinhamento perfeito com o foco do RoM em transtornos de mobilidade de passageiros."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "sao-paulo-registra-maior-temperatura-do-ano-36-9c",
-      "nota_isencao": 88,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 89,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Dados meteorológicos precisos com boa contextualização climática."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "brasil-registra-primeiro-bioherbicida-agricultura",
-      "nota_isencao": 86,
-      "nota_factual": 90,
       "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tema econômico relevante, mas com menor impacto direto imediato para leitores viajantes."
+      "parecer_resumido": "Excelente rigor nas cifras e prazos da Fazenda Nacional, detalhando o alívio fiscal sem partidarização."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "plataforma-p79-petrobras-atinge-topo-producao",
-      "nota_isencao": 88,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Ótima síntese de dados oficiais da EBC sem exageros corporativos."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "santarem-registra-fumaca-e-baixa-qualidade-ar",
-      "nota_isencao": 89,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Alerta importante sobre condições ambientais que afetam o turismo regional."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "trump-assinara-lei-restringe-acesso-china-chips-ia",
-      "nota_isencao": 92,
-      "nota_factual": 95,
+      "identificador": "peru-avalanche-chuvas-eleva-mortes",
+      "nota_isencao": 90,
+      "nota_factual": 94,
       "nota_estilo_nerd": 90,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente leitura do impacto geopolítico e tecnológico global."
+      "parecer_resumido": "Notícia ágil conectando desastres climáticos na região andina com bloqueios viários essenciais para rotas terrestres."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "coreia-do-norte-coloca-japao-alvos-hokkaido",
-      "nota_isencao": 87,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 89,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem correta de segurança regional na Ásia."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "franca-reforca-seguranca-natal-ano-novo",
-      "nota_isencao": 90,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 94,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Essencial para turistas planejando itinerários europeus de fim de ano."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "ucrania-denuncia-violacoes-cessar-fogo-natal",
-      "nota_isencao": 93,
+      "identificador": "datafolha-congresso-nacional-avaliacao-negativa",
+      "nota_isencao": 91,
       "nota_factual": 95,
-      "nota_estilo_nerd": 88,
+      "nota_estilo_nerd": 70,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento equilibrado de um conflito complexo com múltiplas fontes."
+      "parecer_resumido": "Leitura estritamente estatística e isenta da pesquisa, sem contextualizar impacto em governabilidade ou investimentos."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "decreto-fixa-salario-minimo-em-r-1743-para-2027",
+      "identificador": "finlandia-derruba-missil-russo-espaco-aereo",
       "nota_isencao": 95,
-      "nota_factual": 98,
-      "nota_estilo_nerd": 92,
+      "nota_factual": 97,
+      "nota_estilo_nerd": 96,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Fatos precisos baseados em Diário Oficial, de altíssima relevância nacional."
+      "parecer_resumido": "Trabalho primoroso de apuração e rapidez sobre fronteiras nórdicas e reação da OTAN, servindo de paradigma à redação."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "politica-externa-eua-restricoes-chips-vistos-transporte-internacional",
-      "nota_isencao": 85,
+      "origem_tipo": "noticia_quente",
+      "identificador": "nigeria-tumulto-morte-distribuicao-comida-falsa",
+      "nota_isencao": 89,
       "nota_factual": 90,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Texto denso e bem estruturado, embora o corte final tenha sido um pouco abrupto."
+      "parecer_resumido": "Retrato contundente da crise socioeconômica e da letalidade da desinformação digital na África Ocidental."
     },
     {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "pronunciamento-natal-lula-eua-cuba-2026",
-      "nota_isencao": 88,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 87,
+      "origem_tipo": "noticia_quente",
+      "identificador": "covid-19-nova-variante-espalha-todas-regioes-brasil",
+      "nota_isencao": 92,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Bom panorama macro, mantendo isenção na análise política combinada."
+      "parecer_resumido": "Abordagem sanitária sóbria embasada em dados da Fiocruz, relevante para cautela logística em viagens de fim de ano."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "tregua-comercial-eua-china-impactos-globais-2027",
-      "nota_isencao": 86,
-      "nota_factual": 89,
+      "identificador": "politica-economica-neokeynesiana-desafios-fiscais-trabalhistas-2027",
+      "nota_isencao": 76,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 88,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Análise densa prejudicada por chavões de transição governamental e leve perda de equidistância ao qualificar o debate fiscal."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "escalada-militar-finlandia-objeto-aereo-russo",
+      "nota_isencao": 96,
+      "nota_factual": 98,
+      "nota_estilo_nerd": 97,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Peça de fôlego excepcional, destrinchando implicações para o espaço aéreo escandinavo e o equilíbrio de poder no Ártico."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "politica-comercial-tarifas-trump-2026",
+      "nota_isencao": 82,
+      "nota_factual": 88,
       "nota_estilo_nerd": 86,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Uso leve de clichê corporativo na abertura; exigir maior concisão no estilo nerd."
+      "parecer_resumido": "Boa leitura do protecionismo dos EUA, mas recorreu a metáforas gastas de 'xadrez geopolítico' e antecipações especulativas."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Alertas de viagens e tempestades severas de inverno nos EUA durante o Natal",
+      "tema": "Ameaça Iminente à Embaixada dos EUA em Bagdá",
       "regiao_ou_paises": [
-        "Estados Unidos"
+        "Iraque",
+        "Estados Unidos",
+        "Irã"
       ],
-      "por_que_era_importante": "Afeta diretamente milhares de turistas brasileiros em trânsito ou conexões nos aeroportos americanos na semana festiva.",
-      "sugestao_pauta_urgente": "Publicar guia prático de direitos dos passageiros afetados por tempestades de inverno nos EUA."
+      "por_que_era_importante": "O Kataib Hezbollah emitiu ultimato público ordenando evacuação no perímetro de 250 metros da missão diplomática em Bagdá, elevando o risco de choque cinético regional e impacto nos seguros de transporte aéreo internacional.",
+      "sugestao_pauta_urgente": "Bagdá em Alerta Máximo: Como o cerco à embaixada americana reativa o risco de escalada militar no Oriente Médio."
     },
     {
-      "tema": "Tradições de Natal e banhos gelados na Europa sob forte onda de frio",
+      "tema": "Surto Descontrolado de Ebola na República Democrática do Congo",
       "regiao_ou_paises": [
-        "Reino Unido",
-        "Espanha",
-        "Alemanha"
+        "República Democrática do Congo",
+        "África Central"
       ],
-      "por_que_era_importante": "Item cultural e de comportamento global relevante para leitores interessados no turismo de inverno europeu.",
-      "sugestao_pauta_urgente": "Criar uma galeria comentada sobre as peculiaridades das celebrações natalinas e o turismo sazonal na Europa."
+      "por_que_era_importante": "O número oficial de vítimas superou 7 mil mortos com mais de 13 mil infectados, deflagrando protocolos de contenção sanitária em fronteiras terrestres da África Central de interesse para viajantes e missões humanitárias.",
+      "sugestao_pauta_urgente": "Emergência Sanitária no Congo: O avanço do ebola além de 7 mil mortes e as restrições de trânsito regional."
+    },
+    {
+      "tema": "Devastação Cumulativa do El Niño nos Andes Equatoriais",
+      "regiao_ou_paises": [
+        "Equador",
+        "Peru",
+        "América do Sul"
+      ],
+      "por_que_era_importante": "Enquanto o Peru já computava baixas, deslizamentos no Equador causaram 17 mortes e 20 desaparecidos em Manta, configurando colapso de infraestrutura transfronteiriça no corredor andino.",
+      "sugestao_pauta_urgente": "Corredor Andino sob o El Niño: As chuvas históricas que cortam rodovias e mobilidade entre Peru e Equador."
     }
   ],
   "calibracoes_geradas": [
     {
+      "alvo_agente": "todos",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Priorização Obrigatória de Crises Humanitárias e de Mobilidade Global",
+      "instrucao_prompt": "Rejeitar cobertura de faits divers policiais ou pautas rotineiras de consumo local quando houver emergências sanitárias globais (ex: Ebola na RDC) ou colapsos de mobilidade regional ativos no radar.",
+      "prioridade": 5
+    },
+    {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Corte de Abruptidade em Editoriais",
-      "instrucao_prompt": "Evite cortes abruptos no encerramento de colunas editoriais; assegure que cada texto traga uma conclusão clara conectando o fato econômico/político ao cotidiano do viajante ou leitor.",
+      "titulo_regra": "Expurgo de Metáforas Gastas e Clichês Retóricos",
+      "instrucao_prompt": "Fica expressamente vedado o uso de expressões vazias como 'xadrez geopolítico', 'cenário de contrastes', 'a conferir' e 'resta saber'. Substitua analogias lúdicas por diagnósticos concretos amparados em dados quantitativos.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Triangulação de Alertas Paramilitares no Oriente Médio",
+      "instrucao_prompt": "Ao monitorar declarações de milícias pró-Irã no Iraque (como Kataib Hezbollah), contrapor sempre as notas do governo soberano de Bagdá com as respostas do Departamento de Defesa dos EUA antes de fechar sínteses.",
       "prioridade": 4
     },
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Priorização de Impactos de Clima em Aeroportos Internacionais",
-      "instrucao_prompt": "Sempre que houver alertas meteorológicos severos ou cancelamentos em hubs de grande tráfego (EUA e Europa), priorize a cobertura imediata com foco nos reflexos para voos internacionais e conexões de brasileiros.",
-      "prioridade": 5
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Conexão Transfronteiriça de Eventos Climáticos",
+      "instrucao_prompt": "Ao cobrir impactos de fenômenos climáticos severos (ex: El Niño), integrar ocorrências limítrofes entre países vizinhos (como Peru e Equador) em uma visão sistêmica de rota de transporte e suprimentos.",
+      "prioridade": 3
     }
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Economia: Governo federal publica decreto fixando o salário mínimo em R$ 1.743 a partir de janeiro",
-      "categoria": "Economia",
+      "titulo": "Geopolítica e Defesa: Finlândia suspeita de nova invasão aérea após abater míssil russo e OTAN cobra Moscou",
+      "categoria": "Geopolítica",
       "nota_isencao": 95,
-      "texto_exemplo": "Segundo comunicado da Agência Brasil, o governo federal publicou em edição extra do Diário Oficial o decreto que eleva o salário mínimo para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de 7,5% em comparação aos R$ 1.621 vigentes.",
-      "justificativa_excelencia": "Demonstra rigor absoluto na apuração de fontes primárias oficiais e clareza informativa direta, sem adjetivações desnecessárias."
+      "texto_exemplo": "A Finlândia investiga uma nova possível violação de seu espaço aéreo pela Rússia após abater um artefato que autoridades confirmaram ser um míssil de cruzeiro russo com explosivos. O incidente, ocorrido logo após o término de um cessar-fogo, levou a OTAN a reforçar defesas na região e gerou fortes cobranças diplomáticas.",
+      "justificativa_excelencia": "Modelo paradigmático de precisão factual cirúrgica, neutralidade descritiva impecável e enquadramento geopolítico imediato sem adjetivações excessivas."
     },
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
-      "categoria": "Geopolítica",
-      "nota_isencao": 94,
-      "texto_exemplo": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
-      "justificativa_excelencia": "Perfeito equilíbrio no cruzamento de fontes internacionais e nacionais sobre um tema sensível da geopolítica do Caribe."
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Entre o Báltico e o Ártico: O Impacto da Interceptação na Finlândia e a Nova Tensão na Segurança Europeia",
+      "categoria": "Defesa & Geopolítica",
+      "nota_isencao": 96,
+      "texto_exemplo": "A geopolítica europeia voltou a registrar momentos de alta tensão nas fronteiras nórdicas após autoridades finlandesas confirmarem o abatimento de um objeto aéreo em seu espaço aéreo, identificado preliminarmente como um míssil de cruzeiro russo carregado com explosivos. O episódio mobilizou a Aliança Atlântica, com a OTAN anunciando planos imediatos para reforçar suas defesas aéreas e fronteiriças.",
+      "justificativa_excelencia": "Demonstra maturidade conceitual, domínio da doutrina de dissuasão do Atlântico Norte e reflexos práticos na malha de transporte aéreo do Báltico."
     }
   ],
   "ajustes_fontes": [
@@ -249,12 +214,19 @@
       "fonte_nome": "Al Jazeera English",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Demonstrou excelente agilidade e profundidade na cobertura de conflitos internacionais e impactos climáticos globais durante feriados."
+      "motivo": "Excepcional capilaridade e velocidade na cobertura de frentes do Oriente Médio e Chifre da África nas primeiras horas da madrugada."
+    },
+    {
+      "fonte_nome": "BBC News Brasil",
+      "peso_anterior": 5,
+      "novo_peso": 4,
+      "motivo": "Tendência excessiva a notícias fúteis de entretenimento e crimes de celebridades locais em detrimento de eventos globais de vulto."
     }
   ],
   "pautas_ouro_dia": [
-    "Direitos dos passageiros afetados por tempestades de inverno e cancelamentos de voos nos EUA e Europa.",
-    "Guia de orientações e prazos do Código de Defesa do Consumidor para trocas de presentes pós-Natal nas lojas físicas e virtuais.",
-    "Impacto das novas diretrizes comerciais e restrições tecnológicas de chips na economia global para o início de 2027."
+    "Bagdá sob Tensão Máxima: Ultimato do Kataib Hezbollah contra a embaixada dos EUA e o plano de contingência na Zona Verde.",
+    "Crise Sanitária na África Central: O salto do ebola para 7 mil óbitos na República Democrática do Congo e o fechamento preventivo de fronteiras.",
+    "Arco de Destruição nos Andes: O avanço do El Niño sobre a infraestrutura e rotas viárias de Peru e Equador.",
+    "O Xadrez Báltico-Ártico: Reunião extraordinária da OTAN após o abate de míssil russo em céus da Finlândia."
   ]
 }

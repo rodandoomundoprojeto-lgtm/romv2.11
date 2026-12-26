@@ -1,45 +1,60 @@
 {
-  "batch_data": "2026-12-25",
-  "gerado_em": "2026-12-25T14:11:32.153517+00:00",
-  "modelo_juiza": "gemini-3.5-flash-lite",
+  "batch_data": "2026-12-26",
+  "gerado_em": "2026-12-26T13:40:35.122414+00:00",
+  "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
+      "alvo_agente": "todos",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Priorização Obrigatória de Crises Humanitárias e de Mobilidade Global",
+      "instrucao_prompt": "Rejeitar cobertura de faits divers policiais ou pautas rotineiras de consumo local quando houver emergências sanitárias globais (ex: Ebola na RDC) ou colapsos de mobilidade regional ativos no radar.",
+      "prioridade": 5
+    },
+    {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Corte de Abruptidade em Editoriais",
-      "instrucao_prompt": "Evite cortes abruptos no encerramento de colunas editoriais; assegure que cada texto traga uma conclusão clara conectando o fato econômico/político ao cotidiano do viajante ou leitor.",
+      "titulo_regra": "Expurgo de Metáforas Gastas e Clichês Retóricos",
+      "instrucao_prompt": "Fica expressamente vedado o uso de expressões vazias como 'xadrez geopolítico', 'cenário de contrastes', 'a conferir' e 'resta saber'. Substitua analogias lúdicas por diagnósticos concretos amparados em dados quantitativos.",
+      "prioridade": 4
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Triangulação de Alertas Paramilitares no Oriente Médio",
+      "instrucao_prompt": "Ao monitorar declarações de milícias pró-Irã no Iraque (como Kataib Hezbollah), contrapor sempre as notas do governo soberano de Bagdá com as respostas do Departamento de Defesa dos EUA antes de fechar sínteses.",
       "prioridade": 4
     },
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Priorização de Impactos de Clima em Aeroportos Internacionais",
-      "instrucao_prompt": "Sempre que houver alertas meteorológicos severos ou cancelamentos em hubs de grande tráfego (EUA e Europa), priorize a cobertura imediata com foco nos reflexos para voos internacionais e conexões de brasileiros.",
-      "prioridade": 5
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Conexão Transfronteiriça de Eventos Climáticos",
+      "instrucao_prompt": "Ao cobrir impactos de fenômenos climáticos severos (ex: El Niño), integrar ocorrências limítrofes entre países vizinhos (como Peru e Equador) em uma visão sistêmica de rota de transporte e suprimentos.",
+      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Direitos dos passageiros afetados por tempestades de inverno e cancelamentos de voos nos EUA e Europa.",
-    "Guia de orientações e prazos do Código de Defesa do Consumidor para trocas de presentes pós-Natal nas lojas físicas e virtuais.",
-    "Impacto das novas diretrizes comerciais e restrições tecnológicas de chips na economia global para o início de 2027."
+    "Bagdá sob Tensão Máxima: Ultimato do Kataib Hezbollah contra a embaixada dos EUA e o plano de contingência na Zona Verde.",
+    "Crise Sanitária na África Central: O salto do ebola para 7 mil óbitos na República Democrática do Congo e o fechamento preventivo de fronteiras.",
+    "Arco de Destruição nos Andes: O avanço do El Niño sobre a infraestrutura e rotas viárias de Peru e Equador.",
+    "O Xadrez Báltico-Ártico: Reunião extraordinária da OTAN após o abate de míssil russo em céus da Finlândia."
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Economia: Governo federal publica decreto fixando o salário mínimo em R$ 1.743 a partir de janeiro",
-      "categoria": "Economia",
+      "titulo": "Geopolítica e Defesa: Finlândia suspeita de nova invasão aérea após abater míssil russo e OTAN cobra Moscou",
+      "categoria": "Geopolítica",
       "nota_isencao": 95,
-      "texto_exemplo": "Segundo comunicado da Agência Brasil, o governo federal publicou em edição extra do Diário Oficial o decreto que eleva o salário mínimo para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de 7,5% em comparação aos R$ 1.621 vigentes.",
-      "justificativa_excelencia": "Demonstra rigor absoluto na apuração de fontes primárias oficiais e clareza informativa direta, sem adjetivações desnecessárias."
+      "texto_exemplo": "A Finlândia investiga uma nova possível violação de seu espaço aéreo pela Rússia após abater um artefato que autoridades confirmaram ser um míssil de cruzeiro russo com explosivos. O incidente, ocorrido logo após o término de um cessar-fogo, levou a OTAN a reforçar defesas na região e gerou fortes cobranças diplomáticas.",
+      "justificativa_excelencia": "Modelo paradigmático de precisão factual cirúrgica, neutralidade descritiva impecável e enquadramento geopolítico imediato sem adjetivações excessivas."
     },
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Geopolítica: China exige que EUA encerrem ameaças de força e bloqueios contra Cuba",
-      "categoria": "Geopolítica",
-      "nota_isencao": 94,
-      "texto_exemplo": "Segundo apuração da G1 Mundo e da Al Jazeera, o governo chinês cobrou nesta sexta-feira (25) que os Estados Unidos cessem imediatamente as ameaças de uso da força militar e sanções contra Cuba. A manifestação ocorre após declarações do presidente Donald Trump indicando que decidirá nas próximas semanas sobre possíveis operações na região caribenha.",
-      "justificativa_excelencia": "Perfeito equilíbrio no cruzamento de fontes internacionais e nacionais sobre um tema sensível da geopolítica do Caribe."
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Entre o Báltico e o Ártico: O Impacto da Interceptação na Finlândia e a Nova Tensão na Segurança Europeia",
+      "categoria": "Defesa & Geopolítica",
+      "nota_isencao": 96,
+      "texto_exemplo": "A geopolítica europeia voltou a registrar momentos de alta tensão nas fronteiras nórdicas após autoridades finlandesas confirmarem o abatimento de um objeto aéreo em seu espaço aéreo, identificado preliminarmente como um míssil de cruzeiro russo carregado com explosivos. O episódio mobilizou a Aliança Atlântica, com a OTAN anunciando planos imediatos para reforçar suas defesas aéreas e fronteiriças.",
+      "justificativa_excelencia": "Demonstra maturidade conceitual, domínio da doutrina de dissuasão do Atlântico Norte e reflexos práticos na malha de transporte aéreo do Báltico."
     }
   ]
 }
