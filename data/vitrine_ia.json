@@ -2,92 +2,263 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-26T21:53:38Z",
-  "batch_id": "20261226-2153",
+  "updatedAt": "2026-12-26T23:27:11Z",
+  "batch_id": "20261226-2326",
   "temas_ativos": [
     {
-      "slug": "drone-russo-espaco-aereo-polonia-finlandia-otan",
-      "titulo_tema": "Violações de espaço aéreo por drones russos elevam alerta na OTAN",
+      "slug": "advogado-ameacas-lula-preso-minas-gerais",
+      "titulo_tema": "Segurança e Política: Advogado investigado por incitar atentado contra Lula é preso em Minas Gerais",
+      "titulo_curto": "Segurança e Política: Advogado investigado por incitar atentado contra Lula é preso em Minas Gerais",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
-        "Politica"
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-28T21:53:38Z",
+      "relevancia_score": 89,
+      "urgencia_score": 88,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-27T23:27:11Z",
       "palavras_chave_busca": [
-        "otan",
-        "polônia",
-        "rússia",
-        "ucrânia",
-        "guerra na europa",
-        "espaço aéreo",
-        "defesa antiaérea"
+        "polícia federal",
+        "lula",
+        "minas gerais",
+        "ameaças",
+        "segurança"
       ],
-      "gatilho_vitrine": "Destacar a escalada de tensão militar na Europa Oriental e os riscos potenciais para a estabilidade econômica e energética global",
-      "sintese_nerd": "Novas incursões de drones russos nos espaços aéreos de Polônia e Finlândia intensificam o temor de alastramento do conflito ucraniano para países da OTAN. O episódio pressiona aliados ocidentais a endurecerem posturas de defesa, com reflexos diretos sobre os mercados internacionais de energia e commodities.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
+      "palavras_chave": [
+        "polícia federal",
+        "lula",
+        "minas gerais",
+        "ameaças",
+        "segurança"
+      ],
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil e do G1, a Força Integrada de Combate ao Crime Organizado (Ficco) prendeu o advogado Matheus Diniz Sathler Garcia em Minas Gerais. A prisão ocorre após investigações da Polícia Federal apontarem que o suspeito divulgou vídeos nas redes sociais com ameaças diretas e incentivo à violência contra o presidente Luiz Inácio Lula da Silva e seus apoiadores.",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do G1, a Força Integrada de Combate ao Crime Organizado (Ficco) prendeu o advogado Matheus Diniz Sathler Garcia em Minas Gerais. A prisão ocorre após investigações da Polícia Federal apontarem que o suspeito divulgou vídeos nas redes sociais com ameaças diretas e incentivo à violência contra o presidente Luiz Inácio Lula da Silva e seus apoiadores.",
+      "sintese_nerd": "Reforça as medidas de segurança institucional para autoridades federais e investigações sobre crimes cibernéticos e ameaças.",
+      "impacto_pratico": "Reforça as medidas de segurança institucional para autoridades federais e investigações sobre crimes cibernéticos e ameaças.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política",
+        "Agência Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml"
+      ],
+      "data_publicacao": "2026-12-26T22:47:11Z",
+      "updated_at": "2026-12-26T23:27:11Z"
     },
     {
-      "slug": "iraque-alerta-milicia-ira-tensao-diplomatica",
-      "titulo_tema": "Iraque decreta alerta máximo após ameaças de milícia apoiada pelo Irã",
+      "slug": "violacao-espaco-aereo-otan-russia-polonia",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-28T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Escalada no Leste Europeu: Drones russos violam espaço aéreo da Polônia e Finlândia",
+      "sintese_nerd": "A incursão de drones e aeronaves russas nos espaços aéreos da Polônia e Finlândia eleva o risco de envolvimento direto da OTAN no conflito do Leste Europeu. O incidente expõe a vulnerabilidade das fronteiras da Aliança Atlântica diante da guerra eletrônica e do avanço militar na região.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Filtrar artigos sobre conflito Rússia-Ucrânia, riscos de escalada com a OTAN e segurança na Europa.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "polonia drone russo",
+        "otan espaco aereo",
+        "guerra ucrania",
+        "finlandia russia",
+        "defesa antiaerea europeia",
+        "seguranca europeia"
+      ]
+    },
+    {
+      "slug": "iraque-alerta-maximo-ameaca-milicias-ira-embaixada-eua",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-28T10:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Tensão no Oriente Médio: Iraque entra em alerta após ameaça de milícias pró-Irã",
+      "sintese_nerd": "O governo iraquiano mobilizou forças de segurança em Bagdá após grupos armados alinhados a Teerã ameaçarem a embaixada americana, evidenciando a fragilidade do estado perante milícias paralelas. O acirramento das tensões ameaça desestabilizar a produção petrolífera local e reacender o conflito por procuração na região.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Destacar análises sobre a estabilidade institucional do Iraque, influência do Irã e volatilidade no mercado de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Politica",
         "Economia"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-28T09:53:38Z",
       "palavras_chave_busca": [
-        "iraque",
-        "irã",
+        "iraque alerta bagda",
         "kataib hezbollah",
-        "oriente médio",
-        "bagdá",
-        "diplomacia",
-        "segurança internacional"
-      ],
-      "gatilho_vitrine": "Monitorar a estabilidade no Oriente Médio e os impactos geopolíticos na segurança de embaixadas e no fluxo de petróleo",
-      "sintese_nerd": "O governo iraquiano colocou forças de segurança em alerta máximo diante de ameaças de grupos armados pró-Irã contra a embaixada dos EUA em Bagdá, complicando a tentativa do Estado de retomar o controle de milícias locais. A crise ameaça desestabilizar ainda mais o Oriente Médio, com reflexos potenciais nos preços globais de petróleo.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
+        "embaixada eua iraque",
+        "milicias iran",
+        "petroleo oriente medio",
+        "soberania iraquiana"
+      ]
     },
     {
-      "slug": "lula-anuncia-ministros-forum-davos-2027",
-      "titulo_tema": "Lula confirma novos ministros para 2027 e articula retorno a Davos",
+      "slug": "reforma-ministerial-governo-lula-novos-nomes",
       "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-29T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Reorganização Política: Lula anuncia novos ministros e reconfigura articulação do governo",
+      "sintese_nerd": "A confirmação de novos nomes na Esplanada busca consolidar uma ampla base de apoio partidário no Congresso para aprovar pautas econômicas decisivas. A redistribuição de pastas estratégicas alinha interesses regionais e sinaliza a montagem de peças-chave para a governabilidade nos próximos anos.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Mapear notícias e análises sobre a nova composição do primeiro escalão do Planalto e governabilidade legislativa.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
-        "Eleicoes",
         "Economia",
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "reforma ministerial lula",
+        "novos ministros governo",
+        "gilberto kassab cidades",
+        "camilo santana casa civil",
+        "guilherme boulos",
+        "articulacao politica congresso"
+      ]
+    },
+    {
+      "slug": "china-arrecadacao-recorde-imposto-de-renda-ricos",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-28T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Aperto Fiscal em Pequim: China projeta arrecadação recorde ao taxar fortunas",
+      "sintese_nerd": "A intensificação da fiscalização e cobrança sobre os super-ricos chineses deve gerar uma arrecadação tributária recorde em Pequim, impulsionada pela busca de receitas locais em meio à desaceleração imobiliária. A medida reflete o avanço da diretriz de 'prosperidade comum' do Partido Comunista, com potenciais reflexos no fluxo de investimentos globais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Selecionar artigos sobre política fiscal chinesa, regulação sobre grandes fortunas e comparações de modelos tributários globais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 81,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
         "Geopolitica_Radar"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-28T21:53:38Z",
       "palavras_chave_busca": [
-        "governo lula",
-        "ministérios 2027",
-        "fórum econômico mundial",
-        "davos",
-        "política nacional",
-        "multilateralismo"
+        "china imposto de renda",
+        "taxacao de ricos china",
+        "pequim arrecadacao recorde",
+        "arrecadacao fiscal chinesa",
+        "prosperidade comum xi jinping",
+        "tributacao super ricos"
+      ]
+    },
+    {
+      "slug": "republica-dominicana-apreende-combustivel-cuba-eua",
+      "titulo_tema": "Geopolítica: República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
+      "titulo_curto": "Geopolítica: República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "gatilho_vitrine": "Exibir as articulações políticas e econômicas do governo brasileiro para o próximo mandato e sua inserção na agenda internacional",
-      "sintese_nerd": "O presidente brasileiro anunciou novos nomes para compor a esplanada ampliada de seu próximo mandato e confirmou planos de retornar ao Fórum Econômico Mundial em Davos. A movimentação sinaliza o esforço do Planalto em fortalecer laços diplomáticos globais e consolidar alianças econômicas estratégicas.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 89,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-27T23:27:11Z",
+      "palavras_chave_busca": [
+        "cuba",
+        "republica dominicana",
+        "eua",
+        "combustivel",
+        "sancoes"
+      ],
+      "palavras_chave": [
+        "cuba",
+        "republica dominicana",
+        "eua",
+        "combustivel",
+        "sancoes"
+      ],
+      "gatilho_vitrine": "Segundo informações divulgadas pelo G1 e autoridades locais, a República Dominicana apreendeu um carregamento de combustível que tinha Cuba como destino, contando com apoio logístico e de inteligência dos Estados Unidos. A operação insere-se na escalada de pressões de Washington sobre Havana, agravando o cenário de escassez energética enfrentado pela ilha caribenha.",
+      "resumo_pulso": "Segundo informações divulgadas pelo G1 e autoridades locais, a República Dominicana apreendeu um carregamento de combustível que tinha Cuba como destino, contando com apoio logístico e de inteligência dos Estados Unidos. A operação insere-se na escalada de pressões de Washington sobre Havana, agravando o cenário de escassez energética enfrentado pela ilha caribenha.",
+      "sintese_nerd": "Intensifica a crise energética em Cuba e afeta rotas marítimas comerciais na região caribenha.",
+      "impacto_pratico": "Intensifica a crise energética em Cuba e afeta rotas marítimas comerciais na região caribenha.",
+      "paises_envolvidos": [
+        "DO",
+        "CU",
+        "US"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/26/republica-dominicana-apreende-combustivel-destinado-a-cuba-com-apoio-dos-eua.ghtml"
+      ],
+      "data_publicacao": "2026-12-26T21:54:51Z",
+      "updated_at": "2026-12-26T23:27:11Z"
+    },
+    {
+      "slug": "polonia-espaco-aereo-violado-drone-russo",
+      "titulo_tema": "Geopolítica e Defesa: Exército polonês relata nova violação de espaço aéreo por drone russo",
+      "titulo_curto": "Geopolítica e Defesa: Exército polonês relata nova violação de espaço aéreo por drone russo",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 88,
+      "urgencia_score": 90,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-27T23:27:11Z",
+      "palavras_chave_busca": [
+        "polônia",
+        "rússia",
+        "ucrânia",
+        "espaço aéreo",
+        "otan"
+      ],
+      "palavras_chave": [
+        "polônia",
+        "rússia",
+        "ucrânia",
+        "espaço aéreo",
+        "otan"
+      ],
+      "gatilho_vitrine": "Segundo informações do The Kyiv Independent e do The Moscow Times, o Comando Operacional das Forças Armadas da Polônia confirmou que um veículo aéreo não tripulado russo violou o espaço aéreo polonês, caindo na região sudeste do país. Autoridades indicam que a incursão pode ter sido causada por interferência de guerra eletrônica empregada por defesas ucranianas.",
+      "resumo_pulso": "Segundo informações do The Kyiv Independent e do The Moscow Times, o Comando Operacional das Forças Armadas da Polônia confirmou que um veículo aéreo não tripulado russo violou o espaço aéreo polonês, caindo na região sudeste do país. Autoridades indicam que a incursão pode ter sido causada por interferência de guerra eletrônica empregada por defesas ucranianas.",
+      "sintese_nerd": "Eleva o alerta militar na fronteira oriental da OTAN e intensifica o monitoramento de incidentes transfronteiriços.",
+      "impacto_pratico": "Eleva o alerta militar na fronteira oriental da OTAN e intensifica o monitoramento de incidentes transfronteiriços.",
+      "paises_envolvidos": [
+        "PL",
+        "RU",
+        "UA"
+      ],
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "The Moscow Times"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+      ],
+      "data_publicacao": "2026-12-26T20:18:39Z",
+      "updated_at": "2026-12-26T23:27:11Z"
     },
     {
       "slug": "rio-paraguai-bate-recorde-historico-enchente-assuncao",
@@ -656,93 +827,127 @@
       ]
     }
   ],
-  "temas_curadoria": [
-    {
-      "slug": "drone-russo-espaco-aereo-polonia-finlandia-otan",
-      "titulo_tema": "Violações de espaço aéreo por drones russos elevam alerta na OTAN",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Politica"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 92,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-28T21:53:38Z",
-      "palavras_chave_busca": [
-        "otan",
-        "polônia",
-        "rússia",
-        "ucrânia",
-        "guerra na europa",
-        "espaço aéreo",
-        "defesa antiaérea"
-      ],
-      "gatilho_vitrine": "Destacar a escalada de tensão militar na Europa Oriental e os riscos potenciais para a estabilidade econômica e energética global",
-      "sintese_nerd": "Novas incursões de drones russos nos espaços aéreos de Polônia e Finlândia intensificam o temor de alastramento do conflito ucraniano para países da OTAN. O episódio pressiona aliados ocidentais a endurecerem posturas de defesa, com reflexos diretos sobre os mercados internacionais de energia e commodities.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
-    },
-    {
-      "slug": "iraque-alerta-milicia-ira-tensao-diplomatica",
-      "titulo_tema": "Iraque decreta alerta máximo após ameaças de milícia apoiada pelo Irã",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-28T09:53:38Z",
-      "palavras_chave_busca": [
-        "iraque",
-        "irã",
-        "kataib hezbollah",
-        "oriente médio",
-        "bagdá",
-        "diplomacia",
-        "segurança internacional"
-      ],
-      "gatilho_vitrine": "Monitorar a estabilidade no Oriente Médio e os impactos geopolíticos na segurança de embaixadas e no fluxo de petróleo",
-      "sintese_nerd": "O governo iraquiano colocou forças de segurança em alerta máximo diante de ameaças de grupos armados pró-Irã contra a embaixada dos EUA em Bagdá, complicando a tentativa do Estado de retomar o controle de milícias locais. A crise ameaça desestabilizar ainda mais o Oriente Médio, com reflexos potenciais nos preços globais de petróleo.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
-    },
-    {
-      "slug": "lula-anuncia-ministros-forum-davos-2027",
-      "titulo_tema": "Lula confirma novos ministros para 2027 e articula retorno a Davos",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia",
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 85,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-28T21:53:38Z",
-      "palavras_chave_busca": [
-        "governo lula",
-        "ministérios 2027",
-        "fórum econômico mundial",
-        "davos",
-        "política nacional",
-        "multilateralismo"
-      ],
-      "gatilho_vitrine": "Exibir as articulações políticas e econômicas do governo brasileiro para o próximo mandato e sua inserção na agenda internacional",
-      "sintese_nerd": "O presidente brasileiro anunciou novos nomes para compor a esplanada ampliada de seu próximo mandato e confirmou planos de retornar ao Fórum Econômico Mundial em Davos. A movimentação sinaliza o esforço do Planalto em fortalecer laços diplomáticos globais e consolidar alianças econômicas estratégicas.",
-      "data_publicacao": "2026-12-26T21:53:38Z",
-      "updated_at": "2026-12-26T21:53:38Z"
-    }
-  ],
   "noticias_quentes": [
+    {
+      "slug": "advogado-ameacas-lula-preso-minas-gerais",
+      "titulo_curto": "Segurança e Política: Advogado investigado por incitar atentado contra Lula é preso em Minas Gerais",
+      "resumo_pulso": "Conforme apuração da Agência Brasil e do G1, a Força Integrada de Combate ao Crime Organizado (Ficco) prendeu o advogado Matheus Diniz Sathler Garcia em Minas Gerais. A prisão ocorre após investigações da Polícia Federal apontarem que o suspeito divulgou vídeos nas redes sociais com ameaças diretas e incentivo à violência contra o presidente Luiz Inácio Lula da Silva e seus apoiadores.",
+      "impacto_pratico": "Reforça as medidas de segurança institucional para autoridades federais e investigações sobre crimes cibernéticos e ameaças.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 89,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política",
+        "Agência Brasil"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml"
+      ],
+      "palavras_chave": [
+        "Polícia Federal",
+        "Lula",
+        "Minas Gerais",
+        "Ameaças",
+        "Segurança"
+      ],
+      "data_publicacao": "2026-12-26T22:47:11Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Contextua o cenário político nacional e as ações de segurança em torno do governo federal."
+        }
+      ],
+      "expires_at": "2026-12-27T23:27:11Z",
+      "updated_at": "2026-12-26T23:27:11Z"
+    },
+    {
+      "slug": "republica-dominicana-apreende-combustivel-cuba-eua",
+      "titulo_curto": "Geopolítica: República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
+      "resumo_pulso": "Segundo informações divulgadas pelo G1 e autoridades locais, a República Dominicana apreendeu um carregamento de combustível que tinha Cuba como destino, contando com apoio logístico e de inteligência dos Estados Unidos. A operação insere-se na escalada de pressões de Washington sobre Havana, agravando o cenário de escassez energética enfrentado pela ilha caribenha.",
+      "impacto_pratico": "Intensifica a crise energética em Cuba e afeta rotas marítimas comerciais na região caribenha.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "DO",
+        "CU",
+        "US"
+      ],
+      "urgencia_score": 89,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/26/republica-dominicana-apreende-combustivel-destinado-a-cuba-com-apoio-dos-eua.ghtml"
+      ],
+      "palavras_chave": [
+        "Cuba",
+        "Republica Dominicana",
+        "EUA",
+        "Combustivel",
+        "Sancoes"
+      ],
+      "data_publicacao": "2026-12-26T21:54:51Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Explica como restrições comerciais e logísticas são utilizadas como instrumentos de pressão geopolítica."
+        }
+      ],
+      "expires_at": "2026-12-27T23:27:11Z",
+      "updated_at": "2026-12-26T23:27:11Z"
+    },
+    {
+      "slug": "polonia-espaco-aereo-violado-drone-russo",
+      "titulo_curto": "Geopolítica e Defesa: Exército polonês relata nova violação de espaço aéreo por drone russo",
+      "resumo_pulso": "Segundo informações do The Kyiv Independent e do The Moscow Times, o Comando Operacional das Forças Armadas da Polônia confirmou que um veículo aéreo não tripulado russo violou o espaço aéreo polonês, caindo na região sudeste do país. Autoridades indicam que a incursão pode ter sido causada por interferência de guerra eletrônica empregada por defesas ucranianas.",
+      "impacto_pratico": "Eleva o alerta militar na fronteira oriental da OTAN e intensifica o monitoramento de incidentes transfronteiriços.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "PL",
+        "RU",
+        "UA"
+      ],
+      "urgencia_score": 90,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "The Moscow Times"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+      ],
+      "palavras_chave": [
+        "Polônia",
+        "Rússia",
+        "Ucrânia",
+        "Espaço Aéreo",
+        "OTAN"
+      ],
+      "data_publicacao": "2026-12-26T20:18:39Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Ajuda a compreender o contexto de conflitos geopolíticos e medidas de pressão regional."
+        }
+      ],
+      "expires_at": "2026-12-27T23:27:11Z",
+      "updated_at": "2026-12-26T23:27:11Z"
+    },
     {
       "slug": "rio-paraguai-bate-recorde-historico-enchente-assuncao",
       "categoria": "Ciencia_Clima",
@@ -1236,6 +1441,116 @@
           "motivo_conexao": "Analisa como os desdobramentos comerciais entre potências globais repercutem na economia e nos fluxos comerciais do Brasil.",
           "titulo_existente": "Mercados e aliados internacionais avaliam impacto da política comercial norte-americana"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "violacao-espaco-aereo-otan-russia-polonia",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-28T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Escalada no Leste Europeu: Drones russos violam espaço aéreo da Polônia e Finlândia",
+      "sintese_nerd": "A incursão de drones e aeronaves russas nos espaços aéreos da Polônia e Finlândia eleva o risco de envolvimento direto da OTAN no conflito do Leste Europeu. O incidente expõe a vulnerabilidade das fronteiras da Aliança Atlântica diante da guerra eletrônica e do avanço militar na região.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Filtrar artigos sobre conflito Rússia-Ucrânia, riscos de escalada com a OTAN e segurança na Europa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 92,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "polonia drone russo",
+        "otan espaco aereo",
+        "guerra ucrania",
+        "finlandia russia",
+        "defesa antiaerea europeia",
+        "seguranca europeia"
+      ]
+    },
+    {
+      "slug": "iraque-alerta-maximo-ameaca-milicias-ira-embaixada-eua",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-28T10:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Tensão no Oriente Médio: Iraque entra em alerta após ameaça de milícias pró-Irã",
+      "sintese_nerd": "O governo iraquiano mobilizou forças de segurança em Bagdá após grupos armados alinhados a Teerã ameaçarem a embaixada americana, evidenciando a fragilidade do estado perante milícias paralelas. O acirramento das tensões ameaça desestabilizar a produção petrolífera local e reacender o conflito por procuração na região.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Destacar análises sobre a estabilidade institucional do Iraque, influência do Irã e volatilidade no mercado de energia.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Politica",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "iraque alerta bagda",
+        "kataib hezbollah",
+        "embaixada eua iraque",
+        "milicias iran",
+        "petroleo oriente medio",
+        "soberania iraquiana"
+      ]
+    },
+    {
+      "slug": "reforma-ministerial-governo-lula-novos-nomes",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-29T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Reorganização Política: Lula anuncia novos ministros e reconfigura articulação do governo",
+      "sintese_nerd": "A confirmação de novos nomes na Esplanada busca consolidar uma ampla base de apoio partidário no Congresso para aprovar pautas econômicas decisivas. A redistribuição de pastas estratégicas alinha interesses regionais e sinaliza a montagem de peças-chave para a governabilidade nos próximos anos.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Mapear notícias e análises sobre a nova composição do primeiro escalão do Planalto e governabilidade legislativa.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Economia",
+        "Eleicoes"
+      ],
+      "palavras_chave_busca": [
+        "reforma ministerial lula",
+        "novos ministros governo",
+        "gilberto kassab cidades",
+        "camilo santana casa civil",
+        "guilherme boulos",
+        "articulacao politica congresso"
+      ]
+    },
+    {
+      "slug": "china-arrecadacao-recorde-imposto-de-renda-ricos",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-28T22:26:54Z",
+      "updated_at": "2026-12-26T22:26:54Z",
+      "titulo_tema": "Aperto Fiscal em Pequim: China projeta arrecadação recorde ao taxar fortunas",
+      "sintese_nerd": "A intensificação da fiscalização e cobrança sobre os super-ricos chineses deve gerar uma arrecadação tributária recorde em Pequim, impulsionada pela busca de receitas locais em meio à desaceleração imobiliária. A medida reflete o avanço da diretriz de 'prosperidade comum' do Partido Comunista, com potenciais reflexos no fluxo de investimentos globais.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-26T22:26:54Z",
+      "gatilho_vitrine": "Selecionar artigos sobre política fiscal chinesa, regulação sobre grandes fortunas e comparações de modelos tributários globais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 81,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Geopolitica_Radar"
+      ],
+      "palavras_chave_busca": [
+        "china imposto de renda",
+        "taxacao de ricos china",
+        "pequim arrecadacao recorde",
+        "arrecadacao fiscal chinesa",
+        "prosperidade comum xi jinping",
+        "tributacao super ricos"
       ]
     }
   ]
