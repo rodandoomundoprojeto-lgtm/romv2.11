@@ -1,60 +1,46 @@
 {
-  "batch_data": "2026-12-26",
-  "gerado_em": "2026-12-26T13:40:35.122414+00:00",
-  "modelo_juiza": "gemini-3.8-flash",
+  "batch_data": "2026-12-27",
+  "gerado_em": "2026-12-27T13:50:08.314374+00:00",
+  "modelo_juiza": "gemini-3.5-flash-lite",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "todos",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Priorização Obrigatória de Crises Humanitárias e de Mobilidade Global",
-      "instrucao_prompt": "Rejeitar cobertura de faits divers policiais ou pautas rotineiras de consumo local quando houver emergências sanitárias globais (ex: Ebola na RDC) ou colapsos de mobilidade regional ativos no radar.",
+      "titulo_regra": "Prioridade Absoluta a Infraestrutura Crítica e Água",
+      "instrucao_prompt": "Sempre que houver conflitos afetando redes de energia, estações de tratamento de água ou aeroportos, coloque o impacto logístico e de segurança para cidadãos e viajantes no primeiro parágrafo.",
       "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Expurgo de Metáforas Gastas e Clichês Retóricos",
-      "instrucao_prompt": "Fica expressamente vedado o uso de expressões vazias como 'xadrez geopolítico', 'cenário de contrastes', 'a conferir' e 'resta saber'. Substitua analogias lúdicas por diagnósticos concretos amparados em dados quantitativos.",
+      "titulo_regra": "Eliminação de Clichês Formais",
+      "instrucao_prompt": "Evite expressões desgastadas como 'Em um mundo cada vez mais globalizado', 'Cenário nebuloso' e 'Resta saber'. Prefira análises diretas baseadas em causa e consequência.",
       "prioridade": 4
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Triangulação de Alertas Paramilitares no Oriente Médio",
-      "instrucao_prompt": "Ao monitorar declarações de milícias pró-Irã no Iraque (como Kataib Hezbollah), contrapor sempre as notas do governo soberano de Bagdá com as respostas do Departamento de Defesa dos EUA antes de fechar sínteses.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Conexão Transfronteiriça de Eventos Climáticos",
-      "instrucao_prompt": "Ao cobrir impactos de fenômenos climáticos severos (ex: El Niño), integrar ocorrências limítrofes entre países vizinhos (como Peru e Equador) em uma visão sistêmica de rota de transporte e suprimentos.",
-      "prioridade": 3
     }
   ],
   "pautas_ouro_dia": [
-    "Bagdá sob Tensão Máxima: Ultimato do Kataib Hezbollah contra a embaixada dos EUA e o plano de contingência na Zona Verde.",
-    "Crise Sanitária na África Central: O salto do ebola para 7 mil óbitos na República Democrática do Congo e o fechamento preventivo de fronteiras.",
-    "Arco de Destruição nos Andes: O avanço do El Niño sobre a infraestrutura e rotas viárias de Peru e Equador.",
-    "O Xadrez Báltico-Ártico: Reunião extraordinária da OTAN após o abate de míssil russo em céus da Finlândia."
+    "O impacto humanitário e hídrico dos novos bombardeios no sul da Síria para corredores de viagem.",
+    "O planejamento turístico e cultural em torno do megamuseu da civilização que a Índia inaugura em 2027.",
+    "A reabertura do Aeroporto do Campo de Marte e seu reflexo na aviação executiva e regional brasileira.",
+    "Monitoramento das hidrovias sul-americanas diante do recorde histórico do Rio Paraguai."
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Geopolítica e Defesa: Finlândia suspeita de nova invasão aérea após abater míssil russo e OTAN cobra Moscou",
+      "titulo": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
       "categoria": "Geopolítica",
-      "nota_isencao": 95,
-      "texto_exemplo": "A Finlândia investiga uma nova possível violação de seu espaço aéreo pela Rússia após abater um artefato que autoridades confirmaram ser um míssil de cruzeiro russo com explosivos. O incidente, ocorrido logo após o término de um cessar-fogo, levou a OTAN a reforçar defesas na região e gerou fortes cobranças diplomáticas.",
-      "justificativa_excelencia": "Modelo paradigmático de precisão factual cirúrgica, neutralidade descritiva impecável e enquadramento geopolítico imediato sem adjetivações excessivas."
+      "nota_isencao": 92,
+      "texto_exemplo": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pela capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
+      "justificativa_excelencia": "Demonstra rigor factual estrito, multiplicidade de fontes internacionais confiáveis e conexão direta com a segurança operacional de rotas de viagem."
     },
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Entre o Báltico e o Ártico: O Impacto da Interceptação na Finlândia e a Nova Tensão na Segurança Europeia",
-      "categoria": "Defesa & Geopolítica",
-      "nota_isencao": 96,
-      "texto_exemplo": "A geopolítica europeia voltou a registrar momentos de alta tensão nas fronteiras nórdicas após autoridades finlandesas confirmarem o abatimento de um objeto aéreo em seu espaço aéreo, identificado preliminarmente como um míssil de cruzeiro russo carregado com explosivos. O episódio mobilizou a Aliança Atlântica, com a OTAN anunciando planos imediatos para reforçar suas defesas aéreas e fronteiriças.",
-      "justificativa_excelencia": "Demonstra maturidade conceitual, domínio da doutrina de dissuasão do Atlântico Norte e reflexos práticos na malha de transporte aéreo do Báltico."
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Clima e Mobilidade: Rio Paraguai atinge recorde histórico de 9,09 metros e provoca desalojamentos em Assunção",
+      "categoria": "Clima e Meio Ambiente",
+      "nota_isencao": 92,
+      "texto_exemplo": "Segundo informações do InfoMoney e autoridades locais, o nível do rio Paraguai chegou a 9,09 metros na capital paraguaia, configurando enchente histórica e forçando a declaração de estado de desastre climático em nível nacional. A cheia extrema afeta rotas logísticas e comunidades ribeirinhas na bacia hidrográfica da região.",
+      "justificativa_excelencia": "Modelo de jornalismo pragmático que une dados meteorológicos precisos com o impacto logístico regional para o ecossistema sul-americano."
     }
   ]
 }
