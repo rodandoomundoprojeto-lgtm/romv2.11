@@ -2,111 +2,290 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-27T05:50:40Z",
-  "batch_id": "20261227-0550",
+  "updatedAt": "2026-12-27T09:55:42Z",
+  "batch_id": "20261227-0955",
   "temas_ativos": [
     {
-      "slug": "escalada-israel-hezbollah-libano-traz-risco-a-trégua",
-      "titulo_tema": "Escalada militar entre Israel e Hezbollah ameaça trégua no Líbano",
+      "slug": "ukrania-ataques-russos-infraestrutura-energia-apagao",
+      "titulo_tema": "Guerra na Ucrânia: Ofensiva russa a instalações energéticas deixa seis regiões sem luz e água",
+      "titulo_curto": "Guerra na Ucrânia: Ofensiva russa a instalações energéticas deixa seis regiões sem luz e água",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-29T05:50:40Z",
+      "relevancia_score": 90,
+      "urgencia_score": 92,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-28T09:55:42Z",
       "palavras_chave_busca": [
-        "hezbollah",
-        "israel",
-        "líbano",
-        "bilal abu issa",
-        "oriente médio",
-        "gadi eisenkot",
-        "conflito regional"
+        "ucrânia",
+        "rússia",
+        "crise energética",
+        "kiev",
+        "infraestrutura crítica"
       ],
-      "gatilho_vitrine": "Exibir no topo da Vitrine IA e associar a conteúdos de segurança energética e impacto global de conflitos no Oriente Médio.",
-      "sintese_nerd": "O ataque aéreo israelense que eliminou um alto comandante do Hezbollah próximo a Beirute fragiliza o cessar-fogo e paralisa o aeroporto local, gerando temores de instabilidade sistêmica no Oriente Médio. A escalada pressiona rotas comerciais e afeta a previsibilidade dos mercados internacionais de energia.",
-      "data_publicacao": "2026-12-27T05:50:40Z",
-      "updated_at": "2026-12-27T05:50:40Z"
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "crise energética",
+        "kiev",
+        "infraestrutura crítica"
+      ],
+      "gatilho_vitrine": "Conforme apuração do The Kyiv Independent e da agência Ukrinform, uma nova sequência de ataques com drones e mísseis russos provocou a morte de ao menos 10 civis e deixou 36 feridos. Os bombardeios atingiram edifícios residenciais em Kremenchuk e danificaram a rede elétrica, cortando o abastecimento de energia e água potável em seis regiões, incluindo a capital Kiev.",
+      "resumo_pulso": "Conforme apuração do The Kyiv Independent e da agência Ukrinform, uma nova sequência de ataques com drones e mísseis russos provocou a morte de ao menos 10 civis e deixou 36 feridos. Os bombardeios atingiram edifícios residenciais em Kremenchuk e danificaram a rede elétrica, cortando o abastecimento de energia e água potável em seis regiões, incluindo a capital Kiev.",
+      "sintese_nerd": "Interrupções severas no fornecimento de energia elétrica e serviços essenciais, afetando milhões de civis e a logística de suprimentos no território ucraniano.",
+      "impacto_pratico": "Interrupções severas no fornecimento de energia elétrica e serviços essenciais, afetando milhões de civis e a logística de suprimentos no território ucraniano.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+        "https://www.ukrinform.net/rubric-ato/4199287-russian-drone-hits-fivestory-apartment-block-in-kremenchuk.html"
+      ],
+      "data_publicacao": "2026-12-27T09:50:05Z",
+      "updated_at": "2026-12-27T09:55:42Z"
     },
     {
-      "slug": "onda-de-calor-extremo-desafia-cidades-brasileiras",
-      "titulo_tema": "Cidades brasileiras enfrentam teste de estresse severo com onda de calor extremo",
+      "slug": "carf-petrobras-repetro-sped-hotel-flutuante",
+      "titulo_tema": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
+      "titulo_curto": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 81,
+      "urgencia_score": 78,
+      "ttl_horas": 36,
+      "expires_at": "2026-12-28T21:55:42Z",
+      "palavras_chave_busca": [
+        "carf",
+        "petrobras",
+        "repetro-sped",
+        "tributário",
+        "direito fiscal"
+      ],
+      "palavras_chave": [
+        "carf",
+        "petrobras",
+        "repetro-sped",
+        "tributário",
+        "direito fiscal"
+      ],
+      "gatilho_vitrine": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
+      "resumo_pulso": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
+      "sintese_nerd": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
+      "impacto_pratico": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "JOTA Info"
+      ],
+      "fontes_urls": [
+        "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras"
+      ],
+      "data_publicacao": "2026-12-27T09:16:23Z",
+      "updated_at": "2026-12-27T09:55:42Z"
+    },
+    {
+      "slug": "servia-eleicoes-presidenciais-explosoes-fabrica",
+      "titulo_tema": "Geopolítica: Sérvia realiza eleição presidencial em meio a investigações sobre explosões industriais",
+      "titulo_curto": "Geopolítica: Sérvia realiza eleição presidencial em meio a investigações sobre explosões industriais",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 84,
+      "urgencia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-28T09:55:42Z",
+      "palavras_chave_busca": [
+        "sérvia",
+        "eleição presidencial",
+        "belgrado",
+        "bálcãs",
+        "rússia"
+      ],
+      "palavras_chave": [
+        "sérvia",
+        "eleição presidencial",
+        "belgrado",
+        "bálcãs",
+        "rússia"
+      ],
+      "gatilho_vitrine": "Segundo reportado pelo G1 Mundo e pelo The New York Times, os eleitores da Sérvia foram às urnas para escolher o novo presidente em um ambiente de elevada polarização política. O pleito ocorre sob o impacto de investigações sobre explosões letais em uma fábrica militar de explosivos, episódio que reacendeu debates sobre a segurança nacional e a influência russa na região balcânica.",
+      "resumo_pulso": "Segundo reportado pelo G1 Mundo e pelo The New York Times, os eleitores da Sérvia foram às urnas para escolher o novo presidente em um ambiente de elevada polarização política. O pleito ocorre sob o impacto de investigações sobre explosões letais em uma fábrica militar de explosivos, episódio que reacendeu debates sobre a segurança nacional e a influência russa na região balcânica.",
+      "sintese_nerd": "A definição eleitoral em Belgrado pode redefinir o alinhamento diplomático do país entre a União Europeia e a Rússia na região dos Bálcãs.",
+      "impacto_pratico": "A definição eleitoral em Belgrado pode redefinir o alinhamento diplomático do país entre a União Europeia e a Rússia na região dos Bálcãs.",
+      "paises_envolvidos": [
+        "RS",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "The New York Times"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml",
+        "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+      ],
+      "data_publicacao": "2026-12-27T08:00:30Z",
+      "updated_at": "2026-12-27T09:55:42Z"
+    },
+    {
+      "slug": "escalada-no-oriente-medio-ataques-israel-hezbollah-ameacam-traz",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-29T06:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Escalada no Oriente Médio: Ataques de Israel e Hezbollah Ameaçam Fragilidade Regional",
+      "sintese_nerd": "A ofensiva israelense contra lideranças do Hezbollah e o bloqueio em aeroportos em Beirute colocam em risco a trégua na região, pressionando o cenário geopolítico global. Essa instabilidade gera riscos latentes para o preço do petróleo e rotas logísticas internacionais, afetando indiretamente os mercados emergentes, incluindo o Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Destacar na Vitrine IA o tensionamento bélico no Líbano e sua repercussão imediata nos mercados globais e rotas comerciais.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "israel",
+        "hezbollah",
+        "oriente médio",
+        "líbano",
+        "gadi eisenkot",
+        "conflito global",
+        "cadeia de suprimentos"
+      ]
+    },
+    {
+      "slug": "crise-climatica-ondas-de-calor-extremo-desafiam-cidades-brasile",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-30T06:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Crise Climática: Ondas de Calor Extremo e o Desafio de Infraestrutura Urbana no Brasil",
+      "sintese_nerd": "O aumento drástico nas temperaturas e dezenas de municípios em risco extremo escancaram a falta de preparo estrutural das metrópoles brasileiras para a crise climática. O custo econômico e social recai sobre a saúde pública e a produtividade do trabalho, exigindo investimentos urgentes em políticas de adaptação urbana.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Posicionar na seção de Cultura e Sociedade o debate contemporâneo sobre adaptação urbana frente às ondas de calor recordes.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Cultura",
       "categorias_cruzadas": [
         "Economia",
-        "Resumo_Ultimas"
+        "Geopolitica_Radar"
       ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-30T05:50:40Z",
       "palavras_chave_busca": [
-        "onda de calor",
+        "calor extremo",
         "mudanças climáticas",
-        "ministério da saúde",
-        "urbanismo",
         "infraestrutura urbana",
-        "brasil",
-        "calor extremo"
-      ],
-      "gatilho_vitrine": "Destacar na editoria de Sociedade e Sociedade/Tecnologia, cruzando com impactos econômicos locais e demandas energéticas.",
-      "sintese_nerd": "O avanço de temperaturas extremas colocando dezenas de municípios brasileiros em risco máximo escancara a vulnerabilidade da infraestrutura urbana nacional frente às mudanças climáticas. O estresse térmico exige revisões estruturais profundas na gestão de metrópoles e no planejamento energético do país.",
-      "data_publicacao": "2026-12-27T05:50:40Z",
-      "updated_at": "2026-12-27T05:50:40Z"
+        "instituto talanoa",
+        "ministério da saúde",
+        "cidades resilientes"
+      ]
     },
     {
-      "slug": "beirute-aeroporto-suspende-voos-hezbollah",
+      "slug": "guerra-na-ucrania-ataques-energeticos-e-tensao-na-fronteira-da",
       "status": "novo",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T02:45:37Z",
-      "updated_at": "2026-12-27T02:45:37Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-      ],
-      "titulo_tema": "Mobilidade e Conflito: Aeroporto de Beirute suspende voos após protestos prolongados do Hezbollah",
-      "resumo_pulso": "Conforme relado pela Al Jazeera English, a principal companhia aérea do Líbano cancelou dezenas de voos e o aeroporto de Beirute caminha para suspender operações diante do mais longo protesto e ato de sentada realizado por apoiadores do Hezbollah. A mobilização afeta diretamente a mobilidade regional e o tráfego aéreo comercial no Oriente Médio.",
-      "sintese_nerd": "Interrupção de rotas aéreas internacionais e cancelamento de voos com origem e destino em Beirute.",
-      "titulo_curto": "Mobilidade e Conflito: Aeroporto de Beirute suspende voos após protestos prolongados do Hezbollah",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-28T18:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Guerra na Ucrânia: Apagões em Massa e Impactos na Segurança do Leste Europeu",
+      "sintese_nerd": "Novos bombardeios russos deixaram dezenas de milhares de lares sem energia na região de Zaporizhzhia, aprofundando a crise humanitária e energética no Leste Europeu. A escalada contínua consolida o atrito permanente entre Moscou e o bloco ocidental, mantendo a volatilidade nos mercados de commodities agrícolas e energéticas.",
       "rota_editoria": "/radar",
-      "palavras_chave": [
-        "beirute",
-        "líbano",
-        "hezbollah",
-        "aeroporto",
-        "voos cancelados"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-27T01:53:44Z",
-      "gatilho_vitrine": "Conforme relado pela Al Jazeera English, a principal companhia aérea do Líbano cancelou dezenas de voos e o aeroporto de Beirute caminha para suspender operações diante do mais longo protesto e ato de sentada realizado por apoiadores do Hezbollah. A mobilização afeta diretamente a mobilidade regional e o tráfego aéreo comercial no Oriente Médio.",
-      "impacto_pratico": "Interrupção de rotas aéreas internacionais e cancelamento de voos com origem e destino em Beirute.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "paises_envolvidos": [
-        "LB"
-      ],
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Atualizar o radar de conflitos globais com os desdobramentos dos ataques à infraestrutura ucraniana e suas implicações diplomáticas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "beirute",
-        "líbano",
-        "hezbollah",
-        "aeroporto",
-        "voos cancelados"
+        "ucrânia",
+        "rússia",
+        "zaporizhzhia",
+        "crise energética",
+        "otan",
+        "geopolítica global"
       ]
+    },
+    {
+      "slug": "beirute-aeroporto-suspende-voos-hezbollah",
+      "titulo_tema": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
+      "titulo_curto": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Mobilidade_Fronteiras",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 92,
+      "urgencia_score": 94,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-28T02:45:37Z",
+      "palavras_chave_busca": [
+        "hezbollah",
+        "beirute",
+        "israel",
+        "líbano",
+        "mobilidade aérea",
+        "conflito oriente médio"
+      ],
+      "palavras_chave": [
+        "hezbollah",
+        "beirute",
+        "israel",
+        "líbano",
+        "mobilidade aérea",
+        "conflito oriente médio"
+      ],
+      "gatilho_vitrine": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pelo grupo na capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
+      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pelo grupo na capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
+      "sintese_nerd": "Aumento do alerta de segurança aérea no Oriente Médio, com riscos contínuos de cancelamento de voos e interrupções em rotas comerciais internacionais na região de Beirute.",
+      "impacto_pratico": "Aumento do alerta de segurança aérea no Oriente Médio, com riscos contínuos de cancelamento de voos e interrupções em rotas comerciais internacionais na região de Beirute.",
+      "paises_envolvidos": [
+        "LB",
+        "IL"
+      ],
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo",
+        "Iran International"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml"
+      ],
+      "data_publicacao": "2026-12-27T01:53:44Z",
+      "updated_at": "2026-12-27T09:55:42Z"
     },
     {
       "slug": "advogado-ameacas-lula-preso-minas-gerais",
@@ -580,293 +759,165 @@
         "houthis",
         "ataque de drone"
       ]
-    },
-    {
-      "slug": "regras-troca-produtos-compras-natal-cdc",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-26T08:20:09Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-        "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/"
-      ],
-      "titulo_tema": "Economia e Consumo: Procon e G1 detalham regras do CDC para trocas e devoluções de presentes de Natal",
-      "resumo_pulso": "Conforme reportagem do G1 Economia e do Poder360, especialistas em defesa do consumidor lembram que lojas físicas não são legalmente obrigadas a realizar trocas de produtos por preferência pessoal (como cor ou tamanho) caso o item não apresente defeitos. As condições de troca dependem exclusivamente da política comercial de cada estabelecimento, enquanto compras online garantem direito de arrependimento em até 7 dias.",
-      "sintese_nerd": "Orienta consumidores sobre prazos e direitos garantidos pelo Código de Defesa do Consumidor nas compras de fim de ano.",
-      "titulo_curto": "Economia e Consumo: Procon e G1 detalham regras do CDC para trocas e devoluções de presentes de Natal",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "consumidor",
-        "cdc",
-        "natal",
-        "trocas",
-        "economia"
-      ],
-      "urgencia_score": 75,
-      "data_publicacao": "2026-12-26T08:00:00Z",
-      "gatilho_vitrine": "Conforme reportagem do G1 Economia e do Poder360, especialistas em defesa do consumidor lembram que lojas físicas não são legalmente obrigadas a realizar trocas de produtos por preferência pessoal (como cor ou tamanho) caso o item não apresente defeitos. As condições de troca dependem exclusivamente da política comercial de cada estabelecimento, enquanto compras online garantem direito de arrependimento em até 7 dias.",
-      "impacto_pratico": "Orienta consumidores sobre prazos e direitos garantidos pelo Código de Defesa do Consumidor nas compras de fim de ano.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Economia",
-        "Poder360"
-      ],
-      "relevancia_score": 85,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "consumidor",
-        "cdc",
-        "natal",
-        "trocas",
-        "economia"
-      ]
-    },
-    {
-      "slug": "sudan-ethiopia-rsf-escalation-warning",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-27T02:45:37Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
-      ],
-      "titulo_tema": "Geopolítica: Confrontos na fronteira entre Sudão e Etiópia elevam temor de conflito regional ampliado",
-      "resumo_pulso": "Segundo apuração da Al Jazeera, novos confrontos na frente oriental do Sudão e acusações sobre o envolvimento de forças paramilitares da RSF apoiadas pela Etiópia elevaram o temor de um conflito de proporções regionais. Autoridades locais alertam para o risco de desestabilização generalizada no leste africano.",
-      "sintese_nerd": "Aumento de riscos geopolíticos e potenciais fluxos migratórios na África Oriental.",
-      "titulo_curto": "Geopolítica: Confrontos na fronteira entre Sudão e Etiópia elevam temor de conflito regional ampliado",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "sudão",
-        "etiópia",
-        "rsf",
-        "conflito regional",
-        "fronteira"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-26T07:55:15Z",
-      "gatilho_vitrine": "Segundo apuração da Al Jazeera, novos confrontos na frente oriental do Sudão e acusações sobre o envolvimento de forças paramilitares da RSF apoiadas pela Etiópia elevaram o temor de um conflito de proporções regionais. Autoridades locais alertam para o risco de desestabilização generalizada no leste africano.",
-      "impacto_pratico": "Aumento de riscos geopolíticos e potenciais fluxos migratórios na África Oriental.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 88,
-      "paises_envolvidos": [
-        "SD",
-        "ET"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "sudão",
-        "etiópia",
-        "rsf",
-        "conflito regional",
-        "fronteira"
-      ]
-    },
-    {
-      "slug": "santa-catarina-incendio-asilo-mortes",
-      "status": "novo",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-26T15:07:23Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
-        "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml"
-      ],
-      "titulo_tema": "Segurança e Sociedade: Incêndio em asilo em Santa Catarina tem 14 mortos e governo promete vistorias",
-      "resumo_pulso": "Segundo apuração da Agência Brasil e G1, o presidente Luiz Inácio Lula da Silva prometeu reforçar a fiscalização de lares de idosos em todo o país após tragédia que deixou 14 mortos na Casa de Repouso Lírio do Campo, em Porto Belo (SC). Autoridades informaram que um vizinho corajoso ajudou a salvar cinco idosos enquanto equipes de bombeiros combatiam o fogo.",
-      "sintese_nerd": "Aceleração de vistorias federais e estaduais em instituições de longa permanência para garantir adequação a normas de incêndio.",
-      "titulo_curto": "Segurança e Sociedade: Incêndio em asilo em Santa Catarina tem 14 mortos e governo promete vistorias",
-      "rota_editoria": "/cultura",
-      "palavras_chave": [
-        "porto belo",
-        "santa catarina",
-        "incêndio",
-        "lar de idosos",
-        "lula"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-26T07:30:35Z",
-      "gatilho_vitrine": "Segundo apuração da Agência Brasil e G1, o presidente Luiz Inácio Lula da Silva prometeu reforçar a fiscalização de lares de idosos em todo o país após tragédia que deixou 14 mortos na Casa de Repouso Lírio do Campo, em Porto Belo (SC). Autoridades informaram que um vizinho corajoso ajudou a salvar cinco idosos enquanto equipes de bombeiros combatiam o fogo.",
-      "impacto_pratico": "Aceleração de vistorias federais e estaduais em instituições de longa permanência para garantir adequação a normas de incêndio.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "porto belo",
-        "santa catarina",
-        "incêndio",
-        "lar de idosos",
-        "lula"
-      ]
-    },
-    {
-      "slug": "perdao-dividas-mei-2027",
-      "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-27T09:28:14Z",
-      "updated_at": "2026-12-26T01:34:49Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-        "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/"
-      ],
-      "titulo_tema": "Economia: Governo detalha perdão automático e gratuito de dívidas previdenciárias de MEIs para 2027",
-      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil e pelo Poder360, a Procuradoria-Geral da Fazenda Nacional (PGFN) confirmou que o cancelamento de débitos previdenciários para microempreendedores individuais será automático, sem necessidade de solicitação, a partir de 1º de janeiro de 2027. A medida fiscal busca beneficiar aproximadamente 4 milhões de contribuintes em todo o país.",
-      "sintese_nerd": "Alívio financeiro para milhões de pequenos empreendedores brasileiros com regularização automática de CPFs e CNPJs.",
-      "titulo_curto": "Economia: Governo detalha perdão automático e gratuito de dívidas previdenciárias de MEIs para 2027",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "mei",
-        "economia",
-        "pgfn",
-        "dívidas previdenciárias",
-        "governo federal"
-      ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-25T20:05:00Z",
-      "gatilho_vitrine": "Conforme dados divulgados pela Agência Brasil e pelo Poder360, a Procuradoria-Geral da Fazenda Nacional (PGFN) confirmou que o cancelamento de débitos previdenciários para microempreendedores individuais será automático, sem necessidade de solicitação, a partir de 1º de janeiro de 2027. A medida fiscal busca beneficiar aproximadamente 4 milhões de contribuintes em todo o país.",
-      "impacto_pratico": "Alívio financeiro para milhões de pequenos empreendedores brasileiros com regularização automática de CPFs e CNPJs.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "Poder360"
-      ],
-      "relevancia_score": 93,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "mei",
-        "economia",
-        "pgfn",
-        "dívidas previdenciárias",
-        "governo federal"
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "escalada-israel-hezbollah-libano-traz-risco-a-trégua",
-      "titulo_tema": "Escalada militar entre Israel e Hezbollah ameaça trégua no Líbano",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 94,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-29T05:50:40Z",
-      "palavras_chave_busca": [
-        "hezbollah",
-        "israel",
-        "líbano",
-        "bilal abu issa",
-        "oriente médio",
-        "gadi eisenkot",
-        "conflito regional"
-      ],
-      "gatilho_vitrine": "Exibir no topo da Vitrine IA e associar a conteúdos de segurança energética e impacto global de conflitos no Oriente Médio.",
-      "sintese_nerd": "O ataque aéreo israelense que eliminou um alto comandante do Hezbollah próximo a Beirute fragiliza o cessar-fogo e paralisa o aeroporto local, gerando temores de instabilidade sistêmica no Oriente Médio. A escalada pressiona rotas comerciais e afeta a previsibilidade dos mercados internacionais de energia.",
-      "data_publicacao": "2026-12-27T05:50:40Z",
-      "updated_at": "2026-12-27T05:50:40Z"
-    },
-    {
-      "slug": "onda-de-calor-extremo-desafia-cidades-brasileiras",
-      "titulo_tema": "Cidades brasileiras enfrentam teste de estresse severo com onda de calor extremo",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 88,
-      "ttl_horas": 72,
-      "expires_at": "2026-12-30T05:50:40Z",
-      "palavras_chave_busca": [
-        "onda de calor",
-        "mudanças climáticas",
-        "ministério da saúde",
-        "urbanismo",
-        "infraestrutura urbana",
-        "brasil",
-        "calor extremo"
-      ],
-      "gatilho_vitrine": "Destacar na editoria de Sociedade e Sociedade/Tecnologia, cruzando com impactos econômicos locais e demandas energéticas.",
-      "sintese_nerd": "O avanço de temperaturas extremas colocando dezenas de municípios brasileiros em risco máximo escancara a vulnerabilidade da infraestrutura urbana nacional frente às mudanças climáticas. O estresse térmico exige revisões estruturais profundas na gestão de metrópoles e no planejamento energético do país.",
-      "data_publicacao": "2026-12-27T05:50:40Z",
-      "updated_at": "2026-12-27T05:50:40Z"
     }
   ],
   "noticias_quentes": [
     {
-      "slug": "beirute-aeroporto-suspende-voos-hezbollah",
-      "categoria": "Mobilidade_Fronteiras",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T02:45:37Z",
-      "updated_at": "2026-12-27T02:45:37Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-      ],
-      "resumo_pulso": "Conforme relado pela Al Jazeera English, a principal companhia aérea do Líbano cancelou dezenas de voos e o aeroporto de Beirute caminha para suspender operações diante do mais longo protesto e ato de sentada realizado por apoiadores do Hezbollah. A mobilização afeta diretamente a mobilidade regional e o tráfego aéreo comercial no Oriente Médio.",
-      "titulo_curto": "Mobilidade e Conflito: Aeroporto de Beirute suspende voos após protestos prolongados do Hezbollah",
-      "palavras_chave": [
-        "Beirute",
-        "Líbano",
-        "Hezbollah",
-        "aeroporto",
-        "voos cancelados"
-      ],
-      "urgencia_score": 91,
-      "data_publicacao": "2026-12-27T01:53:44Z",
-      "impacto_pratico": "Interrupção de rotas aéreas internacionais e cancelamento de voos com origem e destino em Beirute.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
+      "slug": "ukrania-ataques-russos-infraestrutura-energia-apagao",
+      "titulo_curto": "Guerra na Ucrânia: Ofensiva russa a instalações energéticas deixa seis regiões sem luz e água",
+      "resumo_pulso": "Conforme apuração do The Kyiv Independent e da agência Ukrinform, uma nova sequência de ataques com drones e mísseis russos provocou a morte de ao menos 10 civis e deixou 36 feridos. Os bombardeios atingiram edifícios residenciais em Kremenchuk e danificaram a rede elétrica, cortando o abastecimento de energia e água potável em seis regiões, incluindo a capital Kiev.",
+      "impacto_pratico": "Interrupções severas no fornecimento de energia elétrica e serviços essenciais, afetando milhões de civis e a logística de suprimentos no território ucraniano.",
+      "categoria": "Geopolitica_Relacoes",
       "paises_envolvidos": [
-        "LB"
+        "UA",
+        "RU"
       ],
-      "links_internos_relacionados": []
+      "urgencia_score": 92,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "The Kyiv Independent",
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+        "https://www.ukrinform.net/rubric-ato/4199287-russian-drone-hits-fivestory-apartment-block-in-kremenchuk.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Crise Energética",
+        "Kiev",
+        "Infraestrutura Crítica"
+      ],
+      "data_publicacao": "2026-12-27T09:50:05Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
+          "motivo_conexao": "Contextualiza os instrumentos econômicos e diplomáticos adotados pela comunidade internacional no âmbito da guerra na Europa Oriental."
+        }
+      ],
+      "expires_at": "2026-12-28T09:55:42Z",
+      "updated_at": "2026-12-27T09:55:42Z"
+    },
+    {
+      "slug": "carf-petrobras-repetro-sped-hotel-flutuante",
+      "titulo_curto": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
+      "resumo_pulso": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
+      "impacto_pratico": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 78,
+      "relevancia_score": 81,
+      "nivel_confianca": "alta",
+      "ttl_horas": 36,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "JOTA Info"
+      ],
+      "fontes_urls": [
+        "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras"
+      ],
+      "palavras_chave": [
+        "CARF",
+        "Petrobras",
+        "Repetro-Sped",
+        "Tributário",
+        "Direito Fiscal"
+      ],
+      "data_publicacao": "2026-12-27T09:16:23Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Permite acompanhar o impacto de decisões fiscais e regulatórias sobre as maiores empresas de energia do país."
+        }
+      ],
+      "expires_at": "2026-12-28T21:55:42Z",
+      "updated_at": "2026-12-27T09:55:42Z"
+    },
+    {
+      "slug": "servia-eleicoes-presidenciais-explosoes-fabrica",
+      "titulo_curto": "Geopolítica: Sérvia realiza eleição presidencial em meio a investigações sobre explosões industriais",
+      "resumo_pulso": "Segundo reportado pelo G1 Mundo e pelo The New York Times, os eleitores da Sérvia foram às urnas para escolher o novo presidente em um ambiente de elevada polarização política. O pleito ocorre sob o impacto de investigações sobre explosões letais em uma fábrica militar de explosivos, episódio que reacendeu debates sobre a segurança nacional e a influência russa na região balcânica.",
+      "impacto_pratico": "A definição eleitoral em Belgrado pode redefinir o alinhamento diplomático do país entre a União Europeia e a Rússia na região dos Bálcãs.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "RS",
+        "RU"
+      ],
+      "urgencia_score": 85,
+      "relevancia_score": 84,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "The New York Times"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml",
+        "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+      ],
+      "palavras_chave": [
+        "Sérvia",
+        "Eleição Presidencial",
+        "Belgrado",
+        "Bálcãs",
+        "Rússia"
+      ],
+      "data_publicacao": "2026-12-27T08:00:30Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Eleições e Democracia no Mundo",
+          "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
+          "motivo_conexao": "Oferece panorama sobre disputas presidenciais, sistemas eleitorais e dinâmicas políticas internacionais."
+        }
+      ],
+      "expires_at": "2026-12-28T09:55:42Z",
+      "updated_at": "2026-12-27T09:55:42Z"
+    },
+    {
+      "slug": "beirute-aeroporto-suspende-voos-hezbollah",
+      "titulo_curto": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
+      "resumo_pulso": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pelo grupo na capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
+      "impacto_pratico": "Aumento do alerta de segurança aérea no Oriente Médio, com riscos contínuos de cancelamento de voos e interrupções em rotas comerciais internacionais na região de Beirute.",
+      "categoria": "Mobilidade_Fronteiras",
+      "paises_envolvidos": [
+        "LB",
+        "IL"
+      ],
+      "urgencia_score": 94,
+      "relevancia_score": 92,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "Al Jazeera English",
+        "G1 Mundo",
+        "Iran International"
+      ],
+      "fontes_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+        "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml"
+      ],
+      "palavras_chave": [
+        "Hezbollah",
+        "Beirute",
+        "Israel",
+        "Líbano",
+        "Mobilidade Aérea",
+        "Conflito Oriente Médio"
+      ],
+      "data_publicacao": "2026-12-27T01:53:44Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-28T02:45:37Z",
+      "updated_at": "2026-12-27T09:55:42Z"
     },
     {
       "slug": "advogado-ameacas-lula-preso-minas-gerais",
@@ -1253,164 +1304,89 @@
           "titulo_existente": "O que é uma sanção internacional?"
         }
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "regras-troca-produtos-compras-natal-cdc",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-26T08:20:09Z",
-      "fontes_urls": [
-        "https://g1.globo.com/economia/noticia/2026/12/26/nao-gostou-do-presente-de-natal-veja-quando-a-loja-e-obrigada-a-trocar-e-quais-sao-seus-direitos.ghtml",
-        "https://www.poder360.com.br/poder-brasil/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/"
-      ],
-      "resumo_pulso": "Conforme reportagem do G1 Economia e do Poder360, especialistas em defesa do consumidor lembram que lojas físicas não são legalmente obrigadas a realizar trocas de produtos por preferência pessoal (como cor ou tamanho) caso o item não apresente defeitos. As condições de troca dependem exclusivamente da política comercial de cada estabelecimento, enquanto compras online garantem direito de arrependimento em até 7 dias.",
-      "titulo_curto": "Economia e Consumo: Procon e G1 detalham regras do CDC para trocas e devoluções de presentes de Natal",
-      "palavras_chave": [
-        "Consumidor",
-        "CDC",
-        "Natal",
-        "Trocas",
-        "Economia"
-      ],
-      "urgencia_score": 75,
-      "data_publicacao": "2026-12-26T08:00:00Z",
-      "impacto_pratico": "Orienta consumidores sobre prazos e direitos garantidos pelo Código de Defesa do Consumidor nas compras de fim de ano.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Economia",
-        "Poder360"
-      ],
-      "relevancia_score": 85,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Complementa a análise sobre o comportamento do comércio varejista e impacto no bolso das famílias.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    },
-    {
-      "slug": "sudan-ethiopia-rsf-escalation-warning",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-27T02:45:37Z",
-      "fontes_urls": [
-        "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
-      ],
-      "resumo_pulso": "Segundo apuração da Al Jazeera, novos confrontos na frente oriental do Sudão e acusações sobre o envolvimento de forças paramilitares da RSF apoiadas pela Etiópia elevaram o temor de um conflito de proporções regionais. Autoridades locais alertam para o risco de desestabilização generalizada no leste africano.",
-      "titulo_curto": "Geopolítica: Confrontos na fronteira entre Sudão e Etiópia elevam temor de conflito regional ampliado",
-      "palavras_chave": [
-        "Sudão",
-        "Etiópia",
-        "RSF",
-        "conflito regional",
-        "fronteira"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-26T07:55:15Z",
-      "impacto_pratico": "Aumento de riscos geopolíticos e potenciais fluxos migratórios na África Oriental.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Al Jazeera English"
-      ],
-      "relevancia_score": 88,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "SD",
-        "ET"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza tensões geopolíticas e pressões entre Estados.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        }
-      ]
-    },
-    {
-      "slug": "santa-catarina-incendio-asilo-mortes",
-      "categoria": "Sociedade_Cultura",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-27T08:20:09Z",
-      "updated_at": "2026-12-26T15:07:23Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
-        "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração da Agência Brasil e G1, o presidente Luiz Inácio Lula da Silva prometeu reforçar a fiscalização de lares de idosos em todo o país após tragédia que deixou 14 mortos na Casa de Repouso Lírio do Campo, em Porto Belo (SC). Autoridades informaram que um vizinho corajoso ajudou a salvar cinco idosos enquanto equipes de bombeiros combatiam o fogo.",
-      "titulo_curto": "Segurança e Sociedade: Incêndio em asilo em Santa Catarina tem 14 mortos e governo promete vistorias",
-      "palavras_chave": [
-        "Porto Belo",
-        "Santa Catarina",
-        "incêndio",
-        "lar de idosos",
-        "Lula"
-      ],
-      "urgencia_score": 95,
-      "data_publicacao": "2026-12-26T07:30:35Z",
-      "impacto_pratico": "Aceleração de vistorias federais e estaduais em instituições de longa permanência para garantir adequação a normas de incêndio.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "G1 Política"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Complementa a discussão sobre redes de proteção e fiscalização de equipamentos sociais e de saúde no país.",
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
-        }
-      ]
-    },
-    {
-      "slug": "perdao-dividas-mei-2027",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-27T09:28:14Z",
-      "updated_at": "2026-12-26T01:34:49Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-        "https://www.poder360.com.br/poder-governo/perdao-de-dividas-do-mei-comeca-em-janeiro-entenda-as-regras/"
-      ],
-      "resumo_pulso": "Conforme dados divulgados pela Agência Brasil e pelo Poder360, a Procuradoria-Geral da Fazenda Nacional (PGFN) confirmou que o cancelamento de débitos previdenciários para microempreendedores individuais será automático, sem necessidade de solicitação, a partir de 1º de janeiro de 2027. A medida fiscal busca beneficiar aproximadamente 4 milhões de contribuintes em todo o país.",
-      "titulo_curto": "Economia: Governo detalha perdão automático e gratuito de dívidas previdenciárias de MEIs para 2027",
-      "palavras_chave": [
-        "MEI",
+      "slug": "escalada-no-oriente-medio-ataques-israel-hezbollah-ameacam-traz",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-29T06:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Escalada no Oriente Médio: Ataques de Israel e Hezbollah Ameaçam Fragilidade Regional",
+      "sintese_nerd": "A ofensiva israelense contra lideranças do Hezbollah e o bloqueio em aeroportos em Beirute colocam em risco a trégua na região, pressionando o cenário geopolítico global. Essa instabilidade gera riscos latentes para o preço do petróleo e rotas logísticas internacionais, afetando indiretamente os mercados emergentes, incluindo o Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Destacar na Vitrine IA o tensionamento bélico no Líbano e sua repercussão imediata nos mercados globais e rotas comerciais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
         "Economia",
-        "PGFN",
-        "Dívidas previdenciárias",
-        "Governo Federal"
+        "Resumo_Ultimas"
       ],
-      "urgencia_score": 89,
-      "data_publicacao": "2026-12-25T20:05:00Z",
-      "impacto_pratico": "Alívio financeiro para milhões de pequenos empreendedores brasileiros com regularização automática de CPFs e CNPJs.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Brasil (EBC)",
-        "Poder360"
+      "palavras_chave_busca": [
+        "israel",
+        "hezbollah",
+        "oriente médio",
+        "líbano",
+        "gadi eisenkot",
+        "conflito global",
+        "cadeia de suprimentos"
+      ]
+    },
+    {
+      "slug": "crise-climatica-ondas-de-calor-extremo-desafiam-cidades-brasile",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2026-12-30T06:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Crise Climática: Ondas de Calor Extremo e o Desafio de Infraestrutura Urbana no Brasil",
+      "sintese_nerd": "O aumento drástico nas temperaturas e dezenas de municípios em risco extremo escancaram a falta de preparo estrutural das metrópoles brasileiras para a crise climática. O custo econômico e social recai sobre a saúde pública e a produtividade do trabalho, exigindo investimentos urgentes em políticas de adaptação urbana.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Posicionar na seção de Cultura e Sociedade o debate contemporâneo sobre adaptação urbana frente às ondas de calor recordes.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Geopolitica_Radar"
       ],
-      "relevancia_score": 93,
-      "horas_em_destaque": 16,
-      "paises_envolvidos": [
-        "BR"
+      "palavras_chave_busca": [
+        "calor extremo",
+        "mudanças climáticas",
+        "infraestrutura urbana",
+        "instituto talanoa",
+        "ministério da saúde",
+        "cidades resilientes"
+      ]
+    },
+    {
+      "slug": "guerra-na-ucrania-ataques-energeticos-e-tensao-na-fronteira-da",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2026-12-28T18:36:57Z",
+      "updated_at": "2026-12-27T06:36:57Z",
+      "titulo_tema": "Guerra na Ucrânia: Apagões em Massa e Impactos na Segurança do Leste Europeu",
+      "sintese_nerd": "Novos bombardeios russos deixaram dezenas de milhares de lares sem energia na região de Zaporizhzhia, aprofundando a crise humanitária e energética no Leste Europeu. A escalada contínua consolida o atrito permanente entre Moscou e o bloco ocidental, mantendo a volatilidade nos mercados de commodities agrícolas e energéticas.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-27T06:36:57Z",
+      "gatilho_vitrine": "Atualizar o radar de conflitos globais com os desdobramentos dos ataques à infraestrutura ucraniana e suas implicações diplomáticas.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 85,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Acompanha os desdobramentos de contas públicas, inflação e medidas governamentais para o setor produtivo.",
-          "titulo_existente": "Economia no Brasil"
-        }
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "zaporizhzhia",
+        "crise energética",
+        "otan",
+        "geopolítica global"
       ]
     }
   ]
