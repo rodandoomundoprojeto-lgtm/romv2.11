@@ -2,89 +2,110 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-28T19:54:09Z",
-  "batch_id": "20261228-1952",
+  "updatedAt": "2026-12-28T22:32:35Z",
+  "batch_id": "20261228-2231",
   "temas_ativos": [
     {
-      "slug": "inadimplencia-cartao-credito-rotativo-recorde-bc",
+      "slug": "ataque-eua-cuba-tensao-geopolitica-mercados",
+      "titulo_tema": "Escalada de tensões geopolíticas com ataque dos EUA a Cuba e reflexos globais",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-31T12:29:21Z",
-      "updated_at": "2026-12-28T12:29:21Z",
-      "titulo_tema": "Inadimplência e rotativo do cartão de crédito batem recorde histórico no Brasil",
-      "sintese_nerd": "Os dados oficiais divulgados pelo Banco Central mostram o endividamento e a inadimplência das famílias em patamares recordes, com o uso do cartão de crédito rotativo alcançando a marca inédita de R$ 425 bilhões. Esse cenário reflete o aperto no custo de vida e juros elevados, pressionando a capacidade de consumo e exigindo atenção redobrada sobre a saúde financeira doméstica.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-28T12:29:21Z",
-      "gatilho_vitrine": "Posicionar na editoria de Economia as novas estatísticas de endividamento do Banco Central, conectando o avanço do rotativo ao orçamento das famílias.",
       "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Economia",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
+        "Economia",
+        "Politica"
       ],
-      "palavras_chave_busca": [
-        "banco central",
-        "cartão de crédito",
-        "rotativo",
-        "inadimplência",
-        "endividamento",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "ataque-eua-cuba-reacao-brasil-geopolitica",
-      "status": "novo",
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
       "ttl_horas": 48,
-      "expires_at": "2026-12-30T12:29:21Z",
-      "updated_at": "2026-12-28T12:29:21Z",
-      "titulo_tema": "Ataque militar dos EUA a Cuba gera condenação do Brasil e tensão internacional",
-      "sintese_nerd": "O bombardeio realizado pelos Estados Unidos a uma instalação militar em Havana quebrou décadas de calmaria operacional direta, provocando forte reação de potências globais e condenação veementemente do Itamaraty por violação do direito internacional. O abalo geopolítico repercute diretamente nos mercados financeiros brasileiros, pressionando o dólar e elevando a aversão ao risco global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-28T11:37:32Z",
-      "gatilho_vitrine": "Destacar na Vitrine IA a escalada militar no Caribe, reunindo reações diplomáticas globais, os impactos econômicos imediatos no câmbio e a resposta oficial do Palácio do Planalto.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "cuba",
-        "eua",
-        "donald trump",
-        "itamaraty",
-        "governo lula",
-        "direito internacional",
-        "havana"
-      ]
-    },
-    {
-      "slug": "eua-lancam-ataque-militar-contra-cuba-anuncia-trump",
-      "titulo_tema": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 100,
-      "urgencia_score": 100,
-      "ttl_horas": 12,
-      "expires_at": "2026-12-29T08:48:40Z",
+      "expires_at": "2026-12-30T22:32:35Z",
       "palavras_chave_busca": [
         "cuba",
         "estados unidos",
         "donald trump",
-        "geopolítica",
-        "ataque militar"
+        "doutrina monroe",
+        "geopolitica",
+        "petroleo",
+        "havana"
       ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto do ataque militar ao porto de Havana na diplomacia latino-americana e nos mercados globais de commodities.",
+      "sintese_nerd": "O bombardeio ordenado pelos EUA contra instalações militares em Havana e a invocação da Doutrina Monroe por Donald Trump tensionam as relações hemisféricas, gerando reações de repúdio internacional e volatilidade nos mercados financeiros globais. Embora o petróleo tenha fechado em baixa momentânea, o redesenho da política externa americana eleva o risco geopolítico na América Latina e altera o tabuleiro diplomático brasileiro.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
+    },
+    {
+      "slug": "declaracoes-trump-taiwan-cadeia-de-chips",
+      "titulo_tema": "Mudança na postura dos EUA sobre Taiwan e impactos na cadeia global de semicondutores",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-30T22:32:35Z",
+      "palavras_chave_busca": [
+        "taiwan",
+        "china",
+        "donald trump",
+        "semicondutores",
+        "xangai",
+        "pequim",
+        "geopolitica global"
+      ],
+      "gatilho_vitrine": "Agrupar matérias sobre a guinada nas declarações de Washington acerca da soberania de Taiwan e as consequências para a indústria tecnológica mundial.",
+      "sintese_nerd": "A declaração de Donald Trump tratando Taiwan como parte da China rompe com décadas de ambiguidade estratégica norte-americana, sacudindo os mercados de tecnologia e as bolsas em Wall Street. A reconfiguração dessa aliança altera diretamente a geopolítica dos semicondutores e ameaça a estabilidade das cadeias globais de suprimento.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
+    },
+    {
+      "slug": "onda-de-calor-extremo-brasil-2026",
+      "titulo_tema": "Onda de calor extremo afeta centenas de municípios e altera eventos no Brasil",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-29T22:32:35Z",
+      "palavras_chave_busca": [
+        "onda de calor",
+        "inmet",
+        "sao silvestre",
+        "mudancas climaticas",
+        "saude publica",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Destacar o impacto socioeconômico e logístico das temperaturas recordes e alertas de saúde pública nas principais cidades brasileiras.",
+      "sintese_nerd": "Com centenas de municípios sob alerta severo de calor e termometros batendo recordes, o Brasil enfrenta desafios operacionais e de saúde pública que forçam mudanças em grandes eventos, como a antecipação da Corrida de São Silvestre. A repetição desses episódios extremos pressiona a infraestrutura urbana e exige planejamento governamental frente aos impactos climáticos.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
+    },
+    {
+      "slug": "eua-lancam-ataque-militar-contra-cuba-anuncia-trump",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
+      "ttl_horas": 12,
+      "expires_at": "2026-12-29T08:48:40Z",
+      "updated_at": "2026-12-28T19:54:09Z",
+      "fontes_urls": [
+        "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
+      ],
+      "titulo_tema": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
+      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
+      "sintese_nerd": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
+      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "cuba",
         "estados unidos",
@@ -92,15 +113,11 @@
         "geopolítica",
         "ataque militar"
       ],
+      "urgencia_score": 100,
+      "data_publicacao": "2026-12-28T08:44:53Z",
       "gatilho_vitrine": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "sintese_nerd": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
       "impacto_pratico": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
-      "paises_envolvidos": [
-        "US",
-        "CU",
-        "BR"
-      ],
+      "origem_pipeline": "pulso",
       "veiculos_origem": [
         "BBC News Brasil",
         "Agência Senado",
@@ -108,13 +125,24 @@
         "G1 Mundo",
         "Canal Meio"
       ],
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo",
-        "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
+      "relevancia_score": 100,
+      "paises_envolvidos": [
+        "US",
+        "CU",
+        "BR"
       ],
-      "data_publicacao": "2026-12-28T08:44:53Z",
-      "updated_at": "2026-12-28T19:54:09Z"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "estados unidos",
+        "donald trump",
+        "geopolítica",
+        "ataque militar"
+      ]
     },
     {
       "slug": "trump-recua-nao-assinara-lei-restringe-chips-china",
@@ -170,103 +198,6 @@
       ]
     },
     {
-      "slug": "fiocruz-projecao-casos-dengue-brasil-2027",
-      "status": "novo",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T21:17:25Z",
-      "updated_at": "2026-12-27T21:17:25Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-saude/brasil-pode-ter-866-mil-casos-de-dengue-em-2027-estima-fiocruz/"
-      ],
-      "titulo_tema": "Saúde: Fiocruz estima até 866 mil casos de dengue no Brasil em 2027",
-      "resumo_pulso": "Segundo levantamento divulgado pelo Poder360 com base em estimativas da Fiocruz, o Brasil poderá registrar cerca de 866 mil casos de dengue na próxima temporada. A projeção considera fatores sazonais e o possível impacto do fenômeno climático El Niño sobre a proliferação do vetor.",
-      "sintese_nerd": "Alerta preventivo para redes de saúde pública e sistemas de atendimento aos cidadãos nos estados afetados.",
-      "titulo_curto": "Saúde: Fiocruz estima até 866 mil casos de dengue no Brasil em 2027",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "fiocruz",
-        "dengue",
-        "saúde pública",
-        "el niño",
-        "brasil"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-12-27T21:13:51Z",
-      "gatilho_vitrine": "Segundo levantamento divulgado pelo Poder360 com base em estimativas da Fiocruz, o Brasil poderá registrar cerca de 866 mil casos de dengue na próxima temporada. A projeção considera fatores sazonais e o possível impacto do fenômeno climático El Niño sobre a proliferação do vetor.",
-      "impacto_pratico": "Alerta preventivo para redes de saúde pública e sistemas de atendimento aos cidadãos nos estados afetados.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 85,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "fiocruz",
-        "dengue",
-        "saúde pública",
-        "el niño",
-        "brasil"
-      ]
-    },
-    {
-      "slug": "jogadora-leticia-villar-libertada-russia-brasil",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T21:17:25Z",
-      "updated_at": "2026-12-27T21:17:25Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml"
-      ],
-      "titulo_tema": "Geopolítica: Jogadora brasileira Letícia Villar retorna ao Brasil após acordo de troca de presos com a Rússia",
-      "resumo_pulso": "Segundo apuração da BBC News Brasil e do G1, a jogadora de futebol de areia Letícia Villar retornou ao Brasil após permanecer presa na Rússia desde julho de 2025. A libertação ocorreu no âmbito de um acordo de troca de prisioneiros que envolveu a extradição de um suposto espião russo.",
-      "sintese_nerd": "Desfecho diplomático e logístico para a repatriação de cidadãos brasileiros detidos no exterior.",
-      "titulo_curto": "Geopolítica: Jogadora brasileira Letícia Villar retorna ao Brasil após acordo de troca de presos com a Rússia",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "letícia villar",
-        "rússia",
-        "brasil",
-        "extradição",
-        "diplomacia"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-27T20:53:49Z",
-      "gatilho_vitrine": "Segundo apuração da BBC News Brasil e do G1, a jogadora de futebol de areia Letícia Villar retornou ao Brasil após permanecer presa na Rússia desde julho de 2025. A libertação ocorreu no âmbito de um acordo de troca de prisioneiros que envolveu a extradição de um suposto espião russo.",
-      "impacto_pratico": "Desfecho diplomático e logístico para a repatriação de cidadãos brasileiros detidos no exterior.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Política"
-      ],
-      "relevancia_score": 90,
-      "paises_envolvidos": [
-        "BR",
-        "RU"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "letícia villar",
-        "rússia",
-        "brasil",
-        "extradição",
-        "diplomacia"
-      ]
-    },
-    {
       "slug": "lula-confirma-presenca-forum-davos-2027",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -311,84 +242,108 @@
         "fórum econômico mundial",
         "diplomacia"
       ]
-    },
+    }
+  ],
+  "temas_curadoria": [
     {
-      "slug": "carf-petrobras-repetro-sped-hotel-flutuante",
+      "slug": "ataque-eua-cuba-tensao-geopolitica-mercados",
+      "titulo_tema": "Escalada de tensões geopolíticas com ataque dos EUA a Cuba e reflexos globais",
       "status": "novo",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-28T21:55:42Z",
-      "updated_at": "2026-12-27T09:55:42Z",
-      "fontes_urls": [
-        "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras"
-      ],
-      "titulo_tema": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
-      "resumo_pulso": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
-      "sintese_nerd": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
-      "titulo_curto": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
-      "rota_editoria": "/economia",
-      "palavras_chave": [
-        "carf",
-        "petrobras",
-        "repetro-sped",
-        "tributário",
-        "direito fiscal"
-      ],
-      "urgencia_score": 78,
-      "data_publicacao": "2026-12-27T09:16:23Z",
-      "gatilho_vitrine": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
-      "impacto_pratico": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
-      "relevancia_score": 81,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "categoria_primaria": "Economia",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-30T22:32:35Z",
+      "palavras_chave_busca": [
+        "cuba",
+        "estados unidos",
+        "donald trump",
+        "doutrina monroe",
+        "geopolitica",
+        "petroleo",
+        "havana"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre o impacto do ataque militar ao porto de Havana na diplomacia latino-americana e nos mercados globais de commodities.",
+      "sintese_nerd": "O bombardeio ordenado pelos EUA contra instalações militares em Havana e a invocação da Doutrina Monroe por Donald Trump tensionam as relações hemisféricas, gerando reações de repúdio internacional e volatilidade nos mercados financeiros globais. Embora o petróleo tenha fechado em baixa momentânea, o redesenho da política externa americana eleva o risco geopolítico na América Latina e altera o tabuleiro diplomático brasileiro.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
+    },
+    {
+      "slug": "declaracoes-trump-taiwan-cadeia-de-chips",
+      "titulo_tema": "Mudança na postura dos EUA sobre Taiwan e impactos na cadeia global de semicondutores",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2026-12-30T22:32:35Z",
+      "palavras_chave_busca": [
+        "taiwan",
+        "china",
+        "donald trump",
+        "semicondutores",
+        "xangai",
+        "pequim",
+        "geopolitica global"
+      ],
+      "gatilho_vitrine": "Agrupar matérias sobre a guinada nas declarações de Washington acerca da soberania de Taiwan e as consequências para a indústria tecnológica mundial.",
+      "sintese_nerd": "A declaração de Donald Trump tratando Taiwan como parte da China rompe com décadas de ambiguidade estratégica norte-americana, sacudindo os mercados de tecnologia e as bolsas em Wall Street. A reconfiguração dessa aliança altera diretamente a geopolítica dos semicondutores e ameaça a estabilidade das cadeias globais de suprimento.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
+    },
+    {
+      "slug": "onda-de-calor-extremo-brasil-2026",
+      "titulo_tema": "Onda de calor extremo afeta centenas de municípios e altera eventos no Brasil",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-29T22:32:35Z",
       "palavras_chave_busca": [
-        "carf",
-        "petrobras",
-        "repetro-sped",
-        "tributário",
-        "direito fiscal"
-      ]
+        "onda de calor",
+        "inmet",
+        "sao silvestre",
+        "mudancas climaticas",
+        "saude publica",
+        "brasil"
+      ],
+      "gatilho_vitrine": "Destacar o impacto socioeconômico e logístico das temperaturas recordes e alertas de saúde pública nas principais cidades brasileiras.",
+      "sintese_nerd": "Com centenas de municípios sob alerta severo de calor e termometros batendo recordes, o Brasil enfrenta desafios operacionais e de saúde pública que forçam mudanças em grandes eventos, como a antecipação da Corrida de São Silvestre. A repetição desses episódios extremos pressiona a infraestrutura urbana e exige planejamento governamental frente aos impactos climáticos.",
+      "data_publicacao": "2026-12-28T22:32:35Z",
+      "updated_at": "2026-12-28T22:32:35Z"
     }
   ],
   "noticias_quentes": [
     {
       "slug": "eua-lancam-ataque-militar-contra-cuba-anuncia-trump",
-      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "impacto_pratico": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "CU",
-        "BR"
-      ],
-      "urgencia_score": 100,
-      "relevancia_score": 100,
-      "nivel_confianca": "alta",
       "ttl_horas": 12,
-      "horas_em_destaque": 24,
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "Agência Senado",
-        "Al Jazeera",
-        "G1 Mundo",
-        "Canal Meio"
-      ],
+      "expires_at": "2026-12-29T08:48:40Z",
+      "updated_at": "2026-12-28T19:54:09Z",
       "fontes_urls": [
         "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo",
         "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
         "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
       ],
+      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
+      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
       "palavras_chave": [
         "Cuba",
         "Estados Unidos",
@@ -396,21 +351,36 @@
         "Geopolítica",
         "Ataque Militar"
       ],
+      "urgencia_score": 100,
       "data_publicacao": "2026-12-28T08:44:53Z",
+      "impacto_pratico": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "BBC News Brasil",
+        "Agência Senado",
+        "Al Jazeera",
+        "G1 Mundo",
+        "Canal Meio"
+      ],
+      "relevancia_score": 100,
+      "horas_em_destaque": 24,
+      "paises_envolvidos": [
+        "US",
+        "CU",
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as ferramentas de pressão geopolítica utilizadas em crises entre nações."
+          "motivo_conexao": "Contextualiza as ferramentas de pressão geopolítica utilizadas em crises entre nações.",
+          "titulo_existente": "O que é uma sanção internacional?"
         },
         {
-          "titulo_existente": "Política nos Estados Unidos",
           "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhamento da agenda externa e militar da administração Trump."
+          "motivo_conexao": "Acompanhamento da agenda externa e militar da administração Trump.",
+          "titulo_existente": "Política nos Estados Unidos"
         }
-      ],
-      "expires_at": "2026-12-29T08:48:40Z",
-      "updated_at": "2026-12-28T19:54:09Z"
+      ]
     },
     {
       "slug": "trump-recua-nao-assinara-lei-restringe-chips-china",
@@ -457,85 +427,6 @@
       ]
     },
     {
-      "slug": "fiocruz-projecao-casos-dengue-brasil-2027",
-      "categoria": "Ciencia_Clima",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T21:17:25Z",
-      "updated_at": "2026-12-27T21:17:25Z",
-      "fontes_urls": [
-        "https://www.poder360.com.br/poder-saude/brasil-pode-ter-866-mil-casos-de-dengue-em-2027-estima-fiocruz/"
-      ],
-      "resumo_pulso": "Segundo levantamento divulgado pelo Poder360 com base em estimativas da Fiocruz, o Brasil poderá registrar cerca de 866 mil casos de dengue na próxima temporada. A projeção considera fatores sazonais e o possível impacto do fenômeno climático El Niño sobre a proliferação do vetor.",
-      "titulo_curto": "Saúde: Fiocruz estima até 866 mil casos de dengue no Brasil em 2027",
-      "palavras_chave": [
-        "Fiocruz",
-        "dengue",
-        "saúde pública",
-        "El Niño",
-        "Brasil"
-      ],
-      "urgencia_score": 80,
-      "data_publicacao": "2026-12-27T21:13:51Z",
-      "impacto_pratico": "Alerta preventivo para redes de saúde pública e sistemas de atendimento aos cidadãos nos estados afetados.",
-      "nivel_confianca": "media",
-      "veiculos_origem": [
-        "Poder360"
-      ],
-      "relevancia_score": 85,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Relaciona-se com as políticas públicas de saúde e prevenção epidemiológica.",
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
-        }
-      ]
-    },
-    {
-      "slug": "jogadora-leticia-villar-libertada-russia-brasil",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-28T21:17:25Z",
-      "updated_at": "2026-12-27T21:17:25Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
-        "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml"
-      ],
-      "resumo_pulso": "Segundo apuração da BBC News Brasil e do G1, a jogadora de futebol de areia Letícia Villar retornou ao Brasil após permanecer presa na Rússia desde julho de 2025. A libertação ocorreu no âmbito de um acordo de troca de prisioneiros que envolveu a extradição de um suposto espião russo.",
-      "titulo_curto": "Geopolítica: Jogadora brasileira Letícia Villar retorna ao Brasil após acordo de troca de presos com a Rússia",
-      "palavras_chave": [
-        "Letícia Villar",
-        "Rússia",
-        "Brasil",
-        "extradição",
-        "diplomacia"
-      ],
-      "urgencia_score": 88,
-      "data_publicacao": "2026-12-27T20:53:49Z",
-      "impacto_pratico": "Desfecho diplomático e logístico para a repatriação de cidadãos brasileiros detidos no exterior.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "G1 Política"
-      ],
-      "relevancia_score": 90,
-      "horas_em_destaque": 12,
-      "paises_envolvidos": [
-        "BR",
-        "RU"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as articulações diplomáticas e governamentais do Planalto em negociações internacionais.",
-          "titulo_existente": "Política no Brasil"
-        }
-      ]
-    },
-    {
       "slug": "lula-confirma-presenca-forum-davos-2027",
       "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 36,
@@ -571,102 +462,6 @@
           "motivo_conexao": "Acompanha as agendas internacionais e articulações governamentais do Planalto.",
           "titulo_existente": "Política no Brasil"
         }
-      ]
-    },
-    {
-      "slug": "carf-petrobras-repetro-sped-hotel-flutuante",
-      "categoria": "Economia_Comercio",
-      "ttl_horas": 36,
-      "expires_at": "2026-12-28T21:55:42Z",
-      "updated_at": "2026-12-27T09:55:42Z",
-      "fontes_urls": [
-        "https://www.jota.info/tributos/carf-permite-enquadrar-hotel-flutuante-no-repetro-sped-e-derruba-cobranca-contra-petrobras"
-      ],
-      "resumo_pulso": "Conforme apuração do JOTA Info, o Conselho Administrativo de Recursos Fiscais (CARF) proferiu decisão favorável à Petrobras, permitindo o enquadramento de uma unidade flutuante de hospedagem no regime aduaneiro especial Repetro-Sped. A deliberação derrubou a autuação fiscal movida pela Procuradoria-Geral da Fazenda Nacional, que defendia uma interpretação restritiva da regra.",
-      "titulo_curto": "Economia: CARF cancela cobrança tributária contra a Petrobras sobre embarcação no Repetro-Sped",
-      "palavras_chave": [
-        "CARF",
-        "Petrobras",
-        "Repetro-Sped",
-        "Tributário",
-        "Direito Fiscal"
-      ],
-      "urgencia_score": 78,
-      "data_publicacao": "2026-12-27T09:16:23Z",
-      "impacto_pratico": "Estabelece precedente relevante para a desoneração tributária de embarcações de apoio operacional no setor de petróleo e gás no Brasil.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
-      "relevancia_score": 81,
-      "horas_em_destaque": 6,
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Permite acompanhar o impacto de decisões fiscais e regulatórias sobre as maiores empresas de energia do país.",
-          "titulo_existente": "Economia no Brasil"
-        }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "inadimplencia-cartao-credito-rotativo-recorde-bc",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2026-12-31T12:29:21Z",
-      "updated_at": "2026-12-28T12:29:21Z",
-      "titulo_tema": "Inadimplência e rotativo do cartão de crédito batem recorde histórico no Brasil",
-      "sintese_nerd": "Os dados oficiais divulgados pelo Banco Central mostram o endividamento e a inadimplência das famílias em patamares recordes, com o uso do cartão de crédito rotativo alcançando a marca inédita de R$ 425 bilhões. Esse cenário reflete o aperto no custo de vida e juros elevados, pressionando a capacidade de consumo e exigindo atenção redobrada sobre a saúde financeira doméstica.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-28T12:29:21Z",
-      "gatilho_vitrine": "Posicionar na editoria de Economia as novas estatísticas de endividamento do Banco Central, conectando o avanço do rotativo ao orçamento das famílias.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 90,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "banco central",
-        "cartão de crédito",
-        "rotativo",
-        "inadimplência",
-        "endividamento",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "ataque-eua-cuba-reacao-brasil-geopolitica",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2026-12-30T12:29:21Z",
-      "updated_at": "2026-12-28T12:29:21Z",
-      "titulo_tema": "Ataque militar dos EUA a Cuba gera condenação do Brasil e tensão internacional",
-      "sintese_nerd": "O bombardeio realizado pelos Estados Unidos a uma instalação militar em Havana quebrou décadas de calmaria operacional direta, provocando forte reação de potências globais e condenação veementemente do Itamaraty por violação do direito internacional. O abalo geopolítico repercute diretamente nos mercados financeiros brasileiros, pressionando o dólar e elevando a aversão ao risco global.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-28T11:37:32Z",
-      "gatilho_vitrine": "Destacar na Vitrine IA a escalada militar no Caribe, reunindo reações diplomáticas globais, os impactos econômicos imediatos no câmbio e a resposta oficial do Palácio do Planalto.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 98,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "cuba",
-        "eua",
-        "donald trump",
-        "itamaraty",
-        "governo lula",
-        "direito internacional",
-        "havana"
       ]
     }
   ]
