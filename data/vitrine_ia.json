@@ -2,111 +2,227 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-29T07:13:22Z",
-  "batch_id": "20261229-0713",
+  "updatedAt": "2026-12-29T10:33:42Z",
+  "batch_id": "20261229-1033",
   "temas_ativos": [
     {
-      "slug": "escalada-eua-cuba-reacoes-internacionais-impactos-geopoliticos",
-      "titulo_tema": "Escalada militar dos EUA contra Cuba gera tensão diplomática global e reações da UE",
+      "slug": "russia-ataca-infraestrutura-energetica-ucrania-odesa-khmelnytskyi",
+      "titulo_tema": "Conflito: Ataque russo atinge infraestrutura de energia e instalações logísticas em Odesa e Khmelnytskyi",
+      "titulo_curto": "Conflito: Ataque russo atinge infraestrutura de energia e instalações logísticas em Odesa e Khmelnytskyi",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
-        "Politica",
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/radar",
-      "relevancia_score": 95,
+      "relevancia_score": 85,
+      "urgencia_score": 88,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-29T22:33:42Z",
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "infraestrutura energética",
+        "odesa",
+        "khmelnytskyi"
+      ],
+      "palavras_chave": [
+        "ucrânia",
+        "rússia",
+        "infraestrutura energética",
+        "odesa",
+        "khmelnytskyi"
+      ],
+      "gatilho_vitrine": "Segundo relatos da agência Ukrinform, novos ataques aéreos da Rússia danificaram gravemente a infraestrutura de energia e armazéns nas regiões ucranianas de Khmelnytskyi e Odesa. As avarias na rede elétrica provocam severo impacto logístico e riscos de segurança para cidadãos e viajantes locais, além de ameaçar o fornecimento de serviços básicos. Equipes de emergência trabalham para conter os danos e estabilizar o fornecimento regional.",
+      "resumo_pulso": "Segundo relatos da agência Ukrinform, novos ataques aéreos da Rússia danificaram gravemente a infraestrutura de energia e armazéns nas regiões ucranianas de Khmelnytskyi e Odesa. As avarias na rede elétrica provocam severo impacto logístico e riscos de segurança para cidadãos e viajantes locais, além de ameaçar o fornecimento de serviços básicos. Equipes de emergência trabalham para conter os danos e estabilizar o fornecimento regional.",
+      "sintese_nerd": "Interrupções no fornecimento de eletricidade e potenciais bloqueios em rotas de transporte e viagens na região de Odesa e Khmelnytskyi.",
+      "impacto_pratico": "Interrupções no fornecimento de eletricidade e potenciais bloqueios em rotas de transporte e viagens na região de Odesa e Khmelnytskyi.",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4199870-russia-strikes-energy-infrastructure-in-khmelnytskyi-region.html",
+        "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html"
+      ],
+      "data_publicacao": "2026-12-29T09:50:00Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
+    {
+      "slug": "endividamento-familias-brasil-bc-previsao-credito",
+      "titulo_tema": "Economia: Endividamento das famílias brasileiras atinge 81,8% e BC reduz projeção de crédito",
+      "titulo_curto": "Economia: Endividamento das famílias brasileiras atinge 81,8% e BC reduz projeção de crédito",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 88,
+      "urgencia_score": 78,
+      "ttl_horas": 18,
+      "expires_at": "2026-12-30T04:33:42Z",
+      "palavras_chave_busca": [
+        "endividamento",
+        "banco central",
+        "crédito",
+        "economia brasileira"
+      ],
+      "palavras_chave": [
+        "endividamento",
+        "banco central",
+        "crédito",
+        "economia brasileira"
+      ],
+      "gatilho_vitrine": "Segundo reportado pelo portal Poder360 com base em indicadores econômicos, a taxa de endividamento das famílias no Brasil alcançou 81,8% no encerramento do ano. O Banco Central ajustou para baixo as projeções para a expansão do crédito, refletindo maior cautela das instituições financeiras diante do orçamento familiar apertado.",
+      "resumo_pulso": "Segundo reportado pelo portal Poder360 com base em indicadores econômicos, a taxa de endividamento das famílias no Brasil alcançou 81,8% no encerramento do ano. O Banco Central ajustou para baixo as projeções para a expansão do crédito, refletindo maior cautela das instituições financeiras diante do orçamento familiar apertado.",
+      "sintese_nerd": "Famílias enfrentam maior comprometimento da renda com dívidas e restrição ao crédito bancário.",
+      "impacto_pratico": "Famílias enfrentam maior comprometimento da renda com dívidas e restrição ao crédito bancário.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-economia/endividamento-sobe-em-2026-enquanto-bc-reduz-previsao-para-credito/"
+      ],
+      "data_publicacao": "2026-12-29T09:00:57Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
+    {
+      "slug": "licenca-paternidade-ampliada-10-dias-brasil",
+      "titulo_tema": "Trabalho: Licença-paternidade de 10 dias entra em vigor nesta semana no Brasil",
+      "titulo_curto": "Trabalho: Licença-paternidade de 10 dias entra em vigor nesta semana no Brasil",
+      "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Cultura",
+      "categoria": "Sociedade_Cultura",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/cultura",
+      "relevancia_score": 90,
+      "urgencia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-30T10:33:42Z",
+      "palavras_chave_busca": [
+        "licença-paternidade",
+        "legislação trabalhista",
+        "brasil",
+        "clt"
+      ],
+      "palavras_chave": [
+        "licença-paternidade",
+        "legislação trabalhista",
+        "brasil",
+        "clt"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Política, começa a valer nesta sexta-feira (1º) a ampliação da licença-paternidade no Brasil, aumentando o período de afastamento remunerado de 5 para 10 dias. A medida beneficia trabalhadores formais com filhos recém-nascidos ou adotados, com previsão legislativa para ampliação futura até 20 dias.",
+      "resumo_pulso": "Conforme apuração do G1 Política, começa a valer nesta sexta-feira (1º) a ampliação da licença-paternidade no Brasil, aumentando o período de afastamento remunerado de 5 para 10 dias. A medida beneficia trabalhadores formais com filhos recém-nascidos ou adotados, com previsão legislativa para ampliação futura até 20 dias.",
+      "sintese_nerd": "Trabalhadores celetistas passam a ter direito a 10 dias seguidos de licença sem prejuízo de salário ao se tornarem pais.",
+      "impacto_pratico": "Trabalhadores celetistas passam a ter direito a 10 dias seguidos de licença sem prejuízo de salário ao se tornarem pais.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml"
+      ],
+      "data_publicacao": "2026-12-29T08:00:00Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
+    {
+      "slug": "tensao-eua-cuba-impacto-geopolitico-global",
+      "status": "novo",
       "ttl_horas": 48,
-      "expires_at": "2026-12-31T07:13:22Z",
+      "expires_at": "2026-12-31T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Escalada militar dos EUA contra Cuba gera protestos globais e resposta da UE",
+      "sintese_nerd": "A ofensiva militar dos Estados Unidos contra Cuba deflagrou uma crise diplomática de grandes proporções, mobilizando protestos internacionais e uma condenação formal de 26 países da União Europeia. O cenário altera o tabuleiro geopolítico americano na América Latina e pressiona mercados emergentes dependentes da estabilidade regional.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Destacar análises sobre a crise diplomática e os reflexos econômicos e políticos das ações militares americanas no Caribe.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
       "palavras_chave_busca": [
         "cuba",
         "eua",
-        "marco rubio",
-        "miguel diaz-canel",
         "uniao europeia",
-        "striches militares",
-        "geopolitica"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a crise diplomática entre Washington e Havana, abordando as justificativas da Casa Blanca, as críticas europeias e os reflexos nos mercados globais.",
-      "sintese_nerd": "A ofensiva militar dos Estados Unidos contra Cuba e a defesa da intervenção por Marco Rubio acirraram as tensões hemisféricas, provocando duras críticas da União Europeia e mobilizações populares em Havana. Apesar do choque geopolítico inicial, os mercados asiáticos mantiveram resiliência, demonstrando cautela dos investidores frente ao risco de contágio regional.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
+        "kaja kallas",
+        "miguel diaz-canel",
+        "geopolitica",
+        "sancoes"
+      ]
     },
     {
-      "slug": "seguranca-energetica-estreito-hormuz-ataque-navio-qatari",
-      "titulo_tema": "Ataque a petroleiro no Estreito de Ormuz acende alerta na segurança energética global",
+      "slug": "tensao-no-oriente-medio-hormuz-e-crise-energetica",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-30T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Ataques no Estreito de Ormuz elevam riscos ao fornecimento global de gás e petróleo",
+      "sintese_nerd": "O ataque a um transportador de gás qatari no Estreito de Ormuz, somado às declarações do Irã contra os EUA, acende o alerta máximo para o escoamento global de energia. A instabilidade nessa rota vital ameaça encarecer o petróleo e derivados internacionalmente, gerando pressões inflacionárias repassadas a economias importadoras.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Conectar incidentes com navios petroleiros e gaseiros no Oriente Médio às flutuações futuras nos preços globais de energia e combustíveis.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-30T19:13:22Z",
       "palavras_chave_busca": [
         "estreito de ormuz",
+        "iran",
         "gas natural",
-        "qatar",
-        "seguranca energetica",
-        "oriente medio",
-        "petroleo"
-      ],
-      "gatilho_vitrine": "Monitorar desdobramentos de segurança marítima no Oriente Médio e possíveis pressões sobre os preços globais de commodities e combustíveis.",
-      "sintese_nerd": "O ataque a um transportador de gás qatari no Estreito de Ormuz eleva o risco geopolítico nas rotas vitais de suprimento de energia para o mercado internacional. Qualquer interrupção prolongada nessa rota estratégica tem potencial imediato de pressionar a inflação global de energia.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
+        "petroleo",
+        "energetico",
+        "geopolitica"
+      ]
     },
     {
-      "slug": "efeito-zelig-impacto-ia-aprendizado-educacao",
-      "titulo_tema": "O 'Efeito Zelig': O desafio da inteligência artificial na retenção de conhecimento dos estudantes",
+      "slug": "efeito-zelig-inteligencia-artificial-educacao",
       "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 85,
       "ttl_horas": 72,
-      "expires_at": "2027-01-01T07:13:22Z",
+      "expires_at": "2027-01-01T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Efeito Zelig: O desafio da perda de habilidades humanas na era da inteligência artificial",
+      "sintese_nerd": "O fenômeno comportamental conhecido como 'Efeito Zelig' evidencia que estudantes e profissionais mascaram lacunas de conhecimento técnico por meio do uso automatizado de inteligência artificial generativa. A ausência de pensamento crítico autônomo ameaça a formação de capital humano qualificado a médio prazo.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Explorar os debates contemporâneos sobre a dependência excessiva de ferramentas de IA no aprendizado e no mercado de trabalho.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
       "palavras_chave_busca": [
         "inteligencia artificial",
         "educacao",
         "efeito zelig",
-        "estudantes",
-        "tecnologia",
-        "aprendizado"
-      ],
-      "gatilho_vitrine": "Exibir ensaios e debates contemporâneos sobre o impacto da dependência de ferramentas de IA generativa no desenvolvimento cognitivo e educacional.",
-      "sintese_nerd": "O fenômeno do 'Efeito Zelig' evidencia como a delegação de tarefas cognitivas a IAs generativas pode criar uma fachada de excelência acadêmica desacompanhada de retenção real de conhecimento. O desafio central para a educação contemporânea passa a ser a reformulação de métodos de avaliação frente à automação intelectual.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
-    },
-    {
-      "slug": "fim-notificacoes-correio-multas-transito-cnh-digital-2027",
-      "titulo_tema": "Multas de trânsito em 2027: Avisos via aplicativo substituem envios pelos Correios",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 80,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-31T07:13:22Z",
-      "palavras_chave_busca": [
-        "multas de transito",
-        "cnh do brasil",
-        "sistema de notificacao eletronica",
-        "leis de transito",
-        "servicos digitais"
-      ],
-      "gatilho_vitrine": "Informar o público sobre as mudanças operacionais e legislativas na comunicação de infrações de trânsito no Brasil a partir de 2027.",
-      "sintese_nerd": "A transição das notificações de multas físicas para o formato digital integrado ao aplicativo CNH do Brasil moderniza a administração pública e reduz custos operacionais. A mudança exige atenção redobrada dos motoristas quanto à atualização e ao monitoramento de seus cadastros eletrônicos.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
+        "trabalho",
+        "sociedade",
+        "tecnologia"
+      ]
     },
     {
       "slug": "eua-bombardeiam-instalacoes-militares-cuba",
@@ -268,61 +384,6 @@
       ]
     },
     {
-      "slug": "eua-lancam-ataque-militar-contra-cuba-anuncia-trump",
-      "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-29T08:48:40Z",
-      "updated_at": "2026-12-28T19:54:09Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo",
-        "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
-      ],
-      "titulo_tema": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "sintese_nerd": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
-      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "cuba",
-        "estados unidos",
-        "donald trump",
-        "geopolítica",
-        "ataque militar"
-      ],
-      "urgencia_score": 100,
-      "data_publicacao": "2026-12-28T08:44:53Z",
-      "gatilho_vitrine": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "impacto_pratico": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "Agência Senado",
-        "Al Jazeera",
-        "G1 Mundo",
-        "Canal Meio"
-      ],
-      "relevancia_score": 100,
-      "paises_envolvidos": [
-        "US",
-        "CU",
-        "BR"
-      ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "cuba",
-        "estados unidos",
-        "donald trump",
-        "geopolítica",
-        "ataque militar"
-      ]
-    },
-    {
       "slug": "lula-confirma-presenca-forum-davos-2027",
       "status": "novo",
       "categoria": "Geopolitica_Relacoes",
@@ -369,112 +430,120 @@
       ]
     }
   ],
-  "temas_curadoria": [
-    {
-      "slug": "escalada-eua-cuba-reacoes-internacionais-impactos-geopoliticos",
-      "titulo_tema": "Escalada militar dos EUA contra Cuba gera tensão diplomática global e reações da UE",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Politica",
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-31T07:13:22Z",
-      "palavras_chave_busca": [
-        "cuba",
-        "eua",
-        "marco rubio",
-        "miguel diaz-canel",
-        "uniao europeia",
-        "striches militares",
-        "geopolitica"
-      ],
-      "gatilho_vitrine": "Destacar análises sobre a crise diplomática entre Washington e Havana, abordando as justificativas da Casa Blanca, as críticas europeias e os reflexos nos mercados globais.",
-      "sintese_nerd": "A ofensiva militar dos Estados Unidos contra Cuba e a defesa da intervenção por Marco Rubio acirraram as tensões hemisféricas, provocando duras críticas da União Europeia e mobilizações populares em Havana. Apesar do choque geopolítico inicial, os mercados asiáticos mantiveram resiliência, demonstrando cautela dos investidores frente ao risco de contágio regional.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
-    },
-    {
-      "slug": "seguranca-energetica-estreito-hormuz-ataque-navio-qatari",
-      "titulo_tema": "Ataque a petroleiro no Estreito de Ormuz acende alerta na segurança energética global",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 90,
-      "ttl_horas": 36,
-      "expires_at": "2026-12-30T19:13:22Z",
-      "palavras_chave_busca": [
-        "estreito de ormuz",
-        "gas natural",
-        "qatar",
-        "seguranca energetica",
-        "oriente medio",
-        "petroleo"
-      ],
-      "gatilho_vitrine": "Monitorar desdobramentos de segurança marítima no Oriente Médio e possíveis pressões sobre os preços globais de commodities e combustíveis.",
-      "sintese_nerd": "O ataque a um transportador de gás qatari no Estreito de Ormuz eleva o risco geopolítico nas rotas vitais de suprimento de energia para o mercado internacional. Qualquer interrupção prolongada nessa rota estratégica tem potencial imediato de pressionar a inflação global de energia.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
-    },
-    {
-      "slug": "efeito-zelig-impacto-ia-aprendizado-educacao",
-      "titulo_tema": "O 'Efeito Zelig': O desafio da inteligência artificial na retenção de conhecimento dos estudantes",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Cultura",
-      "categorias_cruzadas": [],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 85,
-      "ttl_horas": 72,
-      "expires_at": "2027-01-01T07:13:22Z",
-      "palavras_chave_busca": [
-        "inteligencia artificial",
-        "educacao",
-        "efeito zelig",
-        "estudantes",
-        "tecnologia",
-        "aprendizado"
-      ],
-      "gatilho_vitrine": "Exibir ensaios e debates contemporâneos sobre o impacto da dependência de ferramentas de IA generativa no desenvolvimento cognitivo e educacional.",
-      "sintese_nerd": "O fenômeno do 'Efeito Zelig' evidencia como a delegação de tarefas cognitivas a IAs generativas pode criar uma fachada de excelência acadêmica desacompanhada de retenção real de conhecimento. O desafio central para a educação contemporânea passa a ser a reformulação de métodos de avaliação frente à automação intelectual.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
-    },
-    {
-      "slug": "fim-notificacoes-correio-multas-transito-cnh-digital-2027",
-      "titulo_tema": "Multas de trânsito em 2027: Avisos via aplicativo substituem envios pelos Correios",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 80,
-      "ttl_horas": 48,
-      "expires_at": "2026-12-31T07:13:22Z",
-      "palavras_chave_busca": [
-        "multas de transito",
-        "cnh do brasil",
-        "sistema de notificacao eletronica",
-        "leis de transito",
-        "servicos digitais"
-      ],
-      "gatilho_vitrine": "Informar o público sobre as mudanças operacionais e legislativas na comunicação de infrações de trânsito no Brasil a partir de 2027.",
-      "sintese_nerd": "A transição das notificações de multas físicas para o formato digital integrado ao aplicativo CNH do Brasil moderniza a administração pública e reduz custos operacionais. A mudança exige atenção redobrada dos motoristas quanto à atualização e ao monitoramento de seus cadastros eletrônicos.",
-      "data_publicacao": "2026-12-29T07:13:22Z",
-      "updated_at": "2026-12-29T07:13:22Z"
-    }
-  ],
   "noticias_quentes": [
+    {
+      "slug": "russia-ataca-infraestrutura-energetica-ucrania-odesa-khmelnytskyi",
+      "titulo_curto": "Conflito: Ataque russo atinge infraestrutura de energia e instalações logísticas em Odesa e Khmelnytskyi",
+      "resumo_pulso": "Segundo relatos da agência Ukrinform, novos ataques aéreos da Rússia danificaram gravemente a infraestrutura de energia e armazéns nas regiões ucranianas de Khmelnytskyi e Odesa. As avarias na rede elétrica provocam severo impacto logístico e riscos de segurança para cidadãos e viajantes locais, além de ameaçar o fornecimento de serviços básicos. Equipes de emergência trabalham para conter os danos e estabilizar o fornecimento regional.",
+      "impacto_pratico": "Interrupções no fornecimento de eletricidade e potenciais bloqueios em rotas de transporte e viagens na região de Odesa e Khmelnytskyi.",
+      "categoria": "Geopolitica_Relacoes",
+      "paises_envolvidos": [
+        "UA",
+        "RU"
+      ],
+      "urgencia_score": 88,
+      "relevancia_score": 85,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 6,
+      "veiculos_origem": [
+        "Ukrinform"
+      ],
+      "fontes_urls": [
+        "https://www.ukrinform.net/rubric-ato/4199870-russia-strikes-energy-infrastructure-in-khmelnytskyi-region.html",
+        "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html"
+      ],
+      "palavras_chave": [
+        "Ucrânia",
+        "Rússia",
+        "Infraestrutura Energética",
+        "Odesa",
+        "Khmelnytskyi"
+      ],
+      "data_publicacao": "2026-12-29T09:50:00Z",
+      "links_internos_relacionados": [],
+      "expires_at": "2026-12-29T22:33:42Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
+    {
+      "slug": "endividamento-familias-brasil-bc-previsao-credito",
+      "titulo_curto": "Economia: Endividamento das famílias brasileiras atinge 81,8% e BC reduz projeção de crédito",
+      "resumo_pulso": "Segundo reportado pelo portal Poder360 com base em indicadores econômicos, a taxa de endividamento das famílias no Brasil alcançou 81,8% no encerramento do ano. O Banco Central ajustou para baixo as projeções para a expansão do crédito, refletindo maior cautela das instituições financeiras diante do orçamento familiar apertado.",
+      "impacto_pratico": "Famílias enfrentam maior comprometimento da renda com dívidas e restrição ao crédito bancário.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 78,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 18,
+      "horas_em_destaque": 8,
+      "veiculos_origem": [
+        "Poder360"
+      ],
+      "fontes_urls": [
+        "https://www.poder360.com.br/poder-economia/endividamento-sobe-em-2026-enquanto-bc-reduz-previsao-para-credito/"
+      ],
+      "palavras_chave": [
+        "Endividamento",
+        "Banco Central",
+        "Crédito",
+        "Economia Brasileira"
+      ],
+      "data_publicacao": "2026-12-29T09:00:57Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Entenda as dinâmicas de inflação, crédito e orçamento doméstico no Brasil."
+        },
+        {
+          "titulo_existente": "O que é inflação?",
+          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-inflacao",
+          "motivo_conexao": "Compreenda como o poder de compra e o custo do crédito afetam o endividamento."
+        }
+      ],
+      "expires_at": "2026-12-30T04:33:42Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
+    {
+      "slug": "licenca-paternidade-ampliada-10-dias-brasil",
+      "titulo_curto": "Trabalho: Licença-paternidade de 10 dias entra em vigor nesta semana no Brasil",
+      "resumo_pulso": "Conforme apuração do G1 Política, começa a valer nesta sexta-feira (1º) a ampliação da licença-paternidade no Brasil, aumentando o período de afastamento remunerado de 5 para 10 dias. A medida beneficia trabalhadores formais com filhos recém-nascidos ou adotados, com previsão legislativa para ampliação futura até 20 dias.",
+      "impacto_pratico": "Trabalhadores celetistas passam a ter direito a 10 dias seguidos de licença sem prejuízo de salário ao se tornarem pais.",
+      "categoria": "Sociedade_Cultura",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 82,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml"
+      ],
+      "palavras_chave": [
+        "Licença-paternidade",
+        "Legislação trabalhista",
+        "Brasil",
+        "CLT"
+      ],
+      "data_publicacao": "2026-12-29T08:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Política no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanhe as decisões legislativas e sanções do Poder Executivo relativas a direitos sociais."
+        }
+      ],
+      "expires_at": "2026-12-30T10:33:42Z",
+      "updated_at": "2026-12-29T10:33:42Z"
+    },
     {
       "slug": "eua-bombardeiam-instalacoes-militares-cuba",
       "categoria": "Geopolitica_Relacoes",
@@ -610,57 +679,6 @@
       ]
     },
     {
-      "slug": "eua-lancam-ataque-militar-contra-cuba-anuncia-trump",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-29T08:48:40Z",
-      "updated_at": "2026-12-28T19:54:09Z",
-      "fontes_urls": [
-        "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo",
-        "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us"
-      ],
-      "resumo_pulso": "O governo de Cuba rompeu formalmente as relações diplomáticas com os Estados Unidos após a operação militar de precisão realizada por Washington contra instalações na ilha. O presidente Donald Trump ameaçou novas ofensivas caso Havana retalie, enquanto o Senado brasileiro e líderes internacionais pedem cautela e buscam canais de diálogo para evitar uma escalada regional.",
-      "titulo_curto": "Geopolítica: Cuba rompe relações diplomáticas com EUA após ataques militares",
-      "palavras_chave": [
-        "Cuba",
-        "Estados Unidos",
-        "Donald Trump",
-        "Geopolítica",
-        "Ataque Militar"
-      ],
-      "urgencia_score": 100,
-      "data_publicacao": "2026-12-28T08:44:53Z",
-      "impacto_pratico": "Aumento da tensão no Caribe e risco de instabilidade no tráfego marítimo regional; ruptura diplomática suspende canais oficiais de comunicação entre os dois países.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "BBC News Brasil",
-        "Agência Senado",
-        "Al Jazeera",
-        "G1 Mundo",
-        "Canal Meio"
-      ],
-      "relevancia_score": 100,
-      "horas_em_destaque": 24,
-      "paises_envolvidos": [
-        "US",
-        "CU",
-        "BR"
-      ],
-      "links_internos_relacionados": [
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Contextualiza as ferramentas de pressão geopolítica utilizadas em crises entre nações.",
-          "titulo_existente": "O que é uma sanção internacional?"
-        },
-        {
-          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
-          "motivo_conexao": "Acompanhamento da agenda externa e militar da administração Trump.",
-          "titulo_existente": "Política nos Estados Unidos"
-        }
-      ]
-    },
-    {
       "slug": "lula-confirma-presenca-forum-davos-2027",
       "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 36,
@@ -696,6 +714,88 @@
           "motivo_conexao": "Acompanha as agendas internacionais e articulações governamentais do Planalto.",
           "titulo_existente": "Política no Brasil"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "tensao-eua-cuba-impacto-geopolitico-global",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2026-12-31T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Escalada militar dos EUA contra Cuba gera protestos globais e resposta da UE",
+      "sintese_nerd": "A ofensiva militar dos Estados Unidos contra Cuba deflagrou uma crise diplomática de grandes proporções, mobilizando protestos internacionais e uma condenação formal de 26 países da União Europeia. O cenário altera o tabuleiro geopolítico americano na América Latina e pressiona mercados emergentes dependentes da estabilidade regional.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Destacar análises sobre a crise diplomática e os reflexos econômicos e políticos das ações militares americanas no Caribe.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "cuba",
+        "eua",
+        "uniao europeia",
+        "kaja kallas",
+        "miguel diaz-canel",
+        "geopolitica",
+        "sancoes"
+      ]
+    },
+    {
+      "slug": "tensao-no-oriente-medio-hormuz-e-crise-energetica",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-30T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Ataques no Estreito de Ormuz elevam riscos ao fornecimento global de gás e petróleo",
+      "sintese_nerd": "O ataque a um transportador de gás qatari no Estreito de Ormuz, somado às declarações do Irã contra os EUA, acende o alerta máximo para o escoamento global de energia. A instabilidade nessa rota vital ameaça encarecer o petróleo e derivados internacionalmente, gerando pressões inflacionárias repassadas a economias importadoras.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Conectar incidentes com navios petroleiros e gaseiros no Oriente Médio às flutuações futuras nos preços globais de energia e combustíveis.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "estreito de ormuz",
+        "iran",
+        "gas natural",
+        "petroleo",
+        "energetico",
+        "geopolitica"
+      ]
+    },
+    {
+      "slug": "efeito-zelig-inteligencia-artificial-educacao",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2027-01-01T07:41:05Z",
+      "updated_at": "2026-12-29T07:41:05Z",
+      "titulo_tema": "Efeito Zelig: O desafio da perda de habilidades humanas na era da inteligência artificial",
+      "sintese_nerd": "O fenômeno comportamental conhecido como 'Efeito Zelig' evidencia que estudantes e profissionais mascaram lacunas de conhecimento técnico por meio do uso automatizado de inteligência artificial generativa. A ausência de pensamento crítico autônomo ameaça a formação de capital humano qualificado a médio prazo.",
+      "rota_editoria": "/cultura",
+      "data_publicacao": "2026-12-29T07:41:05Z",
+      "gatilho_vitrine": "Explorar os debates contemporâneos sobre a dependência excessiva de ferramentas de IA no aprendizado e no mercado de trabalho.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 82,
+      "categoria_primaria": "Cultura",
+      "categorias_cruzadas": [
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "inteligencia artificial",
+        "educacao",
+        "efeito zelig",
+        "trabalho",
+        "sociedade",
+        "tecnologia"
       ]
     }
   ]
