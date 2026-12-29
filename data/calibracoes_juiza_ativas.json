@@ -1,46 +1,44 @@
 {
-  "batch_data": "2026-12-27",
-  "gerado_em": "2026-12-27T13:50:08.314374+00:00",
-  "modelo_juiza": "gemini-3.5-flash-lite",
+  "batch_data": "2026-12-29",
+  "gerado_em": "2026-12-29T15:22:56.882646+00:00",
+  "modelo_juiza": "gemini-3.5-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade Absoluta a Infraestrutura Crítica e Água",
-      "instrucao_prompt": "Sempre que houver conflitos afetando redes de energia, estações de tratamento de água ou aeroportos, coloque o impacto logístico e de segurança para cidadãos e viajantes no primeiro parágrafo.",
+      "titulo_regra": "Filtro de Relevancia Global RoM",
+      "instrucao_prompt": "Rejeitar noticias de politica ou judiciario exclusivamente domesticos que nao possuam impacto em fronteiras, cambio, turismo ou diplomacia internacional. Focar o radar em acontecimentos de alcance global.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Cobertura da Troca de Prisioneiros Leste Europeu",
+      "instrucao_prompt": "Priorizar a apuracao dos detalhes operacionais e termos da troca de 1.400 prisioneiros entre Russia e Ucrania agendada para 30 e 31 de dezembro em Belarus.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Clichês Formais",
-      "instrucao_prompt": "Evite expressões desgastadas como 'Em um mundo cada vez mais globalizado', 'Cenário nebuloso' e 'Resta saber'. Prefira análises diretas baseadas em causa e consequência.",
+      "titulo_regra": "Ponte Obrigatoria entre Geopolitica e Viagens",
+      "instrucao_prompt": "Em analises economicas e politicas, incluir sempre a secao ou paragrafo demonstrando o impacto pratico para o leitor viajante (moedas, rotas de aviacao e seguranca).",
       "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "O impacto humanitário e hídrico dos novos bombardeios no sul da Síria para corredores de viagem.",
-    "O planejamento turístico e cultural em torno do megamuseu da civilização que a Índia inaugura em 2027.",
-    "A reabertura do Aeroporto do Campo de Marte e seu reflexo na aviação executiva e regional brasileira.",
-    "Monitoramento das hidrovias sul-americanas diante do recorde histórico do Rio Paraguai."
+    "Troca de 1.400 prisioneiros Rússia-Ucrânia: O impacto diplomático e a mediação nas vésperas do ano novo.",
+    "Conselho de Segurança da ONU em ebulição: A disputa diplomática global após a ação militar dos EUA em Havana.",
+    "Alertas de viagem e rotas marítimas no Caribe: O impacto prático da tensão EUA-Cuba para cruzeiros e voos na região."
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
-      "categoria": "Geopolítica",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pela capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
-      "justificativa_excelencia": "Demonstra rigor factual estrito, multiplicidade de fontes internacionais confiáveis e conexão direta com a segurança operacional de rotas de viagem."
-    },
-    {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Clima e Mobilidade: Rio Paraguai atinge recorde histórico de 9,09 metros e provoca desalojamentos em Assunção",
-      "categoria": "Clima e Meio Ambiente",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações do InfoMoney e autoridades locais, o nível do rio Paraguai chegou a 9,09 metros na capital paraguaia, configurando enchente histórica e forçando a declaração de estado de desastre climático em nível nacional. A cheia extrema afeta rotas logísticas e comunidades ribeirinhas na bacia hidrográfica da região.",
-      "justificativa_excelencia": "Modelo de jornalismo pragmático que une dados meteorológicos precisos com o impacto logístico regional para o ecossistema sul-americano."
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Ataque militar dos EUA a Cuba reacende tensões e pressiona rotas estratégicas no Caribe",
+      "categoria": "Geopolítica e Logística",
+      "nota_isencao": 94,
+      "texto_exemplo": "O bombardeio realizado por forças dos Estados Unidos que atingiu instalações no porto de Havana na madrugada de 28 de dezembro de 2026 impõe riscos imediatos à infraestrutura crítica, à segurança de viajantes e às rotas logísticas essenciais na região do Caribe...",
+      "justificativa_excelencia": "Demonstra perfeita aderencia a identidade do Rodando o Mundo ao conectar a crise geopolitica com o impacto logistico, aéreo e maritimo no Caribe."
     }
   ]
 }

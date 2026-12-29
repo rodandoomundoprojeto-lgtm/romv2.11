@@ -1,260 +1,168 @@
 {
-  "batch_data": "2026-12-27",
-  "modelo_juiza": "gemini-3.5-flash-lite",
-  "total_avaliados": 18,
-  "media_isencao": 86.5,
-  "media_qualidade_nerd": 84.2,
+  "batch_data": "2026-12-29",
+  "modelo_juiza": "gemini-3.5-flash",
+  "total_avaliados": 8,
+  "media_isencao": 90.5,
+  "media_qualidade_nerd": 74.5,
   "alucinacoes_detectadas": 0,
-  "cliches_detectados": 2,
+  "cliches_detectados": 1,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo encerra a auditoria do ciclo de 27 de dezembro de 2026 constatando um nível satisfatório de cobertura factual e assertividade nas linhas operacionais. A redação manteve rigor na apuração de crises geopolíticas complexas, como os desdobramentos de conflitos no Oriente Médio e na Europa Oriental. Contudo, detectou-se leve desvio na contextualização voltada ao impacto prático para o viajante e explorador, incorrendo ocasionalmente em repetições formais e clichês estilísticos. Determina-se a calibração imediata dos agentes para focar em pontos cegos fundamentais na Síria e na Ásia, elevando o padrão analítico do portal.",
+  "resumo_acordao": "Vistos, relatados e discutidos estes autos de auditoria editorial noturna, a IA Juiza observa um desempenho tecnicamente solido na cobertura do fato geopolitico central do dia — a crise desencadeada pelo ataque dos EUA a Cuba. As pecas jornalisticas e os rascunhos editoriais dedicados a esse evento demonstraram rigor factual elevado e excelente enquadramento de impacto logistico, geopolitico e de seguranca para viajantes e exploradores, mantendo a identidade distintiva do portal Rodando o Mundo.\n\nContudo, este Tribunal impoe ressalvas severas quanto ao desvio de foco observado no fluxo de noticias quentes domesticas. A inclusao de pautas exclusivamente burocraticas ou de intriga politica local sem qualquer conexao com a lente global do RoM enfraquece o valor posicional do portal. Ademais, a linha de frente operaria incorreu em ponto cego relevante ao ignorar o anuncio da historica troca de 1.400 prisioneiros de guerra entre Russia e Ucrania, evento de alcance geopolitico global indiscutivel.\n\nDiante do exposto, homologa-se o veredito de APROVADO COM RESSALVAS. Determina-se a imediata submissao das diretrizes de calibracao aos agentes operacionais para o ciclo que se inicia, priorizando o resgate do foco em geopolitica, impacto cambial e rotas internacionais, com a purga de pautas exclusivamente paroquiais.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "ukrania-ataques-russos-infraestrutura-energia-apagao",
+      "identificador": "russia-ataca-infraestrutura-energetica-ucrania-odesa-khmelnytskyi",
+      "nota_isencao": 90,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 75,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Boa precisao factual. Contudo, faltou aprofundar o impacto pratico no transito de fronteira e na seguranca de viajantes internacionais na regiao."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "endividamento-familias-brasil-bc-previsao-credito",
+      "nota_isencao": 88,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 60,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Materia burocratica de economia domestica sem a devida ponte para o impacto no poder de compra de viagens internacionais do leitor."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "licenca-paternidade-ampliada-10-dias-brasil",
+      "nota_isencao": 92,
+      "nota_factual": 95,
+      "nota_estilo_nerd": 50,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Cobertura precisa de legislacao trabalhista brasileira, porem desprovida de angulo geopolitico ou de mobilidade global. Baixa aderencia ao estilo RoM."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "eua-bombardeiam-instalacoes-militares-cuba",
+      "nota_isencao": 95,
+      "nota_factual": 98,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente cobertura de breaking news internacional, equilibrada e com alto valor geopolitico para o leitor global."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "moraes-nega-visita-silas-malafaia-bolsonaro",
+      "nota_isencao": 80,
+      "nota_factual": 90,
+      "nota_estilo_nerd": 40,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Fato estritamente politico-judiciario domestico de apelo factual irrelevante para a proposta de inteligencia geopolitica e viagens do RoM."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "lula-condena-ataques-eua-cuba-onu",
       "nota_isencao": 92,
       "nota_factual": 95,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente cobertura factual com fontes primárias sólidas, mantendo clareza sobre os danos estruturais na Ucrânia."
+      "parecer_resumido": "Boa sintese diplomatica, conectando a posicao da diplomacia brasileira no Conselho de Seguranca com o conflito no Caribe."
     },
     {
-      "origem_tipo": "noticia_quente",
-      "identificador": "servia-eleicoes-presidenciais-explosoes-fabrica",
-      "nota_isencao": 85,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa articulação internacional, embora pudesse aprofundar o impacto direto na mobilidade e rotas dos Bálcãs."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "carf-petrobras-repetro-sped-hotel-flutuante",
-      "nota_isencao": 90,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Tratamento tributário preciso fundamentado em veículo de alta credibilidade jurídica."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "beirute-aeroporto-suspende-voos-hezbollah",
-      "nota_isencao": 91,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 92,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Perfeita conexão com o impacto imediato em rotas aéreas e segurança para viajantes na região."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "advogado-ameacas-lula-preso-minas-gerais",
-      "nota_isencao": 88,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 78,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Factualmente correto, mas com baixa aderência ao perfil editorial voltado ao turismo e ecossistema global."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "republica-dominicana-apreende-combustivel-cuba-eua",
-      "nota_isencao": 89,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 86,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa visão geopolítica caribenha; faltou detalhar o reflexo na logística de cruzeiros e voos comerciais."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "polonia-espaco-aereo-violado-drone-russo",
-      "nota_isencao": 88,
-      "nota_factual": 89,
-      "nota_estilo_nerd": 84,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem sóbria de um tema sensível de defesa aérea na fronteira da OTAN."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "campo-de-marte-retoma-voos-comerciais-sp",
-      "nota_isencao": 95,
+      "origem_tipo": "coluna_editorial",
+      "identificador": "ataque-eua-cuba-reapercussoes-geopoliticas",
+      "nota_isencao": 94,
       "nota_factual": 96,
       "nota_estilo_nerd": 96,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente foco na aviação regional e novas rotas executivas/turísticas no Brasil."
+      "parecer_resumido": "Analise editorial exemplar. Conecta a acao militar com o impacto direto no tráfego maritimo e aéreo na bacia do Caribe."
     },
     {
-      "origem_tipo": "noticia_quente",
-      "identificador": "rio-paraguai-bate-recorde-historico-enchente-assuncao",
-      "nota_isencao": 92,
+      "origem_tipo": "coluna_editorial",
+      "identificador": "ataque-eua-cuba-geopolitica-seguranca",
+      "nota_isencao": 93,
       "nota_factual": 95,
-      "nota_estilo_nerd": 93,
+      "nota_estilo_nerd": 92,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Exemplar na conexão entre o desastre climático e o impacto direto nas hidrovias e rotas terrestres sul-americanas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "caso-master-fachin-da-prazo-mendonca-pgr",
-      "nota_isencao": 86,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Conteúdo jurídico burocrático estrito, sem a devida ponte com o ecossistema de interesse do leitor viajante."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "lula-anuncia-novos-ministros-kassab-cidades-fatima-bezerra-mulheres",
-      "nota_isencao": 85,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura institucional sólida, mantendo neutralidade editorial na divulgação ministerial."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "rio-grande-do-sul-registra-altas-temperaturas-onda-calor",
-      "nota_isencao": 89,
-      "nota_factual": 92,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa cobertura da onda de calor extrema, conectando marcas térmicas com o estresse regional."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "iemen-ataque-drone-escola-refugiados",
-      "nota_isencao": 87,
-      "nota_factual": 89,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato trágico bem apurado, embora falte explorar a dimensão humanitária global."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "finlandia-investiga-violacao-espaco-aereo-russo",
-      "nota_isencao": 90,
-      "nota_factual": 91,
-      "nota_estilo_nerd": 87,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Rigoroso monitoramento de segurança no Báltico e fronteiras nórdicas."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "onda-de-calor-extremo-emergencia-climatica-america-do-sul-2026",
-      "nota_isencao": 84,
-      "nota_factual": 85,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Texto forte, mas apresentou ligeiros exageros retóricos que exigem maior sobriedade factual."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "alerta-seguranca-iraque-milicia-orientemedio",
-      "nota_isencao": 88,
-      "nota_factual": 89,
-      "nota_estilo_nerd": 88,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Boa análise de risco institucional em Bagdá."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "iraque-alerta-seguranca-milicia-pro-ira",
-      "nota_isencao": 87,
-      "nota_factual": 90,
-      "nota_estilo_nerd": 86,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem aprofundada da tensão diplomática na Zona Verde."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "tensoes-geopoliticas-oriente-medio-europa-iraque-finlandia",
-      "nota_isencao": 86,
-      "nota_factual": 88,
-      "nota_estilo_nerd": 85,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Boa costura geopolítica, mas usou clichês de transição de parágrafo que devem ser evitados."
+      "parecer_resumido": "Texto denso e bem fundamentado sobre a ruptura diplomatica e os reflexos no direito internacional."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Ataques israelenses no sul da Síria e interrupção de estação de bombeamento de água",
+      "tema": "Troca massiva de 1.400 prisioneiros de guerra entre Rússia e Ucrânia",
       "regiao_ou_paises": [
-        "Síria",
-        "Israel"
+        "Rússia",
+        "Ucrânia",
+        "Estados Unidos",
+        "Belarus"
       ],
-      "por_que_era_importante": "O bombardeio afetou diretamente infraestrutura hídrica essencial para 15 mil pessoas, expandindo a crise humanitária regional para além do Líbano.",
-      "sugestao_pauta_urgente": "Cobrir o impacto dos ataques na infraestrutura civil síria e os riscos para corredores humanitários na fronteira."
+      "por_que_era_importante": "Trata-se de um avanco diplomatico de grande escala no conflito do Leste Europeu, mediado no encerramento do ano, com fortes implicacoes na geopolitica global.",
+      "sugestao_pauta_urgente": "Acordo em Belarus: Como a troca de 1.400 prisioneiros entre Rússia e Ucrânia afeta as perspectivas de trégua no Leste Europeu para 2027."
     },
     {
-      "tema": "Anúncio do megamuseu da civilização na Índia para 2027",
+      "tema": "Sessao de emergencia do Conselho de Seguranca da ONU e debate sobre violação do Direito Internacional pelos EUA",
       "regiao_ou_paises": [
-        "Índia"
+        "Estados Unidos",
+        "Cuba",
+        "ONU"
       ],
-      "por_que_era_importante": "Representa um dos maiores investimentos culturais e turísticos globais previstos para o próximo ano, atraindo fluxos massivos de turismo internacional.",
-      "sugestao_pauta_urgente": "Elaborar um guia cultural e de turismo antecipado sobre o novo polo histórico indiano para viajantes globais."
+      "por_que_era_importante": "O debate internacional foca na legalidade das acoes militares unilaterais e na resposta multilateral, impactando a estabilidade e seguranca juridica global.",
+      "sugestao_pauta_urgente": "Direito Internacional em Cheque: O debate de emergencia na ONU sobre a acao militar dos EUA em Havana."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "todos",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Prioridade Absoluta a Infraestrutura Crítica e Água",
-      "instrucao_prompt": "Sempre que houver conflitos afetando redes de energia, estações de tratamento de água ou aeroportos, coloque o impacto logístico e de segurança para cidadãos e viajantes no primeiro parágrafo.",
+      "titulo_regra": "Filtro de Relevancia Global RoM",
+      "instrucao_prompt": "Rejeitar noticias de politica ou judiciario exclusivamente domesticos que nao possuam impacto em fronteiras, cambio, turismo ou diplomacia internacional. Focar o radar em acontecimentos de alcance global.",
       "prioridade": 5
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Cobertura da Troca de Prisioneiros Leste Europeu",
+      "instrucao_prompt": "Priorizar a apuracao dos detalhes operacionais e termos da troca de 1.400 prisioneiros entre Russia e Ucrania agendada para 30 e 31 de dezembro em Belarus.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Clichês Formais",
-      "instrucao_prompt": "Evite expressões desgastadas como 'Em um mundo cada vez mais globalizado', 'Cenário nebuloso' e 'Resta saber'. Prefira análises diretas baseadas em causa e consequência.",
+      "titulo_regra": "Ponte Obrigatoria entre Geopolitica e Viagens",
+      "instrucao_prompt": "Em analises economicas e politicas, incluir sempre a secao ou paragrafo demonstrando o impacto pratico para o leitor viajante (moedas, rotas de aviacao e seguranca).",
       "prioridade": 4
     }
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Conflito no Líbano: Ataque israelense em Beirute mata comandante do Hezbollah e altera dinâmica de segurança",
-      "categoria": "Geopolítica",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações da Al Jazeera e do G1 Mundo, um ataque aéreo promovido pelas forças de Israel ao sul de Beirute resultou na morte do comandante militar do Hezbollah, Bilal Abu Issa. A ação levou à suspensão temporária dos protestos de rua organizados pela capital libanesa, enquanto a mobilidade aérea e as operações aeroportuárias continuam sob intenso monitoramento de risco.",
-      "justificativa_excelencia": "Demonstra rigor factual estrito, multiplicidade de fontes internacionais confiáveis e conexão direta com a segurança operacional de rotas de viagem."
-    },
-    {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Clima e Mobilidade: Rio Paraguai atinge recorde histórico de 9,09 metros e provoca desalojamentos em Assunção",
-      "categoria": "Clima e Meio Ambiente",
-      "nota_isencao": 92,
-      "texto_exemplo": "Segundo informações do InfoMoney e autoridades locais, o nível do rio Paraguai chegou a 9,09 metros na capital paraguaia, configurando enchente histórica e forçando a declaração de estado de desastre climático em nível nacional. A cheia extrema afeta rotas logísticas e comunidades ribeirinhas na bacia hidrográfica da região.",
-      "justificativa_excelencia": "Modelo de jornalismo pragmático que une dados meteorológicos precisos com o impacto logístico regional para o ecossistema sul-americano."
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "Ataque militar dos EUA a Cuba reacende tensões e pressiona rotas estratégicas no Caribe",
+      "categoria": "Geopolítica e Logística",
+      "nota_isencao": 94,
+      "texto_exemplo": "O bombardeio realizado por forças dos Estados Unidos que atingiu instalações no porto de Havana na madrugada de 28 de dezembro de 2026 impõe riscos imediatos à infraestrutura crítica, à segurança de viajantes e às rotas logísticas essenciais na região do Caribe...",
+      "justificativa_excelencia": "Demonstra perfeita aderencia a identidade do Rodando o Mundo ao conectar a crise geopolitica com o impacto logistico, aéreo e maritimo no Caribe."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "Al Jazeera English",
-      "peso_anterior": 4,
+      "fonte_nome": "BBC News Brasil",
+      "peso_anterior": 5,
       "novo_peso": 5,
-      "motivo": "Demonstrou agilidade superior e precisão cirúrgica na cobertura de pontos cegos cruciais no Oriente Médio durante a madrugada."
+      "motivo": "Manutencao da pontuacao máxima devido à agilidade na cobertura factual e analitica da crise geopolitica nas Americas."
+    },
+    {
+      "fonte_nome": "Poder360",
+      "peso_anterior": 4,
+      "novo_peso": 3,
+      "motivo": "Reducao temporaria no filtro de triagem automatica para evitar excesso de pautas politicas domesticas sem apelo internacional."
     }
   ],
   "pautas_ouro_dia": [
-    "O impacto humanitário e hídrico dos novos bombardeios no sul da Síria para corredores de viagem.",
-    "O planejamento turístico e cultural em torno do megamuseu da civilização que a Índia inaugura em 2027.",
-    "A reabertura do Aeroporto do Campo de Marte e seu reflexo na aviação executiva e regional brasileira.",
-    "Monitoramento das hidrovias sul-americanas diante do recorde histórico do Rio Paraguai."
+    "Troca de 1.400 prisioneiros Rússia-Ucrânia: O impacto diplomático e a mediação nas vésperas do ano novo.",
+    "Conselho de Segurança da ONU em ebulição: A disputa diplomática global após a ação militar dos EUA em Havana.",
+    "Alertas de viagem e rotas marítimas no Caribe: O impacto prático da tensão EUA-Cuba para cruzeiros e voos na região."
   ]
 }
