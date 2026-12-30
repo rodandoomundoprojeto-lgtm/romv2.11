@@ -1,44 +1,45 @@
 {
-  "batch_data": "2026-12-29",
-  "gerado_em": "2026-12-29T15:22:56.882646+00:00",
+  "batch_data": "2026-12-30",
+  "gerado_em": "2026-12-30T14:39:28.022311+00:00",
   "modelo_juiza": "gemini-3.5-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Filtro de Relevancia Global RoM",
-      "instrucao_prompt": "Rejeitar noticias de politica ou judiciario exclusivamente domesticos que nao possuam impacto em fronteiras, cambio, turismo ou diplomacia internacional. Focar o radar em acontecimentos de alcance global.",
-      "prioridade": 5
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Cobertura da Troca de Prisioneiros Leste Europeu",
-      "instrucao_prompt": "Priorizar a apuracao dos detalhes operacionais e termos da troca de 1.400 prisioneiros entre Russia e Ucrania agendada para 30 e 31 de dezembro em Belarus.",
+      "titulo_regra": "Bloqueio de Pautas Redundantes em Coberturas de Crise",
+      "instrucao_prompt": "Antes de emitir um novo pulso sobre crise geopolítica em andamento, verifique se as últimas 6 horas já contêm matéria cobrindo os mesmos fatos; só publique novo pulso se houver fato novo confirmado por fonte primária.",
       "prioridade": 4
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "pesquisador_factual",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Ponte Obrigatoria entre Geopolitica e Viagens",
-      "instrucao_prompt": "Em analises economicas e politicas, incluir sempre a secao ou paragrafo demonstrando o impacto pratico para o leitor viajante (moedas, rotas de aviacao e seguranca).",
+      "titulo_regra": "Ancoragem Obrigatória no Ângulo do Viajante e Explorador Global",
+      "instrucao_prompt": "Ao cobrir leis de saúde ou regulamentações nacionais (ex: cordão de girassóis), inclua obrigatoriamente a equivalência internacional e o impacto prático em conexões aeroportuárias ou fronteiras estrangeiras.",
+      "prioridade": 3
+    },
+    {
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Desconstrução Econômica de Alvos Geopolíticos",
+      "instrucao_prompt": "Em análises de intervenção geopolítica (como o caso EUA-Cuba), vá além do discurso político e detalhe as estruturas empresariais e fiscais afetadas no local.",
       "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Troca de 1.400 prisioneiros Rússia-Ucrânia: O impacto diplomático e a mediação nas vésperas do ano novo.",
-    "Conselho de Segurança da ONU em ebulição: A disputa diplomática global após a ação militar dos EUA em Havana.",
-    "Alertas de viagem e rotas marítimas no Caribe: O impacto prático da tensão EUA-Cuba para cruzeiros e voos na região."
+    "Irã acusa Israel de assassinar cientista nuclear em Teerã e eleva tensão no Estreito de Ormuz",
+    "O império financeiro da GAESA: como a holding militar de Cuba reage às sanções e ataques dos EUA",
+    "Balanço Tarifário 2026: como o protecionismo dos EUA alterou o custo de vida e o câmbio global de viagens",
+    "Lei do Streaming no Brasil: cotas de catálogo nacional e o impacto para multinacionais de entretenimento"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Ataque militar dos EUA a Cuba reacende tensões e pressiona rotas estratégicas no Caribe",
-      "categoria": "Geopolítica e Logística",
-      "nota_isencao": 94,
-      "texto_exemplo": "O bombardeio realizado por forças dos Estados Unidos que atingiu instalações no porto de Havana na madrugada de 28 de dezembro de 2026 impõe riscos imediatos à infraestrutura crítica, à segurança de viajantes e às rotas logísticas essenciais na região do Caribe...",
-      "justificativa_excelencia": "Demonstra perfeita aderencia a identidade do Rodando o Mundo ao conectar a crise geopolitica com o impacto logistico, aéreo e maritimo no Caribe."
+      "titulo": "Prisioneiros em Belarus e Mísseis na Finlândia: O Tabuleiro Oculto da Geopolitica Leste-Europeia",
+      "categoria": "Geopolítica",
+      "nota_isencao": 95,
+      "texto_exemplo": "A geopolítica do Leste Europeu encerra o ano de 2026 sob uma complexa teia de movimentos táticos que combinam gestos humanitários pontuais com uma corrida armamentista sem precedentes no flanco nórdico. Entre os dias 30 e 31 de dezembro, está agendada a execução de uma megaoperação de troca de 1.400 prisioneiros de guerra entre Rússia e Ucrânia...",
+      "justificativa_excelencia": "Equilíbrio analítico perfeito, tom sóbrio e articulação exemplar entre diplomacia humanitária e estratégia militar de longo prazo."
     }
   ]
 }
