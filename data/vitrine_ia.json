@@ -2,275 +2,248 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-30T21:37:44Z",
-  "batch_id": "20261230-2137",
+  "updatedAt": "2026-12-30T23:40:00Z",
+  "batch_id": "20261230-2339",
   "temas_ativos": [
     {
-      "slug": "guterres-conclui-mandato-secretario-geral-onu",
-      "titulo_tema": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
-      "titulo_curto": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
+      "slug": "lula-completa-ministerio-quarto-mandato-eua-cuba-tensao",
+      "titulo_tema": "Conclusão da Esplanada de Lula e Deferimento de Delegações Estrangeiras para a Posse",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categoria": "Geopolitica_Relacoes",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
       "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+        "Geopolitica_Radar",
+        "Eleicoes"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 80,
-      "urgencia_score": 75,
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2027-01-01T23:40:00Z",
+      "palavras_chave_busca": [
+        "lula",
+        "esplanada dos ministérios",
+        "governo 2027",
+        "posse presidencial",
+        "relações exteriores",
+        "política nacional"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a composição do novo secretariado de Lula, articulações políticas e o impacto diplomático das delegações internacionais presentes na posse.",
+      "sintese_nerd": "O presidente Lula finalizou o anúncio dos 41 nomes que comporão o ministério de seu quarto mandato, equilibrando concessões a aliados estratégicos e sinalizações de sucessão política. O evento ocorre em meio a uma expressiva articulação diplomática, com dezenas de delegações internacionais confirmadas para a posse em janeiro.",
+      "data_publicacao": "2026-12-30T23:40:00Z",
+      "updated_at": "2026-12-30T23:40:00Z"
+    },
+    {
+      "slug": "brb-ataque-hacker-suspensao-pix-seguranca-bancaria",
+      "titulo_tema": "Ataque Cibernético ao BRB e Suspensão Temporária de Transações via Pix",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-31T23:40:00Z",
+      "palavras_chave_busca": [
+        "brb",
+        "ataque hacker",
+        "pix",
+        "segurança cibernética",
+        "sistema bancário",
+        "banco de brasília"
+      ],
+      "gatilho_vitrine": "Monitorar desdobramentos de incidentes cibernéticos em instituições financeiras públicas e os impactos operacionais para os correntistas.",
+      "sintese_nerd": "O Banco de Brasília (BRB) sofreu uma tentativa de invasão cibernética que obrigou a suspensão temporária de transações via Pix, evidenciando vulnerabilidades e a necessidade contínua de reforço na cibersegurança do sistema financeiro nacional. Embora os recursos dos clientes tenham sido preservados, o episódio reforça os riscos operacionais enfrentados por bancos públicos e a regulação de pagamentos instantâneos.",
+      "data_publicacao": "2026-12-30T23:40:00Z",
+      "updated_at": "2026-12-30T23:40:00Z"
+    },
+    {
+      "slug": "guterres-conclui-mandato-secretario-geral-onu",
+      "status": "novo",
+      "categoria": "Geopolitica_Relacoes",
       "ttl_horas": 24,
       "expires_at": "2026-12-31T21:37:44Z",
-      "palavras_chave_busca": [
-        "onu",
-        "antónio guterres",
-        "diplomacia",
-        "geopolítica"
+      "updated_at": "2026-12-30T21:37:44Z",
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml"
       ],
+      "titulo_tema": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
+      "resumo_pulso": "Segundo apuração do G1 Mundo, o secretário-geral da ONU, António Guterres, agradeceu aos colegas em seu último dia à frente do organismo internacional em Nova York e desejou sucesso a Catherine Pollard, que assume interinamente até a virada do ano.",
+      "sintese_nerd": "Transição de comando na liderança administrativa das Nações Unidas.",
+      "titulo_curto": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
+      "rota_editoria": "/radar",
       "palavras_chave": [
         "onu",
         "antónio guterres",
         "diplomacia",
         "geopolítica"
       ],
+      "urgencia_score": 75,
+      "data_publicacao": "2026-12-30T21:22:22Z",
       "gatilho_vitrine": "Segundo apuração do G1 Mundo, o secretário-geral da ONU, António Guterres, agradeceu aos colegas em seu último dia à frente do organismo internacional em Nova York e desejou sucesso a Catherine Pollard, que assume interinamente até a virada do ano.",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, o secretário-geral da ONU, António Guterres, agradeceu aos colegas em seu último dia à frente do organismo internacional em Nova York e desejou sucesso a Catherine Pollard, que assume interinamente até a virada do ano.",
-      "sintese_nerd": "Transição de comando na liderança administrativa das Nações Unidas.",
       "impacto_pratico": "Transição de comando na liderança administrativa das Nações Unidas.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 80,
       "paises_envolvidos": [
         "US",
         "UN"
       ],
-      "veiculos_origem": [
-        "G1 Mundo"
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml"
-      ],
-      "data_publicacao": "2026-12-30T21:22:22Z",
-      "updated_at": "2026-12-30T21:37:44Z"
+      "palavras_chave_busca": [
+        "onu",
+        "antónio guterres",
+        "diplomacia",
+        "geopolítica"
+      ]
     },
     {
       "slug": "moraes-reduz-pena-oficiais-pmdf-8-janeiro",
-      "titulo_tema": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
-      "titulo_curto": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
       "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 89,
-      "urgencia_score": 85,
       "ttl_horas": 24,
       "expires_at": "2026-12-31T21:37:44Z",
-      "palavras_chave_busca": [
-        "stf",
-        "alexandre de moraes",
-        "pmdf",
-        "8 de janeiro",
-        "justiça"
-      ],
-      "palavras_chave": [
-        "stf",
-        "alexandre de moraes",
-        "pmdf",
-        "8 de janeiro",
-        "justiça"
-      ],
-      "gatilho_vitrine": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
-      "sintese_nerd": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
-      "impacto_pratico": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "updated_at": "2026-12-30T21:37:44Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro"
       ],
-      "data_publicacao": "2026-12-30T20:31:00Z",
-      "updated_at": "2026-12-30T21:37:44Z"
-    },
-    {
-      "slug": "caged-brasil-pior-novembro-geracao-empregos-2020",
-      "titulo_tema": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
-      "titulo_curto": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Economia",
-      "categoria": "Economia_Comercio",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 88,
-      "urgencia_score": 82,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-31T21:37:44Z",
-      "palavras_chave_busca": [
-        "caged",
-        "empregos",
-        "economia",
-        "mercado de trabalho",
-        "brasil"
-      ],
-      "palavras_chave": [
-        "caged",
-        "empregos",
-        "economia",
-        "mercado de trabalho",
-        "brasil"
-      ],
-      "gatilho_vitrine": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
-      "resumo_pulso": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
-      "sintese_nerd": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
-      "impacto_pratico": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
-      "fontes_urls": [
-        "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged"
-      ],
-      "data_publicacao": "2026-12-30T20:19:32Z",
-      "updated_at": "2026-12-30T21:37:44Z"
-    },
-    {
-      "slug": "copa-feminina-2027-lei-isencoes-tributos-federais",
-      "titulo_tema": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
-      "titulo_curto": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
-      "status": "novo",
-      "origem_pipeline": "pulso",
-      "categoria_primaria": "Cultura",
-      "categoria": "Sociedade_Cultura",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "rota_editoria": "/cultura",
-      "relevancia_score": 86,
-      "urgencia_score": 80,
-      "ttl_horas": 24,
-      "expires_at": "2026-12-31T21:37:44Z",
-      "palavras_chave_busca": [
-        "copa feminina 2027",
-        "impostos",
-        "fifa",
-        "cbf",
-        "governo federal"
-      ],
-      "palavras_chave": [
-        "copa feminina 2027",
-        "impostos",
-        "fifa",
-        "cbf",
-        "governo federal"
-      ],
-      "gatilho_vitrine": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
-      "resumo_pulso": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
-      "sintese_nerd": "Facilita a logística tributária para a organização do torneio internacional no país.",
-      "impacto_pratico": "Facilita a logística tributária para a organização do torneio internacional no país.",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
-      "fontes_urls": [
-        "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais"
-      ],
-      "data_publicacao": "2026-12-30T20:08:20Z",
-      "updated_at": "2026-12-30T21:37:44Z"
-    },
-    {
-      "slug": "crise-cuba-eua-geopolitica-americas",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2027-01-01T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Escalada militar e diplomática entre EUA e Cuba mobiliza a geopolítica global",
-      "sintese_nerd": "A ofensiva militar e o sufocamento econômico impostos pelos EUA a Cuba geram um choque diplomático global, com investigações apontando pressões externas e reações divididas entre aliados e críticos regionais. Para o Brasil e a América Latina, o agravamento da crise humanitária e energética na ilha acende alertas sobre segurança regional e instabilidade no Caribe.",
+      "titulo_tema": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
+      "sintese_nerd": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
+      "titulo_curto": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
       "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Destacar análises sobre a crise em Cuba e o impacto da intervenção dos EUA na estabilidade geopolítica do continente americano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
+      "palavras_chave": [
+        "stf",
+        "alexandre de moraes",
+        "pmdf",
+        "8 de janeiro",
+        "justiça"
+      ],
+      "urgencia_score": 85,
+      "data_publicacao": "2026-12-30T20:31:00Z",
+      "gatilho_vitrine": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
+      "impacto_pratico": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
+      ],
+      "relevancia_score": 89,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "cuba",
-        "estados unidos",
-        "crise em cuba",
-        "intervencao militar eua",
-        "escudo das americas",
-        "geopolitica caribenha",
-        "sançoes economicas"
+        "stf",
+        "alexandre de moraes",
+        "pmdf",
+        "8 de janeiro",
+        "justiça"
       ]
     },
     {
-      "slug": "balanco-economico-brasil-tesouro-ibovespa",
+      "slug": "caged-brasil-pior-novembro-geracao-empregos-2020",
       "status": "novo",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
-      "expires_at": "2026-12-31T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Mercados financeiros fecham 2026 com oscilações e queda nas taxas do Tesouro",
-      "sintese_nerd": "A queda nas taxas do Tesouro no último pregão de 2026 reflete a reação dos investidores aos dados fracos do emprego formal e ao fechamento de vagas em novembro. Esse cenário molda as expectativas macroeconômicas para a política fiscal e monetária no início do próximo ano.",
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
+      "fontes_urls": [
+        "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged"
+      ],
+      "titulo_tema": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
+      "resumo_pulso": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
+      "sintese_nerd": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
+      "titulo_curto": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
       "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Exibir resumos de mercado sobre o comportamento do Ibovespa e do Tesouro Direto no último pregão do ano.",
-      "origem_pipeline": "curadoria",
+      "palavras_chave": [
+        "caged",
+        "empregos",
+        "economia",
+        "mercado de trabalho",
+        "brasil"
+      ],
+      "urgencia_score": 82,
+      "data_publicacao": "2026-12-30T20:19:32Z",
+      "gatilho_vitrine": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
+      "impacto_pratico": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "JOTA Info"
+      ],
       "relevancia_score": 88,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
+        "Economia",
         "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "ibovespa",
-        "tesouro direto",
-        "mercado financeiro",
-        "emprego formal",
-        "fechamento de ano",
-        "economia brasileira"
+        "caged",
+        "empregos",
+        "economia",
+        "mercado de trabalho",
+        "brasil"
       ]
     },
     {
-      "slug": "cade-mercado-transmissoes-futebol-cazetv",
+      "slug": "copa-feminina-2027-lei-isencoes-tributos-federais",
       "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2027-01-02T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Cade aponta riscos de concentração na venda de direitos do Brasileirão",
-      "sintese_nerd": "A recomendação do Cade por um arranjo único na venda dos direitos do Campeonato Brasileiro visa coibir distorções concorrenciais e monopólios no setor de mídia digital. A medida impacta diretamente grandes players de streaming e o modelo de negócios do futebol nacional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Sinalizar recomendações antitruste do Cade para o mercado de mídia esportiva e transmissão de campeonatos nacionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
+      "categoria": "Sociedade_Cultura",
+      "ttl_horas": 24,
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
+      "fontes_urls": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais"
+      ],
+      "titulo_tema": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
+      "resumo_pulso": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
+      "sintese_nerd": "Facilita a logística tributária para a organização do torneio internacional no país.",
+      "titulo_curto": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
+      "rota_editoria": "/cultura",
+      "palavras_chave": [
+        "copa feminina 2027",
+        "impostos",
+        "fifa",
+        "cbf",
+        "governo federal"
+      ],
+      "urgencia_score": 80,
+      "data_publicacao": "2026-12-30T20:08:20Z",
+      "gatilho_vitrine": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
+      "impacto_pratico": "Facilita a logística tributária para a organização do torneio internacional no país.",
+      "origem_pipeline": "pulso",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 86,
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "categoria_primaria": "Cultura",
       "categorias_cruzadas": [
         "Economia",
-        "Cultura"
+        "Resumo_Ultimas"
       ],
       "palavras_chave_busca": [
-        "cade",
-        "cazétv",
-        "brasileirao",
-        "direitos de transmissao",
-        "antitruste",
-        "mercado demidia"
+        "copa feminina 2027",
+        "impostos",
+        "fifa",
+        "cbf",
+        "governo federal"
       ]
     },
     {
@@ -552,65 +525,112 @@
       ]
     }
   ],
+  "temas_curadoria": [
+    {
+      "slug": "lula-completa-ministerio-quarto-mandato-eua-cuba-tensao",
+      "titulo_tema": "Conclusão da Esplanada de Lula e Deferimento de Delegações Estrangeiras para a Posse",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Eleicoes"
+      ],
+      "rota_editoria": "/politica",
+      "relevancia_score": 90,
+      "ttl_horas": 48,
+      "expires_at": "2027-01-01T23:40:00Z",
+      "palavras_chave_busca": [
+        "lula",
+        "esplanada dos ministérios",
+        "governo 2027",
+        "posse presidencial",
+        "relações exteriores",
+        "política nacional"
+      ],
+      "gatilho_vitrine": "Destacar análises sobre a composição do novo secretariado de Lula, articulações políticas e o impacto diplomático das delegações internacionais presentes na posse.",
+      "sintese_nerd": "O presidente Lula finalizou o anúncio dos 41 nomes que comporão o ministério de seu quarto mandato, equilibrando concessões a aliados estratégicos e sinalizações de sucessão política. O evento ocorre em meio a uma expressiva articulação diplomática, com dezenas de delegações internacionais confirmadas para a posse em janeiro.",
+      "data_publicacao": "2026-12-30T23:40:00Z",
+      "updated_at": "2026-12-30T23:40:00Z"
+    },
+    {
+      "slug": "brb-ataque-hacker-suspensao-pix-seguranca-bancaria",
+      "titulo_tema": "Ataque Cibernético ao BRB e Suspensão Temporária de Transações via Pix",
+      "status": "novo",
+      "origem_pipeline": "curadoria",
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Politica",
+        "Cultura"
+      ],
+      "rota_editoria": "/economia",
+      "relevancia_score": 85,
+      "ttl_horas": 24,
+      "expires_at": "2026-12-31T23:40:00Z",
+      "palavras_chave_busca": [
+        "brb",
+        "ataque hacker",
+        "pix",
+        "segurança cibernética",
+        "sistema bancário",
+        "banco de brasília"
+      ],
+      "gatilho_vitrine": "Monitorar desdobramentos de incidentes cibernéticos em instituições financeiras públicas e os impactos operacionais para os correntistas.",
+      "sintese_nerd": "O Banco de Brasília (BRB) sofreu uma tentativa de invasão cibernética que obrigou a suspensão temporária de transações via Pix, evidenciando vulnerabilidades e a necessidade contínua de reforço na cibersegurança do sistema financeiro nacional. Embora os recursos dos clientes tenham sido preservados, o episódio reforça os riscos operacionais enfrentados por bancos públicos e a regulação de pagamentos instantâneos.",
+      "data_publicacao": "2026-12-30T23:40:00Z",
+      "updated_at": "2026-12-30T23:40:00Z"
+    }
+  ],
   "noticias_quentes": [
     {
       "slug": "guterres-conclui-mandato-secretario-geral-onu",
-      "titulo_curto": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
-      "resumo_pulso": "Segundo apuração do G1 Mundo, o secretário-geral da ONU, António Guterres, agradeceu aos colegas em seu último dia à frente do organismo internacional em Nova York e desejou sucesso a Catherine Pollard, que assume interinamente até a virada do ano.",
-      "impacto_pratico": "Transição de comando na liderança administrativa das Nações Unidas.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "US",
-        "UN"
-      ],
-      "urgencia_score": 75,
-      "relevancia_score": 80,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 10,
-      "veiculos_origem": [
-        "G1 Mundo"
-      ],
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
       "fontes_urls": [
         "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml"
       ],
+      "resumo_pulso": "Segundo apuração do G1 Mundo, o secretário-geral da ONU, António Guterres, agradeceu aos colegas em seu último dia à frente do organismo internacional em Nova York e desejou sucesso a Catherine Pollard, que assume interinamente até a virada do ano.",
+      "titulo_curto": "Mundo: António Guterres agradece equipe em seu último dia de trabalho no comando da ONU",
       "palavras_chave": [
         "ONU",
         "António Guterres",
         "Diplomacia",
         "Geopolítica"
       ],
+      "urgencia_score": 75,
       "data_publicacao": "2026-12-30T21:22:22Z",
+      "impacto_pratico": "Transição de comando na liderança administrativa das Nações Unidas.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "G1 Mundo"
+      ],
+      "relevancia_score": 80,
+      "horas_em_destaque": 10,
+      "paises_envolvidos": [
+        "US",
+        "UN"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas",
           "url_existente": "https://www.rodandoomundo.com.br/eleicoes",
-          "motivo_conexao": "Contextualiza a movimentação diplomática e institucional em organismos multilaterais."
+          "motivo_conexao": "Contextualiza a movimentação diplomática e institucional em organismos multilaterais.",
+          "titulo_existente": "Repercussão internacional das eleições americanas redesenha alianças diplomáticas"
         }
-      ],
-      "expires_at": "2026-12-31T21:37:44Z",
-      "updated_at": "2026-12-30T21:37:44Z"
+      ]
     },
     {
       "slug": "moraes-reduz-pena-oficiais-pmdf-8-janeiro",
-      "titulo_curto": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
-      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
-      "impacto_pratico": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
       "categoria": "Geopolitica_Relacoes",
-      "paises_envolvidos": [
-        "BR"
-      ],
-      "urgencia_score": 85,
-      "relevancia_score": 89,
-      "nivel_confianca": "alta",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Brasil (EBC)"
-      ],
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
       "fontes_urls": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro"
       ],
+      "resumo_pulso": "Conforme apuração da Agência Brasil, o ministro Alexandre de Moraes, do Supremo Tribunal Federal, atendeu a pedidos das defesas e reduziu de 16 para 14 anos de prisão em regime fechado a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal envolvidos nos atos de 8 de janeiro.",
+      "titulo_curto": "Justiça: Alexandre de Moraes reduz em dois anos pena de oficiais da PMDF condenados pelo 8 de Janeiro",
       "palavras_chave": [
         "STF",
         "Alexandre de Moraes",
@@ -618,37 +638,37 @@
         "8 de Janeiro",
         "Justiça"
       ],
+      "urgencia_score": 85,
       "data_publicacao": "2026-12-30T20:31:00Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes",
-          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as decisões e a atuação jurídica do Supremo Tribunal Federal na política nacional."
-        }
+      "impacto_pratico": "Ajuste na execução penal de réus de alta patente no âmbito dos processos do STF.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Brasil (EBC)"
       ],
-      "expires_at": "2026-12-31T21:37:44Z",
-      "updated_at": "2026-12-30T21:37:44Z"
-    },
-    {
-      "slug": "caged-brasil-pior-novembro-geracao-empregos-2020",
-      "titulo_curto": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
-      "resumo_pulso": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
-      "impacto_pratico": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
-      "categoria": "Economia_Comercio",
+      "relevancia_score": 89,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 82,
-      "relevancia_score": 88,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
+          "motivo_conexao": "Acompanha as decisões e a atuação jurídica do Supremo Tribunal Federal na política nacional.",
+          "titulo_existente": "STF analisa regras de transparência e limites constitucionais entre os Poderes"
+        }
+      ]
+    },
+    {
+      "slug": "caged-brasil-pior-novembro-geracao-empregos-2020",
+      "categoria": "Economia_Comercio",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "JOTA Info"
-      ],
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
       "fontes_urls": [
         "https://www.jota.info/tributos-e-empresas/mercado/brasil-tem-o-pior-novembro-para-geracao-de-empregos-desde-2020-diz-caged"
       ],
+      "resumo_pulso": "Segundo dados do Caged divulgados pelo JOTA Info, o país fechou 12.751 postos de trabalho formais em novembro, refletindo o saldo entre admissões e desligamentos em meio ao debate sobre o patamar da taxa de juros e o cenário internacional.",
+      "titulo_curto": "Economia: Brasil registra o pior mês de novembro para geração de empregos formais desde 2020",
       "palavras_chave": [
         "Caged",
         "Empregos",
@@ -656,37 +676,37 @@
         "Mercado de Trabalho",
         "Brasil"
       ],
+      "urgencia_score": 82,
       "data_publicacao": "2026-12-30T20:19:32Z",
-      "links_internos_relacionados": [
-        {
-          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico",
-          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
-          "motivo_conexao": "Relaciona indicadores de emprego com a conjuntura macroeconômica brasileira."
-        }
+      "impacto_pratico": "Sinaliza desaceleração pontual no mercado de trabalho formal no final do ano.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "JOTA Info"
       ],
-      "expires_at": "2026-12-31T21:37:44Z",
-      "updated_at": "2026-12-30T21:37:44Z"
-    },
-    {
-      "slug": "copa-feminina-2027-lei-isencoes-tributos-federais",
-      "titulo_curto": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
-      "resumo_pulso": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
-      "impacto_pratico": "Facilita a logística tributária para a organização do torneio internacional no país.",
-      "categoria": "Sociedade_Cultura",
+      "relevancia_score": 88,
+      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
-      "urgencia_score": 80,
-      "relevancia_score": 86,
-      "nivel_confianca": "alta",
+      "links_internos_relacionados": [
+        {
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Relaciona indicadores de emprego com a conjuntura macroeconômica brasileira.",
+          "titulo_existente": "Emprego, renda das famílias e financiamento industrial entram no centro do debate econômico"
+        }
+      ]
+    },
+    {
+      "slug": "copa-feminina-2027-lei-isencoes-tributos-federais",
+      "categoria": "Sociedade_Cultura",
       "ttl_horas": 24,
-      "horas_em_destaque": 12,
-      "veiculos_origem": [
-        "Agência Senado"
-      ],
+      "expires_at": "2026-12-31T21:37:44Z",
+      "updated_at": "2026-12-30T21:37:44Z",
       "fontes_urls": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais"
       ],
+      "resumo_pulso": "Segundo publicação da Agência Senado, entrou em vigor a Lei 15.621, que concede benefícios e suspensões de tributos federais para a realização da Copa do Mundo Feminina de Futebol de 2027 no Brasil. A medida beneficia a Fifa, subsidiárias, CBF e empresas prestadoras de serviços contratadas para o evento.",
+      "titulo_curto": "Esportes: Sancionada lei que concede isenções de tributos federais para a Copa Feminina de 2027",
       "palavras_chave": [
         "Copa Feminina 2027",
         "Impostos",
@@ -694,16 +714,25 @@
         "CBF",
         "Governo Federal"
       ],
+      "urgencia_score": 80,
       "data_publicacao": "2026-12-30T20:08:20Z",
+      "impacto_pratico": "Facilita a logística tributária para a organização do torneio internacional no país.",
+      "nivel_confianca": "alta",
+      "veiculos_origem": [
+        "Agência Senado"
+      ],
+      "relevancia_score": 86,
+      "horas_em_destaque": 12,
+      "paises_envolvidos": [
+        "BR"
+      ],
       "links_internos_relacionados": [
         {
-          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica",
           "url_existente": "https://www.rodandoomundo.com.br/saude",
-          "motivo_conexao": "Contextualiza investimentos e prioridades governamentais em grandes eventos e políticas públicas."
+          "motivo_conexao": "Contextualiza investimentos e prioridades governamentais em grandes eventos e políticas públicas.",
+          "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
-      ],
-      "expires_at": "2026-12-31T21:37:44Z",
-      "updated_at": "2026-12-30T21:37:44Z"
+      ]
     },
     {
       "slug": "eua-alerta-seguranca-copacabana-reveillon",
@@ -957,89 +986,6 @@
           "motivo_conexao": "Relaciona políticas públicas de atendimento social e estruturação do SUS.",
           "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
-      ]
-    }
-  ],
-  "temas_curadoria": [
-    {
-      "slug": "crise-cuba-eua-geopolitica-americas",
-      "status": "novo",
-      "ttl_horas": 48,
-      "expires_at": "2027-01-01T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Escalada militar e diplomática entre EUA e Cuba mobiliza a geopolítica global",
-      "sintese_nerd": "A ofensiva militar e o sufocamento econômico impostos pelos EUA a Cuba geram um choque diplomático global, com investigações apontando pressões externas e reações divididas entre aliados e críticos regionais. Para o Brasil e a América Latina, o agravamento da crise humanitária e energética na ilha acende alertas sobre segurança regional e instabilidade no Caribe.",
-      "rota_editoria": "/radar",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Destacar análises sobre a crise em Cuba e o impacto da intervenção dos EUA na estabilidade geopolítica do continente americano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 95,
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "cuba",
-        "estados unidos",
-        "crise em cuba",
-        "intervencao militar eua",
-        "escudo das americas",
-        "geopolitica caribenha",
-        "sançoes economicas"
-      ]
-    },
-    {
-      "slug": "balanco-economico-brasil-tesouro-ibovespa",
-      "status": "novo",
-      "ttl_horas": 24,
-      "expires_at": "2026-12-31T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Mercados financeiros fecham 2026 com oscilações e queda nas taxas do Tesouro",
-      "sintese_nerd": "A queda nas taxas do Tesouro no último pregão de 2026 reflete a reação dos investidores aos dados fracos do emprego formal e ao fechamento de vagas em novembro. Esse cenário molda as expectativas macroeconômicas para a política fiscal e monetária no início do próximo ano.",
-      "rota_editoria": "/economia",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Exibir resumos de mercado sobre o comportamento do Ibovespa e do Tesouro Direto no último pregão do ano.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 88,
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Resumo_Ultimas"
-      ],
-      "palavras_chave_busca": [
-        "ibovespa",
-        "tesouro direto",
-        "mercado financeiro",
-        "emprego formal",
-        "fechamento de ano",
-        "economia brasileira"
-      ]
-    },
-    {
-      "slug": "cade-mercado-transmissoes-futebol-cazetv",
-      "status": "novo",
-      "ttl_horas": 72,
-      "expires_at": "2027-01-02T17:20:19Z",
-      "updated_at": "2026-12-30T17:20:19Z",
-      "titulo_tema": "Cade aponta riscos de concentração na venda de direitos do Brasileirão",
-      "sintese_nerd": "A recomendação do Cade por um arranjo único na venda dos direitos do Campeonato Brasileiro visa coibir distorções concorrenciais e monopólios no setor de mídia digital. A medida impacta diretamente grandes players de streaming e o modelo de negócios do futebol nacional.",
-      "rota_editoria": "/politica",
-      "data_publicacao": "2026-12-30T17:20:19Z",
-      "gatilho_vitrine": "Sinalizar recomendações antitruste do Cade para o mercado de mídia esportiva e transmissão de campeonatos nacionais.",
-      "origem_pipeline": "curadoria",
-      "relevancia_score": 82,
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Economia",
-        "Cultura"
-      ],
-      "palavras_chave_busca": [
-        "cade",
-        "cazétv",
-        "brasileirao",
-        "direitos de transmissao",
-        "antitruste",
-        "mercado demidia"
       ]
     }
   ]
