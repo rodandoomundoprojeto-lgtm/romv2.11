@@ -1,45 +1,53 @@
 {
-  "batch_data": "2026-12-30",
-  "gerado_em": "2026-12-30T14:39:28.022311+00:00",
-  "modelo_juiza": "gemini-3.5-flash",
+  "batch_data": "2026-12-31",
+  "gerado_em": "2026-12-31T14:50:26.446727+00:00",
+  "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
       "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Bloqueio de Pautas Redundantes em Coberturas de Crise",
-      "instrucao_prompt": "Antes de emitir um novo pulso sobre crise geopolítica em andamento, verifique se as últimas 6 horas já contêm matéria cobrindo os mesmos fatos; só publique novo pulso se houver fato novo confirmado por fonte primária.",
-      "prioridade": 4
-    },
-    {
-      "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Ancoragem Obrigatória no Ângulo do Viajante e Explorador Global",
-      "instrucao_prompt": "Ao cobrir leis de saúde ou regulamentações nacionais (ex: cordão de girassóis), inclua obrigatoriamente a equivalência internacional e o impacto prático em conexões aeroportuárias ou fronteiras estrangeiras.",
-      "prioridade": 3
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Checagem Numérica de Bases vs. Alíquotas em Economia",
+      "instrucao_prompt": "Ao noticiar reajustes tributários ou previdenciários (ex: MEI, Simples), nunca confunda o valor do salário mínimo base com o valor da guia a ser recolhida. Confirme o cálculo da alíquota antes de cravar valores em manchetes.",
+      "prioridade": 5
     },
     {
       "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "ajuste_tom",
+      "titulo_regra": "Eliminação de Truísmos e Fechamentos Nebulosos",
+      "instrucao_prompt": "Fica terminantemente vedado encerrar peças analíticas com expressões clichês como 'resta saber se', 'cenário nebuloso' ou 'os próximos meses dirão'. O parágrafo de fecho deve conter síntese de impacto prático, cambial ou logístico palpável.",
+      "prioridade": 3
+    },
+    {
+      "alvo_agente": "pesquisador_factual",
       "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Desconstrução Econômica de Alvos Geopolíticos",
-      "instrucao_prompt": "Em análises de intervenção geopolítica (como o caso EUA-Cuba), vá além do discurso político e detalhe as estruturas empresariais e fiscais afetadas no local.",
+      "titulo_regra": "Distinção entre Retórica de Chefe de Estado e Avaliações de Inteligência",
+      "instrucao_prompt": "Em matérias de tensão bélica (EUA, Cuba, Irã), diferencie rigorosamente declarações políticas de palanque de relatórios formais de agências de inteligência e órgãos multilaterais, explicitando eventuais contradições factuais.",
       "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Irã acusa Israel de assassinar cientista nuclear em Teerã e eleva tensão no Estreito de Ormuz",
-    "O império financeiro da GAESA: como a holding militar de Cuba reage às sanções e ataques dos EUA",
-    "Balanço Tarifário 2026: como o protecionismo dos EUA alterou o custo de vida e o câmbio global de viagens",
-    "Lei do Streaming no Brasil: cotas de catálogo nacional e o impacto para multinacionais de entretenimento"
+    "Barreira Tecnológica e Tarifária: O decreto de Trump que barra carros elétricos chineses nos EUA até 2042 e o transbordamento para o mercado brasileiro",
+    "Estreito de Taiwan e a Retórica de 2027: Como o discurso de virada de Xi Jinping repercute no frete aéreo e nas rotas asiáticas",
+    "Contradições em Washington: Relatórios de inteligência desmentem crise de mísseis em Cuba e reduzem ameaça militar imediata no Caribe",
+    "Ano Fiscal no Bolso: A transição da desoneração dos combustíveis no Brasil e seus reflexos imediatos nos custos de deslocamento e passagens rodoviárias"
   ],
   "golden_exemplars": [
     {
       "tipo_conteudo": "coluna_editorial",
-      "titulo": "Prisioneiros em Belarus e Mísseis na Finlândia: O Tabuleiro Oculto da Geopolitica Leste-Europeia",
-      "categoria": "Geopolítica",
-      "nota_isencao": 95,
-      "texto_exemplo": "A geopolítica do Leste Europeu encerra o ano de 2026 sob uma complexa teia de movimentos táticos que combinam gestos humanitários pontuais com uma corrida armamentista sem precedentes no flanco nórdico. Entre os dias 30 e 31 de dezembro, está agendada a execução de uma megaoperação de troca de 1.400 prisioneiros de guerra entre Rússia e Ucrânia...",
-      "justificativa_excelencia": "Equilíbrio analítico perfeito, tom sóbrio e articulação exemplar entre diplomacia humanitária e estratégia militar de longo prazo."
+      "titulo": "Barreiras Verdes e Geopolítica Comercial: O Impacto da EUDR e a Reação do Brasil",
+      "categoria": "Geopolítica e Comércio",
+      "nota_isencao": 96,
+      "texto_exemplo": "A entrada em vigor do regulamento antidesmatamento da União Europeia (EUDR) marca uma inflexão nas relações comerciais e ambientais entre o bloco europeu e o Sul Global. Ao impor rigorosas regras de rastreabilidade geoespacial e exigir que commodities como soja, carne e café comprovem origem livre de desmatamento desde o marco temporal de 2021, Bruxelas estabelece um novo patamar de conformidade para o produtor e altera a dinâmica cambial das exportações.",
+      "justificativa_excelencia": "Demonstra primor técnico sem prolixidade, detalhando os requisitos da regulação internacional e conectando os custos de conformidade ao bolso e às cadeias comerciais."
+    },
+    {
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Mobilidade: EUA emitem alerta de segurança para turistas no Réveillon de Copacabana",
+      "categoria": "Mobilidade e Segurança",
+      "nota_isencao": 92,
+      "texto_exemplo": "Conforme comunicado consular de segurança emitido nesta semana, autoridades norte-americanas recomendaram discrição em relação a joias e atenção redobrada em rotas de escape nas imediações da praia de Copacabana durante as celebrações de Ano Novo. O documento enfatizou não haver alerta de ataque ou ameaça terrorista específica, restringindo-se à prevenção de delitos patrimoniais em meio à multidão.",
+      "justificativa_excelencia": "Exemplo padrão-ouro de transmissão de aviso de segurança sem descambar para o alarme espalhafatoso, preservando o valor utilitário para o viajante."
     }
   ]
 }
