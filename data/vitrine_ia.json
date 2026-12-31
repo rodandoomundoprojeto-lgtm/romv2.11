@@ -2,113 +2,164 @@
   "ok": true,
   "cached": false,
   "source": "snapshot",
-  "updatedAt": "2026-12-31T06:28:16Z",
-  "batch_id": "20261231-0628",
+  "updatedAt": "2026-12-31T09:45:46Z",
+  "batch_id": "20261231-0945",
   "temas_ativos": [
     {
-      "slug": "trump-sanciona-lei-proibe-carros-chineses-eua",
-      "titulo_tema": "EUA sancionam lei que proíbe importação de carros chineses até 2042",
+      "slug": "mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores",
+      "titulo_tema": "Economia: Contribuição mensal do MEI será reajustada para R$ 1.743 em 2027",
+      "titulo_curto": "Economia: Contribuição mensal do MEI será reajustada para R$ 1.743 em 2027",
       "status": "novo",
-      "origem_pipeline": "curadoria",
+      "origem_pipeline": "pulso",
       "categoria_primaria": "Economia",
+      "categoria": "Economia_Comercio",
       "categorias_cruzadas": [
-        "Geopolitica_Radar"
+        "Economia",
+        "Resumo_Ultimas"
       ],
       "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2027-01-02T06:28:16Z",
+      "relevancia_score": 88,
+      "urgencia_score": 82,
+      "ttl_horas": 24,
+      "expires_at": "2027-01-01T09:45:46Z",
       "palavras_chave_busca": [
-        "carros chineses",
-        "donald trump",
-        "industria automotiva",
-        "eua china",
-        "comercio global",
-        "seguranca nacional"
+        "mei",
+        "economia",
+        "salário mínimo",
+        "2027",
+        "impostos"
       ],
-      "gatilho_vitrine": "Acompanhe os impactos da barreira comercial americana sobre o setor automotivo global e os reflexos nas cadeias de suprimentos no Brasil.",
-      "sintese_nerd": "A sanção da lei por Donald Trump proibindo veículos chineses nos EUA até 2042 intensifica a guerra tecnológica e comercial entre as superpotências. A medida obriga montadoras globais a redesenhar estratégias de produção e pode desviar investimentos e fluxos de veículos elétricos para mercados emergentes como o latino-americano.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
+      "palavras_chave": [
+        "mei",
+        "economia",
+        "salário mínimo",
+        "2027",
+        "impostos"
+      ],
+      "gatilho_vitrine": "Conforme apuração do G1 Economia, a contribuição mensal do Microempreendedor Individual (MEI) passará por reajuste a partir de janeiro de 2027, acompanhando a alta do salário mínimo nacional.",
+      "resumo_pulso": "Conforme apuração do G1 Economia, a contribuição mensal do Microempreendedor Individual (MEI) passará por reajuste a partir de janeiro de 2027, acompanhando a alta do salário mínimo nacional.",
+      "sintese_nerd": "Aumento direto no custo fixo mensal para trabalhadores autônomos formalizados em todo o país.",
+      "impacto_pratico": "Aumento direto no custo fixo mensal para trabalhadores autônomos formalizados em todo o país.",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
+      ],
+      "data_publicacao": "2026-12-31T08:00:00Z",
+      "updated_at": "2026-12-31T09:45:46Z"
     },
     {
-      "slug": "montagem-ministerial-governo-lula-quarto-mandato",
-      "titulo_tema": "Lula define 41 ministros do novo governo com peso do PT e inclusão do Centrão",
+      "slug": "cessar-fogo-ucrania-russia-virada-ano",
       "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2027-01-01T19:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "Segundo trégua de fim de ano mediada pelos EUA entra em vigor na Ucrânia",
+      "sintese_nerd": "Uma nova trégua de feriado mediada diplomaticamente pelos Estados Unidos abrange todo o território ucraniano e o Mar Negro, pausando temporariamente um dos conflitos mais letais da década. A sustentabilidade do acordo impacta diretamente os preços globais de commodities agrícolas e de energia, pressionando a inflação na Europa.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Monitorar a eficácia das negociações diplomáticas de trégua no Leste Europeu e reflexos no fornecimento energético regional.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "cessar-fogo",
+        "trégua de fim de ano",
+        "diplomacia internacional",
+        "mar negro"
+      ]
+    },
+    {
+      "slug": "lula-montagem-ministerios-quarto-mandato",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2027-01-03T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "Lula conclui montagem de ministérios priorizando PT e base aliada do Centrão",
+      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva reservou a maior parte da Esplanada dos Ministérios para o PT ao mesmo tempo em que acomodou o Centrão para consolidar a maioria no Congresso. Essa composição híbrida busca blindar a governabilidade institucional, mas impõe desafios na condução de reformas estruturais e do controle de gastos públicos.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Avaliar a nova composição ministerial brasileira e o arranjo político para assegurar estabilidade na aprovação de pautas fiscais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
       "categoria_primaria": "Politica",
       "categorias_cruzadas": [
         "Eleicoes",
         "Economia"
       ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2027-01-03T06:28:16Z",
       "palavras_chave_busca": [
-        "lula 4",
-        "ministerios",
-        "centrao",
+        "governo lula",
+        "ministérios",
         "pt",
+        "centrão",
         "governabilidade",
-        "esplanada dos ministerios"
-      ],
-      "gatilho_vitrine": "Examine a composição da nova Esplanada dos Ministérios e os acordos de governabilidade firmados para o próximo mandato presidencial.",
-      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva concluiu a montagem de seu quarto mandato reservando o núcleo duro para o PT e abrindo espaço estratégico para partidos do Centrão. A engenharia política visa assegurar estabilidade legislativa e governabilidade perante o Congresso Nacional na nova gestão.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
+        "congresso nacional"
+      ]
     },
     {
-      "slug": "tensao-eua-ira-israel-alerta-maximo",
-      "titulo_tema": "EUA avaliam novos ataques ao Irã e Israel entra em alerta militar máximo",
+      "slug": "trump-novos-ataques-iran-israel-alerta",
       "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2027-01-01T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "EUA avaliam novos ataques ao Irã e Israel eleva nível de alerta militar",
+      "sintese_nerd": "Reuniões de segurança em Mar-a-Lago sinalizam possível nova ofensiva norte-americana contra alvos iranianos, levando as forças israelenses ao estado máximo de prontidão. O acirramento das tensões no Oriente Médio ameaça diretamente rotas estratégicas de petróleo e pode gerar volatilidade cambial e inflacionária no Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Acompanhar os riscos de conflagração regional no Oriente Médio e a volatilidade potencial no mercado internacional de petróleo.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
       "categoria_primaria": "Geopolitica_Radar",
       "categorias_cruzadas": [
-        "Economia"
+        "Economia",
+        "Resumo_Ultimas"
       ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2027-01-01T18:28:16Z",
       "palavras_chave_busca": [
-        "iran",
+        "irã",
         "israel",
         "donald trump",
-        "conflito oriente medio",
-        "seguranca internacional",
-        "petroleo"
-      ],
-      "gatilho_vitrine": "Monitore a escalada militar no Oriente Médio e os reflexos imediatos sobre a estabilidade geopolítica e os preços globais de energia.",
-      "sintese_nerd": "Reuniões de segurança conduzidas por Donald Trump sinalizam possibilidade de novos ataques ao Irã, levando Israel a elevar o nível de prontidão militar. O risco de conflagração regional pressiona rotas de suprimento energético e mercados financeiros internacionais.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
+        "oriente medio",
+        "escalada militar",
+        "segurança nacional"
+      ]
     },
     {
-      "slug": "credito-aeroinas-risco-uniao",
-      "titulo_tema": "Governo federal articula linha de crédito de até R$ 3 bilhões para companhias aéreas",
+      "slug": "trump-sanciona-lei-proibe-carros-chineses-eua",
       "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2027-01-02T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "EUA sancionam lei que proíbe carros chineses no país até 2042",
+      "sintese_nerd": "O governo norte-americano endureceu barreiras protecionistas bloqueando veículos chineses sob o argumento de segurança nacional, redirecionando o excedente industrial de Pequim para outros mercados globais. Esse movimento altera rotas de exportação e afeta diretamente a estratégia de eletrificação e investimentos das montadoras em países emergentes, incluindo o Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-31T06:28:16Z",
+      "gatilho_vitrine": "Destacar impactos da guerra comercial EUA-China na cadeia automotiva global e reflexos no mercado latino-americano.",
       "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
       "categoria_primaria": "Economia",
       "categorias_cruzadas": [
+        "Geopolitica_Radar",
         "Politica"
       ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 48,
-      "expires_at": "2027-01-02T06:28:16Z",
       "palavras_chave_busca": [
-        "aerolinias",
-        "credito",
-        "combustivel",
-        "governo federal",
-        "capital de giro",
-        "transporte aereo"
-      ],
-      "gatilho_vitrine": "Entenda os termos do pacote de socorro financeiro articulado para o setor de aviação civil diante da alta dos custos operacionais.",
-      "sintese_nerd": "A alta expressiva nos custos de combustíveis levou a equipe econômica a estruturar uma linha de crédito com risco da União para as companhias aéreas. A medida busca blindar o setor contra insolvências e garantir a manutenção da malha viária e do capital de giro das empresas.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
+        "carros chineses",
+        "donald trump",
+        "industria automotiva",
+        "comercio global",
+        "eua",
+        "china",
+        "tarifa automotiva"
+      ]
     },
     {
       "slug": "naufragio-buzios-mortes-goleiro-diogenes",
@@ -161,102 +212,102 @@
     },
     {
       "slug": "lula-reformula-ministerios-e-comenta-papel-marina-silva",
+      "titulo_tema": "Política: Lula conclui montagem de ministérios e Marina Silva rebate declarações sobre saída do governo",
+      "titulo_curto": "Política: Lula conclui montagem de ministérios e Marina Silva rebate declarações sobre saída do governo",
       "status": "novo",
+      "origem_pipeline": "pulso",
+      "categoria_primaria": "Geopolitica_Radar",
       "categoria": "Geopolitica_Relacoes",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 90,
+      "urgencia_score": 85,
       "ttl_horas": 24,
       "expires_at": "2027-01-01T02:16:51Z",
-      "updated_at": "2026-12-31T02:16:51Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
-        "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml"
-      ],
-      "titulo_tema": "Política: Lula conclui montagem de ministérios e projeta atuação internacional para Marina Silva",
-      "resumo_pulso": "Conforme apuração da Agência Gov e do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a composição ministerial de seu próximo governo e afirmou que buscará um posto internacional para Marina Silva atuar na pauta ambiental.",
-      "sintese_nerd": "Redefinição da configuração da Esplanada dos Ministérios e diretrizes da política externa para o meio ambiente.",
-      "titulo_curto": "Política: Lula conclui montagem de ministérios e projeta atuação internacional para Marina Silva",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
+      "palavras_chave_busca": [
         "lula",
-        "marina silva",
+        "governo",
         "ministérios",
-        "governo federal",
+        "marina silva",
         "política"
       ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-31T00:45:00Z",
-      "gatilho_vitrine": "Conforme apuração da Agência Gov e do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a composição ministerial de seu próximo governo e afirmou que buscará um posto internacional para Marina Silva atuar na pauta ambiental.",
-      "impacto_pratico": "Redefinição da configuração da Esplanada dos Ministérios e diretrizes da política externa para o meio ambiente.",
-      "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "G1 Política"
+      "palavras_chave": [
+        "lula",
+        "governo",
+        "ministérios",
+        "marina silva",
+        "política"
       ],
-      "relevancia_score": 89,
+      "gatilho_vitrine": "Segundo apuração do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a distribuição de cargos do primeiro escalão do próximo mandato, reservando a maior fatia ao PT e acomodando o Centrão, enquanto a ex-ministra Marina Silva rebateu publicamente justificativas sobre sua ausência na equipe.",
+      "resumo_pulso": "Segundo apuração do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a distribuição de cargos do primeiro escalão do próximo mandato, reservando a maior fatia ao PT e acomodando o Centrão, enquanto a ex-ministra Marina Silva rebateu publicamente justificativas sobre sua ausência na equipe.",
+      "sintese_nerd": "Redefinição das alianças partidárias e da base de sustentação governista no Congresso Nacional.",
+      "impacto_pratico": "Redefinição das alianças partidárias e da base de sustentação governista no Congresso Nacional.",
       "paises_envolvidos": [
         "BR"
       ],
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia",
-        "Resumo_Ultimas"
+      "veiculos_origem": [
+        "G1 Política"
       ],
-      "palavras_chave_busca": [
-        "lula",
-        "marina silva",
-        "ministérios",
-        "governo federal",
-        "política"
-      ]
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
+        "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml"
+      ],
+      "data_publicacao": "2026-12-31T00:45:00Z",
+      "updated_at": "2026-12-31T09:45:46Z"
     },
     {
       "slug": "trump-avalia-novos-ataques-ira-tensao-geopolitica",
+      "titulo_tema": "Mundo: Irã afirma estar pronto para guerra e alerta que novo ataque dos EUA ameaçaria todo o Oriente Médio",
+      "titulo_curto": "Mundo: Irã afirma estar pronto para guerra e alerta que novo ataque dos EUA ameaçaria todo o Oriente Médio",
       "status": "novo",
-      "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-31T14:16:51Z",
-      "updated_at": "2026-12-31T02:16:51Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml"
-      ],
-      "titulo_tema": "Mundo: Governo dos EUA avalia nova rodada de grandes ataques militares contra o Irã",
-      "resumo_pulso": "Segundo o G1 Mundo e o The New York Times, o presidente dos Estados Unidos, Donald Trump, analisa realizar bombardeios em larga escala contra o Irã, em meio às repercussões das recentes ações militares na região e de tensões internacionais.",
-      "sintese_nerd": "Aumento do risco geopolítico global, com possíveis impactos nos mercados de energia e cotações de commodities.",
-      "titulo_curto": "Mundo: Governo dos EUA avalia nova rodada de grandes ataques militares contra o Irã",
-      "rota_editoria": "/radar",
-      "palavras_chave": [
-        "donald trump",
-        "irã",
-        "estados unidos",
-        "ataques militares",
-        "geopolítica"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-31T00:27:12Z",
-      "gatilho_vitrine": "Segundo o G1 Mundo e o The New York Times, o presidente dos Estados Unidos, Donald Trump, analisa realizar bombardeios em larga escala contra o Irã, em meio às repercussões das recentes ações militares na região e de tensões internacionais.",
-      "impacto_pratico": "Aumento do risco geopolítico global, com possíveis impactos nos mercados de energia e cotações de commodities.",
       "origem_pipeline": "pulso",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 92,
-      "paises_envolvidos": [
-        "US",
-        "IR",
-        "CU"
-      ],
       "categoria_primaria": "Geopolitica_Radar",
+      "categoria": "Geopolitica_Relacoes",
       "categorias_cruzadas": [
         "Economia",
         "Resumo_Ultimas"
       ],
+      "rota_editoria": "/radar",
+      "relevancia_score": 95,
+      "urgencia_score": 94,
+      "ttl_horas": 12,
+      "expires_at": "2026-12-31T14:16:51Z",
       "palavras_chave_busca": [
-        "donald trump",
         "irã",
         "estados unidos",
-        "ataques militares",
-        "geopolítica"
-      ]
+        "oriente médio",
+        "guerra",
+        "donald trump"
+      ],
+      "palavras_chave": [
+        "irã",
+        "estados unidos",
+        "oriente médio",
+        "guerra",
+        "donald trump"
+      ],
+      "gatilho_vitrine": "Segundo apuração do G1 Mundo e do Iran International, o ministro das Relações Exteriores iraniano declarou que o país está mais pronto do que nunca para um conflito e alertou que novas ações militares norte-americanas colocarão toda a região em risco, enquanto classes políticas avaliam cartas e riscos de escalada.",
+      "resumo_pulso": "Segundo apuração do G1 Mundo e do Iran International, o ministro das Relações Exteriores iraniano declarou que o país está mais pronto do que nunca para um conflito e alertou que novas ações militares norte-americanas colocarão toda a região em risco, enquanto classes políticas avaliam cartas e riscos de escalada.",
+      "sintese_nerd": "Aumento da volatilidade nos mercados de petróleo e nas rotas aéreas e marítimas do Oriente Médio.",
+      "impacto_pratico": "Aumento da volatilidade nos mercados de petróleo e nas rotas aéreas e marítimas do Oriente Médio.",
+      "paises_envolvidos": [
+        "US",
+        "IR"
+      ],
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Iran International",
+        "The New York Times - World"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
+        "https://www.iranintl.com/en/202612306290"
+      ],
+      "data_publicacao": "2026-12-31T00:27:12Z",
+      "updated_at": "2026-12-31T09:45:46Z"
     },
     {
       "slug": "gpa-acordo-uniao-reducao-divida-tributaria",
@@ -722,114 +773,45 @@
       ]
     }
   ],
-  "temas_curadoria": [
-    {
-      "slug": "trump-sanciona-lei-proibe-carros-chineses-eua",
-      "titulo_tema": "EUA sancionam lei que proíbe importação de carros chineses até 2042",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Geopolitica_Radar"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 95,
-      "ttl_horas": 48,
-      "expires_at": "2027-01-02T06:28:16Z",
-      "palavras_chave_busca": [
-        "carros chineses",
-        "donald trump",
-        "industria automotiva",
-        "eua china",
-        "comercio global",
-        "seguranca nacional"
-      ],
-      "gatilho_vitrine": "Acompanhe os impactos da barreira comercial americana sobre o setor automotivo global e os reflexos nas cadeias de suprimentos no Brasil.",
-      "sintese_nerd": "A sanção da lei por Donald Trump proibindo veículos chineses nos EUA até 2042 intensifica a guerra tecnológica e comercial entre as superpotências. A medida obriga montadoras globais a redesenhar estratégias de produção e pode desviar investimentos e fluxos de veículos elétricos para mercados emergentes como o latino-americano.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
-    },
-    {
-      "slug": "montagem-ministerial-governo-lula-quarto-mandato",
-      "titulo_tema": "Lula define 41 ministros do novo governo com peso do PT e inclusão do Centrão",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Politica",
-      "categorias_cruzadas": [
-        "Eleicoes",
-        "Economia"
-      ],
-      "rota_editoria": "/politica",
-      "relevancia_score": 90,
-      "ttl_horas": 72,
-      "expires_at": "2027-01-03T06:28:16Z",
-      "palavras_chave_busca": [
-        "lula 4",
-        "ministerios",
-        "centrao",
-        "pt",
-        "governabilidade",
-        "esplanada dos ministerios"
-      ],
-      "gatilho_vitrine": "Examine a composição da nova Esplanada dos Ministérios e os acordos de governabilidade firmados para o próximo mandato presidencial.",
-      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva concluiu a montagem de seu quarto mandato reservando o núcleo duro para o PT e abrindo espaço estratégico para partidos do Centrão. A engenharia política visa assegurar estabilidade legislativa e governabilidade perante o Congresso Nacional na nova gestão.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
-    },
-    {
-      "slug": "tensao-eua-ira-israel-alerta-maximo",
-      "titulo_tema": "EUA avaliam novos ataques ao Irã e Israel entra em alerta militar máximo",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Geopolitica_Radar",
-      "categorias_cruzadas": [
-        "Economia"
-      ],
-      "rota_editoria": "/radar",
-      "relevancia_score": 88,
-      "ttl_horas": 36,
-      "expires_at": "2027-01-01T18:28:16Z",
-      "palavras_chave_busca": [
-        "iran",
-        "israel",
-        "donald trump",
-        "conflito oriente medio",
-        "seguranca internacional",
-        "petroleo"
-      ],
-      "gatilho_vitrine": "Monitore a escalada militar no Oriente Médio e os reflexos imediatos sobre a estabilidade geopolítica e os preços globais de energia.",
-      "sintese_nerd": "Reuniões de segurança conduzidas por Donald Trump sinalizam possibilidade de novos ataques ao Irã, levando Israel a elevar o nível de prontidão militar. O risco de conflagração regional pressiona rotas de suprimento energético e mercados financeiros internacionais.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
-    },
-    {
-      "slug": "credito-aeroinas-risco-uniao",
-      "titulo_tema": "Governo federal articula linha de crédito de até R$ 3 bilhões para companhias aéreas",
-      "status": "novo",
-      "origem_pipeline": "curadoria",
-      "categoria_primaria": "Economia",
-      "categorias_cruzadas": [
-        "Politica"
-      ],
-      "rota_editoria": "/economia",
-      "relevancia_score": 82,
-      "ttl_horas": 48,
-      "expires_at": "2027-01-02T06:28:16Z",
-      "palavras_chave_busca": [
-        "aerolinias",
-        "credito",
-        "combustivel",
-        "governo federal",
-        "capital de giro",
-        "transporte aereo"
-      ],
-      "gatilho_vitrine": "Entenda os termos do pacote de socorro financeiro articulado para o setor de aviação civil diante da alta dos custos operacionais.",
-      "sintese_nerd": "A alta expressiva nos custos de combustíveis levou a equipe econômica a estruturar uma linha de crédito com risco da União para as companhias aéreas. A medida busca blindar o setor contra insolvências e garantir a manutenção da malha viária e do capital de giro das empresas.",
-      "data_publicacao": "2026-12-31T06:28:16Z",
-      "updated_at": "2026-12-31T06:28:16Z"
-    }
-  ],
   "noticias_quentes": [
+    {
+      "slug": "mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores",
+      "titulo_curto": "Economia: Contribuição mensal do MEI será reajustada para R$ 1.743 em 2027",
+      "resumo_pulso": "Conforme apuração do G1 Economia, a contribuição mensal do Microempreendedor Individual (MEI) passará por reajuste a partir de janeiro de 2027, acompanhando a alta do salário mínimo nacional.",
+      "impacto_pratico": "Aumento direto no custo fixo mensal para trabalhadores autônomos formalizados em todo o país.",
+      "categoria": "Economia_Comercio",
+      "paises_envolvidos": [
+        "BR"
+      ],
+      "urgencia_score": 82,
+      "relevancia_score": 88,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 18,
+      "veiculos_origem": [
+        "G1 Economia"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
+      ],
+      "palavras_chave": [
+        "MEI",
+        "Economia",
+        "Salário Mínimo",
+        "2027",
+        "Impostos"
+      ],
+      "data_publicacao": "2026-12-31T08:00:00Z",
+      "links_internos_relacionados": [
+        {
+          "titulo_existente": "Economia no Brasil",
+          "url_existente": "https://www.rodandoomundo.com.br/economia/brasil",
+          "motivo_conexao": "Relaciona o reajuste do piso nacional e das obrigações fiscais ao cenário macroeconômico brasileiro."
+        }
+      ],
+      "expires_at": "2027-01-01T09:45:46Z",
+      "updated_at": "2026-12-31T09:45:46Z"
+    },
     {
       "slug": "naufragio-buzios-mortes-goleiro-diogenes",
       "categoria": "Sociedade_Cultura",
@@ -866,84 +848,89 @@
     },
     {
       "slug": "lula-reformula-ministerios-e-comenta-papel-marina-silva",
+      "titulo_curto": "Política: Lula conclui montagem de ministérios e Marina Silva rebate declarações sobre saída do governo",
+      "resumo_pulso": "Segundo apuração do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a distribuição de cargos do primeiro escalão do próximo mandato, reservando a maior fatia ao PT e acomodando o Centrão, enquanto a ex-ministra Marina Silva rebateu publicamente justificativas sobre sua ausência na equipe.",
+      "impacto_pratico": "Redefinição das alianças partidárias e da base de sustentação governista no Congresso Nacional.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 24,
-      "expires_at": "2027-01-01T02:16:51Z",
-      "updated_at": "2026-12-31T02:16:51Z",
-      "fontes_urls": [
-        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
-        "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml"
-      ],
-      "resumo_pulso": "Conforme apuração da Agência Gov e do G1 Política, o presidente Luiz Inácio Lula da Silva concluiu a composição ministerial de seu próximo governo e afirmou que buscará um posto internacional para Marina Silva atuar na pauta ambiental.",
-      "titulo_curto": "Política: Lula conclui montagem de ministérios e projeta atuação internacional para Marina Silva",
-      "palavras_chave": [
-        "Lula",
-        "Marina Silva",
-        "Ministérios",
-        "Governo Federal",
-        "Política"
-      ],
-      "urgencia_score": 84,
-      "data_publicacao": "2026-12-31T00:45:00Z",
-      "impacto_pratico": "Redefinição da configuração da Esplanada dos Ministérios e diretrizes da política externa para o meio ambiente.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "Agência Gov (Planalto)",
-        "G1 Política"
-      ],
-      "relevancia_score": 89,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "BR"
       ],
+      "urgencia_score": 85,
+      "relevancia_score": 90,
+      "nivel_confianca": "alta",
+      "ttl_horas": 24,
+      "horas_em_destaque": 20,
+      "veiculos_origem": [
+        "G1 Política"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
+        "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml"
+      ],
+      "palavras_chave": [
+        "Lula",
+        "Governo",
+        "Ministérios",
+        "Marina Silva",
+        "Política"
+      ],
+      "data_publicacao": "2026-12-31T00:45:00Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política no Brasil",
           "url_existente": "https://www.rodandoomundo.com.br/politica/brasil",
-          "motivo_conexao": "Acompanha as articulações do Planalto e a estruturação do primeiro escalão do governo.",
-          "titulo_existente": "Política no Brasil"
+          "motivo_conexao": "Complementa a análise sobre a articulação do Planalto e composição ministerial."
         }
-      ]
+      ],
+      "expires_at": "2027-01-01T02:16:51Z",
+      "updated_at": "2026-12-31T09:45:46Z"
     },
     {
       "slug": "trump-avalia-novos-ataques-ira-tensao-geopolitica",
+      "titulo_curto": "Mundo: Irã afirma estar pronto para guerra e alerta que novo ataque dos EUA ameaçaria todo o Oriente Médio",
+      "resumo_pulso": "Segundo apuração do G1 Mundo e do Iran International, o ministro das Relações Exteriores iraniano declarou que o país está mais pronto do que nunca para um conflito e alertou que novas ações militares norte-americanas colocarão toda a região em risco, enquanto classes políticas avaliam cartas e riscos de escalada.",
+      "impacto_pratico": "Aumento da volatilidade nos mercados de petróleo e nas rotas aéreas e marítimas do Oriente Médio.",
       "categoria": "Geopolitica_Relacoes",
-      "ttl_horas": 12,
-      "expires_at": "2026-12-31T14:16:51Z",
-      "updated_at": "2026-12-31T02:16:51Z",
-      "fontes_urls": [
-        "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml"
-      ],
-      "resumo_pulso": "Segundo o G1 Mundo e o The New York Times, o presidente dos Estados Unidos, Donald Trump, analisa realizar bombardeios em larga escala contra o Irã, em meio às repercussões das recentes ações militares na região e de tensões internacionais.",
-      "titulo_curto": "Mundo: Governo dos EUA avalia nova rodada de grandes ataques militares contra o Irã",
-      "palavras_chave": [
-        "Donald Trump",
-        "Irã",
-        "Estados Unidos",
-        "ataques militares",
-        "Geopolítica"
-      ],
-      "urgencia_score": 90,
-      "data_publicacao": "2026-12-31T00:27:12Z",
-      "impacto_pratico": "Aumento do risco geopolítico global, com possíveis impactos nos mercados de energia e cotações de commodities.",
-      "nivel_confianca": "alta",
-      "veiculos_origem": [
-        "G1 Mundo",
-        "The New York Times"
-      ],
-      "relevancia_score": 92,
-      "horas_em_destaque": 12,
       "paises_envolvidos": [
         "US",
-        "IR",
-        "CU"
+        "IR"
       ],
+      "urgencia_score": 94,
+      "relevancia_score": 95,
+      "nivel_confianca": "alta",
+      "ttl_horas": 12,
+      "horas_em_destaque": 12,
+      "veiculos_origem": [
+        "G1 Mundo",
+        "Iran International",
+        "The New York Times - World"
+      ],
+      "fontes_urls": [
+        "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
+        "https://www.iranintl.com/en/202612306290"
+      ],
+      "palavras_chave": [
+        "Irã",
+        "Estados Unidos",
+        "Oriente Médio",
+        "Guerra",
+        "Donald Trump"
+      ],
+      "data_publicacao": "2026-12-31T00:27:12Z",
       "links_internos_relacionados": [
         {
+          "titulo_existente": "Política nos Estados Unidos",
+          "url_existente": "https://www.rodandoomundo.com.br/politica/estados-unidos",
+          "motivo_conexao": "Contextualiza a postura da Casa Branca e decisões estratégicas internacionais."
+        },
+        {
+          "titulo_existente": "O que é uma sanção internacional?",
           "url_existente": "https://www.rodandoomundo.com.br/entenda/o-que-e-sancao-internacional",
-          "motivo_conexao": "Explica o contexto de pressões geopolíticas e restrições adotadas por potências globais.",
-          "titulo_existente": "O que é uma sanção internacional?"
+          "motivo_conexao": "Explica o arcabouço de pressões e restrições econômico-diplomáticas aplicadas ao Irã."
         }
-      ]
+      ],
+      "expires_at": "2026-12-31T14:16:51Z",
+      "updated_at": "2026-12-31T09:45:46Z"
     },
     {
       "slug": "gpa-acordo-uniao-reducao-divida-tributaria",
@@ -1353,6 +1340,117 @@
           "motivo_conexao": "Relaciona políticas públicas de atendimento social e estruturação do SUS.",
           "titulo_existente": "Movimentos sociais e parlamentares debatem investimentos em saúde, educação e transição ecológica"
         }
+      ]
+    }
+  ],
+  "temas_curadoria": [
+    {
+      "slug": "cessar-fogo-ucrania-russia-virada-ano",
+      "status": "novo",
+      "ttl_horas": 36,
+      "expires_at": "2027-01-01T19:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "Segundo trégua de fim de ano mediada pelos EUA entra em vigor na Ucrânia",
+      "sintese_nerd": "Uma nova trégua de feriado mediada diplomaticamente pelos Estados Unidos abrange todo o território ucraniano e o Mar Negro, pausando temporariamente um dos conflitos mais letais da década. A sustentabilidade do acordo impacta diretamente os preços globais de commodities agrícolas e de energia, pressionando a inflação na Europa.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Monitorar a eficácia das negociações diplomáticas de trégua no Leste Europeu e reflexos no fornecimento energético regional.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 90,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Resumo_Ultimas",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "ucrânia",
+        "rússia",
+        "cessar-fogo",
+        "trégua de fim de ano",
+        "diplomacia internacional",
+        "mar negro"
+      ]
+    },
+    {
+      "slug": "lula-montagem-ministerios-quarto-mandato",
+      "status": "novo",
+      "ttl_horas": 72,
+      "expires_at": "2027-01-03T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "Lula conclui montagem de ministérios priorizando PT e base aliada do Centrão",
+      "sintese_nerd": "O presidente Luiz Inácio Lula da Silva reservou a maior parte da Esplanada dos Ministérios para o PT ao mesmo tempo em que acomodou o Centrão para consolidar a maioria no Congresso. Essa composição híbrida busca blindar a governabilidade institucional, mas impõe desafios na condução de reformas estruturais e do controle de gastos públicos.",
+      "rota_editoria": "/politica",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Avaliar a nova composição ministerial brasileira e o arranjo político para assegurar estabilidade na aprovação de pautas fiscais.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 88,
+      "categoria_primaria": "Politica",
+      "categorias_cruzadas": [
+        "Eleicoes",
+        "Economia"
+      ],
+      "palavras_chave_busca": [
+        "governo lula",
+        "ministérios",
+        "pt",
+        "centrão",
+        "governabilidade",
+        "congresso nacional"
+      ]
+    },
+    {
+      "slug": "trump-novos-ataques-iran-israel-alerta",
+      "status": "novo",
+      "ttl_horas": 24,
+      "expires_at": "2027-01-01T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "EUA avaliam novos ataques ao Irã e Israel eleva nível de alerta militar",
+      "sintese_nerd": "Reuniões de segurança em Mar-a-Lago sinalizam possível nova ofensiva norte-americana contra alvos iranianos, levando as forças israelenses ao estado máximo de prontidão. O acirramento das tensões no Oriente Médio ameaça diretamente rotas estratégicas de petróleo e pode gerar volatilidade cambial e inflacionária no Brasil.",
+      "rota_editoria": "/radar",
+      "data_publicacao": "2026-12-31T07:23:07Z",
+      "gatilho_vitrine": "Acompanhar os riscos de conflagração regional no Oriente Médio e a volatilidade potencial no mercado internacional de petróleo.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 87,
+      "categoria_primaria": "Geopolitica_Radar",
+      "categorias_cruzadas": [
+        "Economia",
+        "Resumo_Ultimas"
+      ],
+      "palavras_chave_busca": [
+        "irã",
+        "israel",
+        "donald trump",
+        "oriente medio",
+        "escalada militar",
+        "segurança nacional"
+      ]
+    },
+    {
+      "slug": "trump-sanciona-lei-proibe-carros-chineses-eua",
+      "status": "novo",
+      "ttl_horas": 48,
+      "expires_at": "2027-01-02T07:23:07Z",
+      "updated_at": "2026-12-31T07:23:07Z",
+      "titulo_tema": "EUA sancionam lei que proíbe carros chineses no país até 2042",
+      "sintese_nerd": "O governo norte-americano endureceu barreiras protecionistas bloqueando veículos chineses sob o argumento de segurança nacional, redirecionando o excedente industrial de Pequim para outros mercados globais. Esse movimento altera rotas de exportação e afeta diretamente a estratégia de eletrificação e investimentos das montadoras em países emergentes, incluindo o Brasil.",
+      "rota_editoria": "/economia",
+      "data_publicacao": "2026-12-31T06:28:16Z",
+      "gatilho_vitrine": "Destacar impactos da guerra comercial EUA-China na cadeia automotiva global e reflexos no mercado latino-americano.",
+      "origem_pipeline": "curadoria",
+      "relevancia_score": 95,
+      "categoria_primaria": "Economia",
+      "categorias_cruzadas": [
+        "Geopolitica_Radar",
+        "Politica"
+      ],
+      "palavras_chave_busca": [
+        "carros chineses",
+        "donald trump",
+        "industria automotiva",
+        "comercio global",
+        "eua",
+        "china",
+        "tarifa automotiva"
       ]
     }
   ]
