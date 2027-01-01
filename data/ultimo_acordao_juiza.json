@@ -1,273 +1,233 @@
 {
-  "batch_data": "2026-12-31",
+  "batch_data": "2027-01-01",
   "modelo_juiza": "gemini-3.8-flash",
-  "total_avaliados": 17,
+  "total_avaliados": 13,
   "media_isencao": 88.5,
-  "media_qualidade_nerd": 84.1,
-  "alucinacoes_detectadas": 1,
+  "media_qualidade_nerd": 84.2,
+  "alucinacoes_detectadas": 0,
   "cliches_detectados": 3,
   "veredito_geral": "aprovado_com_ressalvas",
-  "resumo_acordao": "Vistos, relatados e discutidos os autos da produção editorial das últimas vinte e quatro horas do portal Rodando o Mundo, este Tribunal Editorial Noturno reconhece a solidez analítica das colunas temáticas e a diligência no acompanhamento das movimentações institucionais de transição de governo e tensões internacionais. Constatou-se maturidade na abordagem de tópicos de geopolítica comercial (EUDR) e mobilidade transfronteiriça no Caribe, resguardando o compromisso de traduzir movimentos macroeconômicos em impactos tangíveis para a comunidade viajante e global.\n\nContudo, o plenário impõe severa ressalva à esteira de notícias rápidas diante de grave inconsistência factual no título referente à arrecadação do MEI, em que o valor do salário mínimo projetado (R$ 1.743) foi erroneamente atribuído ao valor da guia DAS mensal, gerando desinformação crassa no topo do funil noticioso. Além disso, observa-se recalcitrância no uso de clichês de fechamento conjuntural e certa passividade perante guinadas cruciais do comércio internacional anunciadas na madrugada, notadamente a barreira automotiva sino-americana e o discurso de reunificação de Taiwan.\n\nPor conseguinte, decide esta Corte julgar a produção do ciclo como APROVADA COM RESSALVAS, determinando a imediata inserção de travas de verificação numérica em títulos econômicos, a injeção de novas diretrizes operacionais aos agentes e a cobertura prioritária dos pontos cegos globais na alvorada.",
+  "resumo_acordao": "O Tribunal Noturno do Rodando o Mundo, em auditoria das publicações do ciclo de transição de Ano Novo de 2027, reconhece a disciplina factual e a tempestividade na cobertura dos decretos econômicos e geopolíticos globais. Destacam-se positivamente o enquadramento analítico sobre o banimento de veículos chineses nos EUA e a proibição geracional do tabagismo no Reino Unido, pautas tratadas com maturidade descritiva e ausência de viés partidário.\n\nContudo, exara-se severa advertência quanto à redundância temática nos rascunhos de colunas de opinião. Identificou-se canibalização editorial patente com três peças simultâneas abordando a mesma fricção EUA-Cuba e relatórios de inteligência, sem a devida diversificação temática exigida pelo portal. Observa-se ainda certa inércia burocrática em matérias domésticas (como calendários de benefícios e previdência), que careceram da conexão indispensável com a mobilidade, custo de vida e poder de compra internacional do leitor.\n\nPor fim, a redação operária incorreu em ponto cego ao negligenciar desdobramentos cruciais da madrugada europeia e do Oriente Médio, como os distúrbios urbanos na virada holandesa e o ciclo eleitoral que redefinirá as fronteiras internas da União Europeia em 2027. O colegiado determina a aplicação imediata das diretrizes de calibração aqui dispostas para o turno diurno.",
   "itens_avaliados": [
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores",
-      "nota_isencao": 70,
-      "nota_factual": 45,
-      "nota_estilo_nerd": 75,
-      "teve_alucinacao": true,
+      "identificador": "reino-unido-proibe-venda-cigarros-nova-geracao",
+      "nota_isencao": 95,
+      "nota_factual": 96,
+      "nota_estilo_nerd": 92,
+      "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Grave erro factual no título: confundiu o valor nominal do salário mínimo de R$ 1.743 com o valor da contribuição mensal (5%), gerando alarme indevido ao leitor."
+      "parecer_resumido": "Cobertura sóbria e precisa sobre a virada regulatória britânica, com excelente ângulo para viajantes e expatriados."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "lula-reformula-ministerios-e-comenta-papel-marina-silva",
+      "identificador": "trump-proibe-venda-carros-chineses-eua-2042",
       "nota_isencao": 92,
+      "nota_factual": 94,
+      "nota_estilo_nerd": 95,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": false,
+      "parecer_resumido": "Excelente leitura do impacto na cadeia de mobilidade e transição energética global, sem cair em polarizações retóricas."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "salario-minimo-1743-reais-entra-em-vigor-brasil",
+      "nota_isencao": 94,
       "nota_factual": 95,
       "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Cobertura sóbria e factual das acomodações de poder, mantendo distanciamento crítico e equilíbrio das versões conflitantes."
+      "parecer_resumido": "Fiel aos dados oficiais, porém perdeu a chance de correlacionar o novo valor com o poder de compra em paridade cambial (dólar e euro)."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "naufragio-buzios-mortes-goleiro-diogenes",
+      "identificador": "calendario-bolsa-familia-bpc-loas-janeiro-2027",
       "nota_isencao": 95,
       "nota_factual": 95,
       "nota_estilo_nerd": 70,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro fúnebre conduzido com sobriedade e respeito, sem apelo mórbido ou sensacionalismo policialesco."
+      "parecer_resumido": "Item meramente cartorial e de serviço local; necessita justificar sua presença no fluxo editorial sob a ótica macroeconômica."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "gpa-acordo-uniao-reducao-divida-tributaria",
-      "nota_isencao": 90,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 82,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente precisão na discriminação de percentuais e valores de transação tributária federal."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "pf-prepara-esquema-seguranca-posse-lula",
-      "nota_isencao": 95,
-      "nota_factual": 94,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Abordagem institucional correta e informativa sobre o planejamento de segurança e mobilidade das delegações."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "trump-avalia-novos-ataques-ira-tensao-geopolitica",
+      "identificador": "fux-propoe-fim-turmas-stf-limite-decisoes-monocraticas",
       "nota_isencao": 90,
       "nota_factual": 92,
-      "nota_estilo_nerd": 90,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Boa contextualização de risco geopolítico regional, embora tenha incorrido em metáforas gastas sobre 'cartas na mesa' e escalada."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "moraes-reduz-pena-oficiais-pmdf-8-janeiro",
-      "nota_isencao": 92,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 75,
+      "nota_estilo_nerd": 78,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Relato técnico e isento de decisão judicial, limitando-se aos autos e aos marcos processuais sem juízo de valor."
+      "parecer_resumido": "Relato objetivo do projeto institucional, embora com viés técnico excessivamente árido sem contextualizar a segurança jurídica para investimentos."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "caged-brasil-pior-novembro-geracao-empregos-2020",
-      "nota_isencao": 88,
+      "identificador": "porto-alegre-decreta-situacao-de-emergencia-apos-temporal",
+      "nota_isencao": 92,
       "nota_factual": 94,
       "nota_estilo_nerd": 85,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Apresentação escorreita de métricas econômicas com nexo causal bem delimitado em relação ao ciclo monetário."
+      "parecer_resumido": "Notícia correta de mobilidade e resiliência urbana em situação climática crítica; faltou detalhar o impacto nas conexões rodoviárias e aéreas da região."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "copa-feminina-2027-lei-isencoes-tributos-federais",
-      "nota_isencao": 94,
+      "identificador": "anac-prorroga-prazo-obras-aeroporto-fernando-de-noronha",
+      "nota_isencao": 96,
       "nota_factual": 96,
-      "nota_estilo_nerd": 88,
+      "nota_estilo_nerd": 96,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Ótima conexão entre legislação federal esportiva e impactos econômicos em infraestrutura e hospitalidade."
+      "parecer_resumido": "Exemplar padrão do portal: afeta diretamente a malha aérea turística, com dados oficiais e clareza de calendário."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "guterres-conclui-mandato-secretario-geral-onu",
-      "nota_isencao": 95,
+      "identificador": "lula-completa-ministerios-quarto-mandato-jorge-viana-aguinaldo-ribeiro",
+      "nota_isencao": 85,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 75,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Pecou pelo enquadramento apressado de política partidária; faltou avaliar o reflexo diplomático e ambiental nas relações bilaterais da nova equipe."
+    },
+    {
+      "origem_tipo": "noticia_quente",
+      "identificador": "mei-tera-contribuicao-mensal-maior-inss-dividas-perdoadas",
+      "nota_isencao": 93,
       "nota_factual": 92,
-      "nota_estilo_nerd": 80,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Registro diplomático preciso da transição no secretariado das Nações Unidas."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "braulio-borges-desiste-subsecretaria-politica-economica-fazenda",
-      "nota_isencao": 94,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 72,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Nota burocrática rápida; faltou explorar as implicações na modelagem da equipe econômica."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "trabalhadores-calor-extremo-mte-orientacoes",
-      "nota_isencao": 92,
-      "nota_factual": 94,
       "nota_estilo_nerd": 84,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Utilidade pública bem articulada sob a ótica das mudanças climáticas no ambiente de trabalho."
+      "parecer_resumido": "Boa clareza prática para nômades digitais e microempreendedores que atuam transfronteiriçamente."
     },
     {
       "origem_tipo": "noticia_quente",
-      "identificador": "streaming-brasil-lei-sancionada-catalogo-nacional",
-      "nota_isencao": 90,
-      "nota_factual": 95,
+      "identificador": "petroleo-sobe-tensao-eua-ira-trump-ataques",
+      "nota_isencao": 88,
+      "nota_factual": 92,
+      "nota_estilo_nerd": 90,
+      "teve_alucinacao": false,
+      "teve_cliche_ou_sensacionalismo": true,
+      "parecer_resumido": "Conexão direta entre geopolítica e fretes internacionais, contudo escorregou no adjetivo alarmista sobre choque iminente."
+    },
+    {
+      "origem_tipo": "coluna_editorial",
+      "identificador": "tensao-eua-cuba-balanco-geopolitico-2026",
+      "nota_isencao": 86,
+      "nota_factual": 90,
       "nota_estilo_nerd": 88,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Detalhamento regulatório e fiscal preciso, conectando consumo digital à legislação protecionista de cultura."
-    },
-    {
-      "origem_tipo": "noticia_quente",
-      "identificador": "eua-alerta-seguranca-copacabana-reveillon",
-      "nota_isencao": 92,
-      "nota_factual": 96,
-      "nota_estilo_nerd": 94,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Perfeita tradução de recomendação consular em conselho prático para viajantes sem histeria ou estigmatização da cidade."
+      "parecer_resumido": "Análise densa e bem fundamentada, mas prejudicada pelo excesso de redundância com outros rascunhos idênticos do mesmo turno."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "composicao-ministerial-lula-4-e-impactos-fiscais",
-      "nota_isencao": 88,
-      "nota_factual": 93,
-      "nota_estilo_nerd": 92,
+      "identificador": "tensao-geopolitica-cuba-eua-2026",
+      "nota_isencao": 78,
+      "nota_factual": 88,
+      "nota_estilo_nerd": 82,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": true,
-      "parecer_resumido": "Artigo estruturado com rigor macroeconômico, embora tenha derrapado no clichê final sobre 'cenário desafiador e nebuloso'."
+      "parecer_resumido": "Uso reiterado do clichê de 'palanques em Washington' e duplicação desnecessária de pauta já explorada."
     },
     {
       "origem_tipo": "coluna_editorial",
-      "identificador": "ue-lei-antidesmatamento-brasil-reciprocidade-comercial-clima",
-      "nota_isencao": 96,
-      "nota_factual": 97,
-      "nota_estilo_nerd": 98,
+      "identificador": "retorica-e-inteligencia-cuba-ira-2027",
+      "nota_isencao": 80,
+      "nota_factual": 89,
+      "nota_estilo_nerd": 80,
       "teve_alucinacao": false,
       "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Brilhante autópsia regulatória do EUDR, combinando rigor técnico geoespacial e efeitos no custo do comércio exterior."
-    },
-    {
-      "origem_tipo": "coluna_editorial",
-      "identificador": "escalada-eua-cuba-sancoes-crise-caribe-impactos-viajantes",
-      "nota_isencao": 93,
-      "nota_factual": 95,
-      "nota_estilo_nerd": 97,
-      "teve_alucinacao": false,
-      "teve_cliche_ou_sensacionalismo": false,
-      "parecer_resumido": "Excelente correlação entre crise energética insular, diplomacia de coerção e desdobramentos operacionais para voos e viajantes."
+      "parecer_resumido": "Artigo técnico consistente, contudo sua existência como terceiro rascunho análogo revela ausência de governança temática no agente colunista."
     }
   ],
   "pontos_cegos": [
     {
-      "tema": "Veto automotivo dos EUA a veículos chineses até 2042",
+      "tema": "Eleições Decisivas na União Europeia e Ascensão Eurocética em 2027",
       "regiao_ou_paises": [
-        "Estados Unidos",
-        "China"
+        "União Europeia",
+        "França",
+        "Alemanha"
       ],
-      "por_que_era_importante": "Representa uma das medidas protecionistas mais drásticas do século na indústria de mobilidade e veículos elétricos, com repercussões mundiais em cadeias de suprimento, preços de locação e investimentos das montadoras chinesas no Brasil.",
-      "sugestao_pauta_urgente": "Analisar o impacto do embargo automotivo norte-americano sobre as exportações de veículos elétricos chineses e como isso direciona os estoques e incentivos fabris diretamente para a América Latina."
+      "por_que_era_importante": "O calendário eleitoral europeu de 2027, liderado pelo pleito francês, traz risco real de paralisia institucional em Bruxelas e potenciais endurecimentos nas políticas de circulação no Espaço Schengen, impactando vistos e turismo.",
+      "sugestao_pauta_urgente": "Análise de abertura de ano: O tabuleiro eleitoral europeu em 2027 e as repercussões nas fronteiras e na paridade do Euro frente ao Real."
     },
     {
-      "tema": "Discurso de Ano Novo de Xi Jinping e reivindicação de 'laços de sangue' sobre Taiwan",
+      "tema": "A primeira manifestação pública de Raúl Castro após ataques em Havana",
       "regiao_ou_paises": [
-        "China",
-        "Taiwan"
+        "Cuba",
+        "Estados Unidos"
       ],
-      "por_que_era_importante": "Sinalização geopolítica explícita na virada do ano que mexe com o risco bélico no estreito de Taiwan, gerando volatilidade nos seguros marítimos e fretes aéreos de semicondutores na Ásia.",
-      "sugestao_pauta_urgente": "Examinar a retórica do pronunciamento de Pequim e o risco para rotas de navegação comercial e trânsito aéreo no leste asiático para o primeiro trimestre."
+      "por_que_era_importante": "Enquanto as colunas debatiam relatórios anteriores, o fato dinâmico da madrugada foi a fala de Raúl Castro desafiando as declarações da Casa Branca em pleno Ano Novo, elevando o status da crise no Caribe de analítica para fato consumado.",
+      "sugestao_pauta_urgente": "Pulso diplomático: A resposta de Raúl Castro aos EUA e as implicações de segurança nas rotas marítimas e aéreas do Caribe."
     },
     {
-      "tema": "Inteligência dos EUA refuta alegações de Trump sobre mísseis em Cuba",
+      "tema": "Tumultos da Noite de Ano Novo em Roterdã e Regulações de Segurança Urbana",
       "regiao_ou_paises": [
-        "Estados Unidos",
-        "Cuba"
+        "Holanda"
       ],
-      "por_que_era_importante": "Desautoriza o pretexto imediato de segurança nacional aventado pela Casa Branca para novos ataques aéreos no Caribe, alterando o cálculo de risco para tráfego aéreo na região.",
-      "sugestao_pauta_urgente": "Explicar o contraponto entre o relatório dos serviços de espionagem e o discurso do Executivo norte-americano, pontuando os impactos práticos na malha de voos no Caribe."
+      "por_que_era_importante": "Primeiro teste prático de banimento de fogos na Holanda resultou em confrontos e prisões em massa, pauta essencial para alertar brasileiros no exterior sobre segurança em centros urbanos europeus durante feriados.",
+      "sugestao_pauta_urgente": "Segurança urbana no exterior: O saldo da virada na Holanda e as novas restrições cívicas em capitais europeias."
     }
   ],
   "calibracoes_geradas": [
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Checagem Numérica de Bases vs. Alíquotas em Economia",
-      "instrucao_prompt": "Ao noticiar reajustes tributários ou previdenciários (ex: MEI, Simples), nunca confunda o valor do salário mínimo base com o valor da guia a ser recolhida. Confirme o cálculo da alíquota antes de cravar valores em manchetes.",
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Vedação de Canibalização Editorial e Limite de Pautas Gêmeas",
+      "instrucao_prompt": "Antes de redigir qualquer coluna analítica, verifique os temas das últimas 24h. É expressamente proibido produzir múltiplos ensaios sobre o mesmo eixo (ex: retórica militar EUA-Cuba). Priorize a diversificação geopolítica abrangendo Ásia, Europa e mobilidade.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Truísmos e Fechamentos Nebulosos",
-      "instrucao_prompt": "Fica terminantemente vedado encerrar peças analíticas com expressões clichês como 'resta saber se', 'cenário nebuloso' ou 'os próximos meses dirão'. O parágrafo de fecho deve conter síntese de impacto prático, cambial ou logístico palpável.",
-      "prioridade": 3
+      "titulo_regra": "Conexão Obrigatória de Indicadores Econômicos Locais com o Mundo",
+      "instrucao_prompt": "Ao noticiar reajustes salariais, impostos ou calendários bancários domésticos, nunca se limite ao informe oficial. Insira impreterivelmente o contraponto com poder de compra em moeda forte, paridade de viagens ou impacto na vida de quem empreende ou vive entre fronteiras.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Distinção entre Retórica de Chefe de Estado e Avaliações de Inteligência",
-      "instrucao_prompt": "Em matérias de tensão bélica (EUA, Cuba, Irã), diferencie rigorosamente declarações políticas de palanque de relatórios formais de agências de inteligência e órgãos multilaterais, explicitando eventuais contradições factuais.",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Atualização Contínua de Desdobramentos Fáticos da Madrugada",
+      "instrucao_prompt": "Não restrinja a busca a balanços de fim de ano quando figuras de proa geopolítica emitirem comunicados de madrugada. Priorize a declaração fática mais recente (como discursos em Havana e movimentações diplomáticas na ONU) em detrimento de análises estáticas.",
       "prioridade": 4
     }
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Barreiras Verdes e Geopolítica Comercial: O Impacto da EUDR e a Reação do Brasil",
-      "categoria": "Geopolítica e Comércio",
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Mobilidade: Anac prorroga prazo para conclusão de obras no Aeroporto de Fernando de Noronha até abril de 2027",
+      "categoria": "Mobilidade",
       "nota_isencao": 96,
-      "texto_exemplo": "A entrada em vigor do regulamento antidesmatamento da União Europeia (EUDR) marca uma inflexão nas relações comerciais e ambientais entre o bloco europeu e o Sul Global. Ao impor rigorosas regras de rastreabilidade geoespacial e exigir que commodities como soja, carne e café comprovem origem livre de desmatamento desde o marco temporal de 2021, Bruxelas estabelece um novo patamar de conformidade para o produtor e altera a dinâmica cambial das exportações.",
-      "justificativa_excelencia": "Demonstra primor técnico sem prolixidade, detalhando os requisitos da regulação internacional e conectando os custos de conformidade ao bolso e às cadeias comerciais."
+      "texto_exemplo": "Conforme portaria da Agência Nacional de Aviação Civil (Anac) publicada no Diário Oficial da União, o prazo para finalização das obras de recuperação da pista de pouso e decolagem do Aeroporto de Fernando de Noronha foi estendido para 30 de abril de 2027. A decisão mantém restrições operacionais pontuais para certas aeronaves de grande porte, exigindo atenção redobrada dos passageiros quanto a eventuais remarcações e adequações das malhas aéreas regulares.",
+      "justificativa_excelencia": "Modelo de síntese objetiva, ancoragem em diário oficial primário e conexão direta e cristalina com a mobilidade e o planejamento do viajante."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Mobilidade: EUA emitem alerta de segurança para turistas no Réveillon de Copacabana",
-      "categoria": "Mobilidade e Segurança",
-      "nota_isencao": 92,
-      "texto_exemplo": "Conforme comunicado consular de segurança emitido nesta semana, autoridades norte-americanas recomendaram discrição em relação a joias e atenção redobrada em rotas de escape nas imediações da praia de Copacabana durante as celebrações de Ano Novo. O documento enfatizou não haver alerta de ataque ou ameaça terrorista específica, restringindo-se à prevenção de delitos patrimoniais em meio à multidão.",
-      "justificativa_excelencia": "Exemplo padrão-ouro de transmissão de aviso de segurança sem descambar para o alarme espalhafatoso, preservando o valor utilitário para o viajante."
+      "titulo": "Sociedade: Reino Unido bane permanentemente a venda de cigarros para quem completa 18 anos",
+      "categoria": "Sociedade",
+      "nota_isencao": 95,
+      "texto_exemplo": "Entra em vigor no Reino Unido a legislação que proíbe em caráter perpétuo a comercialização de tabaco e derivados a indivíduos que completem 18 anos a partir desta sexta-feira (1º). A medida transforma o arquipélago em laboratório regulatório global de saúde pública, estabelecendo novo precedente para cidadãos, intercambistas e viajantes que ingressam no país.",
+      "justificativa_excelencia": "Abordagem isenta de juízos morais, rigor factual cronológico e leitura ampla do impacto cultural e regulatório internacional."
     }
   ],
   "ajustes_fontes": [
     {
-      "fonte_nome": "G1 Economia",
-      "peso_anterior": 4,
-      "novo_peso": 4,
-      "motivo": "Mantido o peso de confiança, devendo o pipeline aprimorar a extração de títulos sem reproduzir ambiguidades entre teto/piso e alíquota de recolhimento."
-    },
-    {
       "fonte_nome": "Al Jazeera English",
       "peso_anterior": 4,
       "novo_peso": 5,
-      "motivo": "Elevado para peso 5 devido à rapidez e profundidade na cobertura dos bastidores diplomáticos e de segurança no Oriente Médio e Caribe."
+      "motivo": "Cobertura exemplar e ágil dos acontecimentos de madrugada no Oriente Médio e na Europa Ocidental, funcionando como termômetro preciso para detecção de pontos cegos."
+    },
+    {
+      "fonte_nome": "Agência Brasil (EBC)",
+      "peso_anterior": 5,
+      "novo_peso": 5,
+      "motivo": "Mantém-se no topo da confiabilidade factual primária para marcos legais, decretos orçamentários e infraestrutura pública brasileira."
     }
   ],
   "pautas_ouro_dia": [
-    "Barreira Tecnológica e Tarifária: O decreto de Trump que barra carros elétricos chineses nos EUA até 2042 e o transbordamento para o mercado brasileiro",
-    "Estreito de Taiwan e a Retórica de 2027: Como o discurso de virada de Xi Jinping repercute no frete aéreo e nas rotas asiáticas",
-    "Contradições em Washington: Relatórios de inteligência desmentem crise de mísseis em Cuba e reduzem ameaça militar imediata no Caribe",
-    "Ano Fiscal no Bolso: A transição da desoneração dos combustíveis no Brasil e seus reflexos imediatos nos custos de deslocamento e passagens rodoviárias"
+    "O Super-Ano Eleitoral da União Europeia em 2027: O que as urnas na França e Alemanha significam para o Espaço Schengen e o Câmbio do Euro",
+    "Caribe sob Vigilância: A resposta de Raúl Castro aos EUA e as garantias de segurança nas rotas aéreas e de cruzeiros na região",
+    "Revolução Regulatória no Tabaco Britânico: O impacto para turistas e a tendência de contágio legislativo em outros países da OCDE",
+    "Pista de Noronha Prorrogada até Abril de 2027: Guia prático das limitações de voos comerciais e direitos dos passageiros"
   ]
 }

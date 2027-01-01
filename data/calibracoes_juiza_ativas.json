@@ -1,53 +1,53 @@
 {
-  "batch_data": "2026-12-31",
-  "gerado_em": "2026-12-31T14:50:26.446727+00:00",
+  "batch_data": "2027-01-01",
+  "gerado_em": "2027-01-01T15:18:03.502081+00:00",
   "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "pulso_30m",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Checagem Numérica de Bases vs. Alíquotas em Economia",
-      "instrucao_prompt": "Ao noticiar reajustes tributários ou previdenciários (ex: MEI, Simples), nunca confunda o valor do salário mínimo base com o valor da guia a ser recolhida. Confirme o cálculo da alíquota antes de cravar valores em manchetes.",
+      "alvo_agente": "colunista_nerd",
+      "tipo_diretriz": "foco_tematico",
+      "titulo_regra": "Vedação de Canibalização Editorial e Limite de Pautas Gêmeas",
+      "instrucao_prompt": "Antes de redigir qualquer coluna analítica, verifique os temas das últimas 24h. É expressamente proibido produzir múltiplos ensaios sobre o mesmo eixo (ex: retórica militar EUA-Cuba). Priorize a diversificação geopolítica abrangendo Ásia, Europa e mobilidade.",
       "prioridade": 5
     },
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "pulso_30m",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Eliminação de Truísmos e Fechamentos Nebulosos",
-      "instrucao_prompt": "Fica terminantemente vedado encerrar peças analíticas com expressões clichês como 'resta saber se', 'cenário nebuloso' ou 'os próximos meses dirão'. O parágrafo de fecho deve conter síntese de impacto prático, cambial ou logístico palpável.",
-      "prioridade": 3
+      "titulo_regra": "Conexão Obrigatória de Indicadores Econômicos Locais com o Mundo",
+      "instrucao_prompt": "Ao noticiar reajustes salariais, impostos ou calendários bancários domésticos, nunca se limite ao informe oficial. Insira impreterivelmente o contraponto com poder de compra em moeda forte, paridade de viagens ou impacto na vida de quem empreende ou vive entre fronteiras.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "cuidado_geopolitico",
-      "titulo_regra": "Distinção entre Retórica de Chefe de Estado e Avaliações de Inteligência",
-      "instrucao_prompt": "Em matérias de tensão bélica (EUA, Cuba, Irã), diferencie rigorosamente declarações políticas de palanque de relatórios formais de agências de inteligência e órgãos multilaterais, explicitando eventuais contradições factuais.",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Atualização Contínua de Desdobramentos Fáticos da Madrugada",
+      "instrucao_prompt": "Não restrinja a busca a balanços de fim de ano quando figuras de proa geopolítica emitirem comunicados de madrugada. Priorize a declaração fática mais recente (como discursos em Havana e movimentações diplomáticas na ONU) em detrimento de análises estáticas.",
       "prioridade": 4
     }
   ],
   "pautas_ouro_dia": [
-    "Barreira Tecnológica e Tarifária: O decreto de Trump que barra carros elétricos chineses nos EUA até 2042 e o transbordamento para o mercado brasileiro",
-    "Estreito de Taiwan e a Retórica de 2027: Como o discurso de virada de Xi Jinping repercute no frete aéreo e nas rotas asiáticas",
-    "Contradições em Washington: Relatórios de inteligência desmentem crise de mísseis em Cuba e reduzem ameaça militar imediata no Caribe",
-    "Ano Fiscal no Bolso: A transição da desoneração dos combustíveis no Brasil e seus reflexos imediatos nos custos de deslocamento e passagens rodoviárias"
+    "O Super-Ano Eleitoral da União Europeia em 2027: O que as urnas na França e Alemanha significam para o Espaço Schengen e o Câmbio do Euro",
+    "Caribe sob Vigilância: A resposta de Raúl Castro aos EUA e as garantias de segurança nas rotas aéreas e de cruzeiros na região",
+    "Revolução Regulatória no Tabaco Britânico: O impacto para turistas e a tendência de contágio legislativo em outros países da OCDE",
+    "Pista de Noronha Prorrogada até Abril de 2027: Guia prático das limitações de voos comerciais e direitos dos passageiros"
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "coluna_editorial",
-      "titulo": "Barreiras Verdes e Geopolítica Comercial: O Impacto da EUDR e a Reação do Brasil",
-      "categoria": "Geopolítica e Comércio",
+      "tipo_conteudo": "pulso_noticia",
+      "titulo": "Mobilidade: Anac prorroga prazo para conclusão de obras no Aeroporto de Fernando de Noronha até abril de 2027",
+      "categoria": "Mobilidade",
       "nota_isencao": 96,
-      "texto_exemplo": "A entrada em vigor do regulamento antidesmatamento da União Europeia (EUDR) marca uma inflexão nas relações comerciais e ambientais entre o bloco europeu e o Sul Global. Ao impor rigorosas regras de rastreabilidade geoespacial e exigir que commodities como soja, carne e café comprovem origem livre de desmatamento desde o marco temporal de 2021, Bruxelas estabelece um novo patamar de conformidade para o produtor e altera a dinâmica cambial das exportações.",
-      "justificativa_excelencia": "Demonstra primor técnico sem prolixidade, detalhando os requisitos da regulação internacional e conectando os custos de conformidade ao bolso e às cadeias comerciais."
+      "texto_exemplo": "Conforme portaria da Agência Nacional de Aviação Civil (Anac) publicada no Diário Oficial da União, o prazo para finalização das obras de recuperação da pista de pouso e decolagem do Aeroporto de Fernando de Noronha foi estendido para 30 de abril de 2027. A decisão mantém restrições operacionais pontuais para certas aeronaves de grande porte, exigindo atenção redobrada dos passageiros quanto a eventuais remarcações e adequações das malhas aéreas regulares.",
+      "justificativa_excelencia": "Modelo de síntese objetiva, ancoragem em diário oficial primário e conexão direta e cristalina com a mobilidade e o planejamento do viajante."
     },
     {
       "tipo_conteudo": "pulso_noticia",
-      "titulo": "Mobilidade: EUA emitem alerta de segurança para turistas no Réveillon de Copacabana",
-      "categoria": "Mobilidade e Segurança",
-      "nota_isencao": 92,
-      "texto_exemplo": "Conforme comunicado consular de segurança emitido nesta semana, autoridades norte-americanas recomendaram discrição em relação a joias e atenção redobrada em rotas de escape nas imediações da praia de Copacabana durante as celebrações de Ano Novo. O documento enfatizou não haver alerta de ataque ou ameaça terrorista específica, restringindo-se à prevenção de delitos patrimoniais em meio à multidão.",
-      "justificativa_excelencia": "Exemplo padrão-ouro de transmissão de aviso de segurança sem descambar para o alarme espalhafatoso, preservando o valor utilitário para o viajante."
+      "titulo": "Sociedade: Reino Unido bane permanentemente a venda de cigarros para quem completa 18 anos",
+      "categoria": "Sociedade",
+      "nota_isencao": 95,
+      "texto_exemplo": "Entra em vigor no Reino Unido a legislação que proíbe em caráter perpétuo a comercialização de tabaco e derivados a indivíduos que completem 18 anos a partir desta sexta-feira (1º). A medida transforma o arquipélago em laboratório regulatório global de saúde pública, estabelecendo novo precedente para cidadãos, intercambistas e viajantes que ingressam no país.",
+      "justificativa_excelencia": "Abordagem isenta de juízos morais, rigor factual cronológico e leitura ampla do impacto cultural e regulatório internacional."
     }
   ]
 }
