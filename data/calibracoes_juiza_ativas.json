@@ -1,53 +1,52 @@
 {
-  "batch_data": "2027-01-01",
-  "gerado_em": "2027-01-01T15:18:03.502081+00:00",
+  "batch_data": "2027-01-02",
+  "gerado_em": "2027-01-02T13:58:56.147304+00:00",
   "modelo_juiza": "gemini-3.8-flash",
   "veredito_geral": "aprovado_com_ressalvas",
   "calibracoes": [
     {
-      "alvo_agente": "colunista_nerd",
+      "alvo_agente": "todos",
       "tipo_diretriz": "foco_tematico",
-      "titulo_regra": "Vedação de Canibalização Editorial e Limite de Pautas Gêmeas",
-      "instrucao_prompt": "Antes de redigir qualquer coluna analítica, verifique os temas das últimas 24h. É expressamente proibido produzir múltiplos ensaios sobre o mesmo eixo (ex: retórica militar EUA-Cuba). Priorize a diversificação geopolítica abrangendo Ásia, Europa e mobilidade.",
-      "prioridade": 5
+      "titulo_regra": "Prisma RoM Obrigatório em Notícias Econômicas",
+      "instrucao_prompt": "Ao reportar matérias de economia doméstica ou orçamentária (ex: emendas, impostos, salário mínimo, tributação), inclua imperativamente a conversão prática em poder de compra internacional, paridade cambial e impacto no custo de vida e locomoção do explorador.",
+      "prioridade": 4
     },
     {
       "alvo_agente": "pulso_30m",
+      "tipo_diretriz": "alerta_factual",
+      "titulo_regra": "Vigilância de Rotas Aéreas e Preço de Combustíveis",
+      "instrucao_prompt": "Monitore com prioridade absoluta qualquer anúncio de revisão de querosene de aviação (QAV), notas da IATA/ANAC e restrições de espaço aéreo internacional advindas do confronto no Oriente Médio. O viajante do RoM precisa saber imediatamente se seus voos e tarifas sofrerão alterações.",
+      "prioridade": 5
+    },
+    {
+      "alvo_agente": "colunista_nerd",
       "tipo_diretriz": "ajuste_tom",
-      "titulo_regra": "Conexão Obrigatória de Indicadores Econômicos Locais com o Mundo",
-      "instrucao_prompt": "Ao noticiar reajustes salariais, impostos ou calendários bancários domésticos, nunca se limite ao informe oficial. Insira impreterivelmente o contraponto com poder de compra em moeda forte, paridade de viagens ou impacto na vida de quem empreende ou vive entre fronteiras.",
-      "prioridade": 4
+      "titulo_regra": "Eliminação de Clichês Jornalísticos e Metáforas Gastas",
+      "instrucao_prompt": "Fica terminantemente vedado o uso de expressões vazias tais como 'corda bamba', 'ponto de inflexão', 'cenário nebuloso', 'em um mundo globalizado' ou 'resta saber'. Substitua-os por análise descritiva sustentada em números, tratados históricos e vetores de geopolítica palpáveis.",
+      "prioridade": 3
     },
     {
       "alvo_agente": "pesquisador_factual",
-      "tipo_diretriz": "alerta_factual",
-      "titulo_regra": "Atualização Contínua de Desdobramentos Fáticos da Madrugada",
-      "instrucao_prompt": "Não restrinja a busca a balanços de fim de ano quando figuras de proa geopolítica emitirem comunicados de madrugada. Priorize a declaração fática mais recente (como discursos em Havana e movimentações diplomáticas na ONU) em detrimento de análises estáticas.",
-      "prioridade": 4
+      "tipo_diretriz": "cuidado_geopolitico",
+      "titulo_regra": "Precisão nas Confirmações de Instalações Nucleares e Vítimas",
+      "instrucao_prompt": "Diferencie sempre comunicados de órgãos reguladores multilaterais (como AIEA) de declarações de partes beligerantes (Casa Branca, FDI e mídia estatal iraniana). Toda alegação sobre armas de destruição ou bombardeio a reatores nucleares deve conter o atribuidor formal de inteligência.",
+      "prioridade": 5
     }
   ],
   "pautas_ouro_dia": [
-    "O Super-Ano Eleitoral da União Europeia em 2027: O que as urnas na França e Alemanha significam para o Espaço Schengen e o Câmbio do Euro",
-    "Caribe sob Vigilância: A resposta de Raúl Castro aos EUA e as garantias de segurança nas rotas aéreas e de cruzeiros na região",
-    "Revolução Regulatória no Tabaco Britânico: O impacto para turistas e a tendência de contágio legislativo em outros países da OCDE",
-    "Pista de Noronha Prorrogada até Abril de 2027: Guia prático das limitações de voos comerciais e direitos dos passageiros"
+    "QAV em Queda Livre vs. Petróleo a US$ 100: Petrobras corta querosene em 20,9% no exato dia em que o conflito no Golfo ameaça encarecer viagens aéreas mundiais.",
+    "Mapa Aéreo Sob Ataque: Como a ofensiva contra complexos nucleares de Fordow e Isfahan forçou o desvio de rotas entre Europa e Ásia.",
+    "A Dança Diplomática da Posse: Presença de cúpula da China e Rússia em Brasília sinaliza rearranjos do Brics frente à política externa de Washington.",
+    "Alerta El-Erian: Por que a persistência das hostilidades no Oriente Médio pode reacender a inflação global e manter taxas de juros elevadas."
   ],
   "golden_exemplars": [
     {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Mobilidade: Anac prorroga prazo para conclusão de obras no Aeroporto de Fernando de Noronha até abril de 2027",
-      "categoria": "Mobilidade",
+      "tipo_conteudo": "coluna_editorial",
+      "titulo": "A Nova Arquitetura de Conflitos: Bombardeios no Oriente Médio e Conexões com o Câmbio e o Orçamento",
+      "categoria": "Geopolítica e Finanças Globais",
       "nota_isencao": 96,
-      "texto_exemplo": "Conforme portaria da Agência Nacional de Aviação Civil (Anac) publicada no Diário Oficial da União, o prazo para finalização das obras de recuperação da pista de pouso e decolagem do Aeroporto de Fernando de Noronha foi estendido para 30 de abril de 2027. A decisão mantém restrições operacionais pontuais para certas aeronaves de grande porte, exigindo atenção redobrada dos passageiros quanto a eventuais remarcações e adequações das malhas aéreas regulares.",
-      "justificativa_excelencia": "Modelo de síntese objetiva, ancoragem em diário oficial primário e conexão direta e cristalina com a mobilidade e o planejamento do viajante."
-    },
-    {
-      "tipo_conteudo": "pulso_noticia",
-      "titulo": "Sociedade: Reino Unido bane permanentemente a venda de cigarros para quem completa 18 anos",
-      "categoria": "Sociedade",
-      "nota_isencao": 95,
-      "texto_exemplo": "Entra em vigor no Reino Unido a legislação que proíbe em caráter perpétuo a comercialização de tabaco e derivados a indivíduos que completem 18 anos a partir desta sexta-feira (1º). A medida transforma o arquipélago em laboratório regulatório global de saúde pública, estabelecendo novo precedente para cidadãos, intercambistas e viajantes que ingressam no país.",
-      "justificativa_excelencia": "Abordagem isenta de juízos morais, rigor factual cronológico e leitura ampla do impacto cultural e regulatório internacional."
+      "texto_exemplo": "A virada de ano de 2026 para 2027 foi marcada por uma violenta reconfiguração das tensões geopolíticas internacionais. Na noite de 1º de janeiro de 2027 (23h29 UTC), forças dos Estados Unidos e de Israel deflagraram uma série de ataques aéreos contra instalações estratégicas no Irã, atingindo alvos na capital Teerã e cidades adjacentes sob o argumento de conter o avanço do programa nuclear persa. Os desdobramentos operacionais imediatos reverberam não apenas no estreito de Ormuz, mas no bolso do cidadão e viajante global, com o petróleo projetado em direção aos três dígitos e repasses inevitáveis ao câmbio turismo e às tarifas aéreas intercontinentais.",
+      "justificativa_excelencia": "Demonstra equilíbrio narrativo impecável, precisão cronológica rigorosa e estabelece a conexão perfeita exigida pelo Rodando o Mundo: parte do evento de alta geopolítica e aterrissa com clareza nos impactos reais de câmbio e transporte aéreo."
     }
   ]
 }
